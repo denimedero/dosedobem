@@ -1,413 +1,355 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-11-29",
  "noticias": [
   {
-   "id": "negros-indigenas-maioria-federais",
-   "titulo": "Negros e indígenas são maioria nas universidades federais pela primeira vez",
-   "resumo": "Segundo o Censo da Educação Superior, estudantes pretos, pardos e indígenas somam 50,1% das matrículas nas federais, cerca de 659 mil pessoas. Em 2013 eram 22,5%. O país também bateu recorde, com 10,6 milhões de universitários.",
-   "categoria": "sociedade",
+   "id": "expectativa-vida-recorde",
+   "titulo": "Expectativa de vida no Brasil bate recorde: 76,9 anos",
+   "resumo": "Segundo o IBGE, quem nasceu em 2025 pode esperar viver 76,9 anos, o maior valor da série. Em 1940 eram 45,5 anos. A mortalidade infantil caiu de 146,6 para 12 mortes a cada mil nascidos no mesmo período, uma queda de 91,8%.",
+   "categoria": "saude",
    "regiao": "Nacional",
    "data": "2026-11-27",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/brasil/2026/11/7545230-negros-e-indigenas-sao-maioria-nas-federais-pela-primeira-vez.html",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico",
    "pais": "Brasil",
    "destaque": true,
    "lat": -15.79,
    "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "Por primera vez, negros e indígenas son mayoría en las universidades federales de Brasil",
-     "resumo": "Según el Censo de la Educación Superior, los estudiantes negros, pardos e indígenas suman el 50,1% de las matrículas en las universidades federales, unas 659.000 personas. En 2013 eran el 22,5%. El país también batió un récord, con 10,6 millones de universitarios.",
+     "titulo": "La esperanza de vida en Brasil bate récord: 76,9 años",
+     "resumo": "Según el IBGE, quien nació en 2025 puede esperar vivir 76,9 años, el valor más alto de la serie. En 1940 eran 45,5 años. La mortalidad infantil bajó de 146,6 a 12 muertes por cada mil nacidos en el mismo período, una caída del 91,8%.",
      "regiao": "Nacional",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Black and Indigenous students are a majority at Brazil's federal universities for the first time",
-     "resumo": "According to the higher-education census, Black, mixed-race and Indigenous students make up 50.1% of federal university enrolment, about 659,000 people, up from 22.5% in 2013. Brazil also reached a record 10.6 million university students.",
+     "titulo": "Brazil's life expectancy hits a record 76.9 years",
+     "resumo": "According to the IBGE statistics agency, people born in 2025 can expect to live 76.9 years, the highest in the series, up from 45.5 in 1940. Infant mortality fell from 146.6 to 12 deaths per 1,000 births over the same period, a 91.8% drop.",
      "regiao": "Nationwide",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/26/675x450/1_unb-cotas-2-68313677.webp",
-   "credito": "Marcello Casal Jr./Agência Brasil"
+   "img": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico/@@images/e258342b-af6a-4791-99b8-902aa727b2dd.jpeg",
+   "credito": "Marcelo Camargo/Agência Brasil"
   },
   {
-   "id": "desemprego-minima-historica",
-   "titulo": "Desemprego cai para 5,1% e iguala o menor nível da história",
-   "resumo": "A taxa de desocupação no trimestre encerrado em outubro recuou de 5,3% para 5,1%, segundo o IBGE, igualando o recorde de baixa da série iniciada em 2012.",
+   "id": "trabalho-infantil-menor-taxa",
+   "titulo": "Trabalho infantil cai 9,2% e chega à menor taxa da série",
+   "resumo": "O número de crianças e adolescentes de 5 a 17 anos em trabalho infantil caiu de 1,65 milhão em 2024 para 1,5 milhão em 2025. A taxa recuou para 4%, a menor já registrada, com as maiores quedas na Bahia e no Ceará.",
    "categoria": "sociedade",
    "regiao": "Nacional",
    "data": "2026-11-27",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/brasil/desemprego-recua-para-51-no-trimestre-e-iguala-minima-historica",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-reduz-trabalho-infantil-em-9-2-e-alcanca-menor-taxa-da-serie-historica",
    "pais": "Brasil",
-   "lat": -15.5,
-   "lon": -47.5,
+   "lat": -12.97,
+   "lon": -38.5,
    "i18n": {
     "es": {
-     "titulo": "El desempleo en Brasil baja al 5,1% e iguala su mínimo histórico",
-     "resumo": "La tasa de desocupación en el trimestre cerrado en octubre bajó del 5,3% al 5,1%, según el IBGE, e igualó el mínimo de la serie iniciada en 2012.",
+     "titulo": "El trabajo infantil en Brasil cae un 9,2% y llega a su tasa más baja",
+     "resumo": "El número de niños y adolescentes de 5 a 17 años en trabajo infantil bajó de 1,65 millones en 2024 a 1,5 millones en 2025. La tasa cayó al 4%, la más baja registrada, con las mayores bajas en Bahía y Ceará.",
      "regiao": "Nacional",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil's unemployment falls to 5.1%, matching its record low",
-     "resumo": "Unemployment in the quarter to October fell from 5.3% to 5.1%, according to the statistics agency IBGE, matching the lowest level since the series began in 2012.",
+     "titulo": "Child labour in Brazil falls 9.2% to its lowest rate on record",
+     "resumo": "The number of children and teenagers aged 5 to 17 in child labour fell from 1.65 million in 2024 to 1.5 million in 2025. The rate dropped to 4%, the lowest on record, with the biggest falls in Bahia and Ceará.",
      "regiao": "Nationwide",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/hw4WOMcagRBXDgBps2BibH9SCakVZtTlEHhrDkQKSd8/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/08/300915RF_carteira-de-trabalho010.jpg",
-   "credito": "Rafaela Felicciano/Metrópoles"
+   "img": "https://agenciagov.ebc.com.br/noticias/202611/brasil-reduz-trabalho-infantil-em-9-2-e-alcanca-menor-taxa-da-serie-historica/@@images/489ee795-1f25-415d-950a-5baceee104ee.jpeg",
+   "credito": "TRT"
   },
   {
-   "id": "agua-solar-aldeia-xingu",
-   "titulo": "Aldeia no Xingu ganha água tratada com bomba movida a energia solar",
-   "resumo": "A aldeia Aribaru, do povo Juruna, sem energia elétrica, tirava água direto do rio Xingu. Agora uma bomba solar abastece um reservatório de 15 mil litros que atende 19 famílias.",
-   "categoria": "sociedade",
-   "regiao": "São José do Xingu (MT)",
-   "data": "2026-11-26",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-movido-a-energia-solar-em-aldeia-do-xingu",
-   "pais": "Brasil",
-   "lat": -10.8,
-   "lon": -52.7,
-   "i18n": {
-    "es": {
-     "titulo": "Una aldea del Xingu recibe agua tratada con una bomba solar",
-     "resumo": "La aldea Aribaru, del pueblo juruna, sin red eléctrica, sacaba el agua directamente del río Xingu. Ahora una bomba solar llena un depósito de 15.000 litros que abastece a 19 familias.",
-     "regiao": "São José do Xingu (MT)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Amazon village gets clean water from a solar-powered pump",
-     "resumo": "Aribaru village, home to the Juruna people and off the power grid, used to draw water straight from the Xingu river. A solar pump now fills a 15,000-litre tank serving 19 families.",
-     "regiao": "São José do Xingu (MT)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-movido-a-energia-solar-em-aldeia-do-xingu/saude-indigena-sesai-agua-e-energia-solar.jpg/@@images/17730dc6-1d16-42c3-b653-157947d9f8a7.jpeg",
-   "credito": "DSEI-KMT"
-  },
-  {
-   "id": "cameras-ecossistemas-secos",
-   "titulo": "Câmeras baratas acompanham a vida do Cerrado e da Caatinga com mais precisão",
-   "resumo": "Pesquisadores validaram no Brasil e em Angola um método com câmeras automáticas de baixo custo que registra, de forma contínua, quando as plantas brotam e perdem folhas. Na Caatinga, as câmeras flagraram o verde voltando logo após uma única chuva.",
+   "id": "eugenia-bonita-cerrado",
+   "titulo": "Fruta doce do Cerrado, conhecida há 80 anos pela comunidade, é nova para a ciência",
+   "resumo": "Pesquisadores da UFMG em Montes Claros descreveram a espécie Eugenia bonita, no norte de Minas. Moradores já comiam a fruta havia pelo menos 80 anos. A planta é considerada ameaçada, e o registro ajuda a protegê-la.",
    "categoria": "meio-ambiente",
-   "regiao": "Cerrado e Caatinga",
+   "regiao": "Bonito de Minas (MG)",
    "data": "2026-11-26",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/cameras-monitoram-ecossistemas-tropicais-secos-com-mais-precisao/59692",
+   "fonte": "UFMG",
+   "url": "https://www.ufmg.br/comunicacao/noticias/pesquisa-e-inovacao/nova-especie-frutifera-do-cerrado-e-descrita-por-pesquisadores-do-campus-montes-claros/",
    "pais": "Brasil",
-   "lat": -9.39,
-   "lon": -40.5,
+   "lat": -15.1,
+   "lon": -44.1,
    "i18n": {
     "es": {
-     "titulo": "Cámaras baratas siguen la vida del Cerrado y la Caatinga con más precisión",
-     "resumo": "Investigadores validaron en Brasil y Angola un método con cámaras automáticas de bajo costo que registra de forma continua cuándo las plantas brotan y pierden hojas. En la Caatinga, las cámaras captaron el verde volviendo tras una sola lluvia.",
-     "regiao": "Cerrado y Caatinga",
+     "titulo": "Una fruta dulce del Cerrado, conocida hace 80 años por la comunidad, es nueva para la ciencia",
+     "resumo": "Investigadores de la UFMG en Montes Claros describieron la especie Eugenia bonita, en el norte de Minas Gerais. Los vecinos ya comían la fruta desde hacía al menos 80 años. La planta está amenazada, y el registro ayuda a protegerla.",
+     "regiao": "Bonito de Minas (MG)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Low-cost cameras track Brazil's dry ecosystems more precisely",
-     "resumo": "Researchers validated in Brazil and Angola a method using cheap automatic cameras that continuously record when plants leaf out and shed. In the Caatinga, cameras caught the landscape greening right after a single rainfall.",
-     "regiao": "Cerrado and Caatinga",
+     "titulo": "Sweet Cerrado fruit known locally for 80 years is new to science",
+     "resumo": "Federal University of Minas Gerais researchers described the species Eugenia bonita in northern Minas Gerais. Locals had eaten the fruit for at least 80 years. The plant is endangered, and the description helps protect it.",
+     "regiao": "Bonito de Minas (MG)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agencia.fapesp.br/files/post/59692.jpg",
-   "credito": "Projeto PhenoChange/Divulgação"
+   "img": "https://www.ufmg.br//app/uploads/2026/11/Frutos-especie-nova-diferentes-fases-864x445.jpg",
+   "credito": "Acervo da pesquisa/UFMG"
   },
   {
-   "id": "baralho-danca-inclusao-bh",
-   "titulo": "Baralho de dança criado com alunos autistas promove inclusão nas escolas de BH",
-   "resumo": "O projeto Jogos de Danças Diversas lançou um baralho feito com estudantes autistas e não autistas, com cartas traduzidas para Libras e vídeos gratuitos. O material foi pensado para ser usado nas escolas.",
+   "id": "medalhas-olimpiada-astronomia",
+   "titulo": "Alunos e professores recebem medalhas da Olimpíada de Astronomia",
+   "resumo": "Em Brasília, 135 estudantes receberam medalhas de ouro da Olimpíada Brasileira de Astronomia e Astronáutica, e 28 professores foram homenageados. Os melhores alunos seguem para olimpíadas internacionais.",
+   "categoria": "ciencia",
+   "regiao": "Brasília (DF)",
+   "data": "2026-11-27",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/alunos-e-professores-recebem-medalhas-da-olimpiada-brasileira-de-astronomia-e-astronautica-1",
+   "pais": "Brasil",
+   "lat": -15.78,
+   "lon": -47.92,
+   "i18n": {
+    "es": {
+     "titulo": "Alumnos y profesores reciben medallas de la Olimpiada de Astronomía",
+     "resumo": "En Brasilia, 135 estudiantes recibieron medallas de oro de la Olimpiada Brasileña de Astronomía y Astronáutica, y 28 profesores fueron homenajeados. Los mejores alumnos irán a olimpiadas internacionales.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Students and teachers receive Brazilian Astronomy Olympiad medals",
+     "resumo": "In Brasília, 135 students received gold medals in the Brazilian Astronomy and Astronautics Olympiad, and 28 teachers were honoured. The top students go on to international olympiads.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202611/alunos-e-professores-recebem-medalhas-da-olimpiada-brasileira-de-astronomia-e-astronautica-1/@@images/8e055a42-669a-48c8-a0e5-4b6f775991cd.jpeg",
+   "credito": "Luara Baggi/ASCOM/MCTI"
+  },
+  {
+   "id": "cadela-presa-paredes-caninde",
+   "titulo": "Bombeiros quebram parede para salvar cadela presa em Canindé",
+   "resumo": "Um vizinho pediu ajuda ao ver uma cadela presa no vão entre duas paredes. Com autorização do dono do imóvel, os bombeiros abriram parte da parede e a libertaram.",
+   "categoria": "animais",
+   "regiao": "Canindé (CE)",
+   "data": "2026-11-28",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/caninde/2026/11/28/cadela-e-resgatada-apos-ficar-presa-entre-paredes-em-caninde.html",
+   "pais": "Brasil",
+   "lat": -4.35,
+   "lon": -39.31,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos rompen una pared para salvar a una perra atrapada en Ceará",
+     "resumo": "Un vecino pidió ayuda al ver a una perra atrapada en el hueco entre dos paredes. Con autorización del dueño del inmueble, los bomberos abrieron parte de la pared y la liberaron.",
+     "regiao": "Canindé (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Firefighters break a wall to free a dog trapped in Brazil",
+     "resumo": "A neighbour called for help after spotting a dog trapped in the gap between two walls in Canindé, Ceará. With the owner's permission, firefighters opened part of the wall and freed her.",
+     "regiao": "Canindé (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/11/28/856x642/1_cadela_resgatada_caninde-43230450.jpg",
+   "credito": "Divulgação/CBMCE"
+  },
+  {
+   "id": "cotistas-mesmo-engajamento",
+   "titulo": "Cotistas e não cotistas têm o mesmo engajamento nas federais, mostra estudo",
+   "resumo": "Pesquisa com 11.458 formados em 18 universidades federais não encontrou diferença entre cotistas e não cotistas na participação em iniciação científica, monitorias e centros acadêmicos. A desigualdade que resta afeta quem precisa trabalhar para se manter.",
    "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-11-27",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/diversidade/2026/11/7545315-projeto-jogos-de-dancas-diversas-lanca-baralho-focado-em-inclusao-escolar.html",
+   "regiao": "Viçosa (MG)",
+   "data": "2026-11-28",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/11/28/cotistas-e-nao-cotistas-tem-mesmo-engajamento-em-federais.html",
    "pais": "Brasil",
-   "lat": -19.98,
-   "lon": -44.03,
+   "lat": -20.75,
+   "lon": -42.88,
    "i18n": {
     "es": {
-     "titulo": "Una baraja de danza creada con alumnos autistas promueve la inclusión en escuelas de Belo Horizonte",
-     "resumo": "El proyecto Jogos de Danças Diversas lanzó una baraja hecha con estudiantes autistas y no autistas, con cartas traducidas a lengua de señas y videos gratuitos. El material está pensado para las escuelas.",
-     "regiao": "Belo Horizonte (MG)",
+     "titulo": "Estudiantes por cupo y no por cupo tienen el mismo compromiso en las universidades federales",
+     "resumo": "Un estudio con 11.458 graduados de 18 universidades federales no halló diferencias entre estudiantes por cupo y los demás en investigación, tutorías y centros académicos. La desigualdad que queda afecta a quienes necesitan trabajar para mantenerse.",
+     "regiao": "Viçosa (MG)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Dance card deck made with autistic students promotes school inclusion in Brazil",
-     "resumo": "The Jogos de Danças Diversas project launched a card deck created with autistic and non-autistic students, with cards translated into Brazilian Sign Language and free videos. It is designed for use in schools.",
-     "regiao": "Belo Horizonte (MG)",
+     "titulo": "Quota and non-quota students are equally engaged at Brazil's federal universities",
+     "resumo": "A study of 11,458 graduates from 18 federal universities found no difference between quota and non-quota students in research, tutoring and student-union participation. The remaining gap affects those who must work to support themselves.",
+     "regiao": "Viçosa (MG)",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/11/27/1600x900/1_7545315-446b8c841c014a00a6849d2095e58a9b-68314045.jpg?20261127082432?20261127082432",
-   "credito": "Divulgação/Gilberto Goulart"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/11/28/856x642/1_estudo_cotistas_nao_cotistas-43231363.jpg",
+   "credito": "Samuel Setubal/O Povo"
   },
   {
-   "id": "serra-araca-especies-novas",
-   "titulo": "Expedição acha dezenas de possíveis novas espécies em montanhas da Amazônia",
-   "resumo": "Dezesseis cientistas passaram 19 dias na Serra do Aracá e encontraram anfíbios, lagartos e plantas que podem ser inéditos para a ciência. Cerca de 10 das 18 espécies de anfíbios registradas podem ser novas.",
+   "id": "tartarugas-couro-equador",
+   "titulo": "Tartarugas-de-couro ameaçadas encontram novas praias para desovar no Equador",
+   "resumo": "Pesquisadores registraram um número inédito de ninhos de tartaruga-de-couro em praias do Equador, a mais de 1.600 km das áreas tradicionais. A população do Pacífico leste caiu mais de 90% desde os anos 1980, e os novos ninhos tiveram ótima taxa de eclosão.",
    "categoria": "animais",
-   "regiao": "Serra do Aracá (AM)",
-   "data": "2026-11-26",
-   "fonte": "O Povo (BBC)",
-   "url": "https://www.opovo.com.br/agencia/bbc/2026/11/26/cientistas-encontram-dezenas-de-especies-potencialmente-novas-em-montanhas-da-amazonia.html",
-   "pais": "Brasil",
-   "lat": 0.9,
-   "lon": -63.4,
-   "i18n": {
-    "es": {
-     "titulo": "Una expedición halla decenas de posibles especies nuevas en montañas de la Amazonia",
-     "resumo": "Dieciséis científicos pasaron 19 días en la Serra do Aracá y encontraron anfibios, lagartos y plantas que podrían ser nuevos para la ciencia. Unas 10 de las 18 especies de anfibios registradas podrían ser nuevas.",
-     "regiao": "Serra do Aracá (AM)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Expedition finds dozens of potentially new species in Amazon mountains",
-     "resumo": "Sixteen scientists spent 19 days in Brazil's Serra do Aracá and found amphibians, lizards and plants that may be new to science. About 10 of the 18 amphibian species recorded could be new.",
-     "regiao": "Serra do Aracá (AM)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/11/26/856x642/1_77915b80_e754_11f1_88dc_f746e0cde621-43213693.jpg",
-   "credito": "André Dib/Agência FAPESP"
-  },
-  {
-   "id": "beija-flor-recorde-migracao",
-   "titulo": "Beija-flor voa 6.500 km em 38 dias e bate recorde de migração",
-   "resumo": "Um beija-flor-ruivo macho viajou do Alabama ao Alasca, a mais longa migração já registrada para esse grupo de aves. Pesquisadores da Universidade de Memphis acompanharam o voo com um minúsculo rastreador movido a energia solar.",
-   "categoria": "animais",
-   "regiao": "Alabama ao Alasca",
+   "regiao": "Manabí",
    "data": "2026-11-27",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/ciencia/38-dias-beija-flor-viaja-65-mil-km-e-bate-recorde-de-viagem-mais-longa",
-   "pais": "Estados Unidos",
-   "lat": 47.0,
-   "lon": -118.0,
-   "i18n": {
-    "es": {
-     "titulo": "Un colibrí vuela 6.500 km en 38 días y bate un récord de migración",
-     "resumo": "Un colibrí rufo macho viajó de Alabama a Alaska, la migración más larga registrada para este grupo de aves. Investigadores de la Universidad de Memphis siguieron el vuelo con un diminuto rastreador solar.",
-     "regiao": "De Alabama a Alaska",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Hummingbird flies 6,500 km in 38 days, setting a migration record",
-     "resumo": "A male rufous hummingbird flew from Alabama to Alaska, the longest migration recorded for this group of birds. University of Memphis researchers tracked the flight with a tiny solar-powered tag.",
-     "regiao": "Alabama to Alaska",
-     "pais": "USA"
-    }
-   },
-   "img": "https://i.metroimg.com/tLev1tr0idzJTsKx2pSw55cr90T1pt8pgrn8hSelOwM/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/beija-flor-recorde.jpg",
-   "credito": "Rhodes et al., Ecology and Evolution, 2026"
-  },
-  {
-   "id": "pontes-preguicas-costa-rica",
-   "titulo": "Voluntários criam pontes de corda para preguiças na Costa Rica",
-   "resumo": "Como preguiças não conseguem pular entre árvores, uma fundação já instalou cerca de 410 pontes de corda sobre estradas e construções. Câmeras registraram mais de 22 mil travessias de animais silvestres, não só de preguiças.",
-   "categoria": "animais",
-   "regiao": "Puerto Viejo de Talamanca",
-   "data": "2026-11-25",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/11/25/sloths-cant-jump-between-trees-these-volunteers-are-creating-lifeline-bridges",
-   "pais": "Costa Rica",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "pais": "Equador",
    "destaque": true,
-   "lat": 9.66,
-   "lon": -82.75,
+   "lat": -0.78,
+   "lon": -80.42,
    "i18n": {
     "es": {
-     "titulo": "Voluntarios crean puentes de cuerda para perezosos en Costa Rica",
-     "resumo": "Como los perezosos no pueden saltar entre árboles, una fundación ya instaló unos 410 puentes de cuerda sobre carreteras y construcciones. Las cámaras registraron más de 22.000 cruces de animales silvestres, no solo de perezosos.",
-     "regiao": "Puerto Viejo de Talamanca",
-     "pais": "Costa Rica"
+     "titulo": "Tortugas laúd amenazadas encuentran nuevas playas para anidar en Ecuador",
+     "resumo": "Los investigadores registraron un número inédito de nidos de tortuga laúd en playas de Ecuador, a más de 1.600 km de las zonas tradicionales. La población del Pacífico oriental cayó más del 90% desde los años 80, y los nuevos nidos tuvieron muy buena tasa de eclosión.",
+     "regiao": "Manabí",
+     "pais": "Ecuador"
     },
     "en": {
-     "titulo": "Volunteers build rope bridges for sloths in Costa Rica",
-     "resumo": "Since sloths can't jump between trees, a foundation has installed about 410 rope bridges over roads and buildings. Cameras have logged more than 22,000 wildlife crossings, not only by sloths.",
-     "regiao": "Puerto Viejo de Talamanca",
-     "pais": "Costa Rica"
+     "titulo": "Endangered leatherback turtles find new nesting beaches in Ecuador",
+     "resumo": "Researchers recorded an unprecedented number of leatherback nests on Ecuadorian beaches, more than 1,000 miles from traditional sites. The eastern Pacific population has fallen over 90% since the 1980s, and the new nests showed strong hatching rates.",
+     "regiao": "Manabí",
+     "pais": "Ecuador"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/00/82/31/1200x675_cmsv2_5d6bdfff-3091-5818-b0d8-edab00038a30-10008231.jpg",
-   "credito": "AP Photo/Ivan Valencia"
+   "img": "https://www.sciencedaily.com/images/1920/neonate-eastern-pacific-leatherback-turtle.webp",
+   "credito": "Cristian Soledispa/Refugio de Vida Silvestre Isla Corazón y Fragatas"
   },
   {
-   "id": "cadela-eba-orcas",
-   "titulo": "Cadela farejadora ajuda a proteger orcas ameaçadas",
-   "resumo": "Eba, uma cadela resgatada de 11 anos, foi treinada para encontrar fezes de orcas no mar entre os EUA e o Canadá. As amostras, junto com gotas coletadas por drones, ajudam cientistas a montar perfis de saúde de cada animal de uma população ameaçada.",
-   "categoria": "animais",
-   "regiao": "Mar de Salish",
+   "id": "refugiados-agrofloresta-bangladesh",
+   "titulo": "Refugiados rohingya replantam floresta em campo em Bangladesh",
+   "resumo": "Quase um milhão de mudas foram plantadas e cerca de 200 hectares recuperados no campo de Kutupalong. Mais de 159 mil refugiados cultivam hortas, e um grupo de seis mulheres mantém um viveiro comunitário.",
+   "categoria": "meio-ambiente",
+   "regiao": "Cox's Bazar",
    "data": "2026-11-27",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/11/27/meet-eba-the-11-year-old-poop-sniffing-dog-helping-to-protect-endangered-orcas",
-   "pais": "Estados Unidos",
-   "lat": 48.2,
-   "lon": -122.8,
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
+   "pais": "Bangladesh",
+   "lat": 21.17,
+   "lon": 92.15,
    "i18n": {
     "es": {
-     "titulo": "Una perra rastreadora ayuda a proteger orcas amenazadas",
-     "resumo": "Eba, una perra rescatada de 11 años, fue entrenada para encontrar heces de orcas en el mar entre EE. UU. y Canadá. Las muestras, junto con gotas recogidas por drones, ayudan a los científicos a elaborar perfiles de salud de cada animal de una población amenazada.",
-     "regiao": "Mar de Salish",
+     "titulo": "Refugiados rohinyás reforestan un campo en Bangladés",
+     "resumo": "Se plantaron casi un millón de plantines y se recuperaron unas 200 hectáreas en el campo de Kutupalong. Más de 159.000 refugiados cultivan huertas, y un grupo de seis mujeres gestiona un vivero comunitario.",
+     "regiao": "Cox's Bazar",
+     "pais": "Bangladés"
+    },
+    "en": {
+     "titulo": "Rohingya refugees replant forest in a Bangladesh camp",
+     "resumo": "Nearly a million seedlings have been planted and about 200 hectares restored at the Kutupalong camp. More than 159,000 refugees grow home gardens, and a group of six women runs a community nursery.",
+     "regiao": "Cox's Bazar",
+     "pais": "Bangladesh"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27095943/Photo-11-1200x768.jpeg",
+   "credito": "Ata Ullah/Mongabay"
+  },
+  {
+   "id": "florida-bay-recuperacao",
+   "titulo": "Restauração dos Everglades leva água de volta e a baía da Flórida se recupera",
+   "resumo": "Fotos aéreas mostram a recuperação da Baía da Flórida. Entre janeiro e julho de 2026 passou cerca de 10 vezes mais água rumo ao sul do que em 2015, mesmo com seca. Crocodilos-americanos estão aumentando e flamingos voltam a passar o inverno na região.",
+   "categoria": "meio-ambiente",
+   "regiao": "Everglades, Flórida",
+   "data": "2026-11-27",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
+   "pais": "Estados Unidos",
+   "lat": 25.1,
+   "lon": -80.8,
+   "i18n": {
+    "es": {
+     "titulo": "La restauración de los Everglades devuelve el agua y la bahía de Florida se recupera",
+     "resumo": "Fotos aéreas muestran la recuperación de la bahía de Florida. Entre enero y julio de 2026 pasó unas 10 veces más agua hacia el sur que en 2015, pese a la sequía. Los cocodrilos americanos aumentan y los flamencos vuelven a invernar en la zona.",
+     "regiao": "Everglades, Florida",
      "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Sniffer dog helps protect endangered orcas",
-     "resumo": "Eba, an 11-year-old rescue dog, is trained to find orca droppings in the sea between the US and Canada. The samples, along with spout droplets collected by drones, help scientists build health profiles of each animal in an endangered population.",
-     "regiao": "Salish Sea",
+     "titulo": "Everglades restoration sends water south as Florida Bay recovers",
+     "resumo": "Aerial photos show Florida Bay's recovery. From January to July 2026 about 10 times more water flowed south than in 2015, despite drought. American crocodiles are increasing and flamingos are returning to winter there.",
+     "regiao": "Everglades, Florida",
      "pais": "USA"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/01/12/61/1200x675_cmsv2_c3e07b2b-b577-5a92-8bd3-b931af28a312-10011261.jpg",
-   "credito": "AP Photo"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27120854/20240510untitled250-Enhanced-NR-1200x800.jpg",
+   "credito": "Mark Ian Cook"
   },
   {
-   "id": "cirurgia-robotica-remota-argentina",
-   "titulo": "Argentina faz primeira cirurgia robótica com médico operando de outro país",
-   "resumo": "No Hospital Italiano de Buenos Aires, um cirurgião em São Paulo controlou o robô em tempo real para operar uma paciente de 34 anos que concluiu tratamento contra o câncer. O procedimento preservou a chance de ela engravidar e teve resultado bem-sucedido.",
+   "id": "boi-frank-resgatado-tasmania",
+   "titulo": "Boi salvo do abate vira um dos mais altos da Austrália",
+   "resumo": "Frank, resgatado ainda recém-nascido em 2020, hoje mede cerca de 1,92 metro. Dois anos depois, quem o resgatou fundou na Tasmânia um grupo que já salvou e realocou mais de 500 bezerros, vacas e bois.",
+   "categoria": "animais",
+   "regiao": "Tasmânia",
+   "data": "2026-11-29",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-11-29/tas-frank-steer-tallest-bovine-australia/107420510",
+   "pais": "Austrália",
+   "lat": -42.9,
+   "lon": 147.23,
+   "i18n": {
+    "es": {
+     "titulo": "Un buey salvado del matadero es uno de los más altos de Australia",
+     "resumo": "Frank, rescatado recién nacido en 2020, hoy mide cerca de 1,92 metros. Dos años después, quien lo rescató fundó en Tasmania un grupo que ya salvó y realojó a más de 500 terneros, vacas y bueyes.",
+     "regiao": "Tasmania",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Steer saved from slaughter grows into one of Australia's tallest",
+     "resumo": "Frank, rescued as a newborn calf in 2020, now stands about 1.92 metres tall. Two years later, his rescuer founded a Tasmanian group that has since saved and rehomed more than 500 calves, cows and steers.",
+     "regiao": "Tasmania",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/3f0846ad23e0992ba8899c2ff27cabea?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=309&width=862&height=485&imformat=generic",
+   "credito": "Krystal Camilleri"
+  },
+  {
+   "id": "professor-uzbeque-premio-verde",
+   "titulo": "Projeto ambiental de professor uzbeque vence prêmio internacional",
+   "resumo": "Um programa escolar criado em Namangan, no Uzbequistão, já envolveu 25 mil pessoas em 25 escolas e gerou 128 projetos de alunos. Ele ficou em 1º lugar no Green Skills Award 2026, entre 369 candidaturas de 94 países.",
+   "categoria": "sociedade",
+   "regiao": "Namangan",
+   "data": "2026-11-27",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/11/27/uzbek-teacher-turns-school-recycling-problem-into-an-award-winning-green-education-project",
+   "pais": "Uzbequistão",
+   "lat": 41.0,
+   "lon": 71.67,
+   "i18n": {
+    "es": {
+     "titulo": "Un proyecto ambiental de un profesor uzbeko gana un premio internacional",
+     "resumo": "Un programa escolar creado en Namangan, Uzbekistán, ya involucró a 25.000 personas en 25 escuelas y generó 128 proyectos de alumnos. Ganó el primer lugar del Green Skills Award 2026, entre 369 candidaturas de 94 países.",
+     "regiao": "Namangan",
+     "pais": "Uzbekistán"
+    },
+    "en": {
+     "titulo": "Uzbek teacher's green school project wins international award",
+     "resumo": "A school programme started in Namangan, Uzbekistan, has reached 25,000 people across 25 schools and produced 128 student projects. It won first place in the 2026 Green Skills Award, out of 369 entries from 94 countries.",
+     "regiao": "Namangan",
+     "pais": "Uzbekistan"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/01/10/52/1200x675_cmsv2_a646628f-a291-591c-b1cf-f057bac3f5cb-10011052.jpg",
+   "credito": "European Training Foundation"
+  },
+  {
+   "id": "ia-mouse-declinio-cognitivo",
+   "titulo": "IA argentina detecta sinais precoces de declínio cognitivo pelo uso do mouse",
+   "resumo": "Pesquisadores do Conicet e da UBA criaram um teste de 10 minutos no computador que analisa os movimentos do mouse. O resultado ficou próximo de uma bateria completa de exames neuropsicológicos. É uma ferramenta de triagem, e o código foi liberado gratuitamente.",
    "categoria": "saude",
    "regiao": "Buenos Aires",
-   "data": "2026-11-27",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/hito-nacional-un-medico-opero-desde-el-exterior-a-una-paciente-oncologica-en-buenos-aires-y-el-nid27112026/",
+   "data": "2026-11-28",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/ciencia/2026/11/28/una-ia-argentina-detecta-senales-tempranas-de-deterioro-cognitivo-a-traves-del-uso-del-mouse-de-la-computadora/",
    "pais": "Argentina",
    "lat": -34.61,
-   "lon": -58.41,
+   "lon": -58.42,
    "i18n": {
     "es": {
-     "titulo": "Argentina realiza su primera cirugía robótica con un médico operando desde otro país",
-     "resumo": "En el Hospital Italiano de Buenos Aires, un cirujano en São Paulo controló el robot en tiempo real para operar a una paciente de 34 años que terminó un tratamiento oncológico. El procedimiento preservó su posibilidad de embarazo y fue exitoso.",
+     "titulo": "Una IA argentina detecta señales tempranas de deterioro cognitivo con el uso del mouse",
+     "resumo": "Investigadores del Conicet y la UBA crearon una prueba de 10 minutos en la computadora que analiza los movimientos del mouse. El resultado fue cercano al de una batería neuropsicológica completa. Es una herramienta de cribado, y el código se liberó gratis.",
      "regiao": "Buenos Aires",
      "pais": "Argentina"
     },
     "en": {
-     "titulo": "Argentina performs its first robotic surgery with a surgeon operating from abroad",
-     "resumo": "At Buenos Aires' Hospital Italiano, a surgeon in São Paulo controlled the robot in real time to operate on a 34-year-old patient who had finished cancer treatment. The procedure preserved her chance of pregnancy and was successful.",
+     "titulo": "Argentine AI spots early signs of cognitive decline from mouse movements",
+     "resumo": "Researchers from Argentina's CONICET and University of Buenos Aires built a 10-minute computer test that analyses mouse movements. Its results came close to a full neuropsychological assessment. It is a screening tool, and the code has been released free.",
      "regiao": "Buenos Aires",
      "pais": "Argentina"
     }
    },
-   "img": "https://www.lanacion.com.ar/resizer/v2/el-hospital-italiano-realizo-una-cirugia-robotica-RYQYQDLDKVFY7ESTESU77Z4HBI.jpg?auth=9d672420c821dd9da9815e1c1a17e176ba3361ad22c55c70686f1e848ffe662b&width=1200&height=800&quality=70&smart=true",
-   "credito": "La Nación"
-  },
-  {
-   "id": "psiquiatras-ucranianos-treinamento",
-   "titulo": "Profissionais de saúde mental da Ucrânia se formam em trauma na Austrália",
-   "resumo": "Oito ucranianos, entre psiquiatras e assistentes sociais, concluíram um treinamento em trauma com bolsas que cobrem viagem e estadia. Uma moradora local arrecadou 22 mil dólares australianos numa rifa para kits de primeiros socorros que eles levarão para casa.",
-   "categoria": "saude",
-   "regiao": "Coledale, Nova Gales do Sul",
-   "data": "2026-11-28",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-11-28/ukrainian-doctors-receive-trauma-training/107412258",
-   "pais": "Austrália",
-   "lat": -34.36,
-   "lon": 150.92,
-   "i18n": {
-    "es": {
-     "titulo": "Profesionales de salud mental de Ucrania se forman en trauma en Australia",
-     "resumo": "Ocho ucranianos, entre psiquiatras y trabajadores sociales, completaron una formación en trauma con becas que cubren viaje y estadía. Una vecina recaudó 22.000 dólares australianos con una rifa para botiquines que llevarán a casa.",
-     "regiao": "Coledale, Nueva Gales del Sur",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Ukrainian mental-health workers complete trauma training in Australia",
-     "resumo": "Eight Ukrainians, including psychiatrists and social workers, completed trauma training on scholarships covering travel and living costs. A local resident raised A$22,000 in a raffle for first-aid kits they will take home.",
-     "regiao": "Coledale, New South Wales",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/090d9fbd3938cfdc9b3e242d903827fe?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC Illawarra: Sarah Moss"
-  },
-  {
-   "id": "pulsar-algoritmo-rapido",
-   "titulo": "Novo algoritmo acha em minutos estrela que escapou de buscas gigantes",
-   "resumo": "Cientistas do Instituto Weizmann criaram um método que encontrou um pulsar que gira mais de 260 vezes por segundo usando pouco computador, depois que uma busca anterior falhou mesmo com o equivalente a 600 anos de processamento. O método já é usado para achar outros pulsares.",
-   "categoria": "ciencia",
-   "regiao": "Rehovot",
-   "data": "2026-11-25",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/11/25/un-faro-cosmico-escondido-el-hallazgo-que-cambia-la-forma-de-explorar-el-universo/",
-   "pais": "Israel",
-   "lat": 31.9,
-   "lon": 34.8,
-   "i18n": {
-    "es": {
-     "titulo": "Un nuevo algoritmo halla en minutos una estrella que escapó a búsquedas gigantes",
-     "resumo": "Científicos del Instituto Weizmann crearon un método que encontró un púlsar que gira más de 260 veces por segundo con poca computación, después de que una búsqueda previa fallara pese al equivalente a 600 años de procesamiento. El método ya se usa para hallar otros púlsares.",
-     "regiao": "Rehovot",
-     "pais": "Israel"
-    },
-    "en": {
-     "titulo": "New algorithm finds in minutes a star that eluded huge searches",
-     "resumo": "Weizmann Institute scientists created a method that found a pulsar spinning more than 260 times a second using little computing power, after an earlier search failed despite the equivalent of 600 years of processing. The method is already finding more pulsars.",
-     "regiao": "Rehovot",
-     "pais": "Israel"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/WRU5FYEVLNGVVJRHGNR6EVHMG4.jpeg?auth=d25b5f4a5f6bbc5f3448da59c387397f711e68f00043ba31434ba80d9804ca36&smart=true&width=1200&height=630&quality=85",
-   "credito": "B. Knispel/Max Planck; NASA/DOE Fermi LAT"
-  },
-  {
-   "id": "anfibio-siphonops-maria",
-   "titulo": "Nova espécie de anfíbio brasileiro homenageia mulher que replantou a Floresta da Tijuca",
-   "resumo": "A cobra-cega Siphonops maria, da Serra dos Órgãos, foi descrita como espécie nova. O nome homenageia uma mulher escravizada que, com outras dez pessoas, plantou mais de 100 mil árvores na Floresta da Tijuca no século 19, e as brasileiras chamadas Maria.",
-   "categoria": "animais",
-   "regiao": "Serra dos Órgãos (RJ)",
-   "data": "2026-11-25",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/11/25/una-nueva-especie-de-anfibio-en-brasil-fue-bautizada-maria-la-historia-detras-del-nombre/",
-   "pais": "Brasil",
-   "lat": -22.45,
-   "lon": -43.0,
-   "i18n": {
-    "es": {
-     "titulo": "Una nueva especie de anfibio brasileño homenajea a una mujer que replantó el bosque de Tijuca",
-     "resumo": "La cecilia Siphonops maria, de la Serra dos Órgãos, fue descrita como especie nueva. El nombre homenajea a una mujer esclavizada que, con otras diez personas, plantó más de 100.000 árboles en el bosque de Tijuca en el siglo XIX, y a las brasileñas llamadas María.",
-     "regiao": "Serra dos Órgãos (RJ)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "New Brazilian amphibian honours woman who replanted the Tijuca Forest",
-     "resumo": "The caecilian Siphonops maria, from the Serra dos Órgãos, has been described as a new species. Its name honours an enslaved woman who, with ten others, planted more than 100,000 trees in Rio's Tijuca Forest in the 19th century, and Brazilian women named Maria.",
-     "regiao": "Serra dos Órgãos (RJ)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/GETT7P3QHJAIHDOTJDFRPBTCCY.jpg?auth=48509121df58beeeaeb70704d0166ac1e4681c05f7ae647bb55c7ba038ecdd51&smart=true&width=1200&height=630&quality=85",
-   "credito": "Miguel Relvas Ugalde"
-  },
-  {
-   "id": "prevencao-hiv-zambia",
-   "titulo": "Injeção barata contra o HIV, aplicada duas vezes por ano, chega à Zâmbia",
-   "resumo": "Chegaram as primeiras doses da versão genérica do lenacapavir, que previne o HIV com duas injeções anuais. O custo previsto é de cerca de 40 dólares por pessoa ao ano, e o remédio deve chegar a cerca de 120 países.",
-   "categoria": "saude",
-   "regiao": "Zâmbia",
-   "data": "2026-11-26",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-   "pais": "Zâmbia",
-   "lat": -13.1,
-   "lon": 27.8,
-   "i18n": {
-    "es": {
-     "titulo": "Una inyección barata contra el VIH, aplicada dos veces al año, llega a Zambia",
-     "resumo": "Llegaron las primeras dosis de la versión genérica del lenacapavir, que previene el VIH con dos inyecciones anuales. El costo previsto es de unos 40 dólares por persona al año, y el fármaco debería llegar a unos 120 países.",
-     "regiao": "Zambia",
-     "pais": "Zambia"
-    },
-    "en": {
-     "titulo": "Cheap twice-yearly HIV prevention shot arrives in Zambia",
-     "resumo": "The first doses of generic lenacapavir, which prevents HIV with two injections a year, have arrived. The expected cost is about $40 per person per year, and the drug should reach around 120 countries.",
-     "regiao": "Zambia",
-     "pais": "Zambia"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/00/92/57/1200x675_cmsv2_6c851979-57f6-5556-876f-dc29c0dc7dd4-10009257.jpg",
-   "credito": "Hajarah Nalwadda/AP Photo"
+   "img": "https://www.infobae.com/resizer/v2/HPPEGG2HYBDOXCDMJRQR2TOE6Y.jpg?auth=9f70e6623d413677604fbee03786a8ff8dde6f810e0ed4cf9f2abd6ec34edecc&smart=true&width=1200&height=630&quality=85",
+   "credito": "Conicet"
   }
  ]
 }
