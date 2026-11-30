@@ -1,6 +1,327 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-11-30",
  "noticias": [
+  {
+   "id": "dinossauro-usp-reino-unido",
+   "titulo": "Pesquisadores da USP descrevem nova espécie de dinossauro inglês",
+   "resumo": "O fóssil de um herbívoro de 125 milhões de anos, escavado em 2001 na Inglaterra e guardado por 25 anos num museu de Londres, foi reconhecido como espécie nova, Paludohadros proudlovii, por cientistas da USP de Ribeirão Preto. O animal jovem pesava cerca de 1,5 tonelada.",
+   "categoria": "ciencia",
+   "regiao": "Surrey, Inglaterra",
+   "data": "2026-11-30",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/pesquisadores-brasileiros-descrevem-nova-especie-de-dinossauro-herbivoro-do-reino-unido/59705",
+   "pais": "Reino Unido",
+   "destaque": true,
+   "lat": 51.2,
+   "lon": -0.3,
+   "i18n": {
+    "es": {
+     "titulo": "Investigadores de la USP describen una nueva especie de dinosaurio inglés",
+     "resumo": "El fósil de un herbívoro de 125 millones de años, excavado en 2001 en Inglaterra y guardado 25 años en un museo de Londres, fue reconocido como especie nueva, Paludohadros proudlovii, por científicos de la USP de Ribeirão Preto. El animal joven pesaba unas 1,5 toneladas.",
+     "regiao": "Surrey, Inglaterra",
+     "pais": "Reino Unido"
+    },
+    "en": {
+     "titulo": "Brazilian scientists name a new English dinosaur species",
+     "resumo": "A 125-million-year-old herbivore fossil, dug up in England in 2001 and stored for 25 years at a London museum, has been recognised as a new species, Paludohadros proudlovii, by University of São Paulo scientists. The young animal weighed about 1.5 tonnes.",
+     "regiao": "Surrey, England",
+     "pais": "UK"
+    }
+   },
+   "img": "https://agencia.fapesp.br/files/post/59705.jpg",
+   "credito": "Ilustração: Guilherme Gehr"
+  },
+  {
+   "id": "saude-na-escola-premia-alunos",
+   "titulo": "Projetos de estudantes de escolas públicas são premiados em mostra nacional",
+   "resumo": "Dez projetos liderados por alunos de 13 a 17 anos, dois de cada região, venceram a Mostra do Programa Saúde na Escola, entre 154 inscrições. Em um deles, os estudantes mapearam ruas de terra e conseguiram que a prefeitura as pavimentasse.",
+   "categoria": "sociedade",
+   "regiao": "Nacional",
+   "data": "2026-11-27",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/mostra-nacional-do-programa-saude-na-escola-premia-10-experiencias-exitosas-com-protagonismo-juvenil",
+   "pais": "Brasil",
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Premian proyectos de estudiantes de escuelas públicas en una muestra nacional",
+     "resumo": "Diez proyectos liderados por alumnos de 13 a 17 años, dos por región, ganaron la Muestra del Programa Salud en la Escuela, entre 154 postulaciones. En uno de ellos, los estudiantes mapearon calles de tierra y lograron que la alcaldía las pavimentara.",
+     "regiao": "Nacional",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Public-school student projects win national awards in Brazil",
+     "resumo": "Ten projects led by students aged 13 to 17, two from each region, won the national Health at School showcase out of 154 entries. In one, students mapped dirt roads and got the city to pave them.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/mostra-nacional-do-programa-saude-na-escola-premia-10-experiencias-exitosas-com-protagonismo-juvenil/foto-luciana-soares-ms.jpg/@@images/81aa1db7-eb5c-4273-83d1-5202b808026e.jpeg",
+   "credito": "Luciana Soares/MS"
+  },
+  {
+   "id": "titulos-quilombolas",
+   "titulo": "Comunidades quilombolas de 17 estados vão receber títulos de terra",
+   "resumo": "O governo prevê entregar 26 títulos a 17 territórios quilombolas, beneficiando 1.251 famílias em cerca de 11,8 mil hectares, além de 19 decretos que alcançam outras 1.696 famílias. No total, são quase 3 mil famílias com mais segurança sobre suas terras.",
+   "categoria": "sociedade",
+   "regiao": "17 estados",
+   "data": "2026-11-28",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
+   "pais": "Brasil",
+   "lat": -15.8,
+   "lon": -47.86,
+   "i18n": {
+    "es": {
+     "titulo": "Comunidades quilombolas de 17 estados recibirán títulos de tierra",
+     "resumo": "El gobierno prevé entregar 26 títulos a 17 territorios quilombolas, que benefician a 1.251 familias en unas 11.800 hectáreas, además de 19 decretos que alcanzan a otras 1.696 familias. En total, son casi 3.000 familias con más seguridad sobre sus tierras.",
+     "regiao": "17 estados",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Quilombola communities in 17 Brazilian states to receive land titles",
+     "resumo": "The government plans to hand over 26 titles to 17 quilombola territories, benefiting 1,251 families on about 11,800 hectares, plus 19 decrees covering another 1,696 families. In all, nearly 3,000 families gain more security over their land.",
+     "regiao": "17 states",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas/@@images/548ad3fa-bc26-4f7b-8214-d8e861d547d0.jpeg",
+   "credito": "Arte: Agência Brasil"
+  },
+  {
+   "id": "remada-natal-criancas",
+   "titulo": "Remada de Natal no Lago Paranoá vai levar presentes a 88 crianças",
+   "resumo": "Um clube de remo de Brasília organiza uma remada no dia 23 de dezembro para presentear 88 crianças de um centro comunitário do Varjão. Quem quiser pode adotar uma criança a distância ou ajudar com o transporte e o lanche.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-11-29",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546199-remo-brasilia-organiza-remada-de-natal-para-arrecadar-presentes-para-criancas.html",
+   "pais": "Brasil",
+   "lat": -15.74,
+   "lon": -47.87,
+   "i18n": {
+    "es": {
+     "titulo": "Una remada navideña en Brasilia llevará regalos a 88 niños",
+     "resumo": "Un club de remo de Brasilia organiza una remada el 23 de diciembre para regalar a 88 niños de un centro comunitario del barrio Varjão. Quien quiera puede adoptar a un niño a distancia o ayudar con el transporte y la merienda.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Christmas rowing event in Brasília will bring gifts to 88 children",
+     "resumo": "A Brasília rowing club is organising a paddle on 23 December to give presents to 88 children from a community centre in the Varjão neighbourhood. People can sponsor a child remotely or help pay for transport and snacks.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/28/675x450/1_-mat7199a-68323735.jpg",
+   "credito": "Matheus Oliveira/CB/D.A Press"
+  },
+  {
+   "id": "mapa-genetico-coracao",
+   "titulo": "Mapa genético inédito revela novos alvos contra doença das artérias do coração",
+   "resumo": "Cientistas da Universidade Washington analisaram artérias coronárias de pacientes transplantados e ligaram variações herdadas no DNA ao risco da doença. Uma delas ativa uma proteína que endurece e inflama os vasos, o que aponta um caminho para futuros tratamentos.",
+   "categoria": "saude",
+   "regiao": "St. Louis, Missouri",
+   "data": "2026-11-29",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/11/7546319-mapa-genetico-inedito-revela-alvos-contra-a-doenca-arterial-coronariana.html",
+   "pais": "Estados Unidos",
+   "lat": 38.64,
+   "lon": -90.27,
+   "i18n": {
+    "es": {
+     "titulo": "Un mapa genético inédito revela nuevos blancos contra la enfermedad de las arterias del corazón",
+     "resumo": "Científicos de la Universidad Washington analizaron arterias coronarias de pacientes trasplantados y vincularon variantes heredadas del ADN con el riesgo de la enfermedad. Una de ellas activa una proteína que endurece e inflama los vasos, lo que abre un camino para futuros tratamientos.",
+     "regiao": "St. Louis, Misuri",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "New genetic map reveals targets against coronary artery disease",
+     "resumo": "Washington University scientists analysed coronary arteries from transplant patients and linked inherited DNA variants to disease risk. One switches on a protein that stiffens and inflames vessels, pointing to a route for future treatments.",
+     "regiao": "St. Louis, Missouri",
+     "pais": "USA"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/29/675x450/1_7546319-c941823cd5a24ee09a20671c600cdbbd-68329334.jpg?20261129180933?20261129180933",
+   "credito": "In-Hyuk Jung"
+  },
+  {
+   "id": "tubarao-salvo-banhistas-chile",
+   "titulo": "Banhistas salvam tubarão encalhado em praia do Chile",
+   "resumo": "Na praia de Curiñanco, perto de Valdivia, um tubarão ficou preso na areia. Depois de várias tentativas, os banhistas conseguiram guiá-lo de volta ao mar, e o vídeo do resgate viralizou.",
+   "categoria": "animais",
+   "regiao": "Valdivia",
+   "data": "2026-11-29",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/mundo/tubarao-encalha-em-praia-no-chile-e-e-resgatado-por-banhistas",
+   "pais": "Chile",
+   "lat": -39.8,
+   "lon": -73.4,
+   "i18n": {
+    "es": {
+     "titulo": "Bañistas salvan a un tiburón varado en una playa de Chile",
+     "resumo": "En la playa de Curiñanco, cerca de Valdivia, un tiburón quedó varado en la arena. Tras varios intentos, los bañistas lograron guiarlo de vuelta al mar, y el video del rescate se viralizó.",
+     "regiao": "Valdivia",
+     "pais": "Chile"
+    },
+    "en": {
+     "titulo": "Beachgoers save a stranded shark in Chile",
+     "resumo": "On Curiñanco beach near Valdivia, a shark got stranded on the sand. After several attempts, beachgoers guided it back to the sea, and the rescue video went viral.",
+     "regiao": "Valdivia",
+     "pais": "Chile"
+    }
+   },
+   "img": "https://i.metroimg.com/_Sr-4oQ0b3_ntrIeNEyLXVR2vkbIj29ok5G2YyjgUNk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/tubarao-chile.jpg",
+   "credito": "Reprodução/Redes Sociais"
+  },
+  {
+   "id": "tigres-voltam-tailandia",
+   "titulo": "Tigres voltam a território perdido na Tailândia",
+   "resumo": "Câmeras registraram cinco tigres, incluindo dois filhotes, no santuário de Salak Phra, onde presas como cervos foram reintroduzidas desde 2011. Na região florestal do oeste do país, os tigres passaram de cerca de 40 em 2007 para mais de 140 em 2024.",
+   "categoria": "animais",
+   "regiao": "Salak Phra",
+   "data": "2026-11-30",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+   "pais": "Tailândia",
+   "destaque": true,
+   "lat": 15.4,
+   "lon": 99.2,
+   "i18n": {
+    "es": {
+     "titulo": "Los tigres vuelven a un territorio perdido en Tailandia",
+     "resumo": "Las cámaras registraron cinco tigres, incluidos dos cachorros, en el santuario de Salak Phra, donde se reintrodujeron presas como ciervos desde 2011. En el complejo forestal del oeste del país, los tigres pasaron de unos 40 en 2007 a más de 140 en 2024.",
+     "regiao": "Salak Phra",
+     "pais": "Tailandia"
+    },
+    "en": {
+     "titulo": "Tigers reclaim lost territory in Thailand",
+     "resumo": "Camera traps recorded five tigers, including two cubs, in Salak Phra sanctuary, where prey such as deer has been reintroduced since 2011. In the country's western forests, tiger numbers rose from about 40 in 2007 to more than 140 in 2024.",
+     "regiao": "Salak Phra",
+     "pais": "Thailand"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
+   "credito": "Mongabay"
+  },
+  {
+   "id": "peixe-devils-hole-dobra",
+   "titulo": "Peixinho raro dobra de população em Nevada",
+   "resumo": "A contagem do pupfish de Devils Hole chegou a 137 peixes em outubro, contra 69 um ano antes, depois da soltura de 72 peixes criados em cativeiro. A população ainda está bem abaixo do que já foi.",
+   "categoria": "animais",
+   "regiao": "Nevada",
+   "data": "2026-11-30",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/",
+   "pais": "Estados Unidos",
+   "lat": 36.25,
+   "lon": -116.33,
+   "i18n": {
+    "es": {
+     "titulo": "Un pez raro duplica su población en Nevada",
+     "resumo": "El recuento del pez cachorrito de Devils Hole llegó a 137 ejemplares en octubre, frente a 69 un año antes, tras la liberación de 72 peces criados en cautiverio. La población aún está muy por debajo de lo que fue.",
+     "regiao": "Nevada",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Rare Devils Hole pupfish population doubles",
+     "resumo": "The Devils Hole pupfish count reached 137 in October, up from 69 a year earlier, after 72 captive-raised fish were released. The population remains well below historical levels.",
+     "regiao": "Nevada",
+     "pais": "USA"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25180133/Cyprinodon_diabolis_males-1200x800.jpg",
+   "credito": "Mongabay"
+  },
+  {
+   "id": "fazenda-vira-reserva-australia",
+   "titulo": "Antiga fazenda de 46 mil hectares vira área de conservação na Austrália",
+   "resumo": "A estação Salisbury Downs, no oeste de Nova Gales do Sul, foi comprada por uma organização filantrópica para se tornar reserva natural. Um acordo previsto dará acesso aos donos tradicionais indígenas da terra.",
+   "categoria": "meio-ambiente",
+   "regiao": "Nova Gales do Sul",
+   "data": "2026-11-30",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-11-30/salibury-downs-station-sold-to-conservation-group/107439946",
+   "pais": "Austrália",
+   "lat": -29.95,
+   "lon": 142.6,
+   "i18n": {
+    "es": {
+     "titulo": "Una antigua estancia de 46.000 hectáreas se convierte en área de conservación en Australia",
+     "resumo": "La estancia Salisbury Downs, en el oeste de Nueva Gales del Sur, fue comprada por una organización filantrópica para convertirse en reserva natural. Un acuerdo previsto dará acceso a los dueños tradicionales indígenas de la tierra.",
+     "regiao": "Nueva Gales del Sur",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Former 46,000-hectare outback station becomes a conservation area",
+     "resumo": "Salisbury Downs station in far west New South Wales has been bought by a philanthropic group to become a nature reserve. A planned agreement will give traditional owners access to the land.",
+     "regiao": "New South Wales",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/9c37440a0b225b82aeb065bb5ec9c99d?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
+   "credito": "Great Southern Land Conservancy"
+  },
+  {
+   "id": "pvc-vira-oleo-motor",
+   "titulo": "Plástico PVC descartado vira base para óleo de motor",
+   "resumo": "Químicos da Virginia Tech criaram um processo de cerca de três horas que transforma PVC usado num lubrificante sintético. O trabalho ainda está em escala de laboratório, e o próximo passo é ampliar a produção.",
+   "categoria": "tecnologia",
+   "regiao": "Virgínia",
+   "data": "2026-11-27",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+   "pais": "Estados Unidos",
+   "lat": 37.23,
+   "lon": -80.42,
+   "i18n": {
+    "es": {
+     "titulo": "El plástico PVC desechado se convierte en base para aceite de motor",
+     "resumo": "Químicos de Virginia Tech crearon un proceso de unas tres horas que transforma PVC usado en un lubricante sintético. El trabajo aún está a escala de laboratorio, y el siguiente paso es ampliar la producción.",
+     "regiao": "Virginia",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Discarded PVC plastic turned into engine-oil base",
+     "resumo": "Virginia Tech chemists developed a roughly three-hour process that turns waste PVC into a synthetic lubricant. The work is still lab-scale, and scaling up is the next step.",
+     "regiao": "Virginia",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/connor-thompson-engine-oil-sample.webp",
+   "credito": "Luke Hayes/Virginia Tech"
+  },
+  {
+   "id": "cinco-sapos-himalaia",
+   "titulo": "Cientistas descobrem cinco novas espécies de rã no Himalaia indiano",
+   "resumo": "As novas rãs-de-chifre, de 2 a 4 cm, quase dobraram o número de espécies conhecidas do gênero, de 6 para 11. Uma delas foi flagrada comendo caramujos inteiros, algo inédito nesse grupo.",
+   "categoria": "animais",
+   "regiao": "Arunachal Pradesh",
+   "data": "2026-11-30",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
+   "pais": "Índia",
+   "lat": 27.5,
+   "lon": 93.8,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos descubren cinco nuevas especies de rana en el Himalaya indio",
+     "resumo": "Las nuevas ranas cornudas, de 2 a 4 cm, casi duplicaron las especies conocidas del género, de 6 a 11. Una de ellas fue vista comiendo caracoles enteros, algo inédito en este grupo.",
+     "regiao": "Arunachal Pradesh",
+     "pais": "India"
+    },
+    "en": {
+     "titulo": "Five new frog species found in the Indian Himalayas",
+     "resumo": "The new horned frogs, 2 to 4 cm long, nearly double the known species in their genus, from 6 to 11. One was seen eating whole snails, a first for this group.",
+     "regiao": "Arunachal Pradesh",
+     "pais": "India"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30055453/Jingophrys-tanogogo_Mongabay1-1200x800.jpg",
+   "credito": "S.D. Biju"
+  },
   {
    "id": "expectativa-vida-recorde",
    "titulo": "Expectativa de vida no Brasil bate recorde: 76,9 anos",
@@ -11,7 +332,6 @@
    "fonte": "Agência Gov",
    "url": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -15.79,
    "lon": -47.88,
    "i18n": {
@@ -30,326 +350,6 @@
    },
    "img": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico/@@images/e258342b-af6a-4791-99b8-902aa727b2dd.jpeg",
    "credito": "Marcelo Camargo/Agência Brasil"
-  },
-  {
-   "id": "trabalho-infantil-menor-taxa",
-   "titulo": "Trabalho infantil cai 9,2% e chega à menor taxa da série",
-   "resumo": "O número de crianças e adolescentes de 5 a 17 anos em trabalho infantil caiu de 1,65 milhão em 2024 para 1,5 milhão em 2025. A taxa recuou para 4%, a menor já registrada, com as maiores quedas na Bahia e no Ceará.",
-   "categoria": "sociedade",
-   "regiao": "Nacional",
-   "data": "2026-11-27",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-reduz-trabalho-infantil-em-9-2-e-alcanca-menor-taxa-da-serie-historica",
-   "pais": "Brasil",
-   "lat": -12.97,
-   "lon": -38.5,
-   "i18n": {
-    "es": {
-     "titulo": "El trabajo infantil en Brasil cae un 9,2% y llega a su tasa más baja",
-     "resumo": "El número de niños y adolescentes de 5 a 17 años en trabajo infantil bajó de 1,65 millones en 2024 a 1,5 millones en 2025. La tasa cayó al 4%, la más baja registrada, con las mayores bajas en Bahía y Ceará.",
-     "regiao": "Nacional",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Child labour in Brazil falls 9.2% to its lowest rate on record",
-     "resumo": "The number of children and teenagers aged 5 to 17 in child labour fell from 1.65 million in 2024 to 1.5 million in 2025. The rate dropped to 4%, the lowest on record, with the biggest falls in Bahia and Ceará.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202611/brasil-reduz-trabalho-infantil-em-9-2-e-alcanca-menor-taxa-da-serie-historica/@@images/489ee795-1f25-415d-950a-5baceee104ee.jpeg",
-   "credito": "TRT"
-  },
-  {
-   "id": "eugenia-bonita-cerrado",
-   "titulo": "Fruta doce do Cerrado, conhecida há 80 anos pela comunidade, é nova para a ciência",
-   "resumo": "Pesquisadores da UFMG em Montes Claros descreveram a espécie Eugenia bonita, no norte de Minas. Moradores já comiam a fruta havia pelo menos 80 anos. A planta é considerada ameaçada, e o registro ajuda a protegê-la.",
-   "categoria": "meio-ambiente",
-   "regiao": "Bonito de Minas (MG)",
-   "data": "2026-11-26",
-   "fonte": "UFMG",
-   "url": "https://www.ufmg.br/comunicacao/noticias/pesquisa-e-inovacao/nova-especie-frutifera-do-cerrado-e-descrita-por-pesquisadores-do-campus-montes-claros/",
-   "pais": "Brasil",
-   "lat": -15.1,
-   "lon": -44.1,
-   "i18n": {
-    "es": {
-     "titulo": "Una fruta dulce del Cerrado, conocida hace 80 años por la comunidad, es nueva para la ciencia",
-     "resumo": "Investigadores de la UFMG en Montes Claros describieron la especie Eugenia bonita, en el norte de Minas Gerais. Los vecinos ya comían la fruta desde hacía al menos 80 años. La planta está amenazada, y el registro ayuda a protegerla.",
-     "regiao": "Bonito de Minas (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Sweet Cerrado fruit known locally for 80 years is new to science",
-     "resumo": "Federal University of Minas Gerais researchers described the species Eugenia bonita in northern Minas Gerais. Locals had eaten the fruit for at least 80 years. The plant is endangered, and the description helps protect it.",
-     "regiao": "Bonito de Minas (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.ufmg.br//app/uploads/2026/11/Frutos-especie-nova-diferentes-fases-864x445.jpg",
-   "credito": "Acervo da pesquisa/UFMG"
-  },
-  {
-   "id": "medalhas-olimpiada-astronomia",
-   "titulo": "Alunos e professores recebem medalhas da Olimpíada de Astronomia",
-   "resumo": "Em Brasília, 135 estudantes receberam medalhas de ouro da Olimpíada Brasileira de Astronomia e Astronáutica, e 28 professores foram homenageados. Os melhores alunos seguem para olimpíadas internacionais.",
-   "categoria": "ciencia",
-   "regiao": "Brasília (DF)",
-   "data": "2026-11-27",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/alunos-e-professores-recebem-medalhas-da-olimpiada-brasileira-de-astronomia-e-astronautica-1",
-   "pais": "Brasil",
-   "lat": -15.78,
-   "lon": -47.92,
-   "i18n": {
-    "es": {
-     "titulo": "Alumnos y profesores reciben medallas de la Olimpiada de Astronomía",
-     "resumo": "En Brasilia, 135 estudiantes recibieron medallas de oro de la Olimpiada Brasileña de Astronomía y Astronáutica, y 28 profesores fueron homenajeados. Los mejores alumnos irán a olimpiadas internacionales.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Students and teachers receive Brazilian Astronomy Olympiad medals",
-     "resumo": "In Brasília, 135 students received gold medals in the Brazilian Astronomy and Astronautics Olympiad, and 28 teachers were honoured. The top students go on to international olympiads.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202611/alunos-e-professores-recebem-medalhas-da-olimpiada-brasileira-de-astronomia-e-astronautica-1/@@images/8e055a42-669a-48c8-a0e5-4b6f775991cd.jpeg",
-   "credito": "Luara Baggi/ASCOM/MCTI"
-  },
-  {
-   "id": "cadela-presa-paredes-caninde",
-   "titulo": "Bombeiros quebram parede para salvar cadela presa em Canindé",
-   "resumo": "Um vizinho pediu ajuda ao ver uma cadela presa no vão entre duas paredes. Com autorização do dono do imóvel, os bombeiros abriram parte da parede e a libertaram.",
-   "categoria": "animais",
-   "regiao": "Canindé (CE)",
-   "data": "2026-11-28",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/caninde/2026/11/28/cadela-e-resgatada-apos-ficar-presa-entre-paredes-em-caninde.html",
-   "pais": "Brasil",
-   "lat": -4.35,
-   "lon": -39.31,
-   "i18n": {
-    "es": {
-     "titulo": "Bomberos rompen una pared para salvar a una perra atrapada en Ceará",
-     "resumo": "Un vecino pidió ayuda al ver a una perra atrapada en el hueco entre dos paredes. Con autorización del dueño del inmueble, los bomberos abrieron parte de la pared y la liberaron.",
-     "regiao": "Canindé (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Firefighters break a wall to free a dog trapped in Brazil",
-     "resumo": "A neighbour called for help after spotting a dog trapped in the gap between two walls in Canindé, Ceará. With the owner's permission, firefighters opened part of the wall and freed her.",
-     "regiao": "Canindé (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/11/28/856x642/1_cadela_resgatada_caninde-43230450.jpg",
-   "credito": "Divulgação/CBMCE"
-  },
-  {
-   "id": "cotistas-mesmo-engajamento",
-   "titulo": "Cotistas e não cotistas têm o mesmo engajamento nas federais, mostra estudo",
-   "resumo": "Pesquisa com 11.458 formados em 18 universidades federais não encontrou diferença entre cotistas e não cotistas na participação em iniciação científica, monitorias e centros acadêmicos. A desigualdade que resta afeta quem precisa trabalhar para se manter.",
-   "categoria": "sociedade",
-   "regiao": "Viçosa (MG)",
-   "data": "2026-11-28",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/brasil/2026/11/28/cotistas-e-nao-cotistas-tem-mesmo-engajamento-em-federais.html",
-   "pais": "Brasil",
-   "lat": -20.75,
-   "lon": -42.88,
-   "i18n": {
-    "es": {
-     "titulo": "Estudiantes por cupo y no por cupo tienen el mismo compromiso en las universidades federales",
-     "resumo": "Un estudio con 11.458 graduados de 18 universidades federales no halló diferencias entre estudiantes por cupo y los demás en investigación, tutorías y centros académicos. La desigualdad que queda afecta a quienes necesitan trabajar para mantenerse.",
-     "regiao": "Viçosa (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Quota and non-quota students are equally engaged at Brazil's federal universities",
-     "resumo": "A study of 11,458 graduates from 18 federal universities found no difference between quota and non-quota students in research, tutoring and student-union participation. The remaining gap affects those who must work to support themselves.",
-     "regiao": "Viçosa (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/11/28/856x642/1_estudo_cotistas_nao_cotistas-43231363.jpg",
-   "credito": "Samuel Setubal/O Povo"
-  },
-  {
-   "id": "tartarugas-couro-equador",
-   "titulo": "Tartarugas-de-couro ameaçadas encontram novas praias para desovar no Equador",
-   "resumo": "Pesquisadores registraram um número inédito de ninhos de tartaruga-de-couro em praias do Equador, a mais de 1.600 km das áreas tradicionais. A população do Pacífico leste caiu mais de 90% desde os anos 1980, e os novos ninhos tiveram ótima taxa de eclosão.",
-   "categoria": "animais",
-   "regiao": "Manabí",
-   "data": "2026-11-27",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-   "pais": "Equador",
-   "destaque": true,
-   "lat": -0.78,
-   "lon": -80.42,
-   "i18n": {
-    "es": {
-     "titulo": "Tortugas laúd amenazadas encuentran nuevas playas para anidar en Ecuador",
-     "resumo": "Los investigadores registraron un número inédito de nidos de tortuga laúd en playas de Ecuador, a más de 1.600 km de las zonas tradicionales. La población del Pacífico oriental cayó más del 90% desde los años 80, y los nuevos nidos tuvieron muy buena tasa de eclosión.",
-     "regiao": "Manabí",
-     "pais": "Ecuador"
-    },
-    "en": {
-     "titulo": "Endangered leatherback turtles find new nesting beaches in Ecuador",
-     "resumo": "Researchers recorded an unprecedented number of leatherback nests on Ecuadorian beaches, more than 1,000 miles from traditional sites. The eastern Pacific population has fallen over 90% since the 1980s, and the new nests showed strong hatching rates.",
-     "regiao": "Manabí",
-     "pais": "Ecuador"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/neonate-eastern-pacific-leatherback-turtle.webp",
-   "credito": "Cristian Soledispa/Refugio de Vida Silvestre Isla Corazón y Fragatas"
-  },
-  {
-   "id": "refugiados-agrofloresta-bangladesh",
-   "titulo": "Refugiados rohingya replantam floresta em campo em Bangladesh",
-   "resumo": "Quase um milhão de mudas foram plantadas e cerca de 200 hectares recuperados no campo de Kutupalong. Mais de 159 mil refugiados cultivam hortas, e um grupo de seis mulheres mantém um viveiro comunitário.",
-   "categoria": "meio-ambiente",
-   "regiao": "Cox's Bazar",
-   "data": "2026-11-27",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
-   "pais": "Bangladesh",
-   "lat": 21.17,
-   "lon": 92.15,
-   "i18n": {
-    "es": {
-     "titulo": "Refugiados rohinyás reforestan un campo en Bangladés",
-     "resumo": "Se plantaron casi un millón de plantines y se recuperaron unas 200 hectáreas en el campo de Kutupalong. Más de 159.000 refugiados cultivan huertas, y un grupo de seis mujeres gestiona un vivero comunitario.",
-     "regiao": "Cox's Bazar",
-     "pais": "Bangladés"
-    },
-    "en": {
-     "titulo": "Rohingya refugees replant forest in a Bangladesh camp",
-     "resumo": "Nearly a million seedlings have been planted and about 200 hectares restored at the Kutupalong camp. More than 159,000 refugees grow home gardens, and a group of six women runs a community nursery.",
-     "regiao": "Cox's Bazar",
-     "pais": "Bangladesh"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27095943/Photo-11-1200x768.jpeg",
-   "credito": "Ata Ullah/Mongabay"
-  },
-  {
-   "id": "florida-bay-recuperacao",
-   "titulo": "Restauração dos Everglades leva água de volta e a baía da Flórida se recupera",
-   "resumo": "Fotos aéreas mostram a recuperação da Baía da Flórida. Entre janeiro e julho de 2026 passou cerca de 10 vezes mais água rumo ao sul do que em 2015, mesmo com seca. Crocodilos-americanos estão aumentando e flamingos voltam a passar o inverno na região.",
-   "categoria": "meio-ambiente",
-   "regiao": "Everglades, Flórida",
-   "data": "2026-11-27",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
-   "pais": "Estados Unidos",
-   "lat": 25.1,
-   "lon": -80.8,
-   "i18n": {
-    "es": {
-     "titulo": "La restauración de los Everglades devuelve el agua y la bahía de Florida se recupera",
-     "resumo": "Fotos aéreas muestran la recuperación de la bahía de Florida. Entre enero y julio de 2026 pasó unas 10 veces más agua hacia el sur que en 2015, pese a la sequía. Los cocodrilos americanos aumentan y los flamencos vuelven a invernar en la zona.",
-     "regiao": "Everglades, Florida",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Everglades restoration sends water south as Florida Bay recovers",
-     "resumo": "Aerial photos show Florida Bay's recovery. From January to July 2026 about 10 times more water flowed south than in 2015, despite drought. American crocodiles are increasing and flamingos are returning to winter there.",
-     "regiao": "Everglades, Florida",
-     "pais": "USA"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27120854/20240510untitled250-Enhanced-NR-1200x800.jpg",
-   "credito": "Mark Ian Cook"
-  },
-  {
-   "id": "boi-frank-resgatado-tasmania",
-   "titulo": "Boi salvo do abate vira um dos mais altos da Austrália",
-   "resumo": "Frank, resgatado ainda recém-nascido em 2020, hoje mede cerca de 1,92 metro. Dois anos depois, quem o resgatou fundou na Tasmânia um grupo que já salvou e realocou mais de 500 bezerros, vacas e bois.",
-   "categoria": "animais",
-   "regiao": "Tasmânia",
-   "data": "2026-11-29",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-11-29/tas-frank-steer-tallest-bovine-australia/107420510",
-   "pais": "Austrália",
-   "lat": -42.9,
-   "lon": 147.23,
-   "i18n": {
-    "es": {
-     "titulo": "Un buey salvado del matadero es uno de los más altos de Australia",
-     "resumo": "Frank, rescatado recién nacido en 2020, hoy mide cerca de 1,92 metros. Dos años después, quien lo rescató fundó en Tasmania un grupo que ya salvó y realojó a más de 500 terneros, vacas y bueyes.",
-     "regiao": "Tasmania",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Steer saved from slaughter grows into one of Australia's tallest",
-     "resumo": "Frank, rescued as a newborn calf in 2020, now stands about 1.92 metres tall. Two years later, his rescuer founded a Tasmanian group that has since saved and rehomed more than 500 calves, cows and steers.",
-     "regiao": "Tasmania",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/3f0846ad23e0992ba8899c2ff27cabea?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=309&width=862&height=485&imformat=generic",
-   "credito": "Krystal Camilleri"
-  },
-  {
-   "id": "professor-uzbeque-premio-verde",
-   "titulo": "Projeto ambiental de professor uzbeque vence prêmio internacional",
-   "resumo": "Um programa escolar criado em Namangan, no Uzbequistão, já envolveu 25 mil pessoas em 25 escolas e gerou 128 projetos de alunos. Ele ficou em 1º lugar no Green Skills Award 2026, entre 369 candidaturas de 94 países.",
-   "categoria": "sociedade",
-   "regiao": "Namangan",
-   "data": "2026-11-27",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/11/27/uzbek-teacher-turns-school-recycling-problem-into-an-award-winning-green-education-project",
-   "pais": "Uzbequistão",
-   "lat": 41.0,
-   "lon": 71.67,
-   "i18n": {
-    "es": {
-     "titulo": "Un proyecto ambiental de un profesor uzbeko gana un premio internacional",
-     "resumo": "Un programa escolar creado en Namangan, Uzbekistán, ya involucró a 25.000 personas en 25 escuelas y generó 128 proyectos de alumnos. Ganó el primer lugar del Green Skills Award 2026, entre 369 candidaturas de 94 países.",
-     "regiao": "Namangan",
-     "pais": "Uzbekistán"
-    },
-    "en": {
-     "titulo": "Uzbek teacher's green school project wins international award",
-     "resumo": "A school programme started in Namangan, Uzbekistan, has reached 25,000 people across 25 schools and produced 128 student projects. It won first place in the 2026 Green Skills Award, out of 369 entries from 94 countries.",
-     "regiao": "Namangan",
-     "pais": "Uzbekistan"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/01/10/52/1200x675_cmsv2_a646628f-a291-591c-b1cf-f057bac3f5cb-10011052.jpg",
-   "credito": "European Training Foundation"
-  },
-  {
-   "id": "ia-mouse-declinio-cognitivo",
-   "titulo": "IA argentina detecta sinais precoces de declínio cognitivo pelo uso do mouse",
-   "resumo": "Pesquisadores do Conicet e da UBA criaram um teste de 10 minutos no computador que analisa os movimentos do mouse. O resultado ficou próximo de uma bateria completa de exames neuropsicológicos. É uma ferramenta de triagem, e o código foi liberado gratuitamente.",
-   "categoria": "saude",
-   "regiao": "Buenos Aires",
-   "data": "2026-11-28",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/ciencia/2026/11/28/una-ia-argentina-detecta-senales-tempranas-de-deterioro-cognitivo-a-traves-del-uso-del-mouse-de-la-computadora/",
-   "pais": "Argentina",
-   "lat": -34.61,
-   "lon": -58.42,
-   "i18n": {
-    "es": {
-     "titulo": "Una IA argentina detecta señales tempranas de deterioro cognitivo con el uso del mouse",
-     "resumo": "Investigadores del Conicet y la UBA crearon una prueba de 10 minutos en la computadora que analiza los movimientos del mouse. El resultado fue cercano al de una batería neuropsicológica completa. Es una herramienta de cribado, y el código se liberó gratis.",
-     "regiao": "Buenos Aires",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Argentine AI spots early signs of cognitive decline from mouse movements",
-     "resumo": "Researchers from Argentina's CONICET and University of Buenos Aires built a 10-minute computer test that analyses mouse movements. Its results came close to a full neuropsychological assessment. It is a screening tool, and the code has been released free.",
-     "regiao": "Buenos Aires",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/HPPEGG2HYBDOXCDMJRQR2TOE6Y.jpg?auth=9f70e6623d413677604fbee03786a8ff8dde6f810e0ed4cf9f2abd6ec34edecc&smart=true&width=1200&height=630&quality=85",
-   "credito": "Conicet"
   }
  ]
 }
