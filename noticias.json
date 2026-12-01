@@ -1,355 +1,355 @@
 {
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-01",
  "noticias": [
   {
-   "id": "dinossauro-usp-reino-unido",
-   "titulo": "Pesquisadores da USP descrevem nova espécie de dinossauro inglês",
-   "resumo": "O fóssil de um herbívoro de 125 milhões de anos, escavado em 2001 na Inglaterra e guardado por 25 anos num museu de Londres, foi reconhecido como espécie nova, Paludohadros proudlovii, por cientistas da USP de Ribeirão Preto. O animal jovem pesava cerca de 1,5 tonelada.",
-   "categoria": "ciencia",
-   "regiao": "Surrey, Inglaterra",
+   "id": "doutor-heliopolis-unicamp",
+   "titulo": "Doutor criado em Heliópolis tem defesa de tese assistida por milhares",
+   "resumo": "Gregory Alexandre Ferreira, que cresceu na favela de Heliópolis, teve aprovada na Unicamp sua tese em óptica quântica e física matemática. A transmissão ao vivo reuniu cerca de 16 mil pessoas e o vídeo passou de 300 mil visualizações.",
+   "categoria": "sociedade",
+   "regiao": "Campinas (SP)",
    "data": "2026-11-30",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/pesquisadores-brasileiros-descrevem-nova-especie-de-dinossauro-herbivoro-do-reino-unido/59705",
-   "pais": "Reino Unido",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/educacao/defesa-de-tese-do-doutor-cria-da-unicamp-viraliza-com-mais-de-300-mil-visualizacoes,f6c30231f9bdb88c3878a34b0c8076cbg8ec0b1w.html",
+   "pais": "Brasil",
    "destaque": true,
-   "lat": 51.2,
-   "lon": -0.3,
+   "lat": -22.9,
+   "lon": -47.06,
    "i18n": {
     "es": {
-     "titulo": "Investigadores de la USP describen una nueva especie de dinosaurio inglés",
-     "resumo": "El fósil de un herbívoro de 125 millones de años, excavado en 2001 en Inglaterra y guardado 25 años en un museo de Londres, fue reconocido como especie nueva, Paludohadros proudlovii, por científicos de la USP de Ribeirão Preto. El animal joven pesaba unas 1,5 toneladas.",
-     "regiao": "Surrey, Inglaterra",
-     "pais": "Reino Unido"
+     "titulo": "Un doctor criado en la favela de Heliópolis defiende su tesis ante miles de espectadores",
+     "resumo": "Gregory Alexandre Ferreira, que creció en la favela de Heliópolis, aprobó en la Unicamp su tesis en óptica cuántica y física matemática. La transmisión en vivo reunió a unas 16.000 personas y el video superó las 300.000 visualizaciones.",
+     "regiao": "Campinas (SP)",
+     "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazilian scientists name a new English dinosaur species",
-     "resumo": "A 125-million-year-old herbivore fossil, dug up in England in 2001 and stored for 25 years at a London museum, has been recognised as a new species, Paludohadros proudlovii, by University of São Paulo scientists. The young animal weighed about 1.5 tonnes.",
-     "regiao": "Surrey, England",
-     "pais": "UK"
+     "titulo": "Physicist raised in a São Paulo favela defends PhD before thousands",
+     "resumo": "Gregory Alexandre Ferreira, who grew up in the Heliópolis favela, had his quantum optics and mathematical physics thesis approved at Unicamp. The live stream drew about 16,000 viewers and the video passed 300,000 views.",
+     "regiao": "Campinas (SP)",
+     "pais": "Brazil"
     }
    },
-   "img": "https://agencia.fapesp.br/files/post/59705.jpg",
-   "credito": "Ilustração: Guilherme Gehr"
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/01/design-sem-nome-2026-11-30t220624-443-t4fkwhw931v6.png",
+   "credito": "Reprodução/YouTube"
   },
   {
-   "id": "saude-na-escola-premia-alunos",
-   "titulo": "Projetos de estudantes de escolas públicas são premiados em mostra nacional",
-   "resumo": "Dez projetos liderados por alunos de 13 a 17 anos, dois de cada região, venceram a Mostra do Programa Saúde na Escola, entre 154 inscrições. Em um deles, os estudantes mapearam ruas de terra e conseguiram que a prefeitura as pavimentasse.",
+   "id": "maratonista-tenis-do-lixo",
+   "titulo": "De um tênis achado no lixo a tricampeão das maratonas de Fortaleza",
+   "resumo": "Joílson Bernardo da Silva, de 39 anos, começou a correr com um tênis que consertou depois de achá-lo no lixo e se formou num projeto social da periferia. Em 2026 ele venceu as três maratonas de Fortaleza; já foi bronze no Pan de 2011.",
    "categoria": "sociedade",
-   "regiao": "Nacional",
-   "data": "2026-11-27",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/mostra-nacional-do-programa-saude-na-escola-premia-10-experiencias-exitosas-com-protagonismo-juvenil",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-11-28",
+   "fonte": "O Povo",
+   "url": "https://mais.opovo.com.br/reportagens-especiais/paginas-azuis/2026/11/28/de-um-tenis-achado-no-lixo-ao-grande-maratonista-do-ceara.html",
+   "pais": "Brasil",
+   "lat": -3.73,
+   "lon": -38.52,
+   "i18n": {
+    "es": {
+     "titulo": "De unas zapatillas halladas en la basura a tricampeón de los maratones de Fortaleza",
+     "resumo": "Joílson Bernardo da Silva, de 39 años, empezó a correr con unas zapatillas que reparó tras encontrarlas en la basura y se formó en un proyecto social de la periferia. En 2026 ganó los tres maratones de Fortaleza; fue bronce en los Panamericanos de 2011.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "From a shoe found in the trash to winning all of Fortaleza's marathons",
+     "resumo": "Joílson Bernardo da Silva, 39, started running in a shoe he repaired after finding it in the trash, and trained in a social project on the city's outskirts. In 2026 he won all three Fortaleza marathons; he took bronze at the 2011 Pan American Games.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://mais.opovo.com.br/_midias/jpg/2026/11/26/1320x990/1_azuis_joilson-43215864.jpg",
+   "credito": "Jonathan Morais/Especial para O Povo"
+  },
+  {
+   "id": "clubes-de-ciencia-escolas",
+   "titulo": "Clubes de ciência nas escolas reúnem jovens de todo o país",
+   "resumo": "Cerca de 200 estudantes participaram do encontro nacional de clubes de ciência em Brasília. Entre os destaques está um clube só de meninas criado numa escola pública do Recanto das Emas, no DF.",
+   "categoria": "ciencia",
+   "regiao": "Brasília (DF)",
+   "data": "2026-11-29",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/de-escola-em-escola-jovens-constroem-uma-ciencia-que-cresce-em-rede",
    "pais": "Brasil",
    "lat": -15.79,
    "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "Premian proyectos de estudiantes de escuelas públicas en una muestra nacional",
-     "resumo": "Diez proyectos liderados por alumnos de 13 a 17 años, dos por región, ganaron la Muestra del Programa Salud en la Escuela, entre 154 postulaciones. En uno de ellos, los estudiantes mapearon calles de tierra y lograron que la alcaldía las pavimentara.",
-     "regiao": "Nacional",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Public-school student projects win national awards in Brazil",
-     "resumo": "Ten projects led by students aged 13 to 17, two from each region, won the national Health at School showcase out of 154 entries. In one, students mapped dirt roads and got the city to pave them.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/mostra-nacional-do-programa-saude-na-escola-premia-10-experiencias-exitosas-com-protagonismo-juvenil/foto-luciana-soares-ms.jpg/@@images/81aa1db7-eb5c-4273-83d1-5202b808026e.jpeg",
-   "credito": "Luciana Soares/MS"
-  },
-  {
-   "id": "titulos-quilombolas",
-   "titulo": "Comunidades quilombolas de 17 estados vão receber títulos de terra",
-   "resumo": "O governo prevê entregar 26 títulos a 17 territórios quilombolas, beneficiando 1.251 famílias em cerca de 11,8 mil hectares, além de 19 decretos que alcançam outras 1.696 famílias. No total, são quase 3 mil famílias com mais segurança sobre suas terras.",
-   "categoria": "sociedade",
-   "regiao": "17 estados",
-   "data": "2026-11-28",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
-   "pais": "Brasil",
-   "lat": -15.8,
-   "lon": -47.86,
-   "i18n": {
-    "es": {
-     "titulo": "Comunidades quilombolas de 17 estados recibirán títulos de tierra",
-     "resumo": "El gobierno prevé entregar 26 títulos a 17 territorios quilombolas, que benefician a 1.251 familias en unas 11.800 hectáreas, además de 19 decretos que alcanzan a otras 1.696 familias. En total, son casi 3.000 familias con más seguridad sobre sus tierras.",
-     "regiao": "17 estados",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Quilombola communities in 17 Brazilian states to receive land titles",
-     "resumo": "The government plans to hand over 26 titles to 17 quilombola territories, benefiting 1,251 families on about 11,800 hectares, plus 19 decrees covering another 1,696 families. In all, nearly 3,000 families gain more security over their land.",
-     "regiao": "17 states",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas/@@images/548ad3fa-bc26-4f7b-8214-d8e861d547d0.jpeg",
-   "credito": "Arte: Agência Brasil"
-  },
-  {
-   "id": "remada-natal-criancas",
-   "titulo": "Remada de Natal no Lago Paranoá vai levar presentes a 88 crianças",
-   "resumo": "Um clube de remo de Brasília organiza uma remada no dia 23 de dezembro para presentear 88 crianças de um centro comunitário do Varjão. Quem quiser pode adotar uma criança a distância ou ajudar com o transporte e o lanche.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-11-29",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546199-remo-brasilia-organiza-remada-de-natal-para-arrecadar-presentes-para-criancas.html",
-   "pais": "Brasil",
-   "lat": -15.74,
-   "lon": -47.87,
-   "i18n": {
-    "es": {
-     "titulo": "Una remada navideña en Brasilia llevará regalos a 88 niños",
-     "resumo": "Un club de remo de Brasilia organiza una remada el 23 de diciembre para regalar a 88 niños de un centro comunitario del barrio Varjão. Quien quiera puede adoptar a un niño a distancia o ayudar con el transporte y la merienda.",
+     "titulo": "Clubes de ciencia escolares reúnen a jóvenes de todo Brasil",
+     "resumo": "Unos 200 estudiantes participaron en el encuentro nacional de clubes de ciencia en Brasilia. Entre los destacados hay un club solo de chicas creado en una escuela pública de Recanto das Emas, en el Distrito Federal.",
      "regiao": "Brasilia (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Christmas rowing event in Brasília will bring gifts to 88 children",
-     "resumo": "A Brasília rowing club is organising a paddle on 23 December to give presents to 88 children from a community centre in the Varjão neighbourhood. People can sponsor a child remotely or help pay for transport and snacks.",
+     "titulo": "School science clubs bring together young people from across Brazil",
+     "resumo": "About 200 students took part in the national meeting of school science clubs in Brasília. Highlights included a girls-only club founded at a public school in Recanto das Emas.",
      "regiao": "Brasília (DF)",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/28/675x450/1_-mat7199a-68323735.jpg",
-   "credito": "Matheus Oliveira/CB/D.A Press"
+   "img": "https://agenciagov.ebc.com.br/noticias/202611/de-escola-em-escola-jovens-constroem-uma-ciencia-que-cresce-em-rede/@@download/image/2473a0c6-cb74-4682-8a04-01e3e920bca5.png",
+   "credito": "Diego Galba/Ascom-MCTI"
   },
   {
-   "id": "mapa-genetico-coracao",
-   "titulo": "Mapa genético inédito revela novos alvos contra doença das artérias do coração",
-   "resumo": "Cientistas da Universidade Washington analisaram artérias coronárias de pacientes transplantados e ligaram variações herdadas no DNA ao risco da doença. Uma delas ativa uma proteína que endurece e inflama os vasos, o que aponta um caminho para futuros tratamentos.",
-   "categoria": "saude",
-   "regiao": "St. Louis, Missouri",
-   "data": "2026-11-29",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/11/7546319-mapa-genetico-inedito-revela-alvos-contra-a-doenca-arterial-coronariana.html",
-   "pais": "Estados Unidos",
-   "lat": 38.64,
-   "lon": -90.27,
-   "i18n": {
-    "es": {
-     "titulo": "Un mapa genético inédito revela nuevos blancos contra la enfermedad de las arterias del corazón",
-     "resumo": "Científicos de la Universidad Washington analizaron arterias coronarias de pacientes trasplantados y vincularon variantes heredadas del ADN con el riesgo de la enfermedad. Una de ellas activa una proteína que endurece e inflama los vasos, lo que abre un camino para futuros tratamientos.",
-     "regiao": "St. Louis, Misuri",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "New genetic map reveals targets against coronary artery disease",
-     "resumo": "Washington University scientists analysed coronary arteries from transplant patients and linked inherited DNA variants to disease risk. One switches on a protein that stiffens and inflames vessels, pointing to a route for future treatments.",
-     "regiao": "St. Louis, Missouri",
-     "pais": "USA"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/29/675x450/1_7546319-c941823cd5a24ee09a20671c600cdbbd-68329334.jpg?20261129180933?20261129180933",
-   "credito": "In-Hyuk Jung"
-  },
-  {
-   "id": "tubarao-salvo-banhistas-chile",
-   "titulo": "Banhistas salvam tubarão encalhado em praia do Chile",
-   "resumo": "Na praia de Curiñanco, perto de Valdivia, um tubarão ficou preso na areia. Depois de várias tentativas, os banhistas conseguiram guiá-lo de volta ao mar, e o vídeo do resgate viralizou.",
+   "id": "filhotes-resgatados-cachoeira",
+   "titulo": "Filhotes presos entre pedras perto de cachoeira são resgatados e esperam adoção",
+   "resumo": "Dois cachorrinhos foram encontrados presos entre pedras numa trilha em Camaragibe, Pernambuco. A brigada ambiental os resgatou, eles passaram por veterinários e agora estão disponíveis para adoção.",
    "categoria": "animais",
-   "regiao": "Valdivia",
-   "data": "2026-11-29",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/mundo/tubarao-encalha-em-praia-no-chile-e-e-resgatado-por-banhistas",
-   "pais": "Chile",
-   "lat": -39.8,
-   "lon": -73.4,
-   "i18n": {
-    "es": {
-     "titulo": "Bañistas salvan a un tiburón varado en una playa de Chile",
-     "resumo": "En la playa de Curiñanco, cerca de Valdivia, un tiburón quedó varado en la arena. Tras varios intentos, los bañistas lograron guiarlo de vuelta al mar, y el video del rescate se viralizó.",
-     "regiao": "Valdivia",
-     "pais": "Chile"
-    },
-    "en": {
-     "titulo": "Beachgoers save a stranded shark in Chile",
-     "resumo": "On Curiñanco beach near Valdivia, a shark got stranded on the sand. After several attempts, beachgoers guided it back to the sea, and the rescue video went viral.",
-     "regiao": "Valdivia",
-     "pais": "Chile"
-    }
-   },
-   "img": "https://i.metroimg.com/_Sr-4oQ0b3_ntrIeNEyLXVR2vkbIj29ok5G2YyjgUNk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/tubarao-chile.jpg",
-   "credito": "Reprodução/Redes Sociais"
-  },
-  {
-   "id": "tigres-voltam-tailandia",
-   "titulo": "Tigres voltam a território perdido na Tailândia",
-   "resumo": "Câmeras registraram cinco tigres, incluindo dois filhotes, no santuário de Salak Phra, onde presas como cervos foram reintroduzidas desde 2011. Na região florestal do oeste do país, os tigres passaram de cerca de 40 em 2007 para mais de 140 em 2024.",
-   "categoria": "animais",
-   "regiao": "Salak Phra",
+   "regiao": "Camaragibe (PE)",
    "data": "2026-11-30",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
-   "pais": "Tailândia",
-   "destaque": true,
-   "lat": 15.4,
-   "lon": 99.2,
-   "i18n": {
-    "es": {
-     "titulo": "Los tigres vuelven a un territorio perdido en Tailandia",
-     "resumo": "Las cámaras registraron cinco tigres, incluidos dos cachorros, en el santuario de Salak Phra, donde se reintrodujeron presas como ciervos desde 2011. En el complejo forestal del oeste del país, los tigres pasaron de unos 40 en 2007 a más de 140 en 2024.",
-     "regiao": "Salak Phra",
-     "pais": "Tailandia"
-    },
-    "en": {
-     "titulo": "Tigers reclaim lost territory in Thailand",
-     "resumo": "Camera traps recorded five tigers, including two cubs, in Salak Phra sanctuary, where prey such as deer has been reintroduced since 2011. In the country's western forests, tiger numbers rose from about 40 in 2007 to more than 140 in 2024.",
-     "regiao": "Salak Phra",
-     "pais": "Thailand"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
-   "credito": "Mongabay"
-  },
-  {
-   "id": "peixe-devils-hole-dobra",
-   "titulo": "Peixinho raro dobra de população em Nevada",
-   "resumo": "A contagem do pupfish de Devils Hole chegou a 137 peixes em outubro, contra 69 um ano antes, depois da soltura de 72 peixes criados em cativeiro. A população ainda está bem abaixo do que já foi.",
-   "categoria": "animais",
-   "regiao": "Nevada",
-   "data": "2026-11-30",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/",
-   "pais": "Estados Unidos",
-   "lat": 36.25,
-   "lon": -116.33,
-   "i18n": {
-    "es": {
-     "titulo": "Un pez raro duplica su población en Nevada",
-     "resumo": "El recuento del pez cachorrito de Devils Hole llegó a 137 ejemplares en octubre, frente a 69 un año antes, tras la liberación de 72 peces criados en cautiverio. La población aún está muy por debajo de lo que fue.",
-     "regiao": "Nevada",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Rare Devils Hole pupfish population doubles",
-     "resumo": "The Devils Hole pupfish count reached 137 in October, up from 69 a year earlier, after 72 captive-raised fish were released. The population remains well below historical levels.",
-     "regiao": "Nevada",
-     "pais": "USA"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25180133/Cyprinodon_diabolis_males-1200x800.jpg",
-   "credito": "Mongabay"
-  },
-  {
-   "id": "fazenda-vira-reserva-australia",
-   "titulo": "Antiga fazenda de 46 mil hectares vira área de conservação na Austrália",
-   "resumo": "A estação Salisbury Downs, no oeste de Nova Gales do Sul, foi comprada por uma organização filantrópica para se tornar reserva natural. Um acordo previsto dará acesso aos donos tradicionais indígenas da terra.",
-   "categoria": "meio-ambiente",
-   "regiao": "Nova Gales do Sul",
-   "data": "2026-11-30",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-11-30/salibury-downs-station-sold-to-conservation-group/107439946",
-   "pais": "Austrália",
-   "lat": -29.95,
-   "lon": 142.6,
-   "i18n": {
-    "es": {
-     "titulo": "Una antigua estancia de 46.000 hectáreas se convierte en área de conservación en Australia",
-     "resumo": "La estancia Salisbury Downs, en el oeste de Nueva Gales del Sur, fue comprada por una organización filantrópica para convertirse en reserva natural. Un acuerdo previsto dará acceso a los dueños tradicionales indígenas de la tierra.",
-     "regiao": "Nueva Gales del Sur",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Former 46,000-hectare outback station becomes a conservation area",
-     "resumo": "Salisbury Downs station in far west New South Wales has been bought by a philanthropic group to become a nature reserve. A planned agreement will give traditional owners access to the land.",
-     "regiao": "New South Wales",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/9c37440a0b225b82aeb065bb5ec9c99d?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
-   "credito": "Great Southern Land Conservancy"
-  },
-  {
-   "id": "pvc-vira-oleo-motor",
-   "titulo": "Plástico PVC descartado vira base para óleo de motor",
-   "resumo": "Químicos da Virginia Tech criaram um processo de cerca de três horas que transforma PVC usado num lubrificante sintético. O trabalho ainda está em escala de laboratório, e o próximo passo é ampliar a produção.",
-   "categoria": "tecnologia",
-   "regiao": "Virgínia",
-   "data": "2026-11-27",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-   "pais": "Estados Unidos",
-   "lat": 37.23,
-   "lon": -80.42,
-   "i18n": {
-    "es": {
-     "titulo": "El plástico PVC desechado se convierte en base para aceite de motor",
-     "resumo": "Químicos de Virginia Tech crearon un proceso de unas tres horas que transforma PVC usado en un lubricante sintético. El trabajo aún está a escala de laboratorio, y el siguiente paso es ampliar la producción.",
-     "regiao": "Virginia",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Discarded PVC plastic turned into engine-oil base",
-     "resumo": "Virginia Tech chemists developed a roughly three-hour process that turns waste PVC into a synthetic lubricant. The work is still lab-scale, and scaling up is the next step.",
-     "regiao": "Virginia",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/connor-thompson-engine-oil-sample.webp",
-   "credito": "Luke Hayes/Virginia Tech"
-  },
-  {
-   "id": "cinco-sapos-himalaia",
-   "titulo": "Cientistas descobrem cinco novas espécies de rã no Himalaia indiano",
-   "resumo": "As novas rãs-de-chifre, de 2 a 4 cm, quase dobraram o número de espécies conhecidas do gênero, de 6 para 11. Uma delas foi flagrada comendo caramujos inteiros, algo inédito nesse grupo.",
-   "categoria": "animais",
-   "regiao": "Arunachal Pradesh",
-   "data": "2026-11-30",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
-   "pais": "Índia",
-   "lat": 27.5,
-   "lon": 93.8,
-   "i18n": {
-    "es": {
-     "titulo": "Científicos descubren cinco nuevas especies de rana en el Himalaya indio",
-     "resumo": "Las nuevas ranas cornudas, de 2 a 4 cm, casi duplicaron las especies conocidas del género, de 6 a 11. Una de ellas fue vista comiendo caracoles enteros, algo inédito en este grupo.",
-     "regiao": "Arunachal Pradesh",
-     "pais": "India"
-    },
-    "en": {
-     "titulo": "Five new frog species found in the Indian Himalayas",
-     "resumo": "The new horned frogs, 2 to 4 cm long, nearly double the known species in their genus, from 6 to 11. One was seen eating whole snails, a first for this group.",
-     "regiao": "Arunachal Pradesh",
-     "pais": "India"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30055453/Jingophrys-tanogogo_Mongabay1-1200x800.jpg",
-   "credito": "S.D. Biju"
-  },
-  {
-   "id": "expectativa-vida-recorde",
-   "titulo": "Expectativa de vida no Brasil bate recorde: 76,9 anos",
-   "resumo": "Segundo o IBGE, quem nasceu em 2025 pode esperar viver 76,9 anos, o maior valor da série. Em 1940 eram 45,5 anos. A mortalidade infantil caiu de 146,6 para 12 mortes a cada mil nascidos no mesmo período, uma queda de 91,8%.",
-   "categoria": "saude",
-   "regiao": "Nacional",
-   "data": "2026-11-27",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/filhotes-resgatados-presos-entre-pedras-perto-de-cachoeira-estao-disponiveis-para-adocao-saiba-como-adotar,97f294bfec9f833840cf3733b0c8d7f9hoy62fng.html",
    "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
+   "lat": -8.02,
+   "lon": -34.99,
    "i18n": {
     "es": {
-     "titulo": "La esperanza de vida en Brasil bate récord: 76,9 años",
-     "resumo": "Según el IBGE, quien nació en 2025 puede esperar vivir 76,9 años, el valor más alto de la serie. En 1940 eran 45,5 años. La mortalidad infantil bajó de 146,6 a 12 muertes por cada mil nacidos en el mismo período, una caída del 91,8%.",
-     "regiao": "Nacional",
+     "titulo": "Rescatan a cachorros atrapados entre rocas cerca de una cascada y esperan adopción",
+     "resumo": "Dos cachorros fueron hallados atrapados entre rocas en un sendero de Camaragibe, Pernambuco. La brigada ambiental los rescató, pasaron por veterinarios y ahora están disponibles para adopción.",
+     "regiao": "Camaragibe (PE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil's life expectancy hits a record 76.9 years",
-     "resumo": "According to the IBGE statistics agency, people born in 2025 can expect to live 76.9 years, the highest in the series, up from 45.5 in 1940. Infant mortality fell from 146.6 to 12 deaths per 1,000 births over the same period, a 91.8% drop.",
-     "regiao": "Nationwide",
+     "titulo": "Puppies trapped between rocks near a waterfall are rescued and await adoption",
+     "resumo": "Two puppies were found stuck between rocks on a trail in Camaragibe, Pernambuco. An environmental brigade rescued them, vets checked them, and they are now up for adoption.",
+     "regiao": "Camaragibe (PE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico/@@images/e258342b-af6a-4791-99b8-902aa727b2dd.jpeg",
-   "credito": "Marcelo Camargo/Agência Brasil"
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/653413618-romildo-foto-dividida-94.png",
+   "credito": "Portal de Prefeitura"
+  },
+  {
+   "id": "professor-ufrpe-premio-ia",
+   "titulo": "Professor da UFRPE conquista prêmio nacional inédito para Pernambuco",
+   "resumo": "José Antônio Bezerra de Oliveira venceu o Prêmio Professor Rubens Murillo Marques, da Fundação Carlos Chagas, com um projeto que usa inteligência artificial como tutora na formação de professores de Biologia. É a primeira vitória de Pernambuco em 16 edições.",
+   "categoria": "sociedade",
+   "regiao": "Recife (PE)",
+   "data": "2026-11-30",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/professor-da-ufrpe-conquista-premio-nacional-inedito-em-pernambuco-com-projeto-de-inteligencia-artificial,06697ff2b69ad28afb279ed64c9910dclxyf5vty.html",
+   "pais": "Brasil",
+   "lat": -8.01,
+   "lon": -34.95,
+   "i18n": {
+    "es": {
+     "titulo": "Un profesor de Pernambuco gana un premio nacional inédito para su estado",
+     "resumo": "José Antônio Bezerra de Oliveira ganó el Premio Profesor Rubens Murillo Marques, de la Fundación Carlos Chagas, con un proyecto que usa inteligencia artificial como tutora en la formación de profesores de Biología. Es la primera victoria de Pernambuco en 16 ediciones.",
+     "regiao": "Recife (PE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazilian lecturer wins national teaching prize with AI tutor project",
+     "resumo": "José Antônio Bezerra de Oliveira won the Carlos Chagas Foundation's Rubens Murillo Marques Prize with a project using AI as a tutor in training biology teachers. It is Pernambuco's first win in 16 editions.",
+     "regiao": "Recife (PE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/2145239302-professor-jose-antonio-bezerra-de-oliveira.jpg",
+   "credito": "Divulgação/UFRPE"
+  },
+  {
+   "id": "exame-fezes-reduz-mortes",
+   "titulo": "Exame de fezes pode reduzir em até 43% as mortes por câncer de intestino",
+   "resumo": "Estudo sueco que acompanhou mais de 376 mil pessoas por até 14 anos mostrou que quem fez o exame de sangue oculto nas fezes teve risco de morrer de câncer colorretal até 43% menor. Resultado positivo ainda precisa de colonoscopia.",
+   "categoria": "saude",
+   "regiao": "Suécia",
+   "data": "2026-11-30",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/bem-viver/2026/11/7546726-exame-de-fezes-pode-reduzir-em-ate-43-as-mortes-por-cancer-de-intestino.html",
+   "pais": "Suécia",
+   "lat": 59.33,
+   "lon": 18.07,
+   "i18n": {
+    "es": {
+     "titulo": "Un análisis de heces puede reducir hasta un 43% las muertes por cáncer de colon",
+     "resumo": "Un estudio sueco que siguió a más de 376.000 personas hasta 14 años mostró que quienes se hicieron el test de sangre oculta en heces tuvieron hasta un 43% menos de riesgo de morir de cáncer colorrectal. Un resultado positivo aún requiere colonoscopia.",
+     "regiao": "Suecia",
+     "pais": "Suecia"
+    },
+    "en": {
+     "titulo": "Stool test may cut bowel cancer deaths by up to 43%",
+     "resumo": "A Swedish study following more than 376,000 people for up to 14 years found that those who took the faecal occult blood test had up to 43% lower risk of dying from colorectal cancer. A positive result still requires a colonoscopy.",
+     "regiao": "Sweden",
+     "pais": "Sweden"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/11/30/1000x1000/1_exame-de-fezes-68334178.jpg",
+   "credito": "Imagem ilustrativa: Magnific"
+  },
+  {
+   "id": "transplante-figado-cancer-australia",
+   "titulo": "Transplantes de fígado inéditos curam dois vizinhos com câncer avançado",
+   "resumo": "Mitchell Snow foi o primeiro paciente da Australásia a receber um transplante de fígado para câncer de intestino espalhado, e hoje está livre da doença. Por meio de uma conhecida da cidade, ele ajudou a vizinha Amanda Calder a fazer o mesmo, e ela também está sem câncer.",
+   "categoria": "saude",
+   "regiao": "Meeniyan, Victoria",
+   "data": "2026-12-01",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -38.66,
+   "lon": 145.94,
+   "i18n": {
+    "es": {
+     "titulo": "Trasplantes de hígado inéditos curan a dos vecinos con cáncer avanzado",
+     "resumo": "Mitchell Snow fue el primer paciente de Australasia en recibir un trasplante de hígado por cáncer de intestino extendido, y hoy está libre de la enfermedad. Gracias a una conocida del pueblo, ayudó a su vecina Amanda Calder a hacer lo mismo, y ella también está libre de cáncer.",
+     "regiao": "Meeniyan, Victoria",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "First-of-their-kind liver transplants leave two neighbours cancer-free",
+     "resumo": "Mitchell Snow was the first patient in Australasia to get a liver transplant for bowel cancer that had spread, and is now cancer-free. Through a local connection he helped neighbour Amanda Calder do the same, and she is cancer-free too.",
+     "regiao": "Meeniyan, Victoria",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/af885e08a363fb8e1a14caeee08a5d2d?impolicy=wcms_watermark_news&cropH=2592&cropW=4608&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Billy Cooper"
+  },
+  {
+   "id": "ra-sino-volta-murray",
+   "titulo": "Rã ameaçada volta ao baixo rio Murray depois de 20 anos",
+   "resumo": "Cerca de 40 rãs foram tratadas contra um fungo e soltas numa área úmida restaurada por conservacionistas, líderes indígenas e estudantes, que plantam 10 mil árvores por ano no local. As primeiras vistorias encontraram rãs saudáveis.",
+   "categoria": "animais",
+   "regiao": "Currency Creek, Austrália do Sul",
+   "data": "2026-12-01",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024",
+   "pais": "Austrália",
+   "lat": -35.5,
+   "lon": 138.8,
+   "i18n": {
+    "es": {
+     "titulo": "Una rana amenazada vuelve al bajo río Murray tras 20 años",
+     "resumo": "Unas 40 ranas fueron tratadas contra un hongo y liberadas en un humedal restaurado por conservacionistas, líderes indígenas y estudiantes, que plantan 10.000 árboles al año en el lugar. Los primeros controles hallaron ranas sanas.",
+     "regiao": "Currency Creek, Australia Meridional",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Threatened frog returns to the Lower Murray after 20 years",
+     "resumo": "About 40 southern bell frogs were treated against a fungus and released in a wetland restored by conservationists, Indigenous leaders and students, who plant 10,000 trees a year there. Early surveys found frogs doing well.",
+     "regiao": "Currency Creek, South Australia",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/2e66aa28b29cecc1a46bdac577cec338?impolicy=wcms_watermark_news&cropH=1134&cropW=2016&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Supplied/ABC"
+  },
+  {
+   "id": "queima-cultural-deserto",
+   "titulo": "Guardas indígenas usam fogo tradicional para restaurar desertos da Austrália",
+   "resumo": "Segundo a aliança indígena que coordena o programa, cerca de 885 guardas em 70 equipes usam queimadas controladas tradicionais para recuperar a biodiversidade em cerca de 140 milhões de hectares, protegendo espécies como o raro papagaio-noturno.",
+   "categoria": "meio-ambiente",
+   "regiao": "Desertos australianos",
+   "data": "2026-12-01",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+   "pais": "Austrália",
+   "lat": -25.0,
+   "lon": 137.0,
+   "i18n": {
+    "es": {
+     "titulo": "Guardaparques indígenas usan fuego tradicional para restaurar desiertos de Australia",
+     "resumo": "Según la alianza indígena que coordina el programa, unos 885 guardaparques en 70 equipos usan quemas controladas tradicionales para recuperar la biodiversidad en unos 140 millones de hectáreas, protegiendo especies como el raro loro nocturno.",
+     "regiao": "Desiertos australianos",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Indigenous rangers use cultural burning to restore Australia's deserts",
+     "resumo": "According to the Indigenous alliance running the programme, about 885 rangers in 70 teams use traditional controlled burning to restore biodiversity across some 140 million hectares, protecting species such as the rare night parrot.",
+     "regiao": "Australian deserts",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01034638/Australias_Simpson_Desert_MODIS-1200x800.jpg",
+   "credito": "NASA MODIS/Wikimedia Commons"
+  },
+  {
+   "id": "mosquiteiro-nucleo-liquido",
+   "titulo": "Fibra com núcleo líquido pode tornar mosquiteiros eficazes contra insetos resistentes",
+   "resumo": "Pesquisadores do Empa, na Suíça, criaram uma fibra que guarda o inseticida num núcleo líquido e o libera aos poucos, permitindo usar produtos contra mosquitos resistentes. Os testes de campo e a produção em escala ainda virão.",
+   "categoria": "saude",
+   "regiao": "St. Gallen",
+   "data": "2026-11-29",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/good-thinking/liquid-core-mosquito-net/",
+   "pais": "Suíça",
+   "lat": 47.42,
+   "lon": 9.38,
+   "i18n": {
+    "es": {
+     "titulo": "Una fibra con núcleo líquido podría hacer eficaces los mosquiteros contra insectos resistentes",
+     "resumo": "Investigadores del Empa, en Suiza, crearon una fibra que guarda el insecticida en un núcleo líquido y lo libera poco a poco, lo que permite usar productos contra mosquitos resistentes. Faltan pruebas de campo y producción a escala.",
+     "regiao": "St. Gallen",
+     "pais": "Suiza"
+    },
+    "en": {
+     "titulo": "Liquid-core fibre could make mosquito nets work against resistant insects",
+     "resumo": "Researchers at Switzerland's Empa created a fibre that holds insecticide in a liquid core and releases it gradually, allowing products that target resistant mosquitoes. Field tests and large-scale production are still to come.",
+     "regiao": "St. Gallen",
+     "pais": "Switzerland"
+    }
+   },
+   "img": "https://assets.newatlas.com/dims4/default/7a0b16c/2147483647/strip/true/crop/3366x1767+0+278/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2F5f%2F853f4eb740ba9cc7aed8b53b0e68%2Fmosquito-white-mosquito-wire-mesh-depositphotos-366581430-xl.jpg&na.image_optimisation=0",
+   "credito": "Imagem ilustrativa: Depositphotos"
+  },
+  {
+   "id": "rugbi-cadeira-rodas-feminino",
+   "titulo": "Rúgbi em cadeira de rodas feminino ganha seu primeiro Mundial",
+   "resumo": "O primeiro campeonato mundial feminino da modalidade reúne cinco seleções. A Austrália estreia sua primeira equipe nacional de mulheres, liderada por Shae Graham. Hoje, menos de 3% dos atletas paralímpicos do esporte são mulheres.",
+   "categoria": "sociedade",
+   "regiao": "Paris",
+   "data": "2026-12-01",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-01/graham-leads-aus-at-first-wheelchair-rugby-womens-world-champs/107438468",
+   "pais": "França",
+   "lat": 48.86,
+   "lon": 2.35,
+   "i18n": {
+    "es": {
+     "titulo": "El rugby en silla de ruedas femenino tiene su primer Mundial",
+     "resumo": "El primer campeonato mundial femenino de la disciplina reúne a cinco selecciones. Australia estrena su primer equipo nacional de mujeres, liderado por Shae Graham. Hoy, menos del 3% de los atletas paralímpicos del deporte son mujeres.",
+     "regiao": "París",
+     "pais": "Francia"
+    },
+    "en": {
+     "titulo": "Women's wheelchair rugby holds its first world championship",
+     "resumo": "The first women's world championship in the sport brings together five teams. Australia debuts its first national women's side, captained by Shae Graham. Currently under 3% of the sport's Paralympic players are women.",
+     "regiao": "Paris",
+     "pais": "France"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/3c162771eec820551f66570d49d34d46?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=244&width=862&height=485&imformat=generic",
+   "credito": "Wheelchair Rugby Australia"
+  },
+  {
+   "id": "computador-celulas-cerebro",
+   "titulo": "Cientistas criam computador com neurônios vivos que aprende padrões",
+   "resumo": "Pesquisadores de Princeton colocaram dezenas de milhares de neurônios vivos numa malha 3D de fios e eletrodos. Em seis meses, a rede aprendeu a distinguir padrões de pulsos elétricos. A plataforma pode ajudar a entender doenças neurológicas.",
+   "categoria": "ciencia",
+   "regiao": "Princeton, Nova Jersey",
+   "data": "2026-11-30",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "pais": "Estados Unidos",
+   "lat": 40.36,
+   "lon": -74.66,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos crean una computadora con neuronas vivas que aprende patrones",
+     "resumo": "Investigadores de Princeton colocaron decenas de miles de neuronas vivas en una malla 3D de cables y electrodos. En seis meses, la red aprendió a distinguir patrones de pulsos eléctricos. La plataforma puede ayudar a entender enfermedades neurológicas.",
+     "regiao": "Princeton, Nueva Jersey",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Scientists build a computer from living neurons that learns patterns",
+     "resumo": "Princeton researchers embedded tens of thousands of living neurons in a 3D mesh of wires and electrodes. Over six months, the network learned to tell apart electrical pulse patterns. The platform could help in understanding neurological disease.",
+     "regiao": "Princeton, New Jersey",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+   "credito": "Imagem ilustrativa: Shutterstock"
   }
  ]
 }
