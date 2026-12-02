@@ -1,355 +1,413 @@
 {
- "atualizado": "2026-12-01",
+ "atualizado": "2026-12-02",
  "noticias": [
   {
-   "id": "doutor-heliopolis-unicamp",
-   "titulo": "Doutor criado em Heliópolis tem defesa de tese assistida por milhares",
-   "resumo": "Gregory Alexandre Ferreira, que cresceu na favela de Heliópolis, teve aprovada na Unicamp sua tese em óptica quântica e física matemática. A transmissão ao vivo reuniu cerca de 16 mil pessoas e o vídeo passou de 300 mil visualizações.",
-   "categoria": "sociedade",
-   "regiao": "Campinas (SP)",
-   "data": "2026-11-30",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/educacao/defesa-de-tese-do-doutor-cria-da-unicamp-viraliza-com-mais-de-300-mil-visualizacoes,f6c30231f9bdb88c3878a34b0c8076cbg8ec0b1w.html",
+   "id": "hiv-aids-queda-brasil",
+   "titulo": "Mortes por aids caem 35% em dez anos e uso da PrEP mais que triplica",
+   "resumo": "Segundo o Ministério da Saúde, a taxa de mortalidade por aids caiu de 5,3 para 3,4 por 100 mil habitantes entre 2015 e 2025, e casos de aids e novas infecções por HIV também recuaram em 2025. Os usuários de PrEP passaram de 50,8 mil em 2022 para 166,2 mil em 2026.",
+   "categoria": "saude",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-01",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -22.9,
-   "lon": -47.06,
-   "i18n": {
-    "es": {
-     "titulo": "Un doctor criado en la favela de Heliópolis defiende su tesis ante miles de espectadores",
-     "resumo": "Gregory Alexandre Ferreira, que creció en la favela de Heliópolis, aprobó en la Unicamp su tesis en óptica cuántica y física matemática. La transmisión en vivo reunió a unas 16.000 personas y el video superó las 300.000 visualizaciones.",
-     "regiao": "Campinas (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Physicist raised in a São Paulo favela defends PhD before thousands",
-     "resumo": "Gregory Alexandre Ferreira, who grew up in the Heliópolis favela, had his quantum optics and mathematical physics thesis approved at Unicamp. The live stream drew about 16,000 viewers and the video passed 300,000 views.",
-     "regiao": "Campinas (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/01/design-sem-nome-2026-11-30t220624-443-t4fkwhw931v6.png",
-   "credito": "Reprodução/YouTube"
-  },
-  {
-   "id": "maratonista-tenis-do-lixo",
-   "titulo": "De um tênis achado no lixo a tricampeão das maratonas de Fortaleza",
-   "resumo": "Joílson Bernardo da Silva, de 39 anos, começou a correr com um tênis que consertou depois de achá-lo no lixo e se formou num projeto social da periferia. Em 2026 ele venceu as três maratonas de Fortaleza; já foi bronze no Pan de 2011.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-11-28",
-   "fonte": "O Povo",
-   "url": "https://mais.opovo.com.br/reportagens-especiais/paginas-azuis/2026/11/28/de-um-tenis-achado-no-lixo-ao-grande-maratonista-do-ceara.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.52,
-   "i18n": {
-    "es": {
-     "titulo": "De unas zapatillas halladas en la basura a tricampeón de los maratones de Fortaleza",
-     "resumo": "Joílson Bernardo da Silva, de 39 años, empezó a correr con unas zapatillas que reparó tras encontrarlas en la basura y se formó en un proyecto social de la periferia. En 2026 ganó los tres maratones de Fortaleza; fue bronce en los Panamericanos de 2011.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "From a shoe found in the trash to winning all of Fortaleza's marathons",
-     "resumo": "Joílson Bernardo da Silva, 39, started running in a shoe he repaired after finding it in the trash, and trained in a social project on the city's outskirts. In 2026 he won all three Fortaleza marathons; he took bronze at the 2011 Pan American Games.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://mais.opovo.com.br/_midias/jpg/2026/11/26/1320x990/1_azuis_joilson-43215864.jpg",
-   "credito": "Jonathan Morais/Especial para O Povo"
-  },
-  {
-   "id": "clubes-de-ciencia-escolas",
-   "titulo": "Clubes de ciência nas escolas reúnem jovens de todo o país",
-   "resumo": "Cerca de 200 estudantes participaram do encontro nacional de clubes de ciência em Brasília. Entre os destaques está um clube só de meninas criado numa escola pública do Recanto das Emas, no DF.",
-   "categoria": "ciencia",
-   "regiao": "Brasília (DF)",
-   "data": "2026-11-29",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/de-escola-em-escola-jovens-constroem-uma-ciencia-que-cresce-em-rede",
-   "pais": "Brasil",
    "lat": -15.79,
    "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "Clubes de ciencia escolares reúnen a jóvenes de todo Brasil",
-     "resumo": "Unos 200 estudiantes participaron en el encuentro nacional de clubes de ciencia en Brasilia. Entre los destacados hay un club solo de chicas creado en una escuela pública de Recanto das Emas, en el Distrito Federal.",
+     "titulo": "Las muertes por sida caen un 35% en diez años y el uso de la PrEP se triplica",
+     "resumo": "Según el Ministerio de Salud de Brasil, la tasa de mortalidad por sida bajó de 5,3 a 3,4 por cada 100 mil habitantes entre 2015 y 2025, y en 2025 también disminuyeron los casos de sida y las nuevas infecciones por VIH. Los usuarios de PrEP pasaron de 50,8 mil en 2022 a 166,2 mil en 2026.",
      "regiao": "Brasilia (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "School science clubs bring together young people from across Brazil",
-     "resumo": "About 200 students took part in the national meeting of school science clubs in Brasília. Highlights included a girls-only club founded at a public school in Recanto das Emas.",
+     "titulo": "AIDS deaths fall 35% in ten years as PrEP use more than triples in Brazil",
+     "resumo": "According to Brazil's Health Ministry, the AIDS death rate fell from 5.3 to 3.4 per 100,000 people between 2015 and 2025, and AIDS cases and new HIV infections also dipped in 2025. PrEP users rose from 50,800 in 2022 to 166,200 in 2026.",
      "regiao": "Brasília (DF)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202611/de-escola-em-escola-jovens-constroem-uma-ciencia-que-cresce-em-rede/@@download/image/2473a0c6-cb74-4682-8a04-01e3e920bca5.png",
-   "credito": "Diego Galba/Ascom-MCTI"
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade/dia-mundial-da-luta-contra-a-aids.jpg/@@images/d984c531-0246-414d-9d3c-4a3f35fba044.jpeg",
+   "credito": "Foto: João Risi/MS"
   },
   {
-   "id": "filhotes-resgatados-cachoeira",
-   "titulo": "Filhotes presos entre pedras perto de cachoeira são resgatados e esperam adoção",
-   "resumo": "Dois cachorrinhos foram encontrados presos entre pedras numa trilha em Camaragibe, Pernambuco. A brigada ambiental os resgatou, eles passaram por veterinários e agora estão disponíveis para adoção.",
-   "categoria": "animais",
-   "regiao": "Camaragibe (PE)",
-   "data": "2026-11-30",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/filhotes-resgatados-presos-entre-pedras-perto-de-cachoeira-estao-disponiveis-para-adocao-saiba-como-adotar,97f294bfec9f833840cf3733b0c8d7f9hoy62fng.html",
+   "id": "agua-aldeia-gaviao-para",
+   "titulo": "Aldeia indígena no Pará ganha sistema de água encanada",
+   "resumo": "A aldeia Tokurykti Jõkrikatêjê, na região de Marabá, recebeu um sistema de abastecimento com poço de 135 metros e vazão de 10 mil litros por hora. A estrutura deve atender cerca de 53 indígenas.",
+   "categoria": "saude",
+   "regiao": "Marabá (PA)",
+   "data": "2026-12-01",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-na-aldeia-tokurykti-jokrikateje-no-para",
    "pais": "Brasil",
-   "lat": -8.02,
-   "lon": -34.99,
+   "lat": -5.37,
+   "lon": -49.12,
    "i18n": {
     "es": {
-     "titulo": "Rescatan a cachorros atrapados entre rocas cerca de una cascada y esperan adopción",
-     "resumo": "Dos cachorros fueron hallados atrapados entre rocas en un sendero de Camaragibe, Pernambuco. La brigada ambiental los rescató, pasaron por veterinarios y ahora están disponibles para adopción.",
-     "regiao": "Camaragibe (PE)",
+     "titulo": "Una aldea indígena de Pará recibe un sistema de agua",
+     "resumo": "La aldea Tokurykti Jõkrikatêjê, en la región de Marabá, recibió un sistema de abastecimiento con un pozo de 135 metros y un caudal de 10 mil litros por hora. Atenderá a unas 53 personas indígenas.",
+     "regiao": "Marabá (PA)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Puppies trapped between rocks near a waterfall are rescued and await adoption",
-     "resumo": "Two puppies were found stuck between rocks on a trail in Camaragibe, Pernambuco. An environmental brigade rescued them, vets checked them, and they are now up for adoption.",
-     "regiao": "Camaragibe (PE)",
+     "titulo": "Indigenous village in Pará gets a piped water system",
+     "resumo": "The Tokurykti Jõkrikatêjê village near Marabá received a water supply system with a 135-metre well delivering 10,000 litres per hour. It is expected to serve about 53 Indigenous residents.",
+     "regiao": "Marabá (PA)",
      "pais": "Brazil"
     }
    },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/653413618-romildo-foto-dividida-94.png",
-   "credito": "Portal de Prefeitura"
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-na-aldeia-tokurykti-jokrikateje-no-para/abastecimento-de-agua-saude-indigena.jpg/@@images/46fbb87f-bb3e-4678-98c2-2ce9cf7b87dc.jpeg",
+   "credito": "Foto: Jessica Samylle/MS"
   },
   {
-   "id": "professor-ufrpe-premio-ia",
-   "titulo": "Professor da UFRPE conquista prêmio nacional inédito para Pernambuco",
-   "resumo": "José Antônio Bezerra de Oliveira venceu o Prêmio Professor Rubens Murillo Marques, da Fundação Carlos Chagas, com um projeto que usa inteligência artificial como tutora na formação de professores de Biologia. É a primeira vitória de Pernambuco em 16 edições.",
+   "id": "bombeiros-parto-recanto",
+   "titulo": "Bombeiros ajudam bebê a nascer em casa no Recanto das Emas",
+   "resumo": "Uma gestante de 36 semanas entrou em trabalho de parto e foi assistida pelo Corpo de Bombeiros do DF. O parto ocorreu sem complicações, e mãe e bebê foram levados ao hospital em bom estado.",
    "categoria": "sociedade",
+   "regiao": "Recanto das Emas (DF)",
+   "data": "2026-11-30",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546902-bombeiros-ajudam-gestante-em-trabalho-de-parto-no-recanto-das-emas.html",
+   "pais": "Brasil",
+   "lat": -15.91,
+   "lon": -48.06,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos ayudan a nacer a un bebé en Recanto das Emas",
+     "resumo": "Una embarazada de 36 semanas entró en trabajo de parto y fue asistida por los bomberos del Distrito Federal. El parto fue sin complicaciones y madre y bebé llegaron bien al hospital.",
+     "regiao": "Recanto das Emas (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Firefighters help deliver a baby in Recanto das Emas",
+     "resumo": "A woman 36 weeks pregnant went into labour and was assisted by Federal District firefighters. The birth went smoothly, and mother and baby were taken to hospital in good condition.",
+     "regiao": "Recanto das Emas (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/30/675x450/1_parto-copiar-68335549.jpg",
+   "credito": "Foto: CBMDF"
+  },
+  {
+   "id": "melhor-em-casa-15-anos",
+   "titulo": "Atendimento médico em casa chega a 15 anos com 60 mil pacientes por mês",
+   "resumo": "O programa Melhor em Casa, do SUS, tem 2.166 equipes em 1.011 municípios e acompanha cerca de 60 mil pessoas por mês. Desde 2011, foram mais de 5 milhões de atendimentos, a maioria para idosos.",
+   "categoria": "saude",
+   "regiao": "Brasil",
+   "data": "2026-11-30",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/melhor-em-casa-completa-15-anos-com-mais-de-2-166-equipes-de-atencao-domiciliar-em-todo-o-pais",
+   "pais": "Brasil",
+   "lat": -14.2,
+   "lon": -51.9,
+   "i18n": {
+    "es": {
+     "titulo": "La atención médica a domicilio cumple 15 años con 60 mil pacientes al mes",
+     "resumo": "El programa Melhor em Casa, de la salud pública brasileña, tiene 2.166 equipos en 1.011 municipios y acompaña a unas 60 mil personas al mes. Desde 2011 sumó más de 5 millones de atenciones, sobre todo a personas mayores.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's home care programme turns 15, reaching 60,000 patients a month",
+     "resumo": "The public health system's Melhor em Casa programme has 2,166 teams in 1,011 municipalities and follows about 60,000 people a month. Since 2011 it has provided more than 5 million visits, mostly to older adults.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/melhor-em-casa-completa-15-anos-com-mais-de-2-166-equipes-de-atencao-domiciliar-em-todo-o-pais/foto-divulgacao.jpg/@@images/0f89314d-b574-4479-9214-2e1456178af7.jpeg",
+   "credito": "Foto: Erasmo Salomão/MS"
+  },
+  {
+   "id": "fonoaudiologia-usp-bauru",
+   "titulo": "Professoras da USP de Bauru são eleitas destaques nacionais da fonoaudiologia",
+   "resumo": "Três docentes da Faculdade de Odontologia de Bauru foram escolhidas pelos colegas como destaques de 2026 da Sociedade Brasileira de Fonoaudiologia. Estudos da equipe também venceram prêmios, um deles sobre biofeedback para paralisia facial.",
+   "categoria": "ciencia",
+   "regiao": "Bauru (SP)",
+   "data": "2026-12-01",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/universidade/professoras-da-usp-em-bauru-sao-eleitas-destaques-nacionais-do-ano-na-fonoaudiologia/",
+   "pais": "Brasil",
+   "lat": -22.31,
+   "lon": -49.06,
+   "i18n": {
+    "es": {
+     "titulo": "Profesoras de la USP en Bauru, elegidas referentes nacionales de fonoaudiología",
+     "resumo": "Tres docentes de la Facultad de Odontología de Bauru fueron elegidas por sus colegas como destacadas de 2026 por la Sociedad Brasileña de Fonoaudiología. Estudios del equipo también ganaron premios, uno sobre biofeedback para la parálisis facial.",
+     "regiao": "Bauru (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "USP Bauru professors named national standouts in speech therapy",
+     "resumo": "Three faculty members at USP's Bauru School of Dentistry were voted 2026 standouts by the Brazilian Speech-Language Pathology Society. Their team's studies also won awards, including one on biofeedback for facial paralysis.",
+     "regiao": "Bauru (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261201_Premio-Fonoaudiologia1.jpg",
+   "credito": "Foto: Divulgação/FOB"
+  },
+  {
+   "id": "castracao-gratuita-recife",
+   "titulo": "Recife abre 600 vagas de castração gratuita para cães e gatos",
+   "resumo": "Moradores do Recife podem agendar a cirurgia para animais a partir de seis meses. As castrações acontecem em dezembro no Hospital Veterinário do Recife, com o objetivo de reduzir abandono e doenças.",
+   "categoria": "animais",
    "regiao": "Recife (PE)",
    "data": "2026-11-30",
    "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/professor-da-ufrpe-conquista-premio-nacional-inedito-em-pernambuco-com-projeto-de-inteligencia-artificial,06697ff2b69ad28afb279ed64c9910dclxyf5vty.html",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/recife-oferece-600-vagas-para-castracao-gratuita-de-caes-e-gatos-a-partir-desta-terca-feira-1-de-dezembro,5625c41eb84283938ea01a49a67f78c1dy6kfjzi.html",
    "pais": "Brasil",
-   "lat": -8.01,
-   "lon": -34.95,
+   "lat": -8.05,
+   "lon": -34.88,
    "i18n": {
     "es": {
-     "titulo": "Un profesor de Pernambuco gana un premio nacional inédito para su estado",
-     "resumo": "José Antônio Bezerra de Oliveira ganó el Premio Profesor Rubens Murillo Marques, de la Fundación Carlos Chagas, con un proyecto que usa inteligencia artificial como tutora en la formación de profesores de Biología. Es la primera victoria de Pernambuco en 16 ediciones.",
+     "titulo": "Recife abre 600 cupos de castración gratuita para perros y gatos",
+     "resumo": "Los vecinos de Recife pueden agendar la cirugía para animales de seis meses o más. Las castraciones se harán en diciembre en el Hospital Veterinario de Recife, para reducir el abandono y las enfermedades.",
      "regiao": "Recife (PE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazilian lecturer wins national teaching prize with AI tutor project",
-     "resumo": "José Antônio Bezerra de Oliveira won the Carlos Chagas Foundation's Rubens Murillo Marques Prize with a project using AI as a tutor in training biology teachers. It is Pernambuco's first win in 16 editions.",
+     "titulo": "Recife offers 600 free spay and neuter slots for dogs and cats",
+     "resumo": "Recife residents can book the surgery for pets aged six months or older. The operations take place in December at the city's veterinary hospital, aiming to reduce abandonment and disease.",
      "regiao": "Recife (PE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/2145239302-professor-jose-antonio-bezerra-de-oliveira.jpg",
-   "credito": "Divulgação/UFRPE"
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/94908355-caes-e-gatos.jpg",
+   "credito": "Foto: Portal de Prefeitura"
   },
   {
-   "id": "exame-fezes-reduz-mortes",
-   "titulo": "Exame de fezes pode reduzir em até 43% as mortes por câncer de intestino",
-   "resumo": "Estudo sueco que acompanhou mais de 376 mil pessoas por até 14 anos mostrou que quem fez o exame de sangue oculto nas fezes teve risco de morrer de câncer colorretal até 43% menor. Resultado positivo ainda precisa de colonoscopia.",
-   "categoria": "saude",
-   "regiao": "Suécia",
-   "data": "2026-11-30",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/bem-viver/2026/11/7546726-exame-de-fezes-pode-reduzir-em-ate-43-as-mortes-por-cancer-de-intestino.html",
-   "pais": "Suécia",
-   "lat": 59.33,
-   "lon": 18.07,
-   "i18n": {
-    "es": {
-     "titulo": "Un análisis de heces puede reducir hasta un 43% las muertes por cáncer de colon",
-     "resumo": "Un estudio sueco que siguió a más de 376.000 personas hasta 14 años mostró que quienes se hicieron el test de sangre oculta en heces tuvieron hasta un 43% menos de riesgo de morir de cáncer colorrectal. Un resultado positivo aún requiere colonoscopia.",
-     "regiao": "Suecia",
-     "pais": "Suecia"
-    },
-    "en": {
-     "titulo": "Stool test may cut bowel cancer deaths by up to 43%",
-     "resumo": "A Swedish study following more than 376,000 people for up to 14 years found that those who took the faecal occult blood test had up to 43% lower risk of dying from colorectal cancer. A positive result still requires a colonoscopy.",
-     "regiao": "Sweden",
-     "pais": "Sweden"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/11/30/1000x1000/1_exame-de-fezes-68334178.jpg",
-   "credito": "Imagem ilustrativa: Magnific"
-  },
-  {
-   "id": "transplante-figado-cancer-australia",
-   "titulo": "Transplantes de fígado inéditos curam dois vizinhos com câncer avançado",
-   "resumo": "Mitchell Snow foi o primeiro paciente da Australásia a receber um transplante de fígado para câncer de intestino espalhado, e hoje está livre da doença. Por meio de uma conhecida da cidade, ele ajudou a vizinha Amanda Calder a fazer o mesmo, e ela também está sem câncer.",
-   "categoria": "saude",
-   "regiao": "Meeniyan, Victoria",
-   "data": "2026-12-01",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
-   "pais": "Austrália",
-   "destaque": true,
-   "lat": -38.66,
-   "lon": 145.94,
-   "i18n": {
-    "es": {
-     "titulo": "Trasplantes de hígado inéditos curan a dos vecinos con cáncer avanzado",
-     "resumo": "Mitchell Snow fue el primer paciente de Australasia en recibir un trasplante de hígado por cáncer de intestino extendido, y hoy está libre de la enfermedad. Gracias a una conocida del pueblo, ayudó a su vecina Amanda Calder a hacer lo mismo, y ella también está libre de cáncer.",
-     "regiao": "Meeniyan, Victoria",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "First-of-their-kind liver transplants leave two neighbours cancer-free",
-     "resumo": "Mitchell Snow was the first patient in Australasia to get a liver transplant for bowel cancer that had spread, and is now cancer-free. Through a local connection he helped neighbour Amanda Calder do the same, and she is cancer-free too.",
-     "regiao": "Meeniyan, Victoria",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/af885e08a363fb8e1a14caeee08a5d2d?impolicy=wcms_watermark_news&cropH=2592&cropW=4608&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Billy Cooper"
-  },
-  {
-   "id": "ra-sino-volta-murray",
-   "titulo": "Rã ameaçada volta ao baixo rio Murray depois de 20 anos",
-   "resumo": "Cerca de 40 rãs foram tratadas contra um fungo e soltas numa área úmida restaurada por conservacionistas, líderes indígenas e estudantes, que plantam 10 mil árvores por ano no local. As primeiras vistorias encontraram rãs saudáveis.",
-   "categoria": "animais",
-   "regiao": "Currency Creek, Austrália do Sul",
-   "data": "2026-12-01",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024",
-   "pais": "Austrália",
-   "lat": -35.5,
-   "lon": 138.8,
-   "i18n": {
-    "es": {
-     "titulo": "Una rana amenazada vuelve al bajo río Murray tras 20 años",
-     "resumo": "Unas 40 ranas fueron tratadas contra un hongo y liberadas en un humedal restaurado por conservacionistas, líderes indígenas y estudiantes, que plantan 10.000 árboles al año en el lugar. Los primeros controles hallaron ranas sanas.",
-     "regiao": "Currency Creek, Australia Meridional",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Threatened frog returns to the Lower Murray after 20 years",
-     "resumo": "About 40 southern bell frogs were treated against a fungus and released in a wetland restored by conservationists, Indigenous leaders and students, who plant 10,000 trees a year there. Early surveys found frogs doing well.",
-     "regiao": "Currency Creek, South Australia",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/2e66aa28b29cecc1a46bdac577cec338?impolicy=wcms_watermark_news&cropH=1134&cropW=2016&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Supplied/ABC"
-  },
-  {
-   "id": "queima-cultural-deserto",
-   "titulo": "Guardas indígenas usam fogo tradicional para restaurar desertos da Austrália",
-   "resumo": "Segundo a aliança indígena que coordena o programa, cerca de 885 guardas em 70 equipes usam queimadas controladas tradicionais para recuperar a biodiversidade em cerca de 140 milhões de hectares, protegendo espécies como o raro papagaio-noturno.",
+   "id": "recifes-ostras-louisiana",
+   "titulo": "Voluntários reconstroem recifes de ostras no litoral da Louisiana",
+   "resumo": "Desde 2014, mais de 6 mil voluntários ergueram mais de 3 km de recifes com conchas recicladas. Num recife feito com a tribo Pointe-au-Chien, a contagem chegou a 45 ostras vivas por metro quadrado em 2026, a maior já registrada no local.",
    "categoria": "meio-ambiente",
-   "regiao": "Desertos australianos",
+   "regiao": "Louisiana",
    "data": "2026-12-01",
    "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-   "pais": "Austrália",
-   "lat": -25.0,
-   "lon": 137.0,
-   "i18n": {
-    "es": {
-     "titulo": "Guardaparques indígenas usan fuego tradicional para restaurar desiertos de Australia",
-     "resumo": "Según la alianza indígena que coordina el programa, unos 885 guardaparques en 70 equipos usan quemas controladas tradicionales para recuperar la biodiversidad en unos 140 millones de hectáreas, protegiendo especies como el raro loro nocturno.",
-     "regiao": "Desiertos australianos",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Indigenous rangers use cultural burning to restore Australia's deserts",
-     "resumo": "According to the Indigenous alliance running the programme, about 885 rangers in 70 teams use traditional controlled burning to restore biodiversity across some 140 million hectares, protecting species such as the rare night parrot.",
-     "regiao": "Australian deserts",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01034638/Australias_Simpson_Desert_MODIS-1200x800.jpg",
-   "credito": "NASA MODIS/Wikimedia Commons"
-  },
-  {
-   "id": "mosquiteiro-nucleo-liquido",
-   "titulo": "Fibra com núcleo líquido pode tornar mosquiteiros eficazes contra insetos resistentes",
-   "resumo": "Pesquisadores do Empa, na Suíça, criaram uma fibra que guarda o inseticida num núcleo líquido e o libera aos poucos, permitindo usar produtos contra mosquitos resistentes. Os testes de campo e a produção em escala ainda virão.",
-   "categoria": "saude",
-   "regiao": "St. Gallen",
-   "data": "2026-11-29",
-   "fonte": "New Atlas",
-   "url": "https://newatlas.com/good-thinking/liquid-core-mosquito-net/",
-   "pais": "Suíça",
-   "lat": 47.42,
-   "lon": 9.38,
-   "i18n": {
-    "es": {
-     "titulo": "Una fibra con núcleo líquido podría hacer eficaces los mosquiteros contra insectos resistentes",
-     "resumo": "Investigadores del Empa, en Suiza, crearon una fibra que guarda el insecticida en un núcleo líquido y lo libera poco a poco, lo que permite usar productos contra mosquitos resistentes. Faltan pruebas de campo y producción a escala.",
-     "regiao": "St. Gallen",
-     "pais": "Suiza"
-    },
-    "en": {
-     "titulo": "Liquid-core fibre could make mosquito nets work against resistant insects",
-     "resumo": "Researchers at Switzerland's Empa created a fibre that holds insecticide in a liquid core and releases it gradually, allowing products that target resistant mosquitoes. Field tests and large-scale production are still to come.",
-     "regiao": "St. Gallen",
-     "pais": "Switzerland"
-    }
-   },
-   "img": "https://assets.newatlas.com/dims4/default/7a0b16c/2147483647/strip/true/crop/3366x1767+0+278/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2F5f%2F853f4eb740ba9cc7aed8b53b0e68%2Fmosquito-white-mosquito-wire-mesh-depositphotos-366581430-xl.jpg&na.image_optimisation=0",
-   "credito": "Imagem ilustrativa: Depositphotos"
-  },
-  {
-   "id": "rugbi-cadeira-rodas-feminino",
-   "titulo": "Rúgbi em cadeira de rodas feminino ganha seu primeiro Mundial",
-   "resumo": "O primeiro campeonato mundial feminino da modalidade reúne cinco seleções. A Austrália estreia sua primeira equipe nacional de mulheres, liderada por Shae Graham. Hoje, menos de 3% dos atletas paralímpicos do esporte são mulheres.",
-   "categoria": "sociedade",
-   "regiao": "Paris",
-   "data": "2026-12-01",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-01/graham-leads-aus-at-first-wheelchair-rugby-womens-world-champs/107438468",
-   "pais": "França",
-   "lat": 48.86,
-   "lon": 2.35,
-   "i18n": {
-    "es": {
-     "titulo": "El rugby en silla de ruedas femenino tiene su primer Mundial",
-     "resumo": "El primer campeonato mundial femenino de la disciplina reúne a cinco selecciones. Australia estrena su primer equipo nacional de mujeres, liderado por Shae Graham. Hoy, menos del 3% de los atletas paralímpicos del deporte son mujeres.",
-     "regiao": "París",
-     "pais": "Francia"
-    },
-    "en": {
-     "titulo": "Women's wheelchair rugby holds its first world championship",
-     "resumo": "The first women's world championship in the sport brings together five teams. Australia debuts its first national women's side, captained by Shae Graham. Currently under 3% of the sport's Paralympic players are women.",
-     "regiao": "Paris",
-     "pais": "France"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/3c162771eec820551f66570d49d34d46?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=244&width=862&height=485&imformat=generic",
-   "credito": "Wheelchair Rugby Australia"
-  },
-  {
-   "id": "computador-celulas-cerebro",
-   "titulo": "Cientistas criam computador com neurônios vivos que aprende padrões",
-   "resumo": "Pesquisadores de Princeton colocaram dezenas de milhares de neurônios vivos numa malha 3D de fios e eletrodos. Em seis meses, a rede aprendeu a distinguir padrões de pulsos elétricos. A plataforma pode ajudar a entender doenças neurológicas.",
-   "categoria": "ciencia",
-   "regiao": "Princeton, Nova Jersey",
-   "data": "2026-11-30",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
    "pais": "Estados Unidos",
-   "lat": 40.36,
-   "lon": -74.66,
+   "destaque": true,
+   "lat": 29.42,
+   "lon": -90.6,
    "i18n": {
     "es": {
-     "titulo": "Científicos crean una computadora con neuronas vivas que aprende patrones",
-     "resumo": "Investigadores de Princeton colocaron decenas de miles de neuronas vivas en una malla 3D de cables y electrodos. En seis meses, la red aprendió a distinguir patrones de pulsos eléctricos. La plataforma puede ayudar a entender enfermedades neurológicas.",
-     "regiao": "Princeton, Nueva Jersey",
+     "titulo": "Voluntarios reconstruyen arrecifes de ostras en la costa de Luisiana",
+     "resumo": "Desde 2014, más de 6 mil voluntarios levantaron más de 3 km de arrecifes con conchas recicladas. En un arrecife hecho con la tribu Pointe-au-Chien, el conteo llegó en 2026 a 45 ostras vivas por metro cuadrado, el mayor registrado allí.",
+     "regiao": "Luisiana",
      "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Scientists build a computer from living neurons that learns patterns",
-     "resumo": "Princeton researchers embedded tens of thousands of living neurons in a 3D mesh of wires and electrodes. Over six months, the network learned to tell apart electrical pulse patterns. The platform could help in understanding neurological disease.",
-     "regiao": "Princeton, New Jersey",
+     "titulo": "Volunteers rebuild oyster reefs on the Louisiana coast",
+     "resumo": "Since 2014, more than 6,000 volunteers have built over 10,000 feet of reef from recycled shells. At a reef built with the Pointe-au-Chien Indian Tribe, the 2026 count hit 45 live oysters per square metre, the site's highest yet.",
+     "regiao": "Louisiana",
      "pais": "USA"
     }
    },
-   "img": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
-   "credito": "Imagem ilustrativa: Shutterstock"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-1200x800.png",
+   "credito": "Foto: cortesia CRCL"
+  },
+  {
+   "id": "tigres-voltam-salak-phra",
+   "titulo": "Tigres voltam a se reproduzir em santuário da Tailândia",
+   "resumo": "Câmeras registraram cinco tigres, incluindo dois filhotes, no santuário Salak Phra, após anos de reintrodução de presas como cervos. No complexo florestal do oeste do país, a população passou de cerca de 40 em 2007 para mais de 140 em 2024.",
+   "categoria": "animais",
+   "regiao": "Salak Phra",
+   "data": "2026-11-30",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+   "pais": "Tailândia",
+   "lat": 14.25,
+   "lon": 99.3,
+   "i18n": {
+    "es": {
+     "titulo": "Los tigres vuelven a criar en un santuario de Tailandia",
+     "resumo": "Cámaras registraron cinco tigres, entre ellos dos cachorros, en el santuario Salak Phra, tras años de reintroducción de presas como ciervos. En el complejo forestal del oeste del país, la población pasó de unos 40 en 2007 a más de 140 en 2024.",
+     "regiao": "Salak Phra",
+     "pais": "Tailandia"
+    },
+    "en": {
+     "titulo": "Tigers breed again in a Thai wildlife sanctuary",
+     "resumo": "Camera traps recorded five tigers, including two cubs, in Salak Phra sanctuary after years of restoring prey such as deer. In the country's Western Forest Complex, tigers rose from about 40 in 2007 to more than 140 in 2024.",
+     "regiao": "Salak Phra",
+     "pais": "Thailand"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
+   "credito": "Imagem: reprodução/Mongabay"
+  },
+  {
+   "id": "escola-campsie-naplan",
+   "titulo": "Escola pública de imigrantes supera colégio de elite em avaliação na Austrália",
+   "resumo": "Na Campsie Public School, em Sydney, cerca de 98% dos alunos vêm de lares onde se fala outra língua. Mesmo gastando menos da metade por aluno, a escola superou a tradicional Geelong Grammar em várias áreas do 3º ano no exame nacional.",
+   "categoria": "sociedade",
+   "regiao": "Sydney",
+   "data": "2026-12-02",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-02/naplan-myschool-data-released/107434254",
+   "pais": "Austrália",
+   "lat": -33.91,
+   "lon": 151.1,
+   "i18n": {
+    "es": {
+     "titulo": "Una escuela pública de inmigrantes supera a un colegio de élite en Australia",
+     "resumo": "En la Campsie Public School, en Sídney, cerca del 98% del alumnado viene de hogares donde se habla otro idioma. Aun gastando menos de la mitad por alumno, superó al tradicional Geelong Grammar en varias áreas de 3.º grado del examen nacional.",
+     "regiao": "Sídney",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Migrant-heavy public school outscores an elite college in Australian tests",
+     "resumo": "At Campsie Public School in Sydney, about 98% of students speak another language at home. Despite spending less than half as much per student, it beat Geelong Grammar in several Year 3 areas of the national NAPLAN test.",
+     "regiao": "Sydney",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/a1e00f786d8983dc8a347952983013f9?impolicy=wcms_watermark_news&cropH=879&cropW=1563&xPos=216&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Scott Preston"
+  },
+  {
+   "id": "teste-hiv-maquina-tasmania",
+   "titulo": "Tasmânia instala máquina que entrega autoteste de HIV de graça",
+   "resumo": "A primeira máquina do estado fica no campus da Universidade da Tasmânia, em Hobart. Quem quiser o kit responde a um questionário on-line e recebe um código por SMS; mais máquinas devem chegar no próximo ano.",
+   "categoria": "saude",
+   "regiao": "Hobart (Tasmânia)",
+   "data": "2026-12-02",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-02/tasmania-installs-free-hiv-self-test-vending-machine/107447374",
+   "pais": "Austrália",
+   "lat": -42.9,
+   "lon": 147.32,
+   "i18n": {
+    "es": {
+     "titulo": "Tasmania instala una máquina que entrega autotests de VIH gratis",
+     "resumo": "La primera máquina del estado está en el campus de la Universidad de Tasmania, en Hobart. Quien quiera el kit responde un cuestionario en línea y recibe un código por SMS; habrá más máquinas el próximo año.",
+     "regiao": "Hobart (Tasmania)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Tasmania installs a free HIV self-test vending machine",
+     "resumo": "The state's first machine is on the University of Tasmania campus in Hobart. Users fill in an online questionnaire and get an SMS code to collect a kit; more machines are due next year.",
+     "regiao": "Hobart (Tasmania)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/e374647b8afb53f4c0238256a294aa22?impolicy=wcms_watermark_news&cropH=810&cropW=1440&xPos=0&yPos=26&width=862&height=485&imformat=generic",
+   "credito": "Foto: TasCAHRD/divulgação"
+  },
+  {
+   "id": "usina-hidro-solar-pracana",
+   "titulo": "Usina em Portugal une água e sol e mais que dobra sua capacidade",
+   "resumo": "Cerca de 90 mil painéis solares foram instalados junto à hidrelétrica de Pracana, que passou a funcionar como usina híbrida. A energia pode abastecer pouco mais de 50 mil casas e evitar cerca de 35 mil toneladas de CO2 por ano, segundo a EDP.",
+   "categoria": "meio-ambiente",
+   "regiao": "Médio Tejo",
+   "data": "2026-11-30",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/11/30/portugals-pracana-hybrid-hydro-solar-plant-by-edp-becomes-fully-operational",
+   "pais": "Portugal",
+   "lat": 39.55,
+   "lon": -7.8,
+   "i18n": {
+    "es": {
+     "titulo": "Una central en Portugal une agua y sol y duplica con creces su capacidad",
+     "resumo": "Unos 90 mil paneles solares se instalaron junto a la hidroeléctrica de Pracana, que ahora funciona como central híbrida. Su energía puede abastecer a algo más de 50 mil hogares y evitar unas 35 mil toneladas de CO2 al año, según EDP.",
+     "regiao": "Medio Tajo",
+     "pais": "Portugal"
+    },
+    "en": {
+     "titulo": "Portuguese plant pairs water and sun to more than double its capacity",
+     "resumo": "About 90,000 solar panels were added beside the Pracana hydro plant, which now runs as a hybrid. Its power can supply just over 50,000 homes and avoid around 35,000 tonnes of CO2 a year, according to EDP.",
+     "regiao": "Médio Tejo",
+     "pais": "Portugal"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/09/99/38/99/1200x675_cmsv2_a7e59362-1a97-5b2a-bfcc-d9455298bf1b-9993899.jpg",
+   "credito": "Foto: EDP"
+  },
+  {
+   "id": "madeira-suica-espaco",
+   "titulo": "Madeira suíça vai ao espaço para testar satélites menos poluentes",
+   "resumo": "Quatro amostras de madeira tratada passarão seis meses do lado de fora da Estação Espacial Internacional. A ideia é ver se a madeira pode substituir o alumínio em satélites, cujo óxido liberado na reentrada pode prejudicar a camada de ozônio.",
+   "categoria": "ciencia",
+   "regiao": "Zurique",
+   "data": "2026-12-02",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/02/from-forests-to-the-final-frontier-why-scientists-are-sending-swiss-wood-into-space",
+   "pais": "Suíça",
+   "lat": 47.38,
+   "lon": 8.54,
+   "i18n": {
+    "es": {
+     "titulo": "Madera suiza viaja al espacio para probar satélites menos contaminantes",
+     "resumo": "Cuatro muestras de madera tratada pasarán seis meses fuera de la Estación Espacial Internacional. El objetivo es ver si la madera puede sustituir al aluminio en satélites, cuyo óxido liberado al reingresar puede dañar la capa de ozono.",
+     "regiao": "Zúrich",
+     "pais": "Suiza"
+    },
+    "en": {
+     "titulo": "Swiss wood heads to space to test cleaner satellites",
+     "resumo": "Four samples of treated wood will spend six months outside the International Space Station. The aim is to see whether wood can replace aluminium in satellites, whose oxide released on re-entry may harm the ozone layer.",
+     "regiao": "Zurich",
+     "pais": "Switzerland"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/01/57/70/1200x675_cmsv2_75685c73-f557-57c5-b8f7-5cd9172c7d07-10015770.jpg",
+   "credito": "Foto: NASA/Unsplash"
+  },
+  {
+   "id": "nasa-modelo-biologia-aberto",
+   "titulo": "NASA libera de graça modelo de IA para pesquisa em biologia",
+   "resumo": "O BridgeRNA, treinado com dados públicos de amostras humanas e de camundongos, está aberto para qualquer cientista usar. Em testes da NASA, previu bem a expressão de genes mesmo sem 70% dos dados e ajudou a estimar sobrevida em vários tipos de câncer.",
+   "categoria": "tecnologia",
+   "regiao": "Califórnia",
+   "data": "2026-12-01",
+   "fonte": "NASA",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "pais": "Estados Unidos",
+   "lat": 37.41,
+   "lon": -122.06,
+   "i18n": {
+    "es": {
+     "titulo": "La NASA libera gratis un modelo de IA para investigar en biología",
+     "resumo": "BridgeRNA, entrenado con datos públicos de muestras humanas y de ratón, está abierto a cualquier científico. En pruebas de la NASA predijo bien la expresión de genes aun sin el 70% de los datos y ayudó a estimar la supervivencia en varios tipos de cáncer.",
+     "regiao": "California",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "NASA releases a free, open AI model for biology research",
+     "resumo": "BridgeRNA, trained on public data from human and mouse samples, is open for any scientist to use. In NASA's tests it predicted gene expression well even with 70% of data removed and helped estimate survival across many cancer types.",
+     "regiao": "California",
+     "pais": "USA"
+    }
+   },
+   "img": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "credito": "Imagem: Walter Alvarado/NASA"
+  },
+  {
+   "id": "portera-entrega-diplomas",
+   "titulo": "Formandos escolhem a porteira da escola para entregar os diplomas",
+   "resumo": "Na Argentina, a turma de 2026 de uma escola pública convidou a funcionária da portaria para entregar os diplomas na formatura. A homenagem viralizou depois que a filha dela contou a história nas redes.",
+   "categoria": "sociedade",
+   "regiao": "Argentina",
+   "data": "2026-12-01",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/lifestyle/es-portera-de-una-escuela-los-egresados-la-eligieron-para-que-entregara-los-diplomas-y-un-detalle-en-nid01122026/",
+   "pais": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "i18n": {
+    "es": {
+     "titulo": "Los egresados eligen a la portera para entregar los diplomas",
+     "resumo": "En Argentina, la promoción 2026 de una escuela pública invitó a la portera a entregar los diplomas en la graduación. El gesto se viralizó después de que su hija lo contara en redes.",
+     "regiao": "Argentina",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Graduates choose the school janitor to hand out their diplomas",
+     "resumo": "In Argentina, a public school's class of 2026 asked the school's janitor to hand out diplomas at graduation. The tribute went viral after her daughter shared it online.",
+     "regiao": "Argentina",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/es-portera-de-un-colegio-publico-y-los-alumnos-la-DDAONFBWWRG6BPCMTSX6H34WZE.png?auth=874d1563603b6b50b8641f59eeb1b4f66dfefafb2c3860e4938fa1793454d87f&width=1200&height=800&quality=70&smart=true",
+   "credito": "Imagem: reprodução/X"
   }
  ]
 }
