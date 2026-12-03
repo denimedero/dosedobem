@@ -1,413 +1,353 @@
 {
- "atualizado": "2026-12-02",
+ "atualizado": "2026-12-03",
  "noticias": [
   {
-   "id": "hiv-aids-queda-brasil",
-   "titulo": "Mortes por aids caem 35% em dez anos e uso da PrEP mais que triplica",
-   "resumo": "Segundo o Ministério da Saúde, a taxa de mortalidade por aids caiu de 5,3 para 3,4 por 100 mil habitantes entre 2015 e 2025, e casos de aids e novas infecções por HIV também recuaram em 2025. Os usuários de PrEP passaram de 50,8 mil em 2022 para 166,2 mil em 2026.",
-   "categoria": "saude",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-01",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-   "pais": "Brasil",
-   "destaque": true,
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Las muertes por sida caen un 35% en diez años y el uso de la PrEP se triplica",
-     "resumo": "Según el Ministerio de Salud de Brasil, la tasa de mortalidad por sida bajó de 5,3 a 3,4 por cada 100 mil habitantes entre 2015 y 2025, y en 2025 también disminuyeron los casos de sida y las nuevas infecciones por VIH. Los usuarios de PrEP pasaron de 50,8 mil en 2022 a 166,2 mil en 2026.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "AIDS deaths fall 35% in ten years as PrEP use more than triples in Brazil",
-     "resumo": "According to Brazil's Health Ministry, the AIDS death rate fell from 5.3 to 3.4 per 100,000 people between 2015 and 2025, and AIDS cases and new HIV infections also dipped in 2025. PrEP users rose from 50,800 in 2022 to 166,200 in 2026.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade/dia-mundial-da-luta-contra-a-aids.jpg/@@images/d984c531-0246-414d-9d3c-4a3f35fba044.jpeg",
-   "credito": "Foto: João Risi/MS"
-  },
-  {
-   "id": "agua-aldeia-gaviao-para",
-   "titulo": "Aldeia indígena no Pará ganha sistema de água encanada",
-   "resumo": "A aldeia Tokurykti Jõkrikatêjê, na região de Marabá, recebeu um sistema de abastecimento com poço de 135 metros e vazão de 10 mil litros por hora. A estrutura deve atender cerca de 53 indígenas.",
-   "categoria": "saude",
-   "regiao": "Marabá (PA)",
-   "data": "2026-12-01",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-na-aldeia-tokurykti-jokrikateje-no-para",
-   "pais": "Brasil",
-   "lat": -5.37,
-   "lon": -49.12,
-   "i18n": {
-    "es": {
-     "titulo": "Una aldea indígena de Pará recibe un sistema de agua",
-     "resumo": "La aldea Tokurykti Jõkrikatêjê, en la región de Marabá, recibió un sistema de abastecimiento con un pozo de 135 metros y un caudal de 10 mil litros por hora. Atenderá a unas 53 personas indígenas.",
-     "regiao": "Marabá (PA)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Indigenous village in Pará gets a piped water system",
-     "resumo": "The Tokurykti Jõkrikatêjê village near Marabá received a water supply system with a 135-metre well delivering 10,000 litres per hour. It is expected to serve about 53 Indigenous residents.",
-     "regiao": "Marabá (PA)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-sistema-de-abastecimento-de-agua-na-aldeia-tokurykti-jokrikateje-no-para/abastecimento-de-agua-saude-indigena.jpg/@@images/46fbb87f-bb3e-4678-98c2-2ce9cf7b87dc.jpeg",
-   "credito": "Foto: Jessica Samylle/MS"
-  },
-  {
-   "id": "bombeiros-parto-recanto",
-   "titulo": "Bombeiros ajudam bebê a nascer em casa no Recanto das Emas",
-   "resumo": "Uma gestante de 36 semanas entrou em trabalho de parto e foi assistida pelo Corpo de Bombeiros do DF. O parto ocorreu sem complicações, e mãe e bebê foram levados ao hospital em bom estado.",
-   "categoria": "sociedade",
-   "regiao": "Recanto das Emas (DF)",
-   "data": "2026-11-30",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546902-bombeiros-ajudam-gestante-em-trabalho-de-parto-no-recanto-das-emas.html",
-   "pais": "Brasil",
-   "lat": -15.91,
-   "lon": -48.06,
-   "i18n": {
-    "es": {
-     "titulo": "Bomberos ayudan a nacer a un bebé en Recanto das Emas",
-     "resumo": "Una embarazada de 36 semanas entró en trabajo de parto y fue asistida por los bomberos del Distrito Federal. El parto fue sin complicaciones y madre y bebé llegaron bien al hospital.",
-     "regiao": "Recanto das Emas (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Firefighters help deliver a baby in Recanto das Emas",
-     "resumo": "A woman 36 weeks pregnant went into labour and was assisted by Federal District firefighters. The birth went smoothly, and mother and baby were taken to hospital in good condition.",
-     "regiao": "Recanto das Emas (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/30/675x450/1_parto-copiar-68335549.jpg",
-   "credito": "Foto: CBMDF"
-  },
-  {
-   "id": "melhor-em-casa-15-anos",
-   "titulo": "Atendimento médico em casa chega a 15 anos com 60 mil pacientes por mês",
-   "resumo": "O programa Melhor em Casa, do SUS, tem 2.166 equipes em 1.011 municípios e acompanha cerca de 60 mil pessoas por mês. Desde 2011, foram mais de 5 milhões de atendimentos, a maioria para idosos.",
+   "id": "mais-medicos-especialistas-meta",
+   "titulo": "Mais de 2 mil médicos especialistas passam a atender pelo SUS no interior",
+   "resumo": "O programa Mais Médicos Especialistas chegou a 2.036 profissionais em 425 municípios, superando a meta de 2026 já no primeiro ano. Cerca de 72% atuam fora das capitais; em Vilhena (RO), as cirurgias passaram de 350 para 1.054.",
    "categoria": "saude",
    "regiao": "Brasil",
-   "data": "2026-11-30",
+   "data": "2026-12-02",
    "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/melhor-em-casa-completa-15-anos-com-mais-de-2-166-equipes-de-atencao-domiciliar-em-todo-o-pais",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-supera-meta-de-2026-e-alcanca-mais-de-2-mil-profissionais-atendendo-pelo-sus",
    "pais": "Brasil",
+   "destaque": true,
    "lat": -14.2,
    "lon": -51.9,
    "i18n": {
     "es": {
-     "titulo": "La atención médica a domicilio cumple 15 años con 60 mil pacientes al mes",
-     "resumo": "El programa Melhor em Casa, de la salud pública brasileña, tiene 2.166 equipos en 1.011 municipios y acompaña a unas 60 mil personas al mes. Desde 2011 sumó más de 5 millones de atenciones, sobre todo a personas mayores.",
+     "titulo": "Más de 2 mil médicos especialistas atienden en la salud pública del interior de Brasil",
+     "resumo": "El programa Mais Médicos Especialistas llegó a 2.036 profesionales en 425 municipios y superó la meta de 2026 en su primer año. Cerca del 72% trabaja fuera de las capitales; en Vilhena (RO), las cirugías pasaron de 350 a 1.054.",
      "regiao": "Brasil",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil's home care programme turns 15, reaching 60,000 patients a month",
-     "resumo": "The public health system's Melhor em Casa programme has 2,166 teams in 1,011 municipalities and follows about 60,000 people a month. Since 2011 it has provided more than 5 million visits, mostly to older adults.",
+     "titulo": "Over 2,000 specialist doctors now serve Brazil's public health system outside big cities",
+     "resumo": "The Mais Médicos Especialistas programme reached 2,036 doctors in 425 municipalities, beating its 2026 target in its first year. About 72% work outside state capitals; in Vilhena, surgeries rose from 350 to 1,054.",
      "regiao": "Brazil",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/melhor-em-casa-completa-15-anos-com-mais-de-2-166-equipes-de-atencao-domiciliar-em-todo-o-pais/foto-divulgacao.jpg/@@images/0f89314d-b574-4479-9214-2e1456178af7.jpeg",
-   "credito": "Foto: Erasmo Salomão/MS"
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-supera-meta-de-2026-e-alcanca-mais-de-2-mil-profissionais-atendendo-pelo-sus/mais-medicos-especialistas.jpeg/@@images/60929879-b69d-4385-a520-5087eb89efb2.jpeg",
+   "credito": "Foto: Agência Saúde/DF"
   },
   {
-   "id": "fonoaudiologia-usp-bauru",
-   "titulo": "Professoras da USP de Bauru são eleitas destaques nacionais da fonoaudiologia",
-   "resumo": "Três docentes da Faculdade de Odontologia de Bauru foram escolhidas pelos colegas como destaques de 2026 da Sociedade Brasileira de Fonoaudiologia. Estudos da equipe também venceram prêmios, um deles sobre biofeedback para paralisia facial.",
+   "id": "feijao-resistente-nematoide",
+   "titulo": "Pesquisadores acham feijões-cariocas resistentes a verme que ataca raízes",
+   "resumo": "Cientistas da Esalq-USP e do IAC testaram 361 linhagens de feijão e identificaram oito que resistem ao nematoide das galhas. As plantas agora estão em teste no campo e podem ajudar também no melhoramento de soja e algodão.",
    "categoria": "ciencia",
-   "regiao": "Bauru (SP)",
+   "regiao": "Campinas (SP)",
    "data": "2026-12-01",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/universidade/professoras-da-usp-em-bauru-sao-eleitas-destaques-nacionais-do-ano-na-fonoaudiologia/",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/pesquisadores-identificam-linhagens-de-feijao-carioca-resistentes-a-verme-que-ataca-as-raizes/59718",
    "pais": "Brasil",
-   "lat": -22.31,
-   "lon": -49.06,
+   "lat": -22.87,
+   "lon": -47.08,
    "i18n": {
     "es": {
-     "titulo": "Profesoras de la USP en Bauru, elegidas referentes nacionales de fonoaudiología",
-     "resumo": "Tres docentes de la Facultad de Odontología de Bauru fueron elegidas por sus colegas como destacadas de 2026 por la Sociedad Brasileña de Fonoaudiología. Estudios del equipo también ganaron premios, uno sobre biofeedback para la parálisis facial.",
-     "regiao": "Bauru (SP)",
+     "titulo": "Investigadores hallan frijoles carioca resistentes a un gusano que ataca las raíces",
+     "resumo": "Científicos de la Esalq-USP y del IAC probaron 361 líneas de frijol e identificaron ocho resistentes al nematodo de las agallas. Ahora se prueban en el campo y podrían ayudar también a mejorar la soja y el algodón.",
+     "regiao": "Campinas (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "USP Bauru professors named national standouts in speech therapy",
-     "resumo": "Three faculty members at USP's Bauru School of Dentistry were voted 2026 standouts by the Brazilian Speech-Language Pathology Society. Their team's studies also won awards, including one on biofeedback for facial paralysis.",
-     "regiao": "Bauru (SP)",
+     "titulo": "Researchers find carioca beans that resist a root-attacking worm",
+     "resumo": "Scientists at USP's Esalq and the IAC screened 361 bean lines and found eight resistant to the root-knot nematode. The plants are now in field trials and could also help soy and cotton breeding.",
+     "regiao": "Campinas (SP)",
      "pais": "Brazil"
     }
    },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261201_Premio-Fonoaudiologia1.jpg",
-   "credito": "Foto: Divulgação/FOB"
+   "img": "https://agencia.fapesp.br/files/post/59718.jpg",
+   "credito": "Foto: Shutterstock"
   },
   {
-   "id": "castracao-gratuita-recife",
-   "titulo": "Recife abre 600 vagas de castração gratuita para cães e gatos",
-   "resumo": "Moradores do Recife podem agendar a cirurgia para animais a partir de seis meses. As castrações acontecem em dezembro no Hospital Veterinário do Recife, com o objetivo de reduzir abandono e doenças.",
-   "categoria": "animais",
-   "regiao": "Recife (PE)",
-   "data": "2026-11-30",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/recife-oferece-600-vagas-para-castracao-gratuita-de-caes-e-gatos-a-partir-desta-terca-feira-1-de-dezembro,5625c41eb84283938ea01a49a67f78c1dy6kfjzi.html",
+   "id": "guia-leitura-acessivel-ufrj",
+   "titulo": "Guia em linguagem simples aproxima pessoas com deficiência da cultura",
+   "resumo": "Um laboratório da UFRJ e o Ministério da Cultura criaram um guia com linguagem simples e pictogramas sobre a convenção da Unesco para a diversidade cultural. O material foi validado por pessoas com deficiência e pode ser baixado de graça.",
+   "categoria": "sociedade",
+   "regiao": "Rio de Janeiro (RJ)",
+   "data": "2026-12-02",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/minc-e-ufrj-desenvolvem-guia-pioneiro-de-leitura-acessivel-sobre-diversidade-cultural",
    "pais": "Brasil",
-   "lat": -8.05,
-   "lon": -34.88,
+   "lat": -22.86,
+   "lon": -43.23,
    "i18n": {
     "es": {
-     "titulo": "Recife abre 600 cupos de castración gratuita para perros y gatos",
-     "resumo": "Los vecinos de Recife pueden agendar la cirugía para animales de seis meses o más. Las castraciones se harán en diciembre en el Hospital Veterinario de Recife, para reducir el abandono y las enfermedades.",
-     "regiao": "Recife (PE)",
+     "titulo": "Una guía en lenguaje sencillo acerca la cultura a personas con discapacidad",
+     "resumo": "Un laboratorio de la UFRJ y el Ministerio de Cultura crearon una guía con lenguaje sencillo y pictogramas sobre la convención de la Unesco para la diversidad cultural. Fue validada por personas con discapacidad y se descarga gratis.",
+     "regiao": "Río de Janeiro (RJ)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Recife offers 600 free spay and neuter slots for dogs and cats",
-     "resumo": "Recife residents can book the surgery for pets aged six months or older. The operations take place in December at the city's veterinary hospital, aiming to reduce abandonment and disease.",
-     "regiao": "Recife (PE)",
+     "titulo": "Plain-language guide brings culture closer to people with disabilities",
+     "resumo": "A UFRJ lab and Brazil's Culture Ministry created a guide using plain language and pictograms to explain UNESCO's cultural diversity convention. It was validated by people with disabilities and is free to download.",
+     "regiao": "Rio de Janeiro (RJ)",
      "pais": "Brazil"
     }
    },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/94908355-caes-e-gatos.jpg",
-   "credito": "Foto: Portal de Prefeitura"
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/minc-e-ufrj-desenvolvem-guia-pioneiro-de-leitura-acessivel-sobre-diversidade-cultural/@@download/image/acessivel.jpeg",
+   "credito": "Imagem: reprodução/MinC"
   },
   {
-   "id": "recifes-ostras-louisiana",
-   "titulo": "Voluntários reconstroem recifes de ostras no litoral da Louisiana",
-   "resumo": "Desde 2014, mais de 6 mil voluntários ergueram mais de 3 km de recifes com conchas recicladas. Num recife feito com a tribo Pointe-au-Chien, a contagem chegou a 45 ostras vivas por metro quadrado em 2026, a maior já registrada no local.",
+   "id": "ecotrilha-escola-ancuri",
+   "titulo": "Escola pública de Fortaleza ganha trilha ecológica que vira sala de aula",
+   "resumo": "No bairro Ancuri, alunos, professores e comunidade passaram mais de seis meses construindo a Ecotrilha Raízes do Saber. O espaço serve de sala de aula ao ar livre e, segundo a escola, ajuda na saúde mental dos estudantes.",
    "categoria": "meio-ambiente",
-   "regiao": "Louisiana",
-   "data": "2026-12-01",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-02",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/02/no-ancuri-escola-transforma-ecotrilha-em-sala-de-aula-em-meio-a-cenario-de-el-nino.html",
+   "pais": "Brasil",
+   "lat": -3.85,
+   "lon": -38.52,
+   "i18n": {
+    "es": {
+     "titulo": "Una escuela pública de Fortaleza estrena un sendero ecológico que es aula",
+     "resumo": "En el barrio Ancuri, alumnos, docentes y vecinos trabajaron más de seis meses para construir el sendero Raízes do Saber. Funciona como aula al aire libre y, según la escuela, ayuda a la salud mental del alumnado.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Fortaleza public school opens an eco-trail that doubles as a classroom",
+     "resumo": "In the Ancuri neighbourhood, students, teachers and residents spent over six months building the Raízes do Saber eco-trail. It serves as an open-air classroom and, the school says, supports students' mental health.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/02/856x642/1__ecotrilha_transforma_territorio_escola_publica__20-43250536.jpg",
+   "credito": "Foto: Samuel Setubal"
+  },
+  {
+   "id": "ifce-acopiara-celular-seguro",
+   "titulo": "Estudantes do IFCE ensinam moradores de Acopiara a usar o celular com segurança",
+   "resumo": "No projeto Inclusão Digital na Melhor Idade, cerca de 30 alunos de engenharia de software dão aulas sobre aplicativos e sobre como reconhecer links de golpe. Em 2026, a turma incluiu cerca de 35 estudantes da educação de jovens e adultos.",
+   "categoria": "tecnologia",
+   "regiao": "Acopiara (CE)",
+   "data": "2026-12-02",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/acopiara/2026/12/02/projeto-do-ifce-ensina-moradores-de-acopiara-a-usar-smartphones-com-seguranca.html",
+   "pais": "Brasil",
+   "lat": -6.09,
+   "lon": -39.45,
+   "i18n": {
+    "es": {
+     "titulo": "Estudiantes del IFCE enseñan a vecinos de Acopiara a usar el celular con seguridad",
+     "resumo": "En el proyecto Inclusión Digital en la Tercera Edad, unos 30 alumnos de ingeniería de software dan clases sobre aplicaciones y sobre cómo detectar enlaces de estafa. En 2026 participaron unos 35 estudiantes de educación de adultos.",
+     "regiao": "Acopiara (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "IFCE students teach Acopiara residents to use smartphones safely",
+     "resumo": "In the Digital Inclusion for Older Adults project, about 30 software engineering students teach app use and how to spot scam links. In 2026 the course included about 35 adult-education students.",
+     "regiao": "Acopiara (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/02/856x642/1_idmi_acopiara1_width_500-43255105.jpg",
+   "credito": "Foto: IFCE/reprodução"
+  },
+  {
+   "id": "ponte-fauna-california",
+   "titulo": "Maior passagem de fauna do mundo é inaugurada na Califórnia",
+   "resumo": "A ponte verde de 380 metros sobre uma rodovia com 300 mil carros por dia vai ajudar pumas e outros animais a circular entre áreas de mata. Coiotes já usavam a passagem antes mesmo da inauguração.",
+   "categoria": "animais",
+   "regiao": "Agoura Hills (Califórnia)",
+   "data": "2026-12-02",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california",
    "pais": "Estados Unidos",
    "destaque": true,
-   "lat": 29.42,
-   "lon": -90.6,
+   "lat": 34.14,
+   "lon": -118.75,
    "i18n": {
     "es": {
-     "titulo": "Voluntarios reconstruyen arrecifes de ostras en la costa de Luisiana",
-     "resumo": "Desde 2014, más de 6 mil voluntarios levantaron más de 3 km de arrecifes con conchas recicladas. En un arrecife hecho con la tribu Pointe-au-Chien, el conteo llegó en 2026 a 45 ostras vivas por metro cuadrado, el mayor registrado allí.",
-     "regiao": "Luisiana",
+     "titulo": "Se inaugura en California el mayor paso de fauna del mundo",
+     "resumo": "El puente verde de 380 metros sobre una autopista con 300 mil autos al día ayudará a pumas y otros animales a moverse entre zonas naturales. Los coyotes ya lo usaban antes de la inauguración.",
+     "regiao": "Agoura Hills (California)",
      "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Volunteers rebuild oyster reefs on the Louisiana coast",
-     "resumo": "Since 2014, more than 6,000 volunteers have built over 10,000 feet of reef from recycled shells. At a reef built with the Pointe-au-Chien Indian Tribe, the 2026 count hit 45 live oysters per square metre, the site's highest yet.",
-     "regiao": "Louisiana",
+     "titulo": "World's largest wildlife crossing opens in California",
+     "resumo": "The 380-metre green bridge over a highway carrying 300,000 cars a day will help mountain lions and other animals move between habitats. Coyotes were already using it before the opening.",
+     "regiao": "Agoura Hills (California)",
      "pais": "USA"
     }
    },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-1200x800.png",
-   "credito": "Foto: cortesia CRCL"
+   "img": "https://images.euronews.com/articles/stories/10/01/80/01/1200x675_cmsv2_a829366e-ac60-5f10-908e-1c4ff539ebbb-10018001.jpg",
+   "credito": "Foto: AP"
   },
   {
-   "id": "tigres-voltam-salak-phra",
-   "titulo": "Tigres voltam a se reproduzir em santuário da Tailândia",
-   "resumo": "Câmeras registraram cinco tigres, incluindo dois filhotes, no santuário Salak Phra, após anos de reintrodução de presas como cervos. No complexo florestal do oeste do país, a população passou de cerca de 40 em 2007 para mais de 140 em 2024.",
-   "categoria": "animais",
-   "regiao": "Salak Phra",
-   "data": "2026-11-30",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
-   "pais": "Tailândia",
-   "lat": 14.25,
-   "lon": 99.3,
-   "i18n": {
-    "es": {
-     "titulo": "Los tigres vuelven a criar en un santuario de Tailandia",
-     "resumo": "Cámaras registraron cinco tigres, entre ellos dos cachorros, en el santuario Salak Phra, tras años de reintroducción de presas como ciervos. En el complejo forestal del oeste del país, la población pasó de unos 40 en 2007 a más de 140 en 2024.",
-     "regiao": "Salak Phra",
-     "pais": "Tailandia"
-    },
-    "en": {
-     "titulo": "Tigers breed again in a Thai wildlife sanctuary",
-     "resumo": "Camera traps recorded five tigers, including two cubs, in Salak Phra sanctuary after years of restoring prey such as deer. In the country's Western Forest Complex, tigers rose from about 40 in 2007 to more than 140 in 2024.",
-     "regiao": "Salak Phra",
-     "pais": "Thailand"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
-   "credito": "Imagem: reprodução/Mongabay"
-  },
-  {
-   "id": "escola-campsie-naplan",
-   "titulo": "Escola pública de imigrantes supera colégio de elite em avaliação na Austrália",
-   "resumo": "Na Campsie Public School, em Sydney, cerca de 98% dos alunos vêm de lares onde se fala outra língua. Mesmo gastando menos da metade por aluno, a escola superou a tradicional Geelong Grammar em várias áreas do 3º ano no exame nacional.",
+   "id": "pallister-recorde-800m",
+   "titulo": "Australiana Lani Pallister bate dois recordes mundiais em dois dias",
+   "resumo": "A nadadora venceu os 800 m livre em piscina curta com 7min51s70, 2,3 segundos abaixo do próprio recorde. Na véspera, ela já tinha se tornado a primeira mulher a nadar os 400 m abaixo de 3min50s.",
    "categoria": "sociedade",
-   "regiao": "Sydney",
-   "data": "2026-12-02",
+   "regiao": "Pequim",
+   "data": "2026-12-03",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-02/naplan-myschool-data-released/107434254",
-   "pais": "Austrália",
-   "lat": -33.91,
-   "lon": 151.1,
+   "url": "https://www.abc.net.au/news/2026-12-03/swimming-lani-pallister-breaks-800m-record-world-championships/107454814",
+   "pais": "China",
+   "lat": 39.99,
+   "lon": 116.38,
    "i18n": {
     "es": {
-     "titulo": "Una escuela pública de inmigrantes supera a un colegio de élite en Australia",
-     "resumo": "En la Campsie Public School, en Sídney, cerca del 98% del alumnado viene de hogares donde se habla otro idioma. Aun gastando menos de la mitad por alumno, superó al tradicional Geelong Grammar en varias áreas de 3.º grado del examen nacional.",
-     "regiao": "Sídney",
-     "pais": "Australia"
+     "titulo": "La australiana Lani Pallister bate dos récords mundiales en dos días",
+     "resumo": "La nadadora ganó los 800 m libre en piscina corta con 7:51.70, 2,3 segundos menos que su propio récord. El día anterior ya había sido la primera mujer en nadar los 400 m en menos de 3:50.",
+     "regiao": "Pekín",
+     "pais": "China"
     },
     "en": {
-     "titulo": "Migrant-heavy public school outscores an elite college in Australian tests",
-     "resumo": "At Campsie Public School in Sydney, about 98% of students speak another language at home. Despite spending less than half as much per student, it beat Geelong Grammar in several Year 3 areas of the national NAPLAN test.",
-     "regiao": "Sydney",
-     "pais": "Australia"
+     "titulo": "Australia's Lani Pallister sets two world records in two days",
+     "resumo": "The swimmer won the short-course 800m freestyle in 7:51.70, 2.3 seconds under her own record. A day earlier she became the first woman to swim the 400m under 3:50.",
+     "regiao": "Beijing",
+     "pais": "China"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/a1e00f786d8983dc8a347952983013f9?impolicy=wcms_watermark_news&cropH=879&cropW=1563&xPos=216&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Scott Preston"
+   "img": "https://live-production.wcms.abc-cdn.net.au/787b148834c6b0b12185363b85d32eb9?impolicy=wcms_watermark_news&cropH=2261&cropW=4019&xPos=0&yPos=68&width=862&height=485&imformat=generic",
+   "credito": "Foto: Getty Images/Lintao Zhang"
   },
   {
-   "id": "teste-hiv-maquina-tasmania",
-   "titulo": "Tasmânia instala máquina que entrega autoteste de HIV de graça",
-   "resumo": "A primeira máquina do estado fica no campus da Universidade da Tasmânia, em Hobart. Quem quiser o kit responde a um questionário on-line e recebe um código por SMS; mais máquinas devem chegar no próximo ano.",
-   "categoria": "saude",
-   "regiao": "Hobart (Tasmânia)",
-   "data": "2026-12-02",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-02/tasmania-installs-free-hiv-self-test-vending-machine/107447374",
-   "pais": "Austrália",
-   "lat": -42.9,
-   "lon": 147.32,
-   "i18n": {
-    "es": {
-     "titulo": "Tasmania instala una máquina que entrega autotests de VIH gratis",
-     "resumo": "La primera máquina del estado está en el campus de la Universidad de Tasmania, en Hobart. Quien quiera el kit responde un cuestionario en línea y recibe un código por SMS; habrá más máquinas el próximo año.",
-     "regiao": "Hobart (Tasmania)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Tasmania installs a free HIV self-test vending machine",
-     "resumo": "The state's first machine is on the University of Tasmania campus in Hobart. Users fill in an online questionnaire and get an SMS code to collect a kit; more machines are due next year.",
-     "regiao": "Hobart (Tasmania)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/e374647b8afb53f4c0238256a294aa22?impolicy=wcms_watermark_news&cropH=810&cropW=1440&xPos=0&yPos=26&width=862&height=485&imformat=generic",
-   "credito": "Foto: TasCAHRD/divulgação"
-  },
-  {
-   "id": "usina-hidro-solar-pracana",
-   "titulo": "Usina em Portugal une água e sol e mais que dobra sua capacidade",
-   "resumo": "Cerca de 90 mil painéis solares foram instalados junto à hidrelétrica de Pracana, que passou a funcionar como usina híbrida. A energia pode abastecer pouco mais de 50 mil casas e evitar cerca de 35 mil toneladas de CO2 por ano, segundo a EDP.",
-   "categoria": "meio-ambiente",
-   "regiao": "Médio Tejo",
-   "data": "2026-11-30",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/11/30/portugals-pracana-hybrid-hydro-solar-plant-by-edp-becomes-fully-operational",
-   "pais": "Portugal",
-   "lat": 39.55,
-   "lon": -7.8,
-   "i18n": {
-    "es": {
-     "titulo": "Una central en Portugal une agua y sol y duplica con creces su capacidad",
-     "resumo": "Unos 90 mil paneles solares se instalaron junto a la hidroeléctrica de Pracana, que ahora funciona como central híbrida. Su energía puede abastecer a algo más de 50 mil hogares y evitar unas 35 mil toneladas de CO2 al año, según EDP.",
-     "regiao": "Medio Tajo",
-     "pais": "Portugal"
-    },
-    "en": {
-     "titulo": "Portuguese plant pairs water and sun to more than double its capacity",
-     "resumo": "About 90,000 solar panels were added beside the Pracana hydro plant, which now runs as a hybrid. Its power can supply just over 50,000 homes and avoid around 35,000 tonnes of CO2 a year, according to EDP.",
-     "regiao": "Médio Tejo",
-     "pais": "Portugal"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/09/99/38/99/1200x675_cmsv2_a7e59362-1a97-5b2a-bfcc-d9455298bf1b-9993899.jpg",
-   "credito": "Foto: EDP"
-  },
-  {
-   "id": "madeira-suica-espaco",
-   "titulo": "Madeira suíça vai ao espaço para testar satélites menos poluentes",
-   "resumo": "Quatro amostras de madeira tratada passarão seis meses do lado de fora da Estação Espacial Internacional. A ideia é ver se a madeira pode substituir o alumínio em satélites, cujo óxido liberado na reentrada pode prejudicar a camada de ozônio.",
+   "id": "previsao-caravelas-ia",
+   "titulo": "IA prevê quando caravelas devem aparecer nas praias da Austrália",
+   "resumo": "Uma ferramenta da Universidade de Nova Gales do Sul usa 15 anos de registros de salva-vidas para prever, com três dias de antecedência, o risco de queimaduras. Foi testada em mais de 250 praias, onde ocorrem cerca de 40 mil queimaduras por ano.",
    "categoria": "ciencia",
-   "regiao": "Zurique",
-   "data": "2026-12-02",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/02/from-forests-to-the-final-frontier-why-scientists-are-sending-swiss-wood-into-space",
-   "pais": "Suíça",
-   "lat": 47.38,
-   "lon": 8.54,
+   "regiao": "Nova Gales do Sul",
+   "data": "2026-12-03",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914",
+   "pais": "Austrália",
+   "lat": -33.89,
+   "lon": 151.27,
    "i18n": {
     "es": {
-     "titulo": "Madera suiza viaja al espacio para probar satélites menos contaminantes",
-     "resumo": "Cuatro muestras de madera tratada pasarán seis meses fuera de la Estación Espacial Internacional. El objetivo es ver si la madera puede sustituir al aluminio en satélites, cuyo óxido liberado al reingresar puede dañar la capa de ozono.",
-     "regiao": "Zúrich",
-     "pais": "Suiza"
+     "titulo": "Una IA predice cuándo llegarán las carabelas a las playas de Australia",
+     "resumo": "Una herramienta de la Universidad de Nueva Gales del Sur usa 15 años de registros de socorristas para prever, con tres días de antelación, el riesgo de picaduras. Se probó en más de 250 playas, con unas 40 mil picaduras al año.",
+     "regiao": "Nueva Gales del Sur",
+     "pais": "Australia"
     },
     "en": {
-     "titulo": "Swiss wood heads to space to test cleaner satellites",
-     "resumo": "Four samples of treated wood will spend six months outside the International Space Station. The aim is to see whether wood can replace aluminium in satellites, whose oxide released on re-entry may harm the ozone layer.",
-     "regiao": "Zurich",
-     "pais": "Switzerland"
+     "titulo": "AI tool forecasts bluebottle risk on Australian beaches",
+     "resumo": "A UNSW model uses 15 years of lifesaver sting records to forecast bluebottle risk three days ahead. It was trialled at more than 250 beaches, where lifesavers treat around 40,000 stings a year.",
+     "regiao": "New South Wales",
+     "pais": "Australia"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/01/57/70/1200x675_cmsv2_75685c73-f557-57c5-b8f7-5cd9172c7d07-10015770.jpg",
-   "credito": "Foto: NASA/Unsplash"
+   "img": "https://live-production.wcms.abc-cdn.net.au/2eeb0b31b408ea43ac660169b2885b69?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=176&width=862&height=485&imformat=generic",
+   "credito": "Foto: UNSW/Richard Freeman"
   },
   {
-   "id": "nasa-modelo-biologia-aberto",
-   "titulo": "NASA libera de graça modelo de IA para pesquisa em biologia",
-   "resumo": "O BridgeRNA, treinado com dados públicos de amostras humanas e de camundongos, está aberto para qualquer cientista usar. Em testes da NASA, previu bem a expressão de genes mesmo sem 70% dos dados e ajudou a estimar sobrevida em vários tipos de câncer.",
-   "categoria": "tecnologia",
-   "regiao": "Califórnia",
-   "data": "2026-12-01",
-   "fonte": "NASA",
-   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "pais": "Estados Unidos",
-   "lat": 37.41,
-   "lon": -122.06,
+   "id": "wooleen-reserva-natural",
+   "titulo": "Fazenda de 129 mil hectares vira área de conservação na Austrália",
+   "resumo": "A ONG Australian Wildlife Conservancy comprou a estação de Wooleen, onde vivem 228 espécies, cinco delas ameaçadas. A ideia é manejar a área para a natureza e reabri-la a visitantes em 2028.",
+   "categoria": "meio-ambiente",
+   "regiao": "Austrália Ocidental",
+   "data": "2026-12-03",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-03/awc-buys-wooleen-station-western-australia-pastoral-station/107426180",
+   "pais": "Austrália",
+   "lat": -27.14,
+   "lon": 116.16,
    "i18n": {
     "es": {
-     "titulo": "La NASA libera gratis un modelo de IA para investigar en biología",
-     "resumo": "BridgeRNA, entrenado con datos públicos de muestras humanas y de ratón, está abierto a cualquier científico. En pruebas de la NASA predijo bien la expresión de genes aun sin el 70% de los datos y ayudó a estimar la supervivencia en varios tipos de cáncer.",
-     "regiao": "California",
+     "titulo": "Una estancia de 129 mil hectáreas se convierte en área de conservación en Australia",
+     "resumo": "La ONG Australian Wildlife Conservancy compró la estación de Wooleen, hogar de 228 especies, cinco de ellas amenazadas. Planea gestionarla para la naturaleza y reabrirla a visitantes en 2028.",
+     "regiao": "Australia Occidental",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "129,000-hectare station becomes a conservation property in Australia",
+     "resumo": "Australian Wildlife Conservancy bought Wooleen Station, home to 228 species, five of them threatened. It plans to manage the land for nature and reopen it to visitors in 2028.",
+     "regiao": "Western Australia",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/12703282d7c409b5530cef8f66b0f2ba?impolicy=wcms_crop_resize&cropH=951&cropW=1691&xPos=68&yPos=379&width=862&height=485",
+   "credito": "Foto: Brad Leue/Australian Wildlife Conservancy"
+  },
+  {
+   "id": "apicultura-indigena-katherine",
+   "titulo": "Apicultora indígena cria quase 800 colmeias e forma jovens da comunidade",
+   "resumo": "Janice Hill comanda a Nambula Apiaries, que leva colmeias para polinizar plantações de melão e abóbora. Ela começou a treinar jovens recém-saídos da escola, e um deles, que não achava emprego, virou apicultor profissional.",
+   "categoria": "sociedade",
+   "regiao": "Katherine (Território do Norte)",
+   "data": "2026-12-03",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/rural/2026-12-03/katherine-beekeeping-aboriginal-business/107445998",
+   "pais": "Austrália",
+   "lat": -14.47,
+   "lon": 132.26,
+   "i18n": {
+    "es": {
+     "titulo": "Una apicultora indígena reúne casi 800 colmenas y forma a jóvenes de su comunidad",
+     "resumo": "Janice Hill dirige Nambula Apiaries, que lleva colmenas a polinizar cultivos de melón y calabaza. Empezó a formar a jóvenes recién salidos de la escuela, y uno que no encontraba trabajo ya es apicultor profesional.",
+     "regiao": "Katherine (Territorio del Norte)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Indigenous beekeeper grows to nearly 800 hives and trains local youth",
+     "resumo": "Janice Hill runs Nambula Apiaries, placing hives to pollinate melon and pumpkin farms. She began training young school-leavers, and one who had struggled to find work is now a commercial beekeeper.",
+     "regiao": "Katherine (Northern Territory)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/b157fbd47038ebe5c2e8859a68ff4268?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=33&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC Rural/Sam Parry"
+  },
+  {
+   "id": "gaia-mapa-estrelas",
+   "titulo": "Missão Gaia divulga mapa com quase 3 bilhões de estrelas",
+   "resumo": "A Agência Espacial Europeia liberou de graça mais de 400 terabytes de dados do telescópio Gaia. O catálogo traz milhares de possíveis novos exoplanetas e 23 buracos negros adormecidos, entre eles o mais próximo já conhecido.",
+   "categoria": "ciencia",
+   "regiao": "Via Láctea",
+   "data": "2026-12-02",
+   "fonte": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "pais": "Espaço",
+   "i18n": {
+    "es": {
+     "titulo": "La misión Gaia publica un mapa con casi 3 mil millones de estrellas",
+     "resumo": "La Agencia Espacial Europea liberó gratis más de 400 terabytes de datos del telescopio Gaia. El catálogo incluye miles de posibles nuevos exoplanetas y 23 agujeros negros dormidos, entre ellos el más cercano conocido.",
+     "regiao": "Vía Láctea",
+     "pais": "Espacio"
+    },
+    "en": {
+     "titulo": "Gaia mission releases a map of nearly 3 billion stars",
+     "resumo": "The European Space Agency freely released more than 400 terabytes of Gaia telescope data. The catalogue includes thousands of possible new exoplanets and 23 dormant black holes, including the closest one known.",
+     "regiao": "Milky Way",
+     "pais": "Space"
+    }
+   },
+   "img": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+   "credito": "Imagem: ESA/Gaia"
+  },
+  {
+   "id": "batatas-solo-lunar",
+   "titulo": "Batatas crescem em solo lunar simulado com ajuda de minhocas",
+   "resumo": "Em laboratório, cientistas da Universidade Estadual do Oregon cultivaram batatas em imitações de solo da Lua misturadas a 30% de húmus de minhoca. As plantas cresceram tão bem quanto em solo da Terra e mantiveram o valor nutricional.",
+   "categoria": "ciencia",
+   "regiao": "Oregon",
+   "data": "2026-12-01",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "pais": "Estados Unidos",
+   "lat": 44.56,
+   "lon": -123.28,
+   "i18n": {
+    "es": {
+     "titulo": "Papas crecen en suelo lunar simulado con ayuda de lombrices",
+     "resumo": "En laboratorio, científicos de la Universidad Estatal de Oregón cultivaron papas en imitaciones de suelo lunar mezcladas con 30% de humus de lombriz. Crecieron tan bien como en suelo terrestre y conservaron su valor nutritivo.",
+     "regiao": "Oregón",
      "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "NASA releases a free, open AI model for biology research",
-     "resumo": "BridgeRNA, trained on public data from human and mouse samples, is open for any scientist to use. In NASA's tests it predicted gene expression well even with 70% of data removed and helped estimate survival across many cancer types.",
-     "regiao": "California",
+     "titulo": "Potatoes thrive in simulated lunar soil with worm compost",
+     "resumo": "In the lab, Oregon State University scientists grew potatoes in lunar soil simulants mixed with 30% vermicompost. The plants grew as well as in Earth soil and kept their nutritional quality.",
+     "regiao": "Oregon",
      "pais": "USA"
     }
    },
-   "img": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "credito": "Imagem: Walter Alvarado/NASA"
-  },
-  {
-   "id": "portera-entrega-diplomas",
-   "titulo": "Formandos escolhem a porteira da escola para entregar os diplomas",
-   "resumo": "Na Argentina, a turma de 2026 de uma escola pública convidou a funcionária da portaria para entregar os diplomas na formatura. A homenagem viralizou depois que a filha dela contou a história nas redes.",
-   "categoria": "sociedade",
-   "regiao": "Argentina",
-   "data": "2026-12-01",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/lifestyle/es-portera-de-una-escuela-los-egresados-la-eligieron-para-que-entregara-los-diplomas-y-un-detalle-en-nid01122026/",
-   "pais": "Argentina",
-   "lat": -34.6,
-   "lon": -58.38,
-   "i18n": {
-    "es": {
-     "titulo": "Los egresados eligen a la portera para entregar los diplomas",
-     "resumo": "En Argentina, la promoción 2026 de una escuela pública invitó a la portera a entregar los diplomas en la graduación. El gesto se viralizó después de que su hija lo contara en redes.",
-     "regiao": "Argentina",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Graduates choose the school janitor to hand out their diplomas",
-     "resumo": "In Argentina, a public school's class of 2026 asked the school's janitor to hand out diplomas at graduation. The tribute went viral after her daughter shared it online.",
-     "regiao": "Argentina",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/es-portera-de-un-colegio-publico-y-los-alumnos-la-DDAONFBWWRG6BPCMTSX6H34WZE.png?auth=874d1563603b6b50b8641f59eeb1b4f66dfefafb2c3860e4938fa1793454d87f&width=1200&height=800&quality=70&smart=true",
-   "credito": "Imagem: reprodução/X"
+   "img": "https://www.sciencedaily.com/images/1920/space-potatoes.webp",
+   "credito": "Foto: Sean Nealon/Oregon State University"
   }
  ]
 }
