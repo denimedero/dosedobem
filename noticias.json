@@ -1,353 +1,353 @@
 {
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-04",
  "noticias": [
   {
-   "id": "mais-medicos-especialistas-meta",
-   "titulo": "Mais de 2 mil médicos especialistas passam a atender pelo SUS no interior",
-   "resumo": "O programa Mais Médicos Especialistas chegou a 2.036 profissionais em 425 municípios, superando a meta de 2026 já no primeiro ano. Cerca de 72% atuam fora das capitais; em Vilhena (RO), as cirurgias passaram de 350 para 1.054.",
-   "categoria": "saude",
-   "regiao": "Brasil",
-   "data": "2026-12-02",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-supera-meta-de-2026-e-alcanca-mais-de-2-mil-profissionais-atendendo-pelo-sus",
+   "id": "jubartes-voltam-rio",
+   "titulo": "Baleias-jubarte voltam em peso ao litoral do Rio, e a IA ajuda a contá-las",
+   "resumo": "A população de jubartes no Brasil passou de cerca de 3.400 em 2002 para cerca de 30 mil hoje, após a proibição da caça em 1987. No Rio, pesquisadores já catalogaram 315 baleias em dez anos, 75 delas identificadas por foto só em 2026.",
+   "categoria": "animais",
+   "regiao": "Rio de Janeiro (RJ)",
+   "data": "2026-12-03",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -14.2,
-   "lon": -51.9,
+   "lat": -22.95,
+   "lon": -43.17,
    "i18n": {
     "es": {
-     "titulo": "Más de 2 mil médicos especialistas atienden en la salud pública del interior de Brasil",
-     "resumo": "El programa Mais Médicos Especialistas llegó a 2.036 profesionales en 425 municipios y superó la meta de 2026 en su primer año. Cerca del 72% trabaja fuera de las capitales; en Vilhena (RO), las cirugías pasaron de 350 a 1.054.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Over 2,000 specialist doctors now serve Brazil's public health system outside big cities",
-     "resumo": "The Mais Médicos Especialistas programme reached 2,036 doctors in 425 municipalities, beating its 2026 target in its first year. About 72% work outside state capitals; in Vilhena, surgeries rose from 350 to 1,054.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-supera-meta-de-2026-e-alcanca-mais-de-2-mil-profissionais-atendendo-pelo-sus/mais-medicos-especialistas.jpeg/@@images/60929879-b69d-4385-a520-5087eb89efb2.jpeg",
-   "credito": "Foto: Agência Saúde/DF"
-  },
-  {
-   "id": "feijao-resistente-nematoide",
-   "titulo": "Pesquisadores acham feijões-cariocas resistentes a verme que ataca raízes",
-   "resumo": "Cientistas da Esalq-USP e do IAC testaram 361 linhagens de feijão e identificaram oito que resistem ao nematoide das galhas. As plantas agora estão em teste no campo e podem ajudar também no melhoramento de soja e algodão.",
-   "categoria": "ciencia",
-   "regiao": "Campinas (SP)",
-   "data": "2026-12-01",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/pesquisadores-identificam-linhagens-de-feijao-carioca-resistentes-a-verme-que-ataca-as-raizes/59718",
-   "pais": "Brasil",
-   "lat": -22.87,
-   "lon": -47.08,
-   "i18n": {
-    "es": {
-     "titulo": "Investigadores hallan frijoles carioca resistentes a un gusano que ataca las raíces",
-     "resumo": "Científicos de la Esalq-USP y del IAC probaron 361 líneas de frijol e identificaron ocho resistentes al nematodo de las agallas. Ahora se prueban en el campo y podrían ayudar también a mejorar la soja y el algodón.",
-     "regiao": "Campinas (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Researchers find carioca beans that resist a root-attacking worm",
-     "resumo": "Scientists at USP's Esalq and the IAC screened 361 bean lines and found eight resistant to the root-knot nematode. The plants are now in field trials and could also help soy and cotton breeding.",
-     "regiao": "Campinas (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59718.jpg",
-   "credito": "Foto: Shutterstock"
-  },
-  {
-   "id": "guia-leitura-acessivel-ufrj",
-   "titulo": "Guia em linguagem simples aproxima pessoas com deficiência da cultura",
-   "resumo": "Um laboratório da UFRJ e o Ministério da Cultura criaram um guia com linguagem simples e pictogramas sobre a convenção da Unesco para a diversidade cultural. O material foi validado por pessoas com deficiência e pode ser baixado de graça.",
-   "categoria": "sociedade",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-02",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/minc-e-ufrj-desenvolvem-guia-pioneiro-de-leitura-acessivel-sobre-diversidade-cultural",
-   "pais": "Brasil",
-   "lat": -22.86,
-   "lon": -43.23,
-   "i18n": {
-    "es": {
-     "titulo": "Una guía en lenguaje sencillo acerca la cultura a personas con discapacidad",
-     "resumo": "Un laboratorio de la UFRJ y el Ministerio de Cultura crearon una guía con lenguaje sencillo y pictogramas sobre la convención de la Unesco para la diversidad cultural. Fue validada por personas con discapacidad y se descarga gratis.",
+     "titulo": "Las ballenas jorobadas vuelven en masa a la costa de Río, y la IA ayuda a contarlas",
+     "resumo": "La población de jorobadas en Brasil pasó de unas 3.400 en 2002 a unas 30 mil hoy, tras la prohibición de la caza en 1987. En Río, los investigadores ya catalogaron 315 ballenas en diez años, 75 identificadas por foto solo en 2026.",
      "regiao": "Río de Janeiro (RJ)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Plain-language guide brings culture closer to people with disabilities",
-     "resumo": "A UFRJ lab and Brazil's Culture Ministry created a guide using plain language and pictograms to explain UNESCO's cultural diversity convention. It was validated by people with disabilities and is free to download.",
+     "titulo": "Humpback whales return in force to Rio's coast, with AI helping to count them",
+     "resumo": "Brazil's humpback population grew from about 3,400 in 2002 to about 30,000 today, after hunting was banned in 1987. In Rio, researchers have catalogued 315 whales over a decade, 75 photo-identified in 2026 alone.",
      "regiao": "Rio de Janeiro (RJ)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/minc-e-ufrj-desenvolvem-guia-pioneiro-de-leitura-acessivel-sobre-diversidade-cultural/@@download/image/acessivel.jpeg",
-   "credito": "Imagem: reprodução/MinC"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-1200x800.jpg",
+   "credito": "Foto: owl1031/iNaturalist (CC BY-NC 4.0)"
   },
   {
-   "id": "ecotrilha-escola-ancuri",
-   "titulo": "Escola pública de Fortaleza ganha trilha ecológica que vira sala de aula",
-   "resumo": "No bairro Ancuri, alunos, professores e comunidade passaram mais de seis meses construindo a Ecotrilha Raízes do Saber. O espaço serve de sala de aula ao ar livre e, segundo a escola, ajuda na saúde mental dos estudantes.",
+   "id": "maracatu-patrimonio-unesco",
+   "titulo": "Maracatu Nação vira Patrimônio Cultural Imaterial da Humanidade",
+   "resumo": "A Unesco incluiu a tradição pernambucana, ligada às religiões afro-brasileiras e indígenas, em sua lista de patrimônio imaterial. Na mesma reunião, o semba de Angola também entrou para a lista.",
+   "categoria": "sociedade",
+   "regiao": "Pernambuco",
+   "data": "2026-12-02",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/12/1855058",
+   "pais": "Brasil",
+   "lat": -8.05,
+   "lon": -34.88,
+   "i18n": {
+    "es": {
+     "titulo": "El Maracatu Nação se convierte en Patrimonio Cultural Inmaterial de la Humanidad",
+     "resumo": "La Unesco incluyó esta tradición de Pernambuco, ligada a las religiones afrobrasileñas e indígenas, en su lista de patrimonio inmaterial. En la misma reunión también entró el semba de Angola.",
+     "regiao": "Pernambuco",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's Maracatu Nação joins UNESCO's intangible heritage list",
+     "resumo": "UNESCO inscribed the Pernambuco tradition, rooted in Afro-Brazilian and Indigenous religions, on its Intangible Cultural Heritage list. Angola's semba was added at the same meeting.",
+     "regiao": "Pernambuco",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UNESCO-Brazil-Maracatu.jpg/image770x420cropped.jpg",
+   "credito": "Foto: FUNDARPE/Juana Carvalho"
+  },
+  {
+   "id": "criancas-atipicas-parque-aquiraz",
+   "titulo": "Crianças atípicas ganham dia de lazer e natureza no Ceará",
+   "resumo": "No Dia Internacional da Pessoa com Deficiência, cerca de 35 crianças atendidas pela Associação Abrace visitaram o Parque Arvorar com suas famílias. O parque tem sala sensorial, protetores auriculares e viveiros com mais de 300 aves.",
+   "categoria": "sociedade",
+   "regiao": "Aquiraz (CE)",
+   "data": "2026-12-03",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/horizonte/2026/12/03/criancas-atipicas-vivem-dia-de-lazer-e-inclusao-na-natureza-em-aquiraz.html",
+   "pais": "Brasil",
+   "lat": -3.9,
+   "lon": -38.39,
+   "i18n": {
+    "es": {
+     "titulo": "Niños atípicos disfrutan de un día de naturaleza en Ceará",
+     "resumo": "En el Día Internacional de las Personas con Discapacidad, unos 35 niños atendidos por la Asociación Abrace visitaron el Parque Arvorar con sus familias. El parque tiene sala sensorial, protectores auditivos y aviarios con más de 300 aves.",
+     "regiao": "Aquiraz (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Neurodivergent children enjoy a day out in nature in Ceará",
+     "resumo": "On the International Day of Persons with Disabilities, about 35 children supported by the Abrace association visited Parque Arvorar with their families. The park offers a sensory room, ear defenders and aviaries with over 300 birds.",
+     "regiao": "Aquiraz (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_parque_arvorar_abrace_23-43266366.jpg",
+   "credito": "Foto: Fernanda Barros/O Povo"
+  },
+  {
+   "id": "garrafas-por-mudas-fortaleza",
+   "titulo": "Fortaleza troca garrafas PET por mudas de plantas até 23 de dezembro",
+   "resumo": "Na Praça do Ferreira, uma garrafa de 2 litros vale uma muda. A campanha quer distribuir cerca de 75 mil mudas neste ano e já trocou 2,24 milhões desde 2007; as garrafas vão para reciclagem e geram desconto na conta de luz de uma associação.",
    "categoria": "meio-ambiente",
    "regiao": "Fortaleza (CE)",
-   "data": "2026-12-02",
+   "data": "2026-12-03",
    "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/02/no-ancuri-escola-transforma-ecotrilha-em-sala-de-aula-em-meio-a-cenario-de-el-nino.html",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/03/posto-faz-troca-de-garrafas-pet-por-mudas-de-plantas.html",
    "pais": "Brasil",
-   "lat": -3.85,
-   "lon": -38.52,
+   "lat": -3.73,
+   "lon": -38.53,
    "i18n": {
     "es": {
-     "titulo": "Una escuela pública de Fortaleza estrena un sendero ecológico que es aula",
-     "resumo": "En el barrio Ancuri, alumnos, docentes y vecinos trabajaron más de seis meses para construir el sendero Raízes do Saber. Funciona como aula al aire libre y, según la escuela, ayuda a la salud mental del alumnado.",
+     "titulo": "Fortaleza cambia botellas PET por plantines hasta el 23 de diciembre",
+     "resumo": "En la Praça do Ferreira, una botella de 2 litros vale un plantín. La campaña quiere repartir unos 75 mil este año y ya cambió 2,24 millones desde 2007; las botellas se reciclan y generan descuentos en la luz de una asociación.",
      "regiao": "Fortaleza (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Fortaleza public school opens an eco-trail that doubles as a classroom",
-     "resumo": "In the Ancuri neighbourhood, students, teachers and residents spent over six months building the Raízes do Saber eco-trail. It serves as an open-air classroom and, the school says, supports students' mental health.",
+     "titulo": "Fortaleza swaps plastic bottles for seedlings until 23 December",
+     "resumo": "In Praça do Ferreira, one 2-litre bottle earns one seedling. The campaign aims to hand out about 75,000 this year and has exchanged 2.24 million since 2007; the bottles are recycled into power-bill credits for a local charity.",
      "regiao": "Fortaleza (CE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/02/856x642/1__ecotrilha_transforma_territorio_escola_publica__20-43250536.jpg",
-   "credito": "Foto: Samuel Setubal"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_trocas_de_garrafas_por_mudas_de_plantas_11-43258905.jpg",
+   "credito": "Foto: Aurélio Alves/O Povo"
   },
   {
-   "id": "ifce-acopiara-celular-seguro",
-   "titulo": "Estudantes do IFCE ensinam moradores de Acopiara a usar o celular com segurança",
-   "resumo": "No projeto Inclusão Digital na Melhor Idade, cerca de 30 alunos de engenharia de software dão aulas sobre aplicativos e sobre como reconhecer links de golpe. Em 2026, a turma incluiu cerca de 35 estudantes da educação de jovens e adultos.",
+   "id": "thermococo-estudantes-pernambuco",
+   "titulo": "Estudantes de escola pública criam manta de fibra de coco contra o calor",
+   "resumo": "Três alunos de Itapissuma (PE) desenvolveram a ThermoCoco, uma manta térmica que custa cerca de R$ 2 para produzir. Em testes do grupo, ela isolou melhor que alumínio e telha galvanizada, e o projeto está na final de um desafio nacional.",
    "categoria": "tecnologia",
-   "regiao": "Acopiara (CE)",
+   "regiao": "Itapissuma (PE)",
    "data": "2026-12-02",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/acopiara/2026/12/02/projeto-do-ifce-ensina-moradores-de-acopiara-a-usar-smartphones-com-seguranca.html",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/educacao/para-driblar-o-calor-nas-casas-estudantes-de-pernambuco-criam-solucao-de-fibra-de-coco-por-r-2-entenda,0b88a5e49462239919fba77aa55bf90du0megpsb.html",
    "pais": "Brasil",
-   "lat": -6.09,
-   "lon": -39.45,
+   "lat": -7.78,
+   "lon": -34.89,
    "i18n": {
     "es": {
-     "titulo": "Estudiantes del IFCE enseñan a vecinos de Acopiara a usar el celular con seguridad",
-     "resumo": "En el proyecto Inclusión Digital en la Tercera Edad, unos 30 alumnos de ingeniería de software dan clases sobre aplicaciones y sobre cómo detectar enlaces de estafa. En 2026 participaron unos 35 estudiantes de educación de adultos.",
-     "regiao": "Acopiara (CE)",
+     "titulo": "Estudiantes de escuela pública crean una manta de fibra de coco contra el calor",
+     "resumo": "Tres alumnos de Itapissuma (Pernambuco) desarrollaron ThermoCoco, una manta térmica que cuesta unos 2 reales producir. En sus pruebas aisló mejor que el aluminio y la chapa galvanizada, y el proyecto es finalista de un desafío nacional.",
+     "regiao": "Itapissuma (PE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "IFCE students teach Acopiara residents to use smartphones safely",
-     "resumo": "In the Digital Inclusion for Older Adults project, about 30 software engineering students teach app use and how to spot scam links. In 2026 the course included about 35 adult-education students.",
-     "regiao": "Acopiara (CE)",
+     "titulo": "Public school students create a coconut-fibre blanket against the heat",
+     "resumo": "Three students from Itapissuma, Pernambuco, developed ThermoCoco, a thermal blanket costing about R$2 to make. In their tests it insulated better than aluminium and galvanised roofing, and the project is a finalist in a national challenge.",
+     "regiao": "Itapissuma (PE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/02/856x642/1_idmi_acopiara1_width_500-43255105.jpg",
-   "credito": "Foto: IFCE/reprodução"
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/02/terra(206)-sl3y9xd5hgth.png",
+   "credito": "Foto: arquivo pessoal"
   },
   {
-   "id": "ponte-fauna-california",
-   "titulo": "Maior passagem de fauna do mundo é inaugurada na Califórnia",
-   "resumo": "A ponte verde de 380 metros sobre uma rodovia com 300 mil carros por dia vai ajudar pumas e outros animais a circular entre áreas de mata. Coiotes já usavam a passagem antes mesmo da inauguração.",
+   "id": "pomada-glaucoma-ufmg",
+   "titulo": "Pomada criada na UFMG melhora resultado de cirurgia de glaucoma",
+   "resumo": "Num estudo com 66 olhos, a pomada de uso noturno após a cirurgia teve 85,4% de eficácia sem remédios extras, contra 52% no grupo controle. O trabalho ainda será publicado, e especialistas consideram o resultado promissor, mas inicial.",
+   "categoria": "saude",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-03",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7548032-pomada-desenvolvida-na-ufmg-melhora-resultados-de-cirurgia-de-glaucoma.html",
+   "pais": "Brasil",
+   "lat": -19.87,
+   "lon": -43.96,
+   "i18n": {
+    "es": {
+     "titulo": "Una pomada creada en la UFMG mejora los resultados de la cirugía de glaucoma",
+     "resumo": "En un estudio con 66 ojos, la pomada de uso nocturno tras la cirugía tuvo un 85,4% de eficacia sin fármacos extra, frente al 52% del grupo control. El trabajo aún se publicará y los expertos lo ven prometedor, pero inicial.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "UFMG ointment improves glaucoma surgery outcomes",
+     "resumo": "In a study of 66 eyes, a night-time ointment used after surgery achieved 85.4% success without extra drugs, against 52% in the control group. The work is yet to be published, and experts call it promising but early.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_glaucoma-68349857.jpg",
+   "credito": "Foto: PxHere/divulgação"
+  },
+  {
+   "id": "brasil-sobe-idh",
+   "titulo": "Brasil sobe duas posições no ranking mundial de desenvolvimento humano",
+   "resumo": "Segundo dados do Pnud, o IDH do país foi de 0,784 em 2022 para 0,798 em 2025, e o Brasil passou ao 83º lugar entre 193 países. Dados citados na reportagem indicam que 26,5 milhões de pessoas saíram da insegurança alimentar grave entre 2022 e 2024.",
+   "categoria": "sociedade",
+   "regiao": "Brasil",
+   "data": "2026-12-02",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-no-ranking-mundial-do-indice-de-desenvolvimento-humano-idh",
+   "pais": "Brasil",
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Brasil sube dos puestos en el ranking mundial de desarrollo humano",
+     "resumo": "Según datos del PNUD, el IDH del país pasó de 0,784 en 2022 a 0,798 en 2025, y Brasil subió al puesto 83 de 193 países. Datos citados en la nota indican que 26,5 millones de personas salieron de la inseguridad alimentaria grave entre 2022 y 2024.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil climbs two places in the world human development ranking",
+     "resumo": "According to UNDP data, Brazil's HDI rose from 0.784 in 2022 to 0.798 in 2025, placing it 83rd of 193 countries. Figures cited in the article show 26.5 million people left severe food insecurity between 2022 and 2024.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-no-ranking-mundial-do-indice-de-desenvolvimento-humano-idh/@@download/image/idh.png",
+   "credito": "Foto: Agência Brasil/arquivo"
+  },
+  {
+   "id": "baleia-sei-orix-recuperacao",
+   "titulo": "Baleia-sei e órix-árabe saem da lista de maior risco de extinção",
+   "resumo": "Na nova Lista Vermelha da UICN, a baleia-sei passou de 'em perigo' para 'vulnerável', com a população adulta triplicada em 50 anos. O órix-árabe, extinto na natureza nos anos 1970, já tem mais de 1.200 adultos livres e deixou de ser considerado ameaçado.",
    "categoria": "animais",
-   "regiao": "Agoura Hills (Califórnia)",
+   "regiao": "Mundo",
+   "data": "2026-12-04",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back",
+   "pais": "Mundo",
+   "destaque": true,
+   "i18n": {
+    "es": {
+     "titulo": "La ballena sei y el órice árabe salen de la categoría de mayor riesgo",
+     "resumo": "En la nueva Lista Roja de la UICN, la ballena sei pasó de 'en peligro' a 'vulnerable', con su población adulta triplicada en 50 años. El órice árabe, extinto en libertad en los años 70, ya tiene más de 1.200 adultos libres y dejó de considerarse amenazado.",
+     "regiao": "Mundo",
+     "pais": "Mundo"
+    },
+    "en": {
+     "titulo": "Sei whale and Arabian oryx bounce back on the IUCN Red List",
+     "resumo": "In the IUCN's new Red List update, the sei whale moved from Endangered to Vulnerable, with its adult population tripling in 50 years. The Arabian oryx, extinct in the wild in the 1970s, now has over 1,200 wild adults and is no longer considered threatened.",
+     "regiao": "World",
+     "pais": "World"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/01/91/03/1200x675_cmsv2_4bbaacd7-9bbf-5e80-a9af-5565b94bb6a5-10019103.jpg",
+   "credito": "Foto: Arne Backhaus/Unsplash"
+  },
+  {
+   "id": "viboras-devolvidas-ira",
+   "titulo": "Víboras raras escondidas por contrabandistas voltam à natureza no Irã",
+   "resumo": "Dez víboras-de-cauda-de-aranha apreendidas no aeroporto de Teerã dentro de pacotes de sementes de girassol foram soltas nas montanhas de Ilam. Testes de DNA ajudaram a identificar a região de origem dos animais.",
+   "categoria": "animais",
+   "regiao": "Ilam",
+   "data": "2026-12-03",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
+   "pais": "Irã",
+   "lat": 33.64,
+   "lon": 46.42,
+   "i18n": {
+    "es": {
+     "titulo": "Víboras raras ocultas por contrabandistas vuelven a la naturaleza en Irán",
+     "resumo": "Diez víboras de cola de araña incautadas en el aeropuerto de Teherán dentro de paquetes de semillas de girasol fueron liberadas en las montañas de Ilam. Pruebas de ADN ayudaron a identificar su región de origen.",
+     "regiao": "Ilam",
+     "pais": "Irán"
+    },
+    "en": {
+     "titulo": "Rare vipers hidden by smugglers return to the wild in Iran",
+     "resumo": "Ten spider-tailed horned vipers seized at Tehran's airport inside sunflower-seed packets were released in the mountains of Ilam. DNA tests helped pinpoint where they came from.",
+     "regiao": "Ilam",
+     "pais": "Iran"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03153200/P.uraMBerroneau01-2-1200x800.jpg",
+   "credito": "Foto: Matthieu Berroneau"
+  },
+  {
+   "id": "petrel-ilha-choros",
+   "titulo": "Ave marinha se multiplica por 300 em ilha do Chile",
+   "resumo": "Na Ilha Choros, os casais de petrel-mergulhador-peruano passaram de cerca de 300 em 1980 para cerca de 90 mil. A recuperação veio com a proteção da ilha e a retirada de coelhos invasores em 2013.",
+   "categoria": "animais",
+   "regiao": "Ilha Choros",
+   "data": "2026-12-03",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+   "pais": "Chile",
+   "lat": -29.25,
+   "lon": -71.54,
+   "i18n": {
+    "es": {
+     "titulo": "Un ave marina se multiplica por 300 en una isla de Chile",
+     "resumo": "En la Isla Choros, las parejas de yunco pasaron de unas 300 en 1980 a unas 90 mil. La recuperación llegó con la protección de la isla y la retirada de conejos invasores en 2013.",
+     "regiao": "Isla Choros",
+     "pais": "Chile"
+    },
+    "en": {
+     "titulo": "Tiny seabird bounces back 300-fold on a Chilean island",
+     "resumo": "On Choros Island, Peruvian diving petrel pairs rose from about 300 in 1980 to about 90,000. The recovery followed the island's protection and the removal of invasive rabbits in 2013.",
+     "regiao": "Choros Island",
+     "pais": "Chile"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-1111x800.jpg",
+   "credito": "Foto: Ecología y Diversidad de Aves Marinas"
+  },
+  {
+   "id": "arrozais-aves-guine-bissau",
+   "titulo": "Arrozais tradicionais da Guiné-Bissau protegem aves migratórias",
+   "resumo": "No vale do rio Mansôa, comunidades que cultivam arroz recebem apoio de ONGs para manter o habitat dos maçaricos que chegam da Europa. O projeto também reformou escolas e, segundo um especialista, a caça das aves praticamente acabou na região.",
+   "categoria": "meio-ambiente",
+   "regiao": "Vale do Mansôa",
+   "data": "2026-12-02",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
+   "pais": "Guiné-Bissau",
+   "lat": 12.07,
+   "lon": -15.32,
+   "i18n": {
+    "es": {
+     "titulo": "Los arrozales tradicionales de Guinea-Bisáu protegen a las aves migratorias",
+     "resumo": "En el valle del río Mansôa, comunidades arroceras reciben apoyo de ONG para mantener el hábitat de las agujas que llegan de Europa. El proyecto también renovó escuelas y, según un experto, la caza de estas aves casi desapareció.",
+     "regiao": "Valle del Mansôa",
+     "pais": "Guinea-Bisáu"
+    },
+    "en": {
+     "titulo": "Guinea-Bissau's traditional rice fields shelter migratory birds",
+     "resumo": "In the Mansôa River valley, rice-farming communities get NGO support to keep habitat for godwits arriving from Europe. The project has also refurbished schools, and an expert says hunting of the birds has practically ended there.",
+     "regiao": "Mansôa Valley",
+     "pais": "Guinea-Bissau"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02095700/School_MansoaValleyGuineaBissau_JGM_20261021_092452s_JaimeGarciaMoreno-CROP-1200x800.jpg",
+   "credito": "Foto: VBN"
+  },
+  {
+   "id": "transplante-menos-imunossupressor",
+   "titulo": "Médicos espanhóis testam transplante com dose mínima de imunossupressores",
+   "resumo": "Uma equipe do Hospital La Paz, em Madri, usou um método experimental que ensina o sistema imune a aceitar o órgão doado e conseguiu reduzir os remédios a doses mínimas. A técnica agora está sendo aplicada a transplantes de rim de doadores vivos.",
+   "categoria": "saude",
+   "regiao": "Madri",
    "data": "2026-12-02",
    "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california",
-   "pais": "Estados Unidos",
-   "destaque": true,
-   "lat": 34.14,
-   "lon": -118.75,
+   "url": "https://www.euronews.com/2026/12/02/spanish-doctors-trial-transplant-method-for-lifelong-organ-without-heavy-immunosuppression",
+   "pais": "Espanha",
+   "lat": 40.48,
+   "lon": -3.69,
    "i18n": {
     "es": {
-     "titulo": "Se inaugura en California el mayor paso de fauna del mundo",
-     "resumo": "El puente verde de 380 metros sobre una autopista con 300 mil autos al día ayudará a pumas y otros animales a moverse entre zonas naturales. Los coyotes ya lo usaban antes de la inauguración.",
-     "regiao": "Agoura Hills (California)",
-     "pais": "Estados Unidos"
+     "titulo": "Médicos españoles prueban un trasplante con dosis mínimas de inmunosupresores",
+     "resumo": "Un equipo del Hospital La Paz, en Madrid, usó un método experimental que enseña al sistema inmune a aceptar el órgano donado y logró reducir los fármacos a dosis mínimas. Ahora lo aplican a trasplantes de riñón de donante vivo.",
+     "regiao": "Madrid",
+     "pais": "España"
     },
     "en": {
-     "titulo": "World's largest wildlife crossing opens in California",
-     "resumo": "The 380-metre green bridge over a highway carrying 300,000 cars a day will help mountain lions and other animals move between habitats. Coyotes were already using it before the opening.",
-     "regiao": "Agoura Hills (California)",
-     "pais": "USA"
+     "titulo": "Spanish doctors trial transplants with minimal immunosuppressant doses",
+     "resumo": "A team at La Paz Hospital in Madrid used an experimental method that trains the immune system to accept a donated organ, cutting drugs to minimal doses. They are now applying it to living-donor kidney transplants.",
+     "regiao": "Madrid",
+     "pais": "Spain"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/01/80/01/1200x675_cmsv2_a829366e-ac60-5f10-908e-1c4ff539ebbb-10018001.jpg",
-   "credito": "Foto: AP"
-  },
-  {
-   "id": "pallister-recorde-800m",
-   "titulo": "Australiana Lani Pallister bate dois recordes mundiais em dois dias",
-   "resumo": "A nadadora venceu os 800 m livre em piscina curta com 7min51s70, 2,3 segundos abaixo do próprio recorde. Na véspera, ela já tinha se tornado a primeira mulher a nadar os 400 m abaixo de 3min50s.",
-   "categoria": "sociedade",
-   "regiao": "Pequim",
-   "data": "2026-12-03",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-03/swimming-lani-pallister-breaks-800m-record-world-championships/107454814",
-   "pais": "China",
-   "lat": 39.99,
-   "lon": 116.38,
-   "i18n": {
-    "es": {
-     "titulo": "La australiana Lani Pallister bate dos récords mundiales en dos días",
-     "resumo": "La nadadora ganó los 800 m libre en piscina corta con 7:51.70, 2,3 segundos menos que su propio récord. El día anterior ya había sido la primera mujer en nadar los 400 m en menos de 3:50.",
-     "regiao": "Pekín",
-     "pais": "China"
-    },
-    "en": {
-     "titulo": "Australia's Lani Pallister sets two world records in two days",
-     "resumo": "The swimmer won the short-course 800m freestyle in 7:51.70, 2.3 seconds under her own record. A day earlier she became the first woman to swim the 400m under 3:50.",
-     "regiao": "Beijing",
-     "pais": "China"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/787b148834c6b0b12185363b85d32eb9?impolicy=wcms_watermark_news&cropH=2261&cropW=4019&xPos=0&yPos=68&width=862&height=485&imformat=generic",
-   "credito": "Foto: Getty Images/Lintao Zhang"
-  },
-  {
-   "id": "previsao-caravelas-ia",
-   "titulo": "IA prevê quando caravelas devem aparecer nas praias da Austrália",
-   "resumo": "Uma ferramenta da Universidade de Nova Gales do Sul usa 15 anos de registros de salva-vidas para prever, com três dias de antecedência, o risco de queimaduras. Foi testada em mais de 250 praias, onde ocorrem cerca de 40 mil queimaduras por ano.",
-   "categoria": "ciencia",
-   "regiao": "Nova Gales do Sul",
-   "data": "2026-12-03",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914",
-   "pais": "Austrália",
-   "lat": -33.89,
-   "lon": 151.27,
-   "i18n": {
-    "es": {
-     "titulo": "Una IA predice cuándo llegarán las carabelas a las playas de Australia",
-     "resumo": "Una herramienta de la Universidad de Nueva Gales del Sur usa 15 años de registros de socorristas para prever, con tres días de antelación, el riesgo de picaduras. Se probó en más de 250 playas, con unas 40 mil picaduras al año.",
-     "regiao": "Nueva Gales del Sur",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "AI tool forecasts bluebottle risk on Australian beaches",
-     "resumo": "A UNSW model uses 15 years of lifesaver sting records to forecast bluebottle risk three days ahead. It was trialled at more than 250 beaches, where lifesavers treat around 40,000 stings a year.",
-     "regiao": "New South Wales",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/2eeb0b31b408ea43ac660169b2885b69?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=176&width=862&height=485&imformat=generic",
-   "credito": "Foto: UNSW/Richard Freeman"
-  },
-  {
-   "id": "wooleen-reserva-natural",
-   "titulo": "Fazenda de 129 mil hectares vira área de conservação na Austrália",
-   "resumo": "A ONG Australian Wildlife Conservancy comprou a estação de Wooleen, onde vivem 228 espécies, cinco delas ameaçadas. A ideia é manejar a área para a natureza e reabri-la a visitantes em 2028.",
-   "categoria": "meio-ambiente",
-   "regiao": "Austrália Ocidental",
-   "data": "2026-12-03",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-03/awc-buys-wooleen-station-western-australia-pastoral-station/107426180",
-   "pais": "Austrália",
-   "lat": -27.14,
-   "lon": 116.16,
-   "i18n": {
-    "es": {
-     "titulo": "Una estancia de 129 mil hectáreas se convierte en área de conservación en Australia",
-     "resumo": "La ONG Australian Wildlife Conservancy compró la estación de Wooleen, hogar de 228 especies, cinco de ellas amenazadas. Planea gestionarla para la naturaleza y reabrirla a visitantes en 2028.",
-     "regiao": "Australia Occidental",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "129,000-hectare station becomes a conservation property in Australia",
-     "resumo": "Australian Wildlife Conservancy bought Wooleen Station, home to 228 species, five of them threatened. It plans to manage the land for nature and reopen it to visitors in 2028.",
-     "regiao": "Western Australia",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/12703282d7c409b5530cef8f66b0f2ba?impolicy=wcms_crop_resize&cropH=951&cropW=1691&xPos=68&yPos=379&width=862&height=485",
-   "credito": "Foto: Brad Leue/Australian Wildlife Conservancy"
-  },
-  {
-   "id": "apicultura-indigena-katherine",
-   "titulo": "Apicultora indígena cria quase 800 colmeias e forma jovens da comunidade",
-   "resumo": "Janice Hill comanda a Nambula Apiaries, que leva colmeias para polinizar plantações de melão e abóbora. Ela começou a treinar jovens recém-saídos da escola, e um deles, que não achava emprego, virou apicultor profissional.",
-   "categoria": "sociedade",
-   "regiao": "Katherine (Território do Norte)",
-   "data": "2026-12-03",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/rural/2026-12-03/katherine-beekeeping-aboriginal-business/107445998",
-   "pais": "Austrália",
-   "lat": -14.47,
-   "lon": 132.26,
-   "i18n": {
-    "es": {
-     "titulo": "Una apicultora indígena reúne casi 800 colmenas y forma a jóvenes de su comunidad",
-     "resumo": "Janice Hill dirige Nambula Apiaries, que lleva colmenas a polinizar cultivos de melón y calabaza. Empezó a formar a jóvenes recién salidos de la escuela, y uno que no encontraba trabajo ya es apicultor profesional.",
-     "regiao": "Katherine (Territorio del Norte)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Indigenous beekeeper grows to nearly 800 hives and trains local youth",
-     "resumo": "Janice Hill runs Nambula Apiaries, placing hives to pollinate melon and pumpkin farms. She began training young school-leavers, and one who had struggled to find work is now a commercial beekeeper.",
-     "regiao": "Katherine (Northern Territory)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/b157fbd47038ebe5c2e8859a68ff4268?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=33&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC Rural/Sam Parry"
-  },
-  {
-   "id": "gaia-mapa-estrelas",
-   "titulo": "Missão Gaia divulga mapa com quase 3 bilhões de estrelas",
-   "resumo": "A Agência Espacial Europeia liberou de graça mais de 400 terabytes de dados do telescópio Gaia. O catálogo traz milhares de possíveis novos exoplanetas e 23 buracos negros adormecidos, entre eles o mais próximo já conhecido.",
-   "categoria": "ciencia",
-   "regiao": "Via Láctea",
-   "data": "2026-12-02",
-   "fonte": "ESA",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "pais": "Espaço",
-   "i18n": {
-    "es": {
-     "titulo": "La misión Gaia publica un mapa con casi 3 mil millones de estrellas",
-     "resumo": "La Agencia Espacial Europea liberó gratis más de 400 terabytes de datos del telescopio Gaia. El catálogo incluye miles de posibles nuevos exoplanetas y 23 agujeros negros dormidos, entre ellos el más cercano conocido.",
-     "regiao": "Vía Láctea",
-     "pais": "Espacio"
-    },
-    "en": {
-     "titulo": "Gaia mission releases a map of nearly 3 billion stars",
-     "resumo": "The European Space Agency freely released more than 400 terabytes of Gaia telescope data. The catalogue includes thousands of possible new exoplanets and 23 dormant black holes, including the closest one known.",
-     "regiao": "Milky Way",
-     "pais": "Space"
-    }
-   },
-   "img": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
-   "credito": "Imagem: ESA/Gaia"
-  },
-  {
-   "id": "batatas-solo-lunar",
-   "titulo": "Batatas crescem em solo lunar simulado com ajuda de minhocas",
-   "resumo": "Em laboratório, cientistas da Universidade Estadual do Oregon cultivaram batatas em imitações de solo da Lua misturadas a 30% de húmus de minhoca. As plantas cresceram tão bem quanto em solo da Terra e mantiveram o valor nutricional.",
-   "categoria": "ciencia",
-   "regiao": "Oregon",
-   "data": "2026-12-01",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-   "pais": "Estados Unidos",
-   "lat": 44.56,
-   "lon": -123.28,
-   "i18n": {
-    "es": {
-     "titulo": "Papas crecen en suelo lunar simulado con ayuda de lombrices",
-     "resumo": "En laboratorio, científicos de la Universidad Estatal de Oregón cultivaron papas en imitaciones de suelo lunar mezcladas con 30% de humus de lombriz. Crecieron tan bien como en suelo terrestre y conservaron su valor nutritivo.",
-     "regiao": "Oregón",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Potatoes thrive in simulated lunar soil with worm compost",
-     "resumo": "In the lab, Oregon State University scientists grew potatoes in lunar soil simulants mixed with 30% vermicompost. The plants grew as well as in Earth soil and kept their nutritional quality.",
-     "regiao": "Oregon",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/space-potatoes.webp",
-   "credito": "Foto: Sean Nealon/Oregon State University"
+   "img": "https://images.euronews.com/articles/stories/10/00/93/57/1200x675_cmsv2_479e99d7-c670-5a07-910a-3a336d46395c-10009357.jpg",
+   "credito": "Foto: Hospital de La Paz/divulgação"
   }
  ]
 }
