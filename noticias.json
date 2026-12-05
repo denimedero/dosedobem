@@ -1,6 +1,327 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "noticias": [
+  {
+   "id": "ubs-yanomami-barcelos",
+   "titulo": "Comunidade yanomami ganha unidade de saúde movida a energia solar",
+   "resumo": "A nova unidade básica de saúde indígena de Ajuricaba, em Barcelos (AM), tem 15 salas, painéis solares e caixa d'água elevada. Deve atender cerca de 112 indígenas e foi construída em parceria com uma ONG.",
+   "categoria": "saude",
+   "regiao": "Barcelos (AM)",
+   "data": "2026-12-04",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am",
+   "pais": "Brasil",
+   "lat": -0.97,
+   "lon": -62.92,
+   "i18n": {
+    "es": {
+     "titulo": "Una comunidad yanomami recibe un centro de salud con energía solar",
+     "resumo": "La nueva unidad básica de salud indígena de Ajuricaba, en Barcelos (Amazonas), tiene 15 salas, paneles solares y tanque de agua elevado. Atenderá a unas 112 personas indígenas y se construyó con una ONG.",
+     "regiao": "Barcelos (AM)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Yanomami community gets a solar-powered health clinic",
+     "resumo": "The new Indigenous primary health unit in Ajuricaba, Barcelos (Amazonas), has 15 rooms, solar panels and a raised water tank. It is expected to serve about 112 Indigenous people and was built with an NGO partner.",
+     "regiao": "Barcelos (AM)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am/nova-ubs-populacao-yanomami.jpg/@@images/cb7ea460-12bd-4ebf-8088-fef1aacb679f.jpeg",
+   "credito": "Foto: Ana Fabyely Kams"
+  },
+  {
+   "id": "transmissao-vertical-certificacao",
+   "titulo": "Recorde de cidades certificadas por evitar que mães passem infecções aos bebês",
+   "resumo": "Doze estados, o Distrito Federal e 104 municípios foram reconhecidos por avanços contra a transmissão de HIV, sífilis e outras infecções de mãe para filho, o maior número desde 2017. Com isso, as áreas certificadas somam cerca de 84% da população do país.",
+   "categoria": "saude",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-04",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Récord de ciudades certificadas por evitar que las madres transmitan infecciones a sus bebés",
+     "resumo": "Doce estados, el Distrito Federal y 104 municipios fueron reconocidos por avanzar contra la transmisión de VIH, sífilis y otras infecciones de madre a hijo, la cifra más alta desde 2017. Las zonas certificadas ya suman cerca del 84% de la población.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Record number of Brazilian places certified for stopping mother-to-baby infections",
+     "resumo": "Twelve states, the Federal District and 104 municipalities were recognised for progress against mother-to-child transmission of HIV, syphilis and other infections, the most since 2017. Certified areas now cover about 84% of Brazil's population.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes/transmissao-vertical-de-infeccoes-htvl.jpg/@@images/f378a052-ec4b-47da-a115-c536cd2caeb8.jpeg",
+   "credito": "Foto: Zeca Miranda/MS"
+  },
+  {
+   "id": "pobreza-menor-taxa-ibge",
+   "titulo": "Pobreza no Brasil cai ao menor nível desde 2012, aponta IBGE",
+   "resumo": "A parcela da população na pobreza caiu de 26,5% em 2024 para 24,8% em 2025, e 3,4 milhões de pessoas deixaram essa condição. A desigualdade medida pelo índice de Gini, porém, voltou a subir um pouco.",
+   "categoria": "sociedade",
+   "regiao": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+   "pais": "Brasil",
+   "lat": -14.2,
+   "lon": -51.9,
+   "i18n": {
+    "es": {
+     "titulo": "La pobreza en Brasil cae a su nivel más bajo desde 2012, según el IBGE",
+     "resumo": "La proporción de personas en la pobreza bajó del 26,5% en 2024 al 24,8% en 2025, y 3,4 millones salieron de esa condición. La desigualdad medida por el índice de Gini, sin embargo, volvió a subir un poco.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Poverty in Brazil falls to its lowest level since 2012, says IBGE",
+     "resumo": "The share of people in poverty fell from 26.5% in 2024 to 24.8% in 2025, with 3.4 million lifted out. Inequality measured by the Gini index, however, rose slightly.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica/@@download/image/SIS-rendimento_Pexels.jpg",
+   "credito": "Foto: Pexels"
+  },
+  {
+   "id": "imagem-sacra-devolvida-mg",
+   "titulo": "Imagem sacra do século 18 achada em leilão volta para igreja de Minas",
+   "resumo": "Uma escultura de São Vicente Férrer apareceu num site de leilões e foi reconhecida graças à denúncia de um morador. O Ministério Público de Minas devolveu a peça à igreja matriz durante a festa da padroeira.",
+   "categoria": "sociedade",
+   "regiao": "Conceição da Barra de Minas (MG)",
+   "data": "2026-12-04",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/minas-gerais/imagem-sacra-do-seculo-xviii-e-achada-em-leilao-e-devolvida-a-igreja-de-mg",
+   "pais": "Brasil",
+   "lat": -21.13,
+   "lon": -44.47,
+   "i18n": {
+    "es": {
+     "titulo": "Una imagen sacra del siglo XVIII hallada en una subasta vuelve a una iglesia de Minas",
+     "resumo": "Una escultura de San Vicente Ferrer apareció en un sitio de subastas y fue reconocida gracias a la denuncia de un vecino. La Fiscalía de Minas Gerais la devolvió a la iglesia durante la fiesta patronal.",
+     "regiao": "Conceição da Barra de Minas (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "18th-century sacred statue found at auction returns to a Minas Gerais church",
+     "resumo": "A sculpture of Saint Vincent Ferrer appeared on an auction website and was recognised thanks to a resident's tip. State prosecutors returned it to the parish church during the patron saint's festival.",
+     "regiao": "Conceição da Barra de Minas (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/AINiM7ZzV3uRll9QVRhl-zZ-Hsu84FTlHCnSyPG485Q/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/metadinha-2x-1796389694330.jpg",
+   "credito": "Foto: Laura Dias/MPMG"
+  },
+  {
+   "id": "vela-adaptada-townsville",
+   "titulo": "Clube de vela para pessoas com deficiência dobra o número de voluntários",
+   "resumo": "O Sailability Townsville passou de quatro ou cinco saídas por ano para 30 ou 40 e, em 2026, fez cerca de 500 passeios com quase 100 velejadores com deficiência. Alguns voluntários com deficiência já ocupam cargos de liderança.",
+   "categoria": "sociedade",
+   "regiao": "Townsville (Queensland)",
+   "data": "2026-12-05",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-05/townsville-disability-sailing-club-reinvents-itself/107446504",
+   "pais": "Austrália",
+   "lat": -19.26,
+   "lon": 146.82,
+   "i18n": {
+    "es": {
+     "titulo": "Un club de vela para personas con discapacidad duplica sus voluntarios",
+     "resumo": "Sailability Townsville pasó de cuatro o cinco salidas al año a 30 o 40 y, en 2026, hizo unos 500 paseos con casi 100 navegantes con discapacidad. Algunos voluntarios con discapacidad ya ocupan puestos de liderazgo.",
+     "regiao": "Townsville (Queensland)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Disability sailing club more than doubles its volunteers",
+     "resumo": "Sailability Townsville went from four or five outings a year to 30 or 40, and ran about 500 trips with almost 100 sailors with disabilities in 2026. Some volunteers with disabilities now hold leadership roles.",
+     "regiao": "Townsville (Queensland)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/03f8708841b7ac0576f050d3aadada11?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Baz Ruddick"
+  },
+  {
+   "id": "resgate-trilhos-vietna",
+   "titulo": "Agricultor tira motociclista dos trilhos um segundo antes do trem passar",
+   "resumo": "No Vietnã, Than Nhon, de 59 anos, puxou para fora da linha uma pessoa desacordada que tinha batido na cancela, instantes antes de um trem de 12 vagões passar. A vítima sobreviveu, e só depois Nhon descobriu que era um velho amigo da sua aldeia.",
+   "categoria": "sociedade",
+   "regiao": "Da Nang",
+   "data": "2026-12-04",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266",
+   "pais": "Vietnã",
+   "destaque": true,
+   "lat": 16.05,
+   "lon": 108.2,
+   "i18n": {
+    "es": {
+     "titulo": "Un agricultor saca a un motociclista de las vías un segundo antes de que pase el tren",
+     "resumo": "En Vietnam, Than Nhon, de 59 años, retiró de la vía a una persona inconsciente que había chocado con la barrera, instantes antes de que pasara un tren de 12 vagones. La víctima sobrevivió y Nhon supo después que era un viejo amigo de su aldea.",
+     "regiao": "Da Nang",
+     "pais": "Vietnam"
+    },
+    "en": {
+     "titulo": "Farmer pulls motorcyclist off tracks one second before train passes",
+     "resumo": "In Vietnam, 59-year-old Than Nhon dragged an unconscious rider who had hit a crossing barrier off the tracks moments before a 12-carriage train went by. The rider survived, and Nhon later learned it was an old friend from the village.",
+     "regiao": "Da Nang",
+     "pais": "Vietnam"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/00beefc635fdcb30e4fb85bb657d63a8?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Imagem: X/Vietnam National Railways"
+  },
+  {
+   "id": "drones-orgaos-roma",
+   "titulo": "Hospitais de Roma transportam sangue e órgãos por drone pela primeira vez",
+   "resumo": "Em três voos noturnos, drones levaram remédios, uma córnea, amostras e um equipamento de suporte cardiorrespiratório entre dois hospitais da cidade. O teste evitou o trânsito e terá os resultados avaliados pela região do Lácio.",
+   "categoria": "saude",
+   "regiao": "Roma",
+   "data": "2026-12-04",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/04/rome-hospitals-use-drones-for-first-blood-and-organ-transport",
+   "pais": "Itália",
+   "lat": 41.87,
+   "lon": 12.46,
+   "i18n": {
+    "es": {
+     "titulo": "Hospitales de Roma transportan sangre y órganos en dron por primera vez",
+     "resumo": "En tres vuelos nocturnos, drones llevaron medicamentos, una córnea, muestras y un equipo de soporte cardiorrespiratorio entre dos hospitales de la ciudad. La prueba esquivó el tráfico y la región del Lacio evaluará los resultados.",
+     "regiao": "Roma",
+     "pais": "Italia"
+    },
+    "en": {
+     "titulo": "Rome hospitals move blood and organs by drone for the first time",
+     "resumo": "In three night flights, drones carried medicines, a cornea, samples and a cardio-respiratory support device between two city hospitals. The trial avoided traffic, and the Lazio region will assess the results.",
+     "regiao": "Rome",
+     "pais": "Italy"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/05/45/1200x675_cmsv2_9afa50e4-8828-5121-a8ff-8177f02e4745-10020545.jpg",
+   "credito": "Foto: AP/Matt O'Brien"
+  },
+  {
+   "id": "futebol-escola-toledo",
+   "titulo": "Clube de futebol ajuda a manter 9 em cada 10 alunos em risco na escola",
+   "resumo": "Em Toledo, na Argentina, prefeitura, escolas e um clube local acompanham estudantes que começam a faltar. Em 2025, 26 dos 29 alunos atendidos terminaram o ano letivo, e outras cidades já querem copiar o programa.",
+   "categoria": "sociedade",
+   "regiao": "Toledo (Córdoba)",
+   "data": "2026-12-03",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/comunidad/un-club-de-futbol-las-escuelas-y-un-municipio-como-lograron-que-9-de-cada-10-chicos-en-riesgo-nid03122026/",
+   "pais": "Argentina",
+   "lat": -31.56,
+   "lon": -64.01,
+   "i18n": {
+    "es": {
+     "titulo": "Un club de fútbol ayuda a que 9 de cada 10 chicos en riesgo sigan en la escuela",
+     "resumo": "En Toledo, Córdoba, el municipio, las escuelas y un club local acompañan a los alumnos que empiezan a faltar. En 2025, 26 de los 29 chicos acompañados terminaron el año, y otras ciudades quieren replicar el programa.",
+     "regiao": "Toledo (Córdoba)",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Football club helps keep 9 in 10 at-risk students in school",
+     "resumo": "In Toledo, Argentina, the town council, schools and a local club follow up on students who start missing class. In 2025, 26 of the 29 students supported finished the school year, and other towns want to copy the scheme.",
+     "regiao": "Toledo (Córdoba)",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/del-aula-a-la-cancha-es-un-programa-que-se-esta-5KBL7EC6ENBL7H5L55SCOXGPAM.jpg?auth=ccfb1e6d891b17edc7b0ebc4067226f81b39580f4741d32c6886d3268ee95104&width=1200&height=675&quality=85&smart=true",
+   "credito": "Foto: La Nación"
+  },
+  {
+   "id": "focas-desenroladas-namibia",
+   "titulo": "ONG da Namíbia já livrou mais de 6 mil focas presas em redes de pesca",
+   "resumo": "A Ocean Conservation Namibia patrulha as colônias de Pelican Point três manhãs por semana para soltar focas enroscadas em lixo e equipamentos de pesca. Só em 2025 foram mais de mil animais libertados.",
+   "categoria": "animais",
+   "regiao": "Walvis Bay",
+   "data": "2026-12-03",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
+   "pais": "Namíbia",
+   "lat": -22.89,
+   "lon": 14.43,
+   "i18n": {
+    "es": {
+     "titulo": "Una ONG de Namibia ya liberó a más de 6 mil focas atrapadas en redes",
+     "resumo": "Ocean Conservation Namibia patrulla las colonias de Pelican Point tres mañanas por semana para soltar focas enredadas en basura y aparejos de pesca. Solo en 2025 liberó a más de mil animales.",
+     "regiao": "Walvis Bay",
+     "pais": "Namibia"
+    },
+    "en": {
+     "titulo": "Namibian group has freed more than 6,000 seals from fishing gear",
+     "resumo": "Ocean Conservation Namibia patrols the Pelican Point colonies three mornings a week to cut seals free from debris and fishing gear. In 2025 alone it freed more than 1,000 animals.",
+     "regiao": "Walvis Bay",
+     "pais": "Namibia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-1200x800.jpg",
+   "credito": "Foto: Carolyn Cowan/Mongabay"
+  },
+  {
+   "id": "ehioghae-recorde-200m",
+   "titulo": "Atleta de 15 anos quebra recorde australiano que durava desde 1968",
+   "resumo": "Charlotte Ehioghae correu os 200 metros em 22s53 num campeonato escolar em Perth. A marca supera o recorde sub-20 da Austrália, de 22s74, estabelecido nos Jogos Olímpicos da Cidade do México.",
+   "categoria": "sociedade",
+   "regiao": "Perth",
+   "data": "2026-12-05",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-05/charlotte-ehioghae-breaks-australian-junior-200m-record/107465124",
+   "pais": "Austrália",
+   "lat": -31.95,
+   "lon": 115.86,
+   "i18n": {
+    "es": {
+     "titulo": "Una atleta de 15 años bate un récord australiano vigente desde 1968",
+     "resumo": "Charlotte Ehioghae corrió los 200 metros en 22,53 en un campeonato escolar en Perth. La marca supera el récord sub-20 de Australia, de 22,74, logrado en los Juegos Olímpicos de México.",
+     "regiao": "Perth",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "15-year-old sprinter breaks an Australian record that stood since 1968",
+     "resumo": "Charlotte Ehioghae ran the 200m in 22.53 seconds at a schools championship in Perth. That beats Australia's under-20 record of 22.74, set at the 1968 Mexico City Olympics.",
+     "regiao": "Perth",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/578726cc641f434181e1bfe9315f1abd?impolicy=wcms_watermark_news&cropH=342&cropW=608&xPos=0&yPos=15&width=862&height=485&imformat=generic",
+   "credito": "Foto: Australian Athletics/divulgação"
+  },
+  {
+   "id": "lagarto-deserto-indigenas",
+   "titulo": "Guardas indígenas acham novas populações de lagarto ameaçado na Austrália",
+   "resumo": "O plano de recuperação do lagarto tjakura é o primeiro da Austrália liderado por indígenas para uma espécie ameaçada. Os guardas encontraram novas populações, uma delas a mais de 200 km da mais próxima conhecida, e o controle de predadores reduziu à metade as visitas de gatos às tocas.",
+   "categoria": "animais",
+   "regiao": "Desertos do oeste",
+   "data": "2026-12-04",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+   "pais": "Austrália",
+   "lat": -23.5,
+   "lon": 129.0,
+   "i18n": {
+    "es": {
+     "titulo": "Guardas indígenas hallan nuevas poblaciones de un lagarto amenazado en Australia",
+     "resumo": "El plan de recuperación del lagarto tjakura es el primero de Australia liderado por indígenas para una especie amenazada. Los guardas hallaron nuevas poblaciones, una a más de 200 km de la más cercana conocida, y el control de depredadores redujo a la mitad las visitas de gatos a las madrigueras.",
+     "regiao": "Desiertos del oeste",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Indigenous rangers find new populations of a threatened desert lizard",
+     "resumo": "The great desert skink's recovery plan is Australia's first Indigenous-led plan for a threatened species. Rangers have found new populations, one more than 200 km from the nearest known, and predator control halved cat visits to burrows in one park.",
+     "regiao": "Western deserts",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-960x800.jpg",
+   "credito": "Foto: Rachel Paltridge"
+  },
   {
    "id": "jubartes-voltam-rio",
    "titulo": "Baleias-jubarte voltam em peso ao litoral do Rio, e a IA ajuda a contá-las",
@@ -11,7 +332,6 @@
    "fonte": "Mongabay",
    "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -22.95,
    "lon": -43.17,
    "i18n": {
@@ -30,122 +350,6 @@
    },
    "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-1200x800.jpg",
    "credito": "Foto: owl1031/iNaturalist (CC BY-NC 4.0)"
-  },
-  {
-   "id": "maracatu-patrimonio-unesco",
-   "titulo": "Maracatu Nação vira Patrimônio Cultural Imaterial da Humanidade",
-   "resumo": "A Unesco incluiu a tradição pernambucana, ligada às religiões afro-brasileiras e indígenas, em sua lista de patrimônio imaterial. Na mesma reunião, o semba de Angola também entrou para a lista.",
-   "categoria": "sociedade",
-   "regiao": "Pernambuco",
-   "data": "2026-12-02",
-   "fonte": "ONU News",
-   "url": "https://news.un.org/pt/story/2026/12/1855058",
-   "pais": "Brasil",
-   "lat": -8.05,
-   "lon": -34.88,
-   "i18n": {
-    "es": {
-     "titulo": "El Maracatu Nação se convierte en Patrimonio Cultural Inmaterial de la Humanidad",
-     "resumo": "La Unesco incluyó esta tradición de Pernambuco, ligada a las religiones afrobrasileñas e indígenas, en su lista de patrimonio inmaterial. En la misma reunión también entró el semba de Angola.",
-     "regiao": "Pernambuco",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil's Maracatu Nação joins UNESCO's intangible heritage list",
-     "resumo": "UNESCO inscribed the Pernambuco tradition, rooted in Afro-Brazilian and Indigenous religions, on its Intangible Cultural Heritage list. Angola's semba was added at the same meeting.",
-     "regiao": "Pernambuco",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UNESCO-Brazil-Maracatu.jpg/image770x420cropped.jpg",
-   "credito": "Foto: FUNDARPE/Juana Carvalho"
-  },
-  {
-   "id": "criancas-atipicas-parque-aquiraz",
-   "titulo": "Crianças atípicas ganham dia de lazer e natureza no Ceará",
-   "resumo": "No Dia Internacional da Pessoa com Deficiência, cerca de 35 crianças atendidas pela Associação Abrace visitaram o Parque Arvorar com suas famílias. O parque tem sala sensorial, protetores auriculares e viveiros com mais de 300 aves.",
-   "categoria": "sociedade",
-   "regiao": "Aquiraz (CE)",
-   "data": "2026-12-03",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/horizonte/2026/12/03/criancas-atipicas-vivem-dia-de-lazer-e-inclusao-na-natureza-em-aquiraz.html",
-   "pais": "Brasil",
-   "lat": -3.9,
-   "lon": -38.39,
-   "i18n": {
-    "es": {
-     "titulo": "Niños atípicos disfrutan de un día de naturaleza en Ceará",
-     "resumo": "En el Día Internacional de las Personas con Discapacidad, unos 35 niños atendidos por la Asociación Abrace visitaron el Parque Arvorar con sus familias. El parque tiene sala sensorial, protectores auditivos y aviarios con más de 300 aves.",
-     "regiao": "Aquiraz (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Neurodivergent children enjoy a day out in nature in Ceará",
-     "resumo": "On the International Day of Persons with Disabilities, about 35 children supported by the Abrace association visited Parque Arvorar with their families. The park offers a sensory room, ear defenders and aviaries with over 300 birds.",
-     "regiao": "Aquiraz (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_parque_arvorar_abrace_23-43266366.jpg",
-   "credito": "Foto: Fernanda Barros/O Povo"
-  },
-  {
-   "id": "garrafas-por-mudas-fortaleza",
-   "titulo": "Fortaleza troca garrafas PET por mudas de plantas até 23 de dezembro",
-   "resumo": "Na Praça do Ferreira, uma garrafa de 2 litros vale uma muda. A campanha quer distribuir cerca de 75 mil mudas neste ano e já trocou 2,24 milhões desde 2007; as garrafas vão para reciclagem e geram desconto na conta de luz de uma associação.",
-   "categoria": "meio-ambiente",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-03",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/03/posto-faz-troca-de-garrafas-pet-por-mudas-de-plantas.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.53,
-   "i18n": {
-    "es": {
-     "titulo": "Fortaleza cambia botellas PET por plantines hasta el 23 de diciembre",
-     "resumo": "En la Praça do Ferreira, una botella de 2 litros vale un plantín. La campaña quiere repartir unos 75 mil este año y ya cambió 2,24 millones desde 2007; las botellas se reciclan y generan descuentos en la luz de una asociación.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fortaleza swaps plastic bottles for seedlings until 23 December",
-     "resumo": "In Praça do Ferreira, one 2-litre bottle earns one seedling. The campaign aims to hand out about 75,000 this year and has exchanged 2.24 million since 2007; the bottles are recycled into power-bill credits for a local charity.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_trocas_de_garrafas_por_mudas_de_plantas_11-43258905.jpg",
-   "credito": "Foto: Aurélio Alves/O Povo"
-  },
-  {
-   "id": "thermococo-estudantes-pernambuco",
-   "titulo": "Estudantes de escola pública criam manta de fibra de coco contra o calor",
-   "resumo": "Três alunos de Itapissuma (PE) desenvolveram a ThermoCoco, uma manta térmica que custa cerca de R$ 2 para produzir. Em testes do grupo, ela isolou melhor que alumínio e telha galvanizada, e o projeto está na final de um desafio nacional.",
-   "categoria": "tecnologia",
-   "regiao": "Itapissuma (PE)",
-   "data": "2026-12-02",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/educacao/para-driblar-o-calor-nas-casas-estudantes-de-pernambuco-criam-solucao-de-fibra-de-coco-por-r-2-entenda,0b88a5e49462239919fba77aa55bf90du0megpsb.html",
-   "pais": "Brasil",
-   "lat": -7.78,
-   "lon": -34.89,
-   "i18n": {
-    "es": {
-     "titulo": "Estudiantes de escuela pública crean una manta de fibra de coco contra el calor",
-     "resumo": "Tres alumnos de Itapissuma (Pernambuco) desarrollaron ThermoCoco, una manta térmica que cuesta unos 2 reales producir. En sus pruebas aisló mejor que el aluminio y la chapa galvanizada, y el proyecto es finalista de un desafío nacional.",
-     "regiao": "Itapissuma (PE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Public school students create a coconut-fibre blanket against the heat",
-     "resumo": "Three students from Itapissuma, Pernambuco, developed ThermoCoco, a thermal blanket costing about R$2 to make. In their tests it insulated better than aluminium and galvanised roofing, and the project is a finalist in a national challenge.",
-     "regiao": "Itapissuma (PE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/02/terra(206)-sl3y9xd5hgth.png",
-   "credito": "Foto: arquivo pessoal"
   },
   {
    "id": "pomada-glaucoma-ufmg",
@@ -177,177 +381,33 @@
    "credito": "Foto: PxHere/divulgação"
   },
   {
-   "id": "brasil-sobe-idh",
-   "titulo": "Brasil sobe duas posições no ranking mundial de desenvolvimento humano",
-   "resumo": "Segundo dados do Pnud, o IDH do país foi de 0,784 em 2022 para 0,798 em 2025, e o Brasil passou ao 83º lugar entre 193 países. Dados citados na reportagem indicam que 26,5 milhões de pessoas saíram da insegurança alimentar grave entre 2022 e 2024.",
-   "categoria": "sociedade",
-   "regiao": "Brasil",
-   "data": "2026-12-02",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-no-ranking-mundial-do-indice-de-desenvolvimento-humano-idh",
+   "id": "garrafas-por-mudas-fortaleza",
+   "titulo": "Fortaleza troca garrafas PET por mudas de plantas até 23 de dezembro",
+   "resumo": "Na Praça do Ferreira, uma garrafa de 2 litros vale uma muda. A campanha quer distribuir cerca de 75 mil mudas neste ano e já trocou 2,24 milhões desde 2007; as garrafas vão para reciclagem e geram desconto na conta de luz de uma associação.",
+   "categoria": "meio-ambiente",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-03",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/03/posto-faz-troca-de-garrafas-pet-por-mudas-de-plantas.html",
    "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
+   "lat": -3.73,
+   "lon": -38.53,
    "i18n": {
     "es": {
-     "titulo": "Brasil sube dos puestos en el ranking mundial de desarrollo humano",
-     "resumo": "Según datos del PNUD, el IDH del país pasó de 0,784 en 2022 a 0,798 en 2025, y Brasil subió al puesto 83 de 193 países. Datos citados en la nota indican que 26,5 millones de personas salieron de la inseguridad alimentaria grave entre 2022 y 2024.",
-     "regiao": "Brasil",
+     "titulo": "Fortaleza cambia botellas PET por plantines hasta el 23 de diciembre",
+     "resumo": "En la Praça do Ferreira, una botella de 2 litros vale un plantín. La campaña quiere repartir unos 75 mil este año y ya cambió 2,24 millones desde 2007; las botellas se reciclan y generan descuentos en la luz de una asociación.",
+     "regiao": "Fortaleza (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil climbs two places in the world human development ranking",
-     "resumo": "According to UNDP data, Brazil's HDI rose from 0.784 in 2022 to 0.798 in 2025, placing it 83rd of 193 countries. Figures cited in the article show 26.5 million people left severe food insecurity between 2022 and 2024.",
-     "regiao": "Brazil",
+     "titulo": "Fortaleza swaps plastic bottles for seedlings until 23 December",
+     "resumo": "In Praça do Ferreira, one 2-litre bottle earns one seedling. The campaign aims to hand out about 75,000 this year and has exchanged 2.24 million since 2007; the bottles are recycled into power-bill credits for a local charity.",
+     "regiao": "Fortaleza (CE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-no-ranking-mundial-do-indice-de-desenvolvimento-humano-idh/@@download/image/idh.png",
-   "credito": "Foto: Agência Brasil/arquivo"
-  },
-  {
-   "id": "baleia-sei-orix-recuperacao",
-   "titulo": "Baleia-sei e órix-árabe saem da lista de maior risco de extinção",
-   "resumo": "Na nova Lista Vermelha da UICN, a baleia-sei passou de 'em perigo' para 'vulnerável', com a população adulta triplicada em 50 anos. O órix-árabe, extinto na natureza nos anos 1970, já tem mais de 1.200 adultos livres e deixou de ser considerado ameaçado.",
-   "categoria": "animais",
-   "regiao": "Mundo",
-   "data": "2026-12-04",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back",
-   "pais": "Mundo",
-   "destaque": true,
-   "i18n": {
-    "es": {
-     "titulo": "La ballena sei y el órice árabe salen de la categoría de mayor riesgo",
-     "resumo": "En la nueva Lista Roja de la UICN, la ballena sei pasó de 'en peligro' a 'vulnerable', con su población adulta triplicada en 50 años. El órice árabe, extinto en libertad en los años 70, ya tiene más de 1.200 adultos libres y dejó de considerarse amenazado.",
-     "regiao": "Mundo",
-     "pais": "Mundo"
-    },
-    "en": {
-     "titulo": "Sei whale and Arabian oryx bounce back on the IUCN Red List",
-     "resumo": "In the IUCN's new Red List update, the sei whale moved from Endangered to Vulnerable, with its adult population tripling in 50 years. The Arabian oryx, extinct in the wild in the 1970s, now has over 1,200 wild adults and is no longer considered threatened.",
-     "regiao": "World",
-     "pais": "World"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/01/91/03/1200x675_cmsv2_4bbaacd7-9bbf-5e80-a9af-5565b94bb6a5-10019103.jpg",
-   "credito": "Foto: Arne Backhaus/Unsplash"
-  },
-  {
-   "id": "viboras-devolvidas-ira",
-   "titulo": "Víboras raras escondidas por contrabandistas voltam à natureza no Irã",
-   "resumo": "Dez víboras-de-cauda-de-aranha apreendidas no aeroporto de Teerã dentro de pacotes de sementes de girassol foram soltas nas montanhas de Ilam. Testes de DNA ajudaram a identificar a região de origem dos animais.",
-   "categoria": "animais",
-   "regiao": "Ilam",
-   "data": "2026-12-03",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
-   "pais": "Irã",
-   "lat": 33.64,
-   "lon": 46.42,
-   "i18n": {
-    "es": {
-     "titulo": "Víboras raras ocultas por contrabandistas vuelven a la naturaleza en Irán",
-     "resumo": "Diez víboras de cola de araña incautadas en el aeropuerto de Teherán dentro de paquetes de semillas de girasol fueron liberadas en las montañas de Ilam. Pruebas de ADN ayudaron a identificar su región de origen.",
-     "regiao": "Ilam",
-     "pais": "Irán"
-    },
-    "en": {
-     "titulo": "Rare vipers hidden by smugglers return to the wild in Iran",
-     "resumo": "Ten spider-tailed horned vipers seized at Tehran's airport inside sunflower-seed packets were released in the mountains of Ilam. DNA tests helped pinpoint where they came from.",
-     "regiao": "Ilam",
-     "pais": "Iran"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03153200/P.uraMBerroneau01-2-1200x800.jpg",
-   "credito": "Foto: Matthieu Berroneau"
-  },
-  {
-   "id": "petrel-ilha-choros",
-   "titulo": "Ave marinha se multiplica por 300 em ilha do Chile",
-   "resumo": "Na Ilha Choros, os casais de petrel-mergulhador-peruano passaram de cerca de 300 em 1980 para cerca de 90 mil. A recuperação veio com a proteção da ilha e a retirada de coelhos invasores em 2013.",
-   "categoria": "animais",
-   "regiao": "Ilha Choros",
-   "data": "2026-12-03",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
-   "pais": "Chile",
-   "lat": -29.25,
-   "lon": -71.54,
-   "i18n": {
-    "es": {
-     "titulo": "Un ave marina se multiplica por 300 en una isla de Chile",
-     "resumo": "En la Isla Choros, las parejas de yunco pasaron de unas 300 en 1980 a unas 90 mil. La recuperación llegó con la protección de la isla y la retirada de conejos invasores en 2013.",
-     "regiao": "Isla Choros",
-     "pais": "Chile"
-    },
-    "en": {
-     "titulo": "Tiny seabird bounces back 300-fold on a Chilean island",
-     "resumo": "On Choros Island, Peruvian diving petrel pairs rose from about 300 in 1980 to about 90,000. The recovery followed the island's protection and the removal of invasive rabbits in 2013.",
-     "regiao": "Choros Island",
-     "pais": "Chile"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-1111x800.jpg",
-   "credito": "Foto: Ecología y Diversidad de Aves Marinas"
-  },
-  {
-   "id": "arrozais-aves-guine-bissau",
-   "titulo": "Arrozais tradicionais da Guiné-Bissau protegem aves migratórias",
-   "resumo": "No vale do rio Mansôa, comunidades que cultivam arroz recebem apoio de ONGs para manter o habitat dos maçaricos que chegam da Europa. O projeto também reformou escolas e, segundo um especialista, a caça das aves praticamente acabou na região.",
-   "categoria": "meio-ambiente",
-   "regiao": "Vale do Mansôa",
-   "data": "2026-12-02",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
-   "pais": "Guiné-Bissau",
-   "lat": 12.07,
-   "lon": -15.32,
-   "i18n": {
-    "es": {
-     "titulo": "Los arrozales tradicionales de Guinea-Bisáu protegen a las aves migratorias",
-     "resumo": "En el valle del río Mansôa, comunidades arroceras reciben apoyo de ONG para mantener el hábitat de las agujas que llegan de Europa. El proyecto también renovó escuelas y, según un experto, la caza de estas aves casi desapareció.",
-     "regiao": "Valle del Mansôa",
-     "pais": "Guinea-Bisáu"
-    },
-    "en": {
-     "titulo": "Guinea-Bissau's traditional rice fields shelter migratory birds",
-     "resumo": "In the Mansôa River valley, rice-farming communities get NGO support to keep habitat for godwits arriving from Europe. The project has also refurbished schools, and an expert says hunting of the birds has practically ended there.",
-     "regiao": "Mansôa Valley",
-     "pais": "Guinea-Bissau"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02095700/School_MansoaValleyGuineaBissau_JGM_20261021_092452s_JaimeGarciaMoreno-CROP-1200x800.jpg",
-   "credito": "Foto: VBN"
-  },
-  {
-   "id": "transplante-menos-imunossupressor",
-   "titulo": "Médicos espanhóis testam transplante com dose mínima de imunossupressores",
-   "resumo": "Uma equipe do Hospital La Paz, em Madri, usou um método experimental que ensina o sistema imune a aceitar o órgão doado e conseguiu reduzir os remédios a doses mínimas. A técnica agora está sendo aplicada a transplantes de rim de doadores vivos.",
-   "categoria": "saude",
-   "regiao": "Madri",
-   "data": "2026-12-02",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/02/spanish-doctors-trial-transplant-method-for-lifelong-organ-without-heavy-immunosuppression",
-   "pais": "Espanha",
-   "lat": 40.48,
-   "lon": -3.69,
-   "i18n": {
-    "es": {
-     "titulo": "Médicos españoles prueban un trasplante con dosis mínimas de inmunosupresores",
-     "resumo": "Un equipo del Hospital La Paz, en Madrid, usó un método experimental que enseña al sistema inmune a aceptar el órgano donado y logró reducir los fármacos a dosis mínimas. Ahora lo aplican a trasplantes de riñón de donante vivo.",
-     "regiao": "Madrid",
-     "pais": "España"
-    },
-    "en": {
-     "titulo": "Spanish doctors trial transplants with minimal immunosuppressant doses",
-     "resumo": "A team at La Paz Hospital in Madrid used an experimental method that trains the immune system to accept a donated organ, cutting drugs to minimal doses. They are now applying it to living-donor kidney transplants.",
-     "regiao": "Madrid",
-     "pais": "Spain"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/00/93/57/1200x675_cmsv2_479e99d7-c670-5a07-910a-3a336d46395c-10009357.jpg",
-   "credito": "Foto: Hospital de La Paz/divulgação"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_trocas_de_garrafas_por_mudas_de_plantas_11-43258905.jpg",
+   "credito": "Foto: Aurélio Alves/O Povo"
   }
  ]
 }
