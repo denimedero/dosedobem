@@ -1,6 +1,267 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-06",
  "noticias": [
+  {
+   "id": "escultura-usp-pessoas-com-deficiencia",
+   "titulo": "USP ganha escultura de artista cego em homenagem às pessoas com deficiência",
+   "resumo": "A obra em bronze de Rogério Ratão, que perdeu a visão aos 18 anos, foi inaugurada nos jardins da FAU-USP no Dia Internacional da Pessoa com Deficiência. Faz parte de um projeto que cria réplicas táteis dos monumentos da universidade.",
+   "categoria": "sociedade",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-04",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/diversidade/usp-ganha-escultura-em-homenagem-as-pessoas-com-deficiencia/",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -23.56,
+   "lon": -46.73,
+   "i18n": {
+    "es": {
+     "titulo": "La USP recibe una escultura de un artista ciego en homenaje a las personas con discapacidad",
+     "resumo": "La obra en bronce de Rogério Ratão, que perdió la vista a los 18 años, se inauguró en los jardines de la FAU-USP en el Día Internacional de las Personas con Discapacidad. Forma parte de un proyecto que crea réplicas táctiles de los monumentos de la universidad.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "University of São Paulo unveils sculpture by blind artist honouring people with disabilities",
+     "resumo": "The bronze work by Rogério Ratão, who lost his sight at 18, was unveiled in the FAU-USP gardens on the International Day of Persons with Disabilities. It is part of a project making tactile replicas of the university's monuments.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261204_sentir-para-conhecer-estatua.jpg",
+   "credito": "Foto: Marcos Santos/USP Imagens"
+  },
+  {
+   "id": "ia-sem-retreino-ime-usp",
+   "titulo": "Método da USP corrige bajulação e grosseria de IAs sem novo treinamento",
+   "resumo": "Pesquisadores do IME-USP criaram uma técnica que ajusta diretamente o modelo para reduzir comportamentos como bajulação, invenção de fatos e grosseria. Em dois modelos abertos, a nota média desses problemas caiu de 83 para 3, sem perda de desempenho geral.",
+   "categoria": "tecnologia",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-03",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/metodo-ajusta-o-comportamento-de-ias-sem-exigir-novo-treinamento/59740",
+   "pais": "Brasil",
+   "lat": -23.56,
+   "lon": -46.73,
+   "i18n": {
+    "es": {
+     "titulo": "Un método de la USP corrige la adulación y la grosería de las IA sin reentrenarlas",
+     "resumo": "Investigadores del IME-USP crearon una técnica que ajusta directamente el modelo para reducir conductas como la adulación, la invención de datos y la grosería. En dos modelos abiertos, la puntuación media de esos problemas bajó de 83 a 3, sin perder rendimiento general.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "USP method curbs AI flattery and rudeness without retraining",
+     "resumo": "Researchers at USP's IME built a technique that edits a model directly to reduce behaviours like flattery, made-up facts and rudeness. In two open models, the average score for these problems fell from 83 to 3 with no loss of general performance.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agencia.fapesp.br/files/post/59740.jpg",
+   "credito": "Imagem: DC Studio/Magnific"
+  },
+  {
+   "id": "liga-jovem-sebrae-vencedores",
+   "titulo": "Rede de pesca biodegradável e Braille portátil vencem olimpíada de estudantes",
+   "resumo": "Na final nacional do Desafio Liga Jovem, que teve mais de 86 mil inscrições, venceram equipes de escolas públicas de Alagoas, Maranhão e Piauí. Os projetos incluem uma rede de pesca que se decompõe, um bioinseticida natural e um aparelho portátil de escrita em Braille.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-04",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/educacao/rede-de-pesca-biodegradavel-bioinseticida-e-braille-em-telas-conheca-os-projetos-de-estudantes-que-venceram-a-olimpiada-de-empreendedorismo-do-sebrae,1ddd00c5b042f203c6559b06891e24a2h8zkipt9.html",
+   "pais": "Brasil",
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Una red de pesca biodegradable y un Braille portátil ganan una olimpiada estudiantil",
+     "resumo": "En la final nacional del Desafío Liga Joven, con más de 86 mil inscripciones, ganaron equipos de escuelas públicas de Alagoas, Maranhão y Piauí. Los proyectos incluyen una red de pesca que se degrada, un bioinsecticida natural y un dispositivo portátil de escritura en Braille.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Biodegradable fishing net and portable Braille device win student contest",
+     "resumo": "At the national final of the Liga Jovem challenge, which drew over 86,000 entries, public school teams from Alagoas, Maranhão and Piauí won. Their projects include a degradable fishing net, a natural bio-insecticide and a portable Braille writing device.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/04/desafio-qxw2nx208m05.jpeg",
+   "credito": "Foto: Sebrae/Julia Prado/CJR Filmes"
+  },
+  {
+   "id": "operacao-acolhida-sete-anos",
+   "titulo": "Acolhida a venezuelanos em Roraima já levou 163 mil pessoas a novas cidades",
+   "resumo": "Em sete anos, a Operação Acolhida abrigou cerca de 200 mil venezuelanos e ajudou cerca de 163 mil a recomeçar em outros estados do Brasil. A ONU citou o programa como exemplo que outros países podem seguir.",
+   "categoria": "sociedade",
+   "regiao": "Roraima",
+   "data": "2026-12-04",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/12/1855075",
+   "pais": "Brasil",
+   "lat": 2.82,
+   "lon": -60.67,
+   "i18n": {
+    "es": {
+     "titulo": "La acogida de venezolanos en Roraima ya llevó a 163 mil personas a nuevas ciudades",
+     "resumo": "En siete años, la Operación Acogida albergó a unos 200 mil venezolanos y ayudó a unos 163 mil a empezar de nuevo en otros estados de Brasil. La ONU citó el programa como ejemplo para otros países.",
+     "regiao": "Roraima",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's welcome programme has resettled 163,000 Venezuelans across the country",
+     "resumo": "In seven years, Operation Welcome has sheltered about 200,000 Venezuelans and helped about 163,000 start over in other Brazilian states. The UN cited it as an example other countries can learn from.",
+     "regiao": "Roraima",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNICEF_Katarine%20Almeida_4.png/image770x420cropped.jpg",
+   "credito": "Foto: UNICEF/Katarine Almeida"
+  },
+  {
+   "id": "wetapunga-nova-zelandia",
+   "titulo": "Mais de 11 mil insetos gigantes soltos salvam espécie na Nova Zelândia",
+   "resumo": "Em 15 anos, zoológicos soltaram mais de 11 mil wētāpunga, um dos maiores insetos do mundo, em dez novos locais. Pelo menos quatro gerações já nasceram na natureza, e a espécie passou de 'em perigo' para 'em crescimento'.",
+   "categoria": "animais",
+   "regiao": "Auckland",
+   "data": "2026-12-04",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "pais": "Nova Zelândia",
+   "destaque": true,
+   "lat": -36.6,
+   "lon": 174.8,
+   "i18n": {
+    "es": {
+     "titulo": "Más de 11 mil insectos gigantes liberados salvan una especie en Nueva Zelanda",
+     "resumo": "En 15 años, zoológicos liberaron más de 11 mil wētāpunga, uno de los insectos más grandes del mundo, en diez nuevos lugares. Ya nacieron al menos cuatro generaciones en libertad y la especie pasó de 'en peligro' a 'en aumento'.",
+     "regiao": "Auckland",
+     "pais": "Nueva Zelanda"
+    },
+    "en": {
+     "titulo": "Over 11,000 giant insects released to save a New Zealand species",
+     "resumo": "Over 15 years, zoos released more than 11,000 wētāpunga, one of the world's largest insects, at ten new sites. At least four generations have been born in the wild, and the species moved from endangered to increasing.",
+     "regiao": "Auckland",
+     "pais": "New Zealand"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/wetapunga.webp",
+   "credito": "Foto: Auckland Zoo"
+  },
+  {
+   "id": "filhote-dingo-resgatado",
+   "titulo": "Viajantes salvam filhote de dingo soterrado no deserto australiano",
+   "resumo": "Um educador ambiental encontrou o filhote preso numa toca desabada, com os olhos e o nariz cheios de areia. Depois de limpá-lo com água, soltou o animal na sombra perto da mãe; um especialista disse que ele provavelmente não sobreviveria sozinho.",
+   "categoria": "animais",
+   "regiao": "Deserto Simpson",
+   "data": "2026-12-06",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-06/outback-adventurers-rescue-dingo-stuck-in-simpson-desert/107462574",
+   "pais": "Austrália",
+   "lat": -25.0,
+   "lon": 137.0,
+   "i18n": {
+    "es": {
+     "titulo": "Viajeros salvan a un cachorro de dingo enterrado en el desierto australiano",
+     "resumo": "Un educador ambiental halló al cachorro atrapado en una madriguera derrumbada, con los ojos y la nariz llenos de arena. Tras limpiarlo con agua, lo soltó a la sombra cerca de su madre; un experto dijo que probablemente no habría sobrevivido solo.",
+     "regiao": "Desierto de Simpson",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Travellers rescue dingo pup buried in Australian desert",
+     "resumo": "A wildlife educator found the pup trapped in a collapsed den, its eyes and nose clogged with sand. After cleaning it with water, he released it in the shade near its mother; an expert said it likely would not have survived alone.",
+     "regiao": "Simpson Desert",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/58f7b939359153c96c8a5d87da01dcfc?impolicy=wcms_watermark_news&cropH=1458&cropW=2592&xPos=0&yPos=2122&width=862&height=485&imformat=generic",
+   "credito": "Foto: Chris Wallace/@lakemaczoo"
+  },
+  {
+   "id": "trepang-groote-eylandt",
+   "titulo": "Pepino-do-mar abre novo futuro de trabalho para ilha aborígene",
+   "resumo": "Em Groote Eylandt, um negócio em território aborígene faz coleta controlada de trepang e já cria ostras e peixes. Com o fim previsto da mina local, donos tradicionais veem a atividade como fonte de empregos para a próxima geração.",
+   "categoria": "sociedade",
+   "regiao": "Groote Eylandt",
+   "data": "2026-12-06",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544",
+   "pais": "Austrália",
+   "lat": -14.0,
+   "lon": 136.6,
+   "i18n": {
+    "es": {
+     "titulo": "El pepino de mar abre un nuevo futuro laboral para una isla aborigen",
+     "resumo": "En Groote Eylandt, un negocio en territorio aborigen recolecta trepang con cuotas estrictas y ya cría ostras y peces. Ante el cierre previsto de la mina local, los dueños tradicionales lo ven como fuente de empleo para la próxima generación.",
+     "regiao": "Groote Eylandt",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Sea cucumbers offer a new future of work for an Aboriginal island",
+     "resumo": "On Groote Eylandt, a business on Aboriginal sea country harvests trepang under strict quotas and now also breeds oysters and fish. With the local mine due to close, traditional owners see it as a source of jobs for the next generation.",
+     "regiao": "Groote Eylandt",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/4c6f082451e47d40018e9f59dbeba774?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=33&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Michael Franchi"
+  },
+  {
+   "id": "renovaveis-superam-carvao",
+   "titulo": "Energias renováveis superam o carvão na eletricidade mundial",
+   "resumo": "Segundo o centro de estudos Ember, as fontes renováveis geraram cerca de 34% da eletricidade do planeta no ano passado, contra 33% do carvão, algo inédito em mais de um século. Elas também foram quase 86% da nova capacidade instalada.",
+   "categoria": "meio-ambiente",
+   "regiao": "Mundo",
+   "data": "2026-12-04",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/04/renewables-gain-ground-globally-despite-resistance-from-fossil-powered-countries",
+   "pais": "Mundo",
+   "i18n": {
+    "es": {
+     "titulo": "Las renovables superan al carbón en la electricidad mundial",
+     "resumo": "Según el centro de estudios Ember, las renovables generaron cerca del 34% de la electricidad del planeta el año pasado, frente al 33% del carbón, algo inédito en más de un siglo. También fueron casi el 86% de la nueva capacidad instalada.",
+     "regiao": "Mundo",
+     "pais": "Mundo"
+    },
+    "en": {
+     "titulo": "Renewables overtake coal in global electricity",
+     "resumo": "According to think tank Ember, renewables generated about 34% of the world's electricity last year against coal's 33%, a first in over a century. They also made up nearly 86% of new capacity added.",
+     "regiao": "World",
+     "pais": "World"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/01/71/1200x675_cmsv2_49dcc1b4-32d6-56de-840f-f9eb7924dbb6-10020171.jpg",
+   "credito": "Foto: AP"
+  },
+  {
+   "id": "transmissao-vertical-certificacao",
+   "titulo": "Recorde de cidades certificadas por evitar que mães passem infecções aos bebês",
+   "resumo": "Doze estados, o Distrito Federal e 104 municípios foram reconhecidos por avanços contra a transmissão de HIV, sífilis e outras infecções de mãe para filho, o maior número desde 2017. Com isso, as áreas certificadas somam cerca de 84% da população do país.",
+   "categoria": "saude",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-04",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes",
+   "pais": "Brasil",
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Récord de ciudades certificadas por evitar que las madres transmitan infecciones a sus bebés",
+     "resumo": "Doce estados, el Distrito Federal y 104 municipios fueron reconocidos por avanzar contra la transmisión de VIH, sífilis y otras infecciones de madre a hijo, la cifra más alta desde 2017. Las zonas certificadas ya suman cerca del 84% de la población.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Record number of Brazilian places certified for stopping mother-to-baby infections",
+     "resumo": "Twelve states, the Federal District and 104 municipalities were recognised for progress against mother-to-child transmission of HIV, syphilis and other infections, the most since 2017. Certified areas now cover about 84% of Brazil's population.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes/transmissao-vertical-de-infeccoes-htvl.jpg/@@images/f378a052-ec4b-47da-a115-c536cd2caeb8.jpeg",
+   "credito": "Foto: Zeca Miranda/MS"
+  },
   {
    "id": "ubs-yanomami-barcelos",
    "titulo": "Comunidade yanomami ganha unidade de saúde movida a energia solar",
@@ -29,65 +290,6 @@
    },
    "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am/nova-ubs-populacao-yanomami.jpg/@@images/cb7ea460-12bd-4ebf-8088-fef1aacb679f.jpeg",
    "credito": "Foto: Ana Fabyely Kams"
-  },
-  {
-   "id": "transmissao-vertical-certificacao",
-   "titulo": "Recorde de cidades certificadas por evitar que mães passem infecções aos bebês",
-   "resumo": "Doze estados, o Distrito Federal e 104 municípios foram reconhecidos por avanços contra a transmissão de HIV, sífilis e outras infecções de mãe para filho, o maior número desde 2017. Com isso, as áreas certificadas somam cerca de 84% da população do país.",
-   "categoria": "saude",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-04",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes",
-   "pais": "Brasil",
-   "destaque": true,
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Récord de ciudades certificadas por evitar que las madres transmitan infecciones a sus bebés",
-     "resumo": "Doce estados, el Distrito Federal y 104 municipios fueron reconocidos por avanzar contra la transmisión de VIH, sífilis y otras infecciones de madre a hijo, la cifra más alta desde 2017. Las zonas certificadas ya suman cerca del 84% de la población.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Record number of Brazilian places certified for stopping mother-to-baby infections",
-     "resumo": "Twelve states, the Federal District and 104 municipalities were recognised for progress against mother-to-child transmission of HIV, syphilis and other infections, the most since 2017. Certified areas now cover about 84% of Brazil's population.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes/transmissao-vertical-de-infeccoes-htvl.jpg/@@images/f378a052-ec4b-47da-a115-c536cd2caeb8.jpeg",
-   "credito": "Foto: Zeca Miranda/MS"
-  },
-  {
-   "id": "pobreza-menor-taxa-ibge",
-   "titulo": "Pobreza no Brasil cai ao menor nível desde 2012, aponta IBGE",
-   "resumo": "A parcela da população na pobreza caiu de 26,5% em 2024 para 24,8% em 2025, e 3,4 milhões de pessoas deixaram essa condição. A desigualdade medida pelo índice de Gini, porém, voltou a subir um pouco.",
-   "categoria": "sociedade",
-   "regiao": "Brasil",
-   "data": "2026-12-04",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-   "pais": "Brasil",
-   "lat": -14.2,
-   "lon": -51.9,
-   "i18n": {
-    "es": {
-     "titulo": "La pobreza en Brasil cae a su nivel más bajo desde 2012, según el IBGE",
-     "resumo": "La proporción de personas en la pobreza bajó del 26,5% en 2024 al 24,8% en 2025, y 3,4 millones salieron de esa condición. La desigualdad medida por el índice de Gini, sin embargo, volvió a subir un poco.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Poverty in Brazil falls to its lowest level since 2012, says IBGE",
-     "resumo": "The share of people in poverty fell from 26.5% in 2024 to 24.8% in 2025, with 3.4 million lifted out. Inequality measured by the Gini index, however, rose slightly.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica/@@download/image/SIS-rendimento_Pexels.jpg",
-   "credito": "Foto: Pexels"
   },
   {
    "id": "imagem-sacra-devolvida-mg",
@@ -119,123 +321,6 @@
    "credito": "Foto: Laura Dias/MPMG"
   },
   {
-   "id": "vela-adaptada-townsville",
-   "titulo": "Clube de vela para pessoas com deficiência dobra o número de voluntários",
-   "resumo": "O Sailability Townsville passou de quatro ou cinco saídas por ano para 30 ou 40 e, em 2026, fez cerca de 500 passeios com quase 100 velejadores com deficiência. Alguns voluntários com deficiência já ocupam cargos de liderança.",
-   "categoria": "sociedade",
-   "regiao": "Townsville (Queensland)",
-   "data": "2026-12-05",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-05/townsville-disability-sailing-club-reinvents-itself/107446504",
-   "pais": "Austrália",
-   "lat": -19.26,
-   "lon": 146.82,
-   "i18n": {
-    "es": {
-     "titulo": "Un club de vela para personas con discapacidad duplica sus voluntarios",
-     "resumo": "Sailability Townsville pasó de cuatro o cinco salidas al año a 30 o 40 y, en 2026, hizo unos 500 paseos con casi 100 navegantes con discapacidad. Algunos voluntarios con discapacidad ya ocupan puestos de liderazgo.",
-     "regiao": "Townsville (Queensland)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Disability sailing club more than doubles its volunteers",
-     "resumo": "Sailability Townsville went from four or five outings a year to 30 or 40, and ran about 500 trips with almost 100 sailors with disabilities in 2026. Some volunteers with disabilities now hold leadership roles.",
-     "regiao": "Townsville (Queensland)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/03f8708841b7ac0576f050d3aadada11?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Baz Ruddick"
-  },
-  {
-   "id": "resgate-trilhos-vietna",
-   "titulo": "Agricultor tira motociclista dos trilhos um segundo antes do trem passar",
-   "resumo": "No Vietnã, Than Nhon, de 59 anos, puxou para fora da linha uma pessoa desacordada que tinha batido na cancela, instantes antes de um trem de 12 vagões passar. A vítima sobreviveu, e só depois Nhon descobriu que era um velho amigo da sua aldeia.",
-   "categoria": "sociedade",
-   "regiao": "Da Nang",
-   "data": "2026-12-04",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266",
-   "pais": "Vietnã",
-   "destaque": true,
-   "lat": 16.05,
-   "lon": 108.2,
-   "i18n": {
-    "es": {
-     "titulo": "Un agricultor saca a un motociclista de las vías un segundo antes de que pase el tren",
-     "resumo": "En Vietnam, Than Nhon, de 59 años, retiró de la vía a una persona inconsciente que había chocado con la barrera, instantes antes de que pasara un tren de 12 vagones. La víctima sobrevivió y Nhon supo después que era un viejo amigo de su aldea.",
-     "regiao": "Da Nang",
-     "pais": "Vietnam"
-    },
-    "en": {
-     "titulo": "Farmer pulls motorcyclist off tracks one second before train passes",
-     "resumo": "In Vietnam, 59-year-old Than Nhon dragged an unconscious rider who had hit a crossing barrier off the tracks moments before a 12-carriage train went by. The rider survived, and Nhon later learned it was an old friend from the village.",
-     "regiao": "Da Nang",
-     "pais": "Vietnam"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/00beefc635fdcb30e4fb85bb657d63a8?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Imagem: X/Vietnam National Railways"
-  },
-  {
-   "id": "drones-orgaos-roma",
-   "titulo": "Hospitais de Roma transportam sangue e órgãos por drone pela primeira vez",
-   "resumo": "Em três voos noturnos, drones levaram remédios, uma córnea, amostras e um equipamento de suporte cardiorrespiratório entre dois hospitais da cidade. O teste evitou o trânsito e terá os resultados avaliados pela região do Lácio.",
-   "categoria": "saude",
-   "regiao": "Roma",
-   "data": "2026-12-04",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/04/rome-hospitals-use-drones-for-first-blood-and-organ-transport",
-   "pais": "Itália",
-   "lat": 41.87,
-   "lon": 12.46,
-   "i18n": {
-    "es": {
-     "titulo": "Hospitales de Roma transportan sangre y órganos en dron por primera vez",
-     "resumo": "En tres vuelos nocturnos, drones llevaron medicamentos, una córnea, muestras y un equipo de soporte cardiorrespiratorio entre dos hospitales de la ciudad. La prueba esquivó el tráfico y la región del Lacio evaluará los resultados.",
-     "regiao": "Roma",
-     "pais": "Italia"
-    },
-    "en": {
-     "titulo": "Rome hospitals move blood and organs by drone for the first time",
-     "resumo": "In three night flights, drones carried medicines, a cornea, samples and a cardio-respiratory support device between two city hospitals. The trial avoided traffic, and the Lazio region will assess the results.",
-     "regiao": "Rome",
-     "pais": "Italy"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/05/45/1200x675_cmsv2_9afa50e4-8828-5121-a8ff-8177f02e4745-10020545.jpg",
-   "credito": "Foto: AP/Matt O'Brien"
-  },
-  {
-   "id": "futebol-escola-toledo",
-   "titulo": "Clube de futebol ajuda a manter 9 em cada 10 alunos em risco na escola",
-   "resumo": "Em Toledo, na Argentina, prefeitura, escolas e um clube local acompanham estudantes que começam a faltar. Em 2025, 26 dos 29 alunos atendidos terminaram o ano letivo, e outras cidades já querem copiar o programa.",
-   "categoria": "sociedade",
-   "regiao": "Toledo (Córdoba)",
-   "data": "2026-12-03",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/comunidad/un-club-de-futbol-las-escuelas-y-un-municipio-como-lograron-que-9-de-cada-10-chicos-en-riesgo-nid03122026/",
-   "pais": "Argentina",
-   "lat": -31.56,
-   "lon": -64.01,
-   "i18n": {
-    "es": {
-     "titulo": "Un club de fútbol ayuda a que 9 de cada 10 chicos en riesgo sigan en la escuela",
-     "resumo": "En Toledo, Córdoba, el municipio, las escuelas y un club local acompañan a los alumnos que empiezan a faltar. En 2025, 26 de los 29 chicos acompañados terminaron el año, y otras ciudades quieren replicar el programa.",
-     "regiao": "Toledo (Córdoba)",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Football club helps keep 9 in 10 at-risk students in school",
-     "resumo": "In Toledo, Argentina, the town council, schools and a local club follow up on students who start missing class. In 2025, 26 of the 29 students supported finished the school year, and other towns want to copy the scheme.",
-     "regiao": "Toledo (Córdoba)",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/del-aula-a-la-cancha-es-un-programa-que-se-esta-5KBL7EC6ENBL7H5L55SCOXGPAM.jpg?auth=ccfb1e6d891b17edc7b0ebc4067226f81b39580f4741d32c6886d3268ee95104&width=1200&height=675&quality=85&smart=true",
-   "credito": "Foto: La Nación"
-  },
-  {
    "id": "focas-desenroladas-namibia",
    "titulo": "ONG da Namíbia já livrou mais de 6 mil focas presas em redes de pesca",
    "resumo": "A Ocean Conservation Namibia patrulha as colônias de Pelican Point três manhãs por semana para soltar focas enroscadas em lixo e equipamentos de pesca. Só em 2025 foram mais de mil animais libertados.",
@@ -263,151 +348,6 @@
    },
    "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-1200x800.jpg",
    "credito": "Foto: Carolyn Cowan/Mongabay"
-  },
-  {
-   "id": "ehioghae-recorde-200m",
-   "titulo": "Atleta de 15 anos quebra recorde australiano que durava desde 1968",
-   "resumo": "Charlotte Ehioghae correu os 200 metros em 22s53 num campeonato escolar em Perth. A marca supera o recorde sub-20 da Austrália, de 22s74, estabelecido nos Jogos Olímpicos da Cidade do México.",
-   "categoria": "sociedade",
-   "regiao": "Perth",
-   "data": "2026-12-05",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-05/charlotte-ehioghae-breaks-australian-junior-200m-record/107465124",
-   "pais": "Austrália",
-   "lat": -31.95,
-   "lon": 115.86,
-   "i18n": {
-    "es": {
-     "titulo": "Una atleta de 15 años bate un récord australiano vigente desde 1968",
-     "resumo": "Charlotte Ehioghae corrió los 200 metros en 22,53 en un campeonato escolar en Perth. La marca supera el récord sub-20 de Australia, de 22,74, logrado en los Juegos Olímpicos de México.",
-     "regiao": "Perth",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "15-year-old sprinter breaks an Australian record that stood since 1968",
-     "resumo": "Charlotte Ehioghae ran the 200m in 22.53 seconds at a schools championship in Perth. That beats Australia's under-20 record of 22.74, set at the 1968 Mexico City Olympics.",
-     "regiao": "Perth",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/578726cc641f434181e1bfe9315f1abd?impolicy=wcms_watermark_news&cropH=342&cropW=608&xPos=0&yPos=15&width=862&height=485&imformat=generic",
-   "credito": "Foto: Australian Athletics/divulgação"
-  },
-  {
-   "id": "lagarto-deserto-indigenas",
-   "titulo": "Guardas indígenas acham novas populações de lagarto ameaçado na Austrália",
-   "resumo": "O plano de recuperação do lagarto tjakura é o primeiro da Austrália liderado por indígenas para uma espécie ameaçada. Os guardas encontraram novas populações, uma delas a mais de 200 km da mais próxima conhecida, e o controle de predadores reduziu à metade as visitas de gatos às tocas.",
-   "categoria": "animais",
-   "regiao": "Desertos do oeste",
-   "data": "2026-12-04",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
-   "pais": "Austrália",
-   "lat": -23.5,
-   "lon": 129.0,
-   "i18n": {
-    "es": {
-     "titulo": "Guardas indígenas hallan nuevas poblaciones de un lagarto amenazado en Australia",
-     "resumo": "El plan de recuperación del lagarto tjakura es el primero de Australia liderado por indígenas para una especie amenazada. Los guardas hallaron nuevas poblaciones, una a más de 200 km de la más cercana conocida, y el control de depredadores redujo a la mitad las visitas de gatos a las madrigueras.",
-     "regiao": "Desiertos del oeste",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Indigenous rangers find new populations of a threatened desert lizard",
-     "resumo": "The great desert skink's recovery plan is Australia's first Indigenous-led plan for a threatened species. Rangers have found new populations, one more than 200 km from the nearest known, and predator control halved cat visits to burrows in one park.",
-     "regiao": "Western deserts",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-960x800.jpg",
-   "credito": "Foto: Rachel Paltridge"
-  },
-  {
-   "id": "jubartes-voltam-rio",
-   "titulo": "Baleias-jubarte voltam em peso ao litoral do Rio, e a IA ajuda a contá-las",
-   "resumo": "A população de jubartes no Brasil passou de cerca de 3.400 em 2002 para cerca de 30 mil hoje, após a proibição da caça em 1987. No Rio, pesquisadores já catalogaram 315 baleias em dez anos, 75 delas identificadas por foto só em 2026.",
-   "categoria": "animais",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-03",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-   "pais": "Brasil",
-   "lat": -22.95,
-   "lon": -43.17,
-   "i18n": {
-    "es": {
-     "titulo": "Las ballenas jorobadas vuelven en masa a la costa de Río, y la IA ayuda a contarlas",
-     "resumo": "La población de jorobadas en Brasil pasó de unas 3.400 en 2002 a unas 30 mil hoy, tras la prohibición de la caza en 1987. En Río, los investigadores ya catalogaron 315 ballenas en diez años, 75 identificadas por foto solo en 2026.",
-     "regiao": "Río de Janeiro (RJ)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Humpback whales return in force to Rio's coast, with AI helping to count them",
-     "resumo": "Brazil's humpback population grew from about 3,400 in 2002 to about 30,000 today, after hunting was banned in 1987. In Rio, researchers have catalogued 315 whales over a decade, 75 photo-identified in 2026 alone.",
-     "regiao": "Rio de Janeiro (RJ)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-1200x800.jpg",
-   "credito": "Foto: owl1031/iNaturalist (CC BY-NC 4.0)"
-  },
-  {
-   "id": "pomada-glaucoma-ufmg",
-   "titulo": "Pomada criada na UFMG melhora resultado de cirurgia de glaucoma",
-   "resumo": "Num estudo com 66 olhos, a pomada de uso noturno após a cirurgia teve 85,4% de eficácia sem remédios extras, contra 52% no grupo controle. O trabalho ainda será publicado, e especialistas consideram o resultado promissor, mas inicial.",
-   "categoria": "saude",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-03",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7548032-pomada-desenvolvida-na-ufmg-melhora-resultados-de-cirurgia-de-glaucoma.html",
-   "pais": "Brasil",
-   "lat": -19.87,
-   "lon": -43.96,
-   "i18n": {
-    "es": {
-     "titulo": "Una pomada creada en la UFMG mejora los resultados de la cirugía de glaucoma",
-     "resumo": "En un estudio con 66 ojos, la pomada de uso nocturno tras la cirugía tuvo un 85,4% de eficacia sin fármacos extra, frente al 52% del grupo control. El trabajo aún se publicará y los expertos lo ven prometedor, pero inicial.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "UFMG ointment improves glaucoma surgery outcomes",
-     "resumo": "In a study of 66 eyes, a night-time ointment used after surgery achieved 85.4% success without extra drugs, against 52% in the control group. The work is yet to be published, and experts call it promising but early.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_glaucoma-68349857.jpg",
-   "credito": "Foto: PxHere/divulgação"
-  },
-  {
-   "id": "garrafas-por-mudas-fortaleza",
-   "titulo": "Fortaleza troca garrafas PET por mudas de plantas até 23 de dezembro",
-   "resumo": "Na Praça do Ferreira, uma garrafa de 2 litros vale uma muda. A campanha quer distribuir cerca de 75 mil mudas neste ano e já trocou 2,24 milhões desde 2007; as garrafas vão para reciclagem e geram desconto na conta de luz de uma associação.",
-   "categoria": "meio-ambiente",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-03",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/03/posto-faz-troca-de-garrafas-pet-por-mudas-de-plantas.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.53,
-   "i18n": {
-    "es": {
-     "titulo": "Fortaleza cambia botellas PET por plantines hasta el 23 de diciembre",
-     "resumo": "En la Praça do Ferreira, una botella de 2 litros vale un plantín. La campaña quiere repartir unos 75 mil este año y ya cambió 2,24 millones desde 2007; las botellas se reciclan y generan descuentos en la luz de una asociación.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fortaleza swaps plastic bottles for seedlings until 23 December",
-     "resumo": "In Praça do Ferreira, one 2-litre bottle earns one seedling. The campaign aims to hand out about 75,000 this year and has exchanged 2.24 million since 2007; the bottles are recycled into power-bill credits for a local charity.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/03/856x642/1_trocas_de_garrafas_por_mudas_de_plantas_11-43258905.jpg",
-   "credito": "Foto: Aurélio Alves/O Povo"
   }
  ]
 }
