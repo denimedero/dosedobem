@@ -1,8 +1,6 @@
 name: Instagram (Reel do dia)
 
 on:
-  push:
-    branches: [instagram-reel-automatico]   # teste temporário (não publica)
   schedule:
     - cron: "0 10 * * *"   # 7h em Brasília
   workflow_dispatch:
@@ -17,11 +15,11 @@ jobs:
   reel:
     runs-on: ubuntu-latest
     # No agendamento só publica com o interruptor IG_AUTO ligado (Settings > Secrets and variables > Actions > Variables)
-    if: github.event_name != 'schedule' || vars.IG_AUTO == 'on'
+    if: github.event_name == 'workflow_dispatch' || vars.IG_AUTO == 'on'
     steps:
       - uses: actions/checkout@v4
       - name: Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841440872775712"   # @dosedobemoficial
-        run: python3 tools/instagram.py "${{ github.event_name == 'schedule' && 'publicar' || inputs.modo || 'teste' }}"
+        run: python3 tools/instagram.py "${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}"
