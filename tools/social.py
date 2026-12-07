@@ -16,7 +16,7 @@ def main():
     dose = pick_dose(data["noticias"])
     wd = day.weekday()
     dia = ("o " if wd >= 5 else "a ") + DIAS[wd] + ("" if wd >= 5 else "-feira")
-    D = {"dose": [{k: n.get(k, "") for k in ("titulo", "resumo", "categoria", "regiao", "pais", "fonte")} for n in dose],
+    D = {"dose": [{k: n.get(k, "") for k in ("titulo", "resumo", "categoria", "regiao", "pais", "fonte", "img", "credito")} for n in dose],
          "saud": "Bom dia", "dia": dia,
          "dataTxt": f"{DIAS[wd].capitalize()}{'' if wd >= 5 else '-feira'}, {day.day} de {MESES[day.month-1]}"}
     os.makedirs(out, exist_ok=True)

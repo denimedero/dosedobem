@@ -34,6 +34,14 @@ h1 em{font-style:normal;color:var(--hl)}
 .dots{position:absolute;bottom:60px;left:var(--padx);display:flex;gap:10px}
 .dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}
 .dots i.a{background:var(--hl);width:36px;border-radius:6px}
+.ph{position:absolute;left:0;right:0;top:0;height:var(--ph);overflow:hidden;background:#EDEDE8}
+.ph img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
+.ph:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.25) 30%,rgba(0,0,0,0) 45%)}
+.ph:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:40%;z-index:1;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.ph .cr{position:absolute;right:28px;bottom:26px;z-index:2;font-size:20px;color:#6B6B66;max-width:60%;text-align:right}
+.hasph .brand{color:#fff;position:relative;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hasph .bars{z-index:2}.hasph .bars i{background:rgba(255,255,255,.35)}.hasph .bars i b{background:#fff}
+.hasph .lead{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><symbol id="sun" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#FFC21A"/><circle cx="32" cy="32" r="9.5" fill="#1B1400"/><g stroke="#1B1400" stroke-width="4" stroke-linecap="round"><path d="M32 10v7M32 47v7M10 32h7M47 32h7M16.4 16.4l5 5M42.6 42.6l5 5M16.4 47.6l5-5M42.6 21.4l5-5"/></g></symbol>
 <symbol id="sunk" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#1B1400"/><circle cx="32" cy="32" r="9.5" fill="#FFC21A"/><g stroke="#FFC21A" stroke-width="4" stroke-linecap="round"><path d="M32 10v7M32 47v7M10 32h7M47 32h7M16.4 16.4l5 5M42.6 42.6l5 5M16.4 47.6l5-5M42.6 21.4l5-5"/></g></symbol></svg>
@@ -44,7 +52,7 @@ const D=window.DATA;
 const H=FMT==="feed"?1350:1920, V=FMT!=="feed";
 const R=document.documentElement.style;
 R.setProperty("--h",H+"px");R.setProperty("--pad",V?"230px 90px 260px":"110px 90px");R.setProperty("--padx","90px");
-R.setProperty("--h1",V?"128px":"112px");R.setProperty("--hd",V?"84px":"72px");R.setProperty("--lead",V?"42px":"36px");
+R.setProperty("--ph",V?"780px":"600px");R.setProperty("--h1",V?"128px":"112px");R.setProperty("--hd",V?"84px":"72px");R.setProperty("--lead",V?"42px":"36px");
 const CAT={saude:"Saúde",ciencia:"Ciência",sociedade:"Sociedade","meio-ambiente":"Meio ambiente",animais:"Animais",tecnologia:"Tecnologia"};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const brand=k=>`<div class="brand a" data-d="0"><svg><use href="#${k||"sun"}"/></svg>Dose do Bem</div>`;
@@ -55,7 +63,8 @@ let html=`<section class="sc dark" id="s0"><div class="glow"></div>${brand()}<di
  <div class="eb a" data-d=".2">${esc(D.dataTxt)}</div>
  <h1 class="a" data-d=".35">${esc(D.saud)}!<br><em>${D.dose.length} notícias boas</em> para começar ${esc(D.dia)}.</h1>
  <p class="lead a" data-d=".9">${FMT==="feed"?"Arraste para o lado →":"Do Brasil e do mundo, em 30 segundos."}</p>${dots(0,N)}</section>`;
-D.dose.forEach((n,i)=>{html+=`<section class="sc" id="s${i+1}">${bars(i)}${brand()}<div class="sp"></div>
+D.dose.forEach((n,i)=>{const ph=n.img?`<div class="ph"><img src="${esc(n.img)}" alt="" onerror="const s=this.closest('section');s.classList.remove('hasph');this.parentNode.remove()">${n.credito?`<span class="cr">${esc(n.credito)}</span>`:""}</div>`:"";
+ html+=`<section class="sc${n.img?" hasph":""}" id="s${i+1}">${ph}${bars(i)}${brand()}<div class="sp"></div>
  <div class="num a" data-d=".1">${String(i+1).padStart(2,"0")} / ${String(D.dose.length).padStart(2,"0")}</div>
  <div class="chip a" data-d=".15" style="background:var(--${n.categoria})">${CAT[n.categoria]||n.categoria}</div>
  <div class="hd a" data-d=".3">${esc(n.titulo)}</div>
@@ -71,6 +80,7 @@ root.innerHTML=html;
 const ease=p=>1-Math.pow(1-p,3), cl=x=>Math.max(0,Math.min(1,x));
 function show(k,t,op){document.querySelectorAll(".sc").forEach(s=>s.classList.toggle("on",s.id==="s"+k));
  const s=document.getElementById("s"+k);s.style.opacity=op;
+ const im=s.querySelector(".ph img");if(im)im.style.transform=`scale(${1.02+.06*cl(t/5)})`;
  s.querySelectorAll(".a").forEach(e=>{const p=ease(cl((t-+e.dataset.d)/.5));e.style.opacity=p;e.style.transform=`translateY(${(1-p)*28}px)`;});}
 // reel timeline
 const TL=[3.2,...D.dose.map(()=>5),4.5];window.DUR=TL.reduce((a,b)=>a+b,0);window.NS=N;
