@@ -16,7 +16,7 @@ def main():
     dose = pick_dose(data["noticias"])
     wd = day.weekday()
     dia = ("o " if wd >= 5 else "a ") + DIAS[wd] + ("" if wd >= 5 else "-feira")
-    D = {"dose": [{k: n.get(k, "") for k in ("titulo", "resumo", "categoria", "regiao", "pais", "fonte")} for n in dose],
+    D = {"dose": [{k: n.get(k, "") for k in ("titulo", "resumo", "categoria", "regiao", "pais", "fonte", "img", "credito")} for n in dose],
          "saud": "Bom dia", "dia": dia,
          "dataTxt": f"{DIAS[wd].capitalize()}{'' if wd >= 5 else '-feira'}, {day.day} de {MESES[day.month-1]}"}
     os.makedirs(out, exist_ok=True)
@@ -35,8 +35,8 @@ def main():
                     "-profile:v", "high", "-pix_fmt", "yuv420p", "-crf", "27", "-c:a", "copy", "-movflags", "+faststart",
                     os.path.join(ROOT, "social", "reel.mp4")], check=True)
     lines = "\n".join(f"{i+1}. {n['titulo']}" for i, n in enumerate(dose))
-    tags = "#notíciasboas #boasnotícias #bomdia #dosedobem #otimismo"
-    ig = f"☀️ Bom dia! {len(dose)} notícias boas para começar {dia}:\n\n{lines}\n\nLeia todas, com a fonte original, no link da bio: {SITE}\nSalve e mande para alguém que precisa de uma notícia boa hoje 💛\n\n{tags}"
+    from instagram import legenda
+    ig = legenda(data)  # a mesma legenda que o robô publica no Instagram
     fb = f"☀️ Bom dia! {len(dose)} notícias boas para começar {dia}:\n\n{lines}\n\nLeia todas no site, sempre com o link da fonte: https://{SITE}"
     top = dose[0]["titulo"]
     x = f"☀️ Bom dia! {len(dose)} notícias boas para começar {dia}. Hoje tem: {top}\n\nLeia a dose completa 👉 https://{SITE}"

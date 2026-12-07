@@ -4,7 +4,9 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
 const DATA=JSON.parse(fs.readFileSync(dataF,'utf8'));fs.mkdirSync(out,{recursive:true});
 const url='file://'+path.join(__dirname,'templates.html');const b=await chromium.launch();
 async function pg(fmt,h){const p=await b.newPage({viewport:{width:1080,height:h}});
- await p.addInitScript(d=>{window.DATA=d},DATA);await p.goto(url+'?fmt='+fmt);await p.waitForTimeout(200);return p;}
+ await p.addInitScript(d=>{window.DATA=d},DATA);await p.goto(url+'?fmt='+fmt);
+ await p.evaluate(()=>Promise.all([...document.images].map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r;setTimeout(r,15000)}))));
+ await p.waitForTimeout(200);return p;}
 const feed=await pg('feed',1350);const n=await feed.evaluate(()=>NS);
 for(let k=0;k<n;k++){await feed.evaluate(k=>still(k),k);await feed.screenshot({path:`${out}/carrossel-${k+1}.png`});}
 const st=await pg('story',1920);
