@@ -34,10 +34,15 @@ def legenda(data):
             f"{chamada} Link na bio 👆 {SITE}\n\nQual delas te alegrou mais? Conta aqui 💛\n\n" + " ".join(tags))
 
 
+TOKEN_FB = os.environ.get("IG_TOKEN", "").startswith("EAA")  # token de usuário do sistema (login unificado)
+HOST = "https://graph.facebook.com/v23.0" if TOKEN_FB else API
+IG_ID = os.environ.get("IG_USER_ID", "me")  # id da conta do Instagram (obrigatório com token EAA)
+
+
 def call(method, path, **params):
     params["access_token"] = os.environ["IG_TOKEN"]
     body = urllib.parse.urlencode(params).encode()
-    url = f"{API}/{path}" if path.startswith("me") or path[0].isdigit() else path
+    url = f"{HOST}/{path}"
     if method == "GET":
         req = urllib.request.Request(url + "?" + body.decode())
     else:
@@ -53,8 +58,8 @@ def main():
     modo = sys.argv[1] if len(sys.argv) > 1 else "teste"
     data = json.load(open(os.path.join(ROOT, "noticias.json")))
     texto = legenda(data)
-    me = call("GET", "me", fields="user_id,username,account_type")
-    print(f"Conta: @{me.get('username')} ({me.get('account_type')})")
+    me = call("GET", IG_ID, fields="username,media_count")
+    print(f"Conta: @{me.get('username')} ({me.get('media_count')} posts)")
     hoje = datetime.datetime.now(BRT).date()
     if modo != "publicar":
         print("Modo teste: nada foi publicado.\n\nLegenda de hoje:\n" + texto)
@@ -62,14 +67,14 @@ def main():
     if data["atualizado"] != hoje.isoformat():
         print(f"Notícias ainda são de {data['atualizado']}; hoje é {hoje}. Não publiquei.")
         return
-    recentes = call("GET", "me/media", fields="timestamp,caption", limit=5).get("data", [])
+    recentes = call("GET", f"{IG_ID}/media", fields="timestamp,caption", limit=5).get("data", [])
     for m in recentes:
         t = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(BRT).date()
         if t == hoje and "#dosedobem" in (m.get("caption") or ""):
             print("O Reel de hoje já foi publicado. Nada a fazer.")
             return
     video = f"https://{SITE}/social/reel.mp4?v={hoje.isoformat()}"
-    c = call("POST", "me/media", media_type="REELS", video_url=video, caption=texto,
+    c = call("POST", f"{IG_ID}/media", media_type="REELS", video_url=video, caption=texto,
              share_to_feed="true", thumb_offset="2600")
     cid = c["id"]
     for _ in range(60):  # até 10 minutos
@@ -81,7 +86,7 @@ def main():
         time.sleep(10)
     else:
         raise SystemExit("O Instagram demorou demais para processar o vídeo.")
-    pub = call("POST", "me/media_publish", creation_id=cid)
+    pub = call("POST", f"{IG_ID}/media_publish", creation_id=cid)
     print(f"Publicado! id {pub.get('id')}")
 
 
