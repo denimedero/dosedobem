@@ -1,6 +1,298 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "noticias": [
+  {
+   "id": "bebedouros-animais-maranhao",
+   "titulo": "Estudante de 16 anos mantém bebedouros para animais silvestres no Maranhão",
+   "resumo": "Desde 2024, Eric Rian Medeiros abastece cinco pontos de água na mata durante a seca, com mais de 250 litros por semana. Câmeras já flagraram jaguatiricas, tamanduás e catetos bebendo nos recipientes.",
+   "categoria": "animais",
+   "regiao": "Cantanhede (MA)",
+   "data": "2026-12-04",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/planeta/meio-ambiente/estudante-de-16-anos-cria-bebedouros-para-animais-silvestres-no-interior-do-maranhao,a5fed2bed549ae6ff3e6e31efd6d507asyi7i9ob.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -3.63,
+   "lon": -44.38,
+   "i18n": {
+    "es": {
+     "titulo": "Un estudiante de 16 años mantiene bebederos para animales silvestres en Maranhão",
+     "resumo": "Desde 2024, Eric Rian Medeiros abastece cinco puntos de agua en el bosque durante la sequía, con más de 250 litros por semana. Las cámaras ya captaron ocelotes, osos hormigueros y pecaríes bebiendo.",
+     "regiao": "Cantanhede (MA)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "16-year-old keeps water stations for wild animals in Maranhão",
+     "resumo": "Since 2024, Eric Rian Medeiros has refilled five water points in the forest during the dry season, with more than 250 litres a week. Cameras have caught ocelots, anteaters and peccaries drinking there.",
+     "regiao": "Cantanhede (MA)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/01/homem-(2)-r17subvn88xi.png",
+   "credito": "Foto: Instagram/aventuras.na.mata"
+  },
+  {
+   "id": "cantareira-triplica",
+   "titulo": "Com chuvas constantes, Cantareira triplica a água guardada em um ano",
+   "resumo": "O sistema que abastece a Grande São Paulo tem cerca de 620 bilhões de litros, contra 198 bilhões um ano antes. Foi a maior recuperação de primavera desde o início dos registros, em 2000.",
+   "categoria": "meio-ambiente",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-05",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/sao-paulo/cantareira-volume-de-agua-armazenada-triplica-em-1-ano-com-chuva-constante",
+   "pais": "Brasil",
+   "lat": -23.1,
+   "lon": -46.4,
+   "i18n": {
+    "es": {
+     "titulo": "Con lluvias constantes, el Cantareira triplica el agua almacenada en un año",
+     "resumo": "El sistema que abastece al Gran São Paulo tiene unos 620 mil millones de litros, frente a 198 mil millones un año antes. Es la mayor recuperación de primavera desde que hay registros, en 2000.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Steady rain triples water stored in São Paulo's Cantareira system",
+     "resumo": "The system that supplies Greater São Paulo now holds about 620 billion litres, up from 198 billion a year earlier. It is the biggest spring recovery since records began in 2000.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/ZyUBbeAE2dD-ve_nffR2HLIVRjChLuSZ5KBlKwmeO8w/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/cantareira-etaguarau02.jpg",
+   "credito": "Foto: William Cardoso/Metrópoles"
+  },
+  {
+   "id": "cadernos-carolina-ufmg",
+   "titulo": "UFMG vai restaurar 17 cadernos com manuscritos de Carolina Maria de Jesus",
+   "resumo": "Em acordo com o Ministério da Cultura, a universidade fará a conservação e a digitalização dos cadernos da escritora ao longo de 24 meses, abrindo o acesso ao público. Depois, o material ganhará uma exposição.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-07",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/cultura/2026/12/7549999-ufmg-restaura-17-cadernos-com-manuscritos-de-carolina-maria-de-jesus.html",
+   "pais": "Brasil",
+   "lat": -19.87,
+   "lon": -43.96,
+   "i18n": {
+    "es": {
+     "titulo": "La UFMG restaurará 17 cuadernos manuscritos de Carolina Maria de Jesus",
+     "resumo": "En acuerdo con el Ministerio de Cultura, la universidad conservará y digitalizará los cuadernos de la escritora durante 24 meses y los abrirá al público. Después habrá una exposición.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "UFMG to restore 17 notebooks handwritten by Carolina Maria de Jesus",
+     "resumo": "Under an agreement with the Culture Ministry, the university will conserve and digitise the writer's notebooks over 24 months and open them to the public. An exhibition will follow.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/06/1000x1000/1_wmc2cjesusonline-68376880.jpg?20261206175738?20261206175738",
+   "credito": "Imagem: reprodução"
+  },
+  {
+   "id": "premio-inovacao-unesp-fraceto",
+   "titulo": "Pesquisador da Unesp vence prêmio nacional de inovação",
+   "resumo": "Leonardo Fraceto ficou em primeiro lugar no Prêmio Confap com herbicidas nanoencapsulados, que em laboratório funcionaram com doses até 80 vezes menores. A tecnologia já foi transferida para uma empresa nascida na universidade.",
+   "categoria": "ciencia",
+   "regiao": "Sorocaba (SP)",
+   "data": "2026-12-04",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/pesquisador-da-unesp-vence-premio-nacional-de-inovacao-empresarial/59748",
+   "pais": "Brasil",
+   "lat": -23.5,
+   "lon": -47.46,
+   "i18n": {
+    "es": {
+     "titulo": "Un investigador de la Unesp gana un premio nacional de innovación",
+     "resumo": "Leonardo Fraceto obtuvo el primer lugar en el Premio Confap con herbicidas nanoencapsulados que, en laboratorio, funcionaron con dosis hasta 80 veces menores. La tecnología ya pasó a una empresa surgida de la universidad.",
+     "regiao": "Sorocaba (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Unesp researcher wins national innovation award",
+     "resumo": "Leonardo Fraceto took first place in the Confap Prize for nano-encapsulated herbicides that worked in the lab at doses up to 80 times lower. The technology has been transferred to a university spin-off.",
+     "regiao": "Sorocaba (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agencia.fapesp.br/files/post/59748.jpg",
+   "credito": "Foto: arquivo pessoal"
+  },
+  {
+   "id": "gato-caixa-viaja-965km",
+   "titulo": "Gato entra em caixa de devolução e viaja quase mil km, mas volta para casa",
+   "resumo": "A gata Blueberry se escondeu numa caixa e foi parar a cerca de 965 km de casa, nos Estados Unidos. Um funcionário da transportadora a encontrou, e uma rede de resgate garantiu sua volta à família.",
+   "categoria": "animais",
+   "regiao": "Nebraska",
+   "data": "2026-12-05",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/vida-e-estilo/gato-entra-escondido-em-caixa-da-amazon-e-viaja-quase-mil-quilometros-pelos-eua,0dbea35c67bc94dab89acfc802f6a582uybgk1ls.html",
+   "pais": "Estados Unidos",
+   "lat": 41.26,
+   "lon": -95.93,
+   "i18n": {
+    "es": {
+     "titulo": "Un gato se mete en una caja de devolución, viaja casi mil km y vuelve a casa",
+     "resumo": "Blueberry se escondió en una caja y terminó a unos 965 km de casa, en Estados Unidos. Un empleado de la transportista lo encontró y una red de rescate garantizó su regreso a la familia.",
+     "regiao": "Nebraska",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Cat hides in a return box, travels nearly 1,000 km and makes it home",
+     "resumo": "Blueberry hid in a box and ended up about 965 km from home in the US. A delivery worker found the cat, and a rescue network arranged its return to the family.",
+     "regiao": "Nebraska",
+     "pais": "USA"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/05/gato-vb423vlofof5.png",
+   "credito": "Foto: reprodução/KFYR-TV"
+  },
+  {
+   "id": "coalas-voltam-brisbane",
+   "titulo": "De nenhum a mais de 25: coalas voltam a reserva de Brisbane",
+   "resumo": "Numa reserva onde ninguém via coalas havia mais de 20 anos, pesquisadores da Universidade de Queensland soltaram animais resgatados e saudáveis. A população passou de zero para mais de 25, e o método já é usado em outras áreas da cidade.",
+   "categoria": "animais",
+   "regiao": "Brisbane",
+   "data": "2026-12-07",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -27.57,
+   "lon": 152.94,
+   "i18n": {
+    "es": {
+     "titulo": "De cero a más de 25: los koalas vuelven a una reserva de Brisbane",
+     "resumo": "En una reserva donde nadie veía koalas desde hacía más de 20 años, investigadores de la Universidad de Queensland liberaron ejemplares rescatados y sanos. La población pasó de cero a más de 25 y el método ya se aplica en otras zonas.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "From zero to more than 25: koalas return to a Brisbane reserve",
+     "resumo": "At a reserve where no koala had been seen in over 20 years, University of Queensland researchers released healthy rescued animals. The population has grown from zero to more than 25, and the method is now used elsewhere in the city.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/185e9092b98a5549455937c43c8418c8?impolicy=wcms_watermark_news&cropH=864&cropW=1536&xPos=0&yPos=412&width=862&height=485&imformat=generic",
+   "credito": "Foto: Sean FitzGibbon"
+  },
+  {
+   "id": "macadamia-mais-antiga",
+   "titulo": "Jardim perto de Sydney pode ter a macadâmia cultivada mais antiga do mundo",
+   "resumo": "A árvore de cerca de 180 anos e 17 metros ainda dá frutos. Testes genéticos a ligaram a uma população selvagem quase desaparecida, e mudas feitas dela já foram plantadas em Brisbane.",
+   "categoria": "meio-ambiente",
+   "regiao": "Camden (Nova Gales do Sul)",
+   "data": "2026-12-07",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590",
+   "pais": "Austrália",
+   "lat": -34.05,
+   "lon": 150.7,
+   "i18n": {
+    "es": {
+     "titulo": "Un jardín cerca de Sídney podría tener la macadamia cultivada más antigua del mundo",
+     "resumo": "El árbol, de unos 180 años y 17 metros, todavía da frutos. Pruebas genéticas lo vincularon con una población silvestre casi desaparecida, y ya se plantaron esquejes en Brisbane.",
+     "regiao": "Camden (Nueva Gales del Sur)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Garden near Sydney may hold the world's oldest cultivated macadamia",
+     "resumo": "The roughly 180-year-old, 17-metre tree still bears nuts. Genetic tests linked it to a nearly vanished wild population, and cuttings have been planted in Brisbane.",
+     "regiao": "Camden (New South Wales)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/c7234746019ce82931c36aee67966009?impolicy=wcms_watermark_news&cropH=2797&cropW=4972&xPos=6&yPos=458&width=862&height=485&imformat=generic",
+   "credito": "Foto: Euan Mills"
+  },
+  {
+   "id": "predios-milao-casca-arroz",
+   "titulo": "Prédios populares de Milão ganham isolamento de casca de arroz e energia solar",
+   "resumo": "Quatro torres com 187 apartamentos receberam painéis externos de casca de arroz e palha e placas solares no telhado. Segundo a agência de habitação, a classificação energética subiu de G para A.",
+   "categoria": "meio-ambiente",
+   "regiao": "Milão",
+   "data": "2026-12-06",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/06/a-15m-green-renovation-meet-the-milan-pensioners-who-heat-their-homes-with-rice-waste-and-",
+   "pais": "Itália",
+   "lat": 45.44,
+   "lon": 9.15,
+   "i18n": {
+    "es": {
+     "titulo": "Edificios populares de Milán reciben aislamiento de cáscara de arroz y energía solar",
+     "resumo": "Cuatro torres con 187 viviendas recibieron paneles exteriores de cáscara de arroz y paja y placas solares en el techo. Según la agencia de vivienda, la calificación energética pasó de G a A.",
+     "regiao": "Milán",
+     "pais": "Italia"
+    },
+    "en": {
+     "titulo": "Milan social housing gets rice-husk insulation and solar power",
+     "resumo": "Four towers with 187 flats received exterior panels made of rice husks and straw plus rooftop solar. According to the housing agency, their energy rating jumped from G to A.",
+     "regiao": "Milan",
+     "pais": "Italy"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/11/77/1200x675_cmsv2_8c621a42-e771-5552-92ab-7ed41c0228b1-10021177.jpg",
+   "credito": "Foto: Beatrice Arenella/Ricehouse"
+  },
+  {
+   "id": "app-previne-enxaqueca",
+   "titulo": "Treino de 10 minutos por dia no celular ajuda a prevenir enxaqueca",
+   "resumo": "Num estudo norueguês com 279 adultos, quem usou um aplicativo de biofeedback com sensores teve quase um dia de enxaqueca a menos por mês. 44% reduziram as crises em pelo menos 30%, contra 30% no grupo de comparação.",
+   "categoria": "saude",
+   "regiao": "Noruega",
+   "data": "2026-12-05",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/05/smartphone-based-training-could-help-prevent-migraines-norwegian-study-finds",
+   "pais": "Noruega",
+   "lat": 63.43,
+   "lon": 10.39,
+   "i18n": {
+    "es": {
+     "titulo": "Un entrenamiento de 10 minutos al día en el móvil ayuda a prevenir la migraña",
+     "resumo": "En un estudio noruego con 279 adultos, quienes usaron una app de biofeedback con sensores tuvieron casi un día menos de migraña al mes. El 44% redujo las crisis al menos un 30%, frente al 30% del grupo de comparación.",
+     "regiao": "Noruega",
+     "pais": "Noruega"
+    },
+    "en": {
+     "titulo": "Ten minutes a day of phone-based training helps prevent migraines",
+     "resumo": "In a Norwegian trial of 279 adults, those using a biofeedback app with sensors had almost one fewer migraine day a month. 44% cut attacks by at least 30%, against 30% in the comparison group.",
+     "regiao": "Norway",
+     "pais": "Norway"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/02/99/1200x675_cmsv2_102e52d5-d856-5232-818e-cd9bebefceaf-10020299.jpg",
+   "credito": "Imagem: Canva"
+  },
+  {
+   "id": "aves-marfim-40-mil-anos",
+   "titulo": "Arqueólogos acham duas aves de marfim com 40 mil anos na Alemanha",
+   "resumo": "As miniaturas, de cerca de 2 centímetros, foram esculpidas em marfim de mamute e encontradas na caverna Hohle Fels. Podem ser do mesmo artista e foram eleitas o achado do ano; estão em exposição até abril de 2027.",
+   "categoria": "ciencia",
+   "regiao": "Jura da Suábia",
+   "data": "2026-12-05",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+   "pais": "Alemanha",
+   "lat": 48.38,
+   "lon": 9.75,
+   "i18n": {
+    "es": {
+     "titulo": "Arqueólogos hallan dos aves de marfil de 40 mil años en Alemania",
+     "resumo": "Las miniaturas, de unos 2 centímetros, se tallaron en marfil de mamut y se hallaron en la cueva Hohle Fels. Podrían ser del mismo artista y fueron elegidas hallazgo del año; se exhiben hasta abril de 2027.",
+     "regiao": "Jura de Suabia",
+     "pais": "Alemania"
+    },
+    "en": {
+     "titulo": "Archaeologists find two 40,000-year-old ivory birds in Germany",
+     "resumo": "The tiny figurines, about 2 cm long, were carved from mammoth ivory and found in Hohle Fels cave. They may be by the same artist, were named find of the year and are on show until April 2027.",
+     "regiao": "Swabian Jura",
+     "pais": "Germany"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/hohle-fels-bird-figurines.webp",
+   "credito": "Foto: Ralf Ehmann/Universidade de Tübingen"
+  },
   {
    "id": "escultura-usp-pessoas-com-deficiencia",
    "titulo": "USP ganha escultura de artista cego em homenagem às pessoas com deficiência",
@@ -11,7 +303,6 @@
    "fonte": "Jornal da USP",
    "url": "https://jornal.usp.br/diversidade/usp-ganha-escultura-em-homenagem-as-pessoas-com-deficiencia/",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -23.56,
    "lon": -46.73,
    "i18n": {
@@ -59,295 +350,6 @@
    },
    "img": "https://agencia.fapesp.br/files/post/59740.jpg",
    "credito": "Imagem: DC Studio/Magnific"
-  },
-  {
-   "id": "liga-jovem-sebrae-vencedores",
-   "titulo": "Rede de pesca biodegradável e Braille portátil vencem olimpíada de estudantes",
-   "resumo": "Na final nacional do Desafio Liga Jovem, que teve mais de 86 mil inscrições, venceram equipes de escolas públicas de Alagoas, Maranhão e Piauí. Os projetos incluem uma rede de pesca que se decompõe, um bioinseticida natural e um aparelho portátil de escrita em Braille.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-04",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/educacao/rede-de-pesca-biodegradavel-bioinseticida-e-braille-em-telas-conheca-os-projetos-de-estudantes-que-venceram-a-olimpiada-de-empreendedorismo-do-sebrae,1ddd00c5b042f203c6559b06891e24a2h8zkipt9.html",
-   "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Una red de pesca biodegradable y un Braille portátil ganan una olimpiada estudiantil",
-     "resumo": "En la final nacional del Desafío Liga Joven, con más de 86 mil inscripciones, ganaron equipos de escuelas públicas de Alagoas, Maranhão y Piauí. Los proyectos incluyen una red de pesca que se degrada, un bioinsecticida natural y un dispositivo portátil de escritura en Braille.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Biodegradable fishing net and portable Braille device win student contest",
-     "resumo": "At the national final of the Liga Jovem challenge, which drew over 86,000 entries, public school teams from Alagoas, Maranhão and Piauí won. Their projects include a degradable fishing net, a natural bio-insecticide and a portable Braille writing device.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/04/desafio-qxw2nx208m05.jpeg",
-   "credito": "Foto: Sebrae/Julia Prado/CJR Filmes"
-  },
-  {
-   "id": "operacao-acolhida-sete-anos",
-   "titulo": "Acolhida a venezuelanos em Roraima já levou 163 mil pessoas a novas cidades",
-   "resumo": "Em sete anos, a Operação Acolhida abrigou cerca de 200 mil venezuelanos e ajudou cerca de 163 mil a recomeçar em outros estados do Brasil. A ONU citou o programa como exemplo que outros países podem seguir.",
-   "categoria": "sociedade",
-   "regiao": "Roraima",
-   "data": "2026-12-04",
-   "fonte": "ONU News",
-   "url": "https://news.un.org/pt/story/2026/12/1855075",
-   "pais": "Brasil",
-   "lat": 2.82,
-   "lon": -60.67,
-   "i18n": {
-    "es": {
-     "titulo": "La acogida de venezolanos en Roraima ya llevó a 163 mil personas a nuevas ciudades",
-     "resumo": "En siete años, la Operación Acogida albergó a unos 200 mil venezolanos y ayudó a unos 163 mil a empezar de nuevo en otros estados de Brasil. La ONU citó el programa como ejemplo para otros países.",
-     "regiao": "Roraima",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil's welcome programme has resettled 163,000 Venezuelans across the country",
-     "resumo": "In seven years, Operation Welcome has sheltered about 200,000 Venezuelans and helped about 163,000 start over in other Brazilian states. The UN cited it as an example other countries can learn from.",
-     "regiao": "Roraima",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNICEF_Katarine%20Almeida_4.png/image770x420cropped.jpg",
-   "credito": "Foto: UNICEF/Katarine Almeida"
-  },
-  {
-   "id": "wetapunga-nova-zelandia",
-   "titulo": "Mais de 11 mil insetos gigantes soltos salvam espécie na Nova Zelândia",
-   "resumo": "Em 15 anos, zoológicos soltaram mais de 11 mil wētāpunga, um dos maiores insetos do mundo, em dez novos locais. Pelo menos quatro gerações já nasceram na natureza, e a espécie passou de 'em perigo' para 'em crescimento'.",
-   "categoria": "animais",
-   "regiao": "Auckland",
-   "data": "2026-12-04",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-   "pais": "Nova Zelândia",
-   "destaque": true,
-   "lat": -36.6,
-   "lon": 174.8,
-   "i18n": {
-    "es": {
-     "titulo": "Más de 11 mil insectos gigantes liberados salvan una especie en Nueva Zelanda",
-     "resumo": "En 15 años, zoológicos liberaron más de 11 mil wētāpunga, uno de los insectos más grandes del mundo, en diez nuevos lugares. Ya nacieron al menos cuatro generaciones en libertad y la especie pasó de 'en peligro' a 'en aumento'.",
-     "regiao": "Auckland",
-     "pais": "Nueva Zelanda"
-    },
-    "en": {
-     "titulo": "Over 11,000 giant insects released to save a New Zealand species",
-     "resumo": "Over 15 years, zoos released more than 11,000 wētāpunga, one of the world's largest insects, at ten new sites. At least four generations have been born in the wild, and the species moved from endangered to increasing.",
-     "regiao": "Auckland",
-     "pais": "New Zealand"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/wetapunga.webp",
-   "credito": "Foto: Auckland Zoo"
-  },
-  {
-   "id": "filhote-dingo-resgatado",
-   "titulo": "Viajantes salvam filhote de dingo soterrado no deserto australiano",
-   "resumo": "Um educador ambiental encontrou o filhote preso numa toca desabada, com os olhos e o nariz cheios de areia. Depois de limpá-lo com água, soltou o animal na sombra perto da mãe; um especialista disse que ele provavelmente não sobreviveria sozinho.",
-   "categoria": "animais",
-   "regiao": "Deserto Simpson",
-   "data": "2026-12-06",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-06/outback-adventurers-rescue-dingo-stuck-in-simpson-desert/107462574",
-   "pais": "Austrália",
-   "lat": -25.0,
-   "lon": 137.0,
-   "i18n": {
-    "es": {
-     "titulo": "Viajeros salvan a un cachorro de dingo enterrado en el desierto australiano",
-     "resumo": "Un educador ambiental halló al cachorro atrapado en una madriguera derrumbada, con los ojos y la nariz llenos de arena. Tras limpiarlo con agua, lo soltó a la sombra cerca de su madre; un experto dijo que probablemente no habría sobrevivido solo.",
-     "regiao": "Desierto de Simpson",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Travellers rescue dingo pup buried in Australian desert",
-     "resumo": "A wildlife educator found the pup trapped in a collapsed den, its eyes and nose clogged with sand. After cleaning it with water, he released it in the shade near its mother; an expert said it likely would not have survived alone.",
-     "regiao": "Simpson Desert",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/58f7b939359153c96c8a5d87da01dcfc?impolicy=wcms_watermark_news&cropH=1458&cropW=2592&xPos=0&yPos=2122&width=862&height=485&imformat=generic",
-   "credito": "Foto: Chris Wallace/@lakemaczoo"
-  },
-  {
-   "id": "trepang-groote-eylandt",
-   "titulo": "Pepino-do-mar abre novo futuro de trabalho para ilha aborígene",
-   "resumo": "Em Groote Eylandt, um negócio em território aborígene faz coleta controlada de trepang e já cria ostras e peixes. Com o fim previsto da mina local, donos tradicionais veem a atividade como fonte de empregos para a próxima geração.",
-   "categoria": "sociedade",
-   "regiao": "Groote Eylandt",
-   "data": "2026-12-06",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544",
-   "pais": "Austrália",
-   "lat": -14.0,
-   "lon": 136.6,
-   "i18n": {
-    "es": {
-     "titulo": "El pepino de mar abre un nuevo futuro laboral para una isla aborigen",
-     "resumo": "En Groote Eylandt, un negocio en territorio aborigen recolecta trepang con cuotas estrictas y ya cría ostras y peces. Ante el cierre previsto de la mina local, los dueños tradicionales lo ven como fuente de empleo para la próxima generación.",
-     "regiao": "Groote Eylandt",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Sea cucumbers offer a new future of work for an Aboriginal island",
-     "resumo": "On Groote Eylandt, a business on Aboriginal sea country harvests trepang under strict quotas and now also breeds oysters and fish. With the local mine due to close, traditional owners see it as a source of jobs for the next generation.",
-     "regiao": "Groote Eylandt",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/4c6f082451e47d40018e9f59dbeba774?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=33&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Michael Franchi"
-  },
-  {
-   "id": "renovaveis-superam-carvao",
-   "titulo": "Energias renováveis superam o carvão na eletricidade mundial",
-   "resumo": "Segundo o centro de estudos Ember, as fontes renováveis geraram cerca de 34% da eletricidade do planeta no ano passado, contra 33% do carvão, algo inédito em mais de um século. Elas também foram quase 86% da nova capacidade instalada.",
-   "categoria": "meio-ambiente",
-   "regiao": "Mundo",
-   "data": "2026-12-04",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/04/renewables-gain-ground-globally-despite-resistance-from-fossil-powered-countries",
-   "pais": "Mundo",
-   "i18n": {
-    "es": {
-     "titulo": "Las renovables superan al carbón en la electricidad mundial",
-     "resumo": "Según el centro de estudios Ember, las renovables generaron cerca del 34% de la electricidad del planeta el año pasado, frente al 33% del carbón, algo inédito en más de un siglo. También fueron casi el 86% de la nueva capacidad instalada.",
-     "regiao": "Mundo",
-     "pais": "Mundo"
-    },
-    "en": {
-     "titulo": "Renewables overtake coal in global electricity",
-     "resumo": "According to think tank Ember, renewables generated about 34% of the world's electricity last year against coal's 33%, a first in over a century. They also made up nearly 86% of new capacity added.",
-     "regiao": "World",
-     "pais": "World"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/01/71/1200x675_cmsv2_49dcc1b4-32d6-56de-840f-f9eb7924dbb6-10020171.jpg",
-   "credito": "Foto: AP"
-  },
-  {
-   "id": "transmissao-vertical-certificacao",
-   "titulo": "Recorde de cidades certificadas por evitar que mães passem infecções aos bebês",
-   "resumo": "Doze estados, o Distrito Federal e 104 municípios foram reconhecidos por avanços contra a transmissão de HIV, sífilis e outras infecções de mãe para filho, o maior número desde 2017. Com isso, as áreas certificadas somam cerca de 84% da população do país.",
-   "categoria": "saude",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-04",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes",
-   "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Récord de ciudades certificadas por evitar que las madres transmitan infecciones a sus bebés",
-     "resumo": "Doce estados, el Distrito Federal y 104 municipios fueron reconocidos por avanzar contra la transmisión de VIH, sífilis y otras infecciones de madre a hijo, la cifra más alta desde 2017. Las zonas certificadas ya suman cerca del 84% de la población.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Record number of Brazilian places certified for stopping mother-to-baby infections",
-     "resumo": "Twelve states, the Federal District and 104 municipalities were recognised for progress against mother-to-child transmission of HIV, syphilis and other infections, the most since 2017. Certified areas now cover about 84% of Brazil's population.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes/transmissao-vertical-de-infeccoes-htvl.jpg/@@images/f378a052-ec4b-47da-a115-c536cd2caeb8.jpeg",
-   "credito": "Foto: Zeca Miranda/MS"
-  },
-  {
-   "id": "ubs-yanomami-barcelos",
-   "titulo": "Comunidade yanomami ganha unidade de saúde movida a energia solar",
-   "resumo": "A nova unidade básica de saúde indígena de Ajuricaba, em Barcelos (AM), tem 15 salas, painéis solares e caixa d'água elevada. Deve atender cerca de 112 indígenas e foi construída em parceria com uma ONG.",
-   "categoria": "saude",
-   "regiao": "Barcelos (AM)",
-   "data": "2026-12-04",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am",
-   "pais": "Brasil",
-   "lat": -0.97,
-   "lon": -62.92,
-   "i18n": {
-    "es": {
-     "titulo": "Una comunidad yanomami recibe un centro de salud con energía solar",
-     "resumo": "La nueva unidad básica de salud indígena de Ajuricaba, en Barcelos (Amazonas), tiene 15 salas, paneles solares y tanque de agua elevado. Atenderá a unas 112 personas indígenas y se construyó con una ONG.",
-     "regiao": "Barcelos (AM)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Yanomami community gets a solar-powered health clinic",
-     "resumo": "The new Indigenous primary health unit in Ajuricaba, Barcelos (Amazonas), has 15 rooms, solar panels and a raised water tank. It is expected to serve about 112 Indigenous people and was built with an NGO partner.",
-     "regiao": "Barcelos (AM)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am/nova-ubs-populacao-yanomami.jpg/@@images/cb7ea460-12bd-4ebf-8088-fef1aacb679f.jpeg",
-   "credito": "Foto: Ana Fabyely Kams"
-  },
-  {
-   "id": "imagem-sacra-devolvida-mg",
-   "titulo": "Imagem sacra do século 18 achada em leilão volta para igreja de Minas",
-   "resumo": "Uma escultura de São Vicente Férrer apareceu num site de leilões e foi reconhecida graças à denúncia de um morador. O Ministério Público de Minas devolveu a peça à igreja matriz durante a festa da padroeira.",
-   "categoria": "sociedade",
-   "regiao": "Conceição da Barra de Minas (MG)",
-   "data": "2026-12-04",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/minas-gerais/imagem-sacra-do-seculo-xviii-e-achada-em-leilao-e-devolvida-a-igreja-de-mg",
-   "pais": "Brasil",
-   "lat": -21.13,
-   "lon": -44.47,
-   "i18n": {
-    "es": {
-     "titulo": "Una imagen sacra del siglo XVIII hallada en una subasta vuelve a una iglesia de Minas",
-     "resumo": "Una escultura de San Vicente Ferrer apareció en un sitio de subastas y fue reconocida gracias a la denuncia de un vecino. La Fiscalía de Minas Gerais la devolvió a la iglesia durante la fiesta patronal.",
-     "regiao": "Conceição da Barra de Minas (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "18th-century sacred statue found at auction returns to a Minas Gerais church",
-     "resumo": "A sculpture of Saint Vincent Ferrer appeared on an auction website and was recognised thanks to a resident's tip. State prosecutors returned it to the parish church during the patron saint's festival.",
-     "regiao": "Conceição da Barra de Minas (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/AINiM7ZzV3uRll9QVRhl-zZ-Hsu84FTlHCnSyPG485Q/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/metadinha-2x-1796389694330.jpg",
-   "credito": "Foto: Laura Dias/MPMG"
-  },
-  {
-   "id": "focas-desenroladas-namibia",
-   "titulo": "ONG da Namíbia já livrou mais de 6 mil focas presas em redes de pesca",
-   "resumo": "A Ocean Conservation Namibia patrulha as colônias de Pelican Point três manhãs por semana para soltar focas enroscadas em lixo e equipamentos de pesca. Só em 2025 foram mais de mil animais libertados.",
-   "categoria": "animais",
-   "regiao": "Walvis Bay",
-   "data": "2026-12-03",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
-   "pais": "Namíbia",
-   "lat": -22.89,
-   "lon": 14.43,
-   "i18n": {
-    "es": {
-     "titulo": "Una ONG de Namibia ya liberó a más de 6 mil focas atrapadas en redes",
-     "resumo": "Ocean Conservation Namibia patrulla las colonias de Pelican Point tres mañanas por semana para soltar focas enredadas en basura y aparejos de pesca. Solo en 2025 liberó a más de mil animales.",
-     "regiao": "Walvis Bay",
-     "pais": "Namibia"
-    },
-    "en": {
-     "titulo": "Namibian group has freed more than 6,000 seals from fishing gear",
-     "resumo": "Ocean Conservation Namibia patrols the Pelican Point colonies three mornings a week to cut seals free from debris and fishing gear. In 2025 alone it freed more than 1,000 animals.",
-     "regiao": "Walvis Bay",
-     "pais": "Namibia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-1200x800.jpg",
-   "credito": "Foto: Carolyn Cowan/Mongabay"
   }
  ]
 }
