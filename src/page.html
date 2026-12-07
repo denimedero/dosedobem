@@ -33,7 +33,8 @@ button{font-family:inherit}
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
 .logo{display:flex;align-items:center;gap:9px;font:600 1.05rem var(--display);letter-spacing:-.03em;color:var(--ink);text-decoration:none}
-.logo svg{width:24px;height:24px;flex:none;color:var(--ink)}
+.logo svg{width:28px;height:28px;flex:none;color:var(--ink)}
+.logo .eyes{transform-box:fill-box;transform-origin:50% 50%}
 .navr{display:flex;align-items:center;gap:6px}
 .streak{display:flex;align-items:center;gap:6px;font:500 .74rem var(--mono);color:var(--muted);padding:6px 10px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
 .streak i{width:7px;height:7px;border-radius:50%;background:var(--sun)}
@@ -269,7 +270,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,96px);padding-
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:500;font-size:.9rem;transition:transform .3s;z-index:50;max-width:calc(100% - 32px)}
 .toast{visibility:hidden}
 .toast.show{transform:translate(-50%,0);visibility:visible}
-@media (prefers-reduced-motion:no-preference){.logo .rays{transform-origin:12px 12px;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+@media (prefers-reduced-motion:no-preference){.logo .rays{transform-origin:12px 12px;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.logo .eyes{animation:blink 5.5s infinite}@keyframes blink{0%,91%,97%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}.logo:hover .eyes{animation-duration:1.2s}}
 
 .st{position:fixed;inset:0;z-index:40;background:#000;display:flex;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
 .sframe{position:relative;width:100%;max-width:480px;height:100%;background:var(--cc);color:#fff;overflow:hidden;transition:background .3s}
@@ -390,7 +391,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,96px);padding-
 <nav class="nav gut" aria-label="Principal">
   <div class="in">
     <a class="logo" href="#" id="toTop" aria-label="Dose do Bem, início">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v2.6M12 19.9v2.6M1.5 12h2.6M19.9 12h2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g><circle cx="12" cy="12" r="5" fill="var(--sun)"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v2.6M12 19.9v2.6M1.5 12h2.6M19.9 12h2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g><circle cx="12" cy="12" r="6.1" fill="var(--sun)"/><g class="face" fill="var(--on-sun)"><g class="eyes"><ellipse cx="10.1" cy="11.2" rx=".85" ry="1"/><ellipse cx="13.9" cy="11.2" rx=".85" ry="1"/></g><path d="M9.9 13.4q2.1 1.9 4.2 0" fill="none" stroke="var(--on-sun)" stroke-width=".95" stroke-linecap="round"/></g></svg>
       <span data-t="brand">Dose do Bem</span>
     </a>
     <div class="navr">
@@ -551,7 +552,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,96px);padding-
   <div class="in">
     <div class="fgrid">
       <div class="fbrand">
-        <a class="logo" href="#" aria-label="Dose do Bem"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v2.6M12 19.9v2.6M1.5 12h2.6M19.9 12h2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g><circle cx="12" cy="12" r="5" fill="var(--sun)"/></svg><span data-t="brand">Dose do Bem</span></a>
+        <a class="logo" href="#" aria-label="Dose do Bem"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v2.6M12 19.9v2.6M1.5 12h2.6M19.9 12h2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g><circle cx="12" cy="12" r="6.1" fill="var(--sun)"/><g class="face" fill="var(--on-sun)"><g class="eyes"><ellipse cx="10.1" cy="11.2" rx=".85" ry="1"/><ellipse cx="13.9" cy="11.2" rx=".85" ry="1"/></g><path d="M9.9 13.4q2.1 1.9 4.2 0" fill="none" stroke="var(--on-sun)" stroke-width=".95" stroke-linecap="round"/></g></svg><span data-t="brand">Dose do Bem</span></a>
         <p data-t="fP">Notícias boas, checadas e com fonte. Uma dose por dia.</p>
       </div>
       <div class="fcol"><h4 data-t="fRead">Ler</h4><button type="button" data-goto="dose" data-t="today">Dose de hoje</button><a href="#noticias" data-t="fAll">Todas as notícias</a><a href="#boaacao" data-t="fBa">Boa ação do dia</a><a href="#rede" data-t="fNet">Rede do Bem</a><button type="button" data-goto="mapa" data-t="fMap">Mapa do bem</button></div>
