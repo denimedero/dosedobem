@@ -1,0 +1,24 @@
+name: Instagram (Reel do dia)
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 7h em Brasília
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "teste = só confere o token e mostra a legenda; publicar = publica o Reel de hoje"
+        type: choice
+        options: [teste, publicar]
+        default: teste
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    # No agendamento só publica com o interruptor IG_AUTO ligado (Settings > Secrets and variables > Actions > Variables)
+    if: github.event_name == 'workflow_dispatch' || vars.IG_AUTO == 'on'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 tools/instagram.py "${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}"
