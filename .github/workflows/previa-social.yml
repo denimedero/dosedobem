@@ -19,6 +19,8 @@ jobs:
       - run: |
           cd /tmp/previa && rm -f reel.mp4 && for f in *.png; do ffmpeg -loglevel error -y -i "$f" -vf scale=540:-1 "s-$f" && mv "s-$f" "$f"; done
           ffmpeg -loglevel error -y -ss 5.2 -i $GITHUB_WORKSPACE/social/reel.mp4 -frames:v 1 -vf scale=540:-1 quadro-5s.png
+          cp $GITHUB_WORKSPACE/social/reel.mp4 /tmp/reel-hoje.mp4
           git init -q && git checkout -q -b previa-social && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm previa
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" previa-social
+          cd $GITHUB_WORKSPACE && git add social/reel.mp4 && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Reel de hoje com fotos" && git push
