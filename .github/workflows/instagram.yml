@@ -3,6 +3,7 @@ name: Instagram (Reel do dia)
 on:
   schedule:
     - cron: "0 10 * * *"   # 7h em Brasília
+    - cron: "30 11 * * *"  # reserva, 8h30 (o GitHub às vezes atrasa ou pula; não publica duas vezes)
   workflow_dispatch:
     inputs:
       modo:
