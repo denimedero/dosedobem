@@ -1,6 +1,238 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "noticias": [
+  {
+   "id": "recorde-doacao-sangue-hemorio",
+   "titulo": "Mutirão no Hemorio bate recorde nacional com 615 bolsas de sangue",
+   "resumo": "A campanha, feita no aniversário de um canal esportivo, formou fila na rampa do hemocentro e trouxe muitos doadores de primeira viagem. O reforço chega antes das festas de fim de ano, quando as doações chegam a cair 30%.",
+   "categoria": "saude",
+   "regiao": "Rio de Janeiro (RJ)",
+   "data": "2026-12-06",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/saude/campanha-de-doacao-de-sangue-da-cazetv-com-hemorio-bate-recorde-nacional/",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -22.91,
+   "lon": -43.19,
+   "i18n": {
+    "es": {
+     "titulo": "Una jornada en el Hemorio bate el récord nacional con 615 bolsas de sangre",
+     "resumo": "La campaña, organizada por el aniversario de un canal deportivo, formó filas en el centro de sangre y atrajo a muchos donantes primerizos. El refuerzo llega antes de las fiestas, cuando las donaciones caen hasta un 30%.",
+     "regiao": "Río de Janeiro (RJ)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Rio blood drive sets a national record with 615 bags",
+     "resumo": "The campaign, held for a sports channel's anniversary, drew a queue at the blood centre and many first-time donors. The boost comes before the holidays, when donations can drop by up to 30%.",
+     "regiao": "Rio de Janeiro (RJ)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/05_12_2026_CazeTV-Hemorio_Fotos_RodrigoGorosito-12.jpg?w=1200&h=630&crop=1",
+   "credito": "Foto: Rodrigo Gorosito/SESRJ"
+  },
+  {
+   "id": "liderancas-indigenas-mulheres-ceara",
+   "titulo": "Ceará tem a maior proporção de mulheres à frente de comunidades indígenas",
+   "resumo": "Segundo levantamento do IBGE, 70 das 120 lideranças indígenas do estado são mulheres, ou 58%, o maior percentual do país. Nas terras demarcadas, elas são mais de três quartos dos líderes.",
+   "categoria": "sociedade",
+   "regiao": "Ceará",
+   "data": "2026-12-07",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/07/ce-tem-maior-percentual-de-liderancas-indigenas-femininas-do-pais.html",
+   "pais": "Brasil",
+   "lat": -3.74,
+   "lon": -38.65,
+   "i18n": {
+    "es": {
+     "titulo": "Ceará tiene la mayor proporción de mujeres al frente de comunidades indígenas",
+     "resumo": "Según un relevamiento del IBGE, 70 de los 120 liderazgos indígenas del estado son mujeres, el 58%, el porcentaje más alto del país. En las tierras demarcadas, superan las tres cuartas partes.",
+     "regiao": "Ceará",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Ceará has Brazil's highest share of women leading Indigenous communities",
+     "resumo": "According to an IBGE survey, 70 of the state's 120 Indigenous leaders are women, or 58%, the highest share in the country. In demarcated lands, women are more than three-quarters of leaders.",
+     "regiao": "Ceará",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2024/07/31/818x460/1_elmano___de___freitas___governador___assina___a___posse___de___146__professores____indigenas___128_-29383017.jpg",
+   "credito": "Foto ilustrativa: Fábio Lima/O Povo"
+  },
+  {
+   "id": "primeira-mulher-precursora-paraquedista",
+   "titulo": "Brasiliense é a primeira mulher a concluir curso de elite de paraquedistas",
+   "resumo": "A tenente Isadora Daniel de Pinho, de 26 anos, terminou o Curso de Precursor do Exército, que durou 24 semanas: de 32 alunos, só 12 concluíram. Ela cumpriu exatamente os mesmos padrões exigidos dos colegas.",
+   "categoria": "sociedade",
+   "regiao": "Rio de Janeiro (RJ)",
+   "data": "2026-12-06",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7542862-brasiliense-e-a-primeira-mulher-a-concluir-o-curso-de-precursor-paraquedista.html",
+   "pais": "Brasil",
+   "lat": -22.86,
+   "lon": -43.4,
+   "i18n": {
+    "es": {
+     "titulo": "Una joven de Brasilia es la primera mujer en completar un curso de élite paracaidista",
+     "resumo": "La teniente Isadora Daniel de Pinho, de 26 años, terminó el Curso de Precursor del Ejército, de 24 semanas: de 32 alumnos, solo 12 lo completaron. Cumplió exactamente los mismos estándares que sus compañeros.",
+     "regiao": "Río de Janeiro (RJ)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "First woman completes Brazil's elite paratrooper pathfinder course",
+     "resumo": "Lieutenant Isadora Daniel de Pinho, 26, finished the Army's 24-week pathfinder course, which only 12 of 32 students completed. She met exactly the same standards as her male peers.",
+     "regiao": "Rio de Janeiro (RJ)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/19/675x450/1_ed19112026--115-68264440.jpg?20261204210129?20261204210129",
+   "credito": "Foto: Ed Alves/CB/D.A Press"
+  },
+  {
+   "id": "lontras-voltam-seul",
+   "titulo": "Lontras voltam a Seul depois de dadas como extintas na cidade",
+   "resumo": "Pesquisadores contaram 27 lontras na capital sul-coreana em 2026, 80% a mais que quatro anos antes. A cidade removeu mais de 90% dos muros de concreto substituíveis nas margens e multiplicou as árvores ao longo dos rios.",
+   "categoria": "animais",
+   "regiao": "Seul",
+   "data": "2026-12-08",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+   "pais": "Coreia do Sul",
+   "destaque": true,
+   "lat": 37.53,
+   "lon": 126.98,
+   "i18n": {
+    "es": {
+     "titulo": "Las nutrias vuelven a Seúl tras darse por extintas en la ciudad",
+     "resumo": "Investigadores contaron 27 nutrias en la capital surcoreana en 2026, un 80% más que cuatro años antes. La ciudad retiró más del 90% de los muros de hormigón reemplazables de las orillas y multiplicó los árboles junto a los ríos.",
+     "regiao": "Seúl",
+     "pais": "Corea del Sur"
+    },
+    "en": {
+     "titulo": "Otters return to Seoul after being declared extinct in the city",
+     "resumo": "Researchers counted 27 otters in the South Korean capital in 2026, 80% more than four years earlier. The city removed over 90% of replaceable concrete riverbanks and greatly expanded waterside trees.",
+     "regiao": "Seoul",
+     "pais": "South Korea"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-1200x800.jpg",
+   "credito": "Foto: hangnamori/iNaturalist (CC BY-NC 4.0)"
+  },
+  {
+   "id": "caes-farejadores-museus",
+   "titulo": "Cães farejadores protegem acervos de museus contra pragas na Austrália",
+   "resumo": "Tarlie e Stan são treinados para achar besouros e traças que destroem tecidos e objetos históricos. Desde 2023, já inspecionaram mais de 25 mil peças, com 95% de acerto segundo a treinadora.",
+   "categoria": "animais",
+   "regiao": "Adelaide",
+   "data": "2026-12-08",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640",
+   "pais": "Austrália",
+   "lat": -34.93,
+   "lon": 138.6,
+   "i18n": {
+    "es": {
+     "titulo": "Perros rastreadores protegen colecciones de museos contra plagas en Australia",
+     "resumo": "Tarlie y Stan están entrenados para detectar escarabajos y polillas que destruyen telas y objetos históricos. Desde 2023 revisaron más de 25 mil piezas, con un 95% de acierto según su guía.",
+     "regiao": "Adelaida",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Sniffer dogs protect museum collections from pests in Australia",
+     "resumo": "Tarlie and Stan are trained to find beetles and moths that destroy textiles and historic objects. Since 2023 they have screened more than 25,000 items, with 95% accuracy according to their handler.",
+     "regiao": "Adelaide",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/363d103fefe96b4a96ef1a69028d3dc4?impolicy=wcms_watermark_news&cropH=2450&cropW=4356&xPos=0&yPos=227&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Ashlin Blieschke"
+  },
+  {
+   "id": "billie-cadela-70-brinquedos",
+   "titulo": "Cadela adotada de abrigo reconhece 70 brinquedos pelo nome",
+   "resumo": "Billie, uma mestiça de 5 anos, é a primeira cadela australiana reconhecida por um programa de pesquisa de uma universidade de Budapeste como 'aprendiz de palavras talentosa'. Só cerca de 70 cães no mundo têm esse título.",
+   "categoria": "animais",
+   "regiao": "Sydney",
+   "data": "2026-12-08",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350",
+   "pais": "Austrália",
+   "lat": -33.87,
+   "lon": 151.21,
+   "i18n": {
+    "es": {
+     "titulo": "Una perra adoptada de un refugio reconoce 70 juguetes por su nombre",
+     "resumo": "Billie, una mestiza de 5 años, es la primera perra australiana reconocida por un programa de investigación de una universidad de Budapest como 'aprendiz de palabras talentosa'. Solo unos 70 perros en el mundo tienen ese título.",
+     "regiao": "Sídney",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Rescue dog knows 70 toys by name",
+     "resumo": "Billie, a five-year-old cross-breed, is the first Australian dog recognised by a Budapest university research programme as a 'gifted word learner'. Only about 70 dogs worldwide hold that title.",
+     "regiao": "Sydney",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/e5d7c1e19c47c1a6f6b25bd1e11be0ca?impolicy=wcms_watermark_news&cropH=803&cropW=1428&xPos=0&yPos=57&width=862&height=485&imformat=generic",
+   "credito": "Foto: Katrina Bronar"
+  },
+  {
+   "id": "telescopio-roman-primeiras-imagens",
+   "titulo": "Novo telescópio da NASA divulga suas primeiras imagens do universo",
+   "resumo": "O Telescópio Espacial Roman, lançado em agosto, tem campo de visão mais de cem vezes maior que o do Hubble. As primeiras fotos mostram nebulosas e o centro da Via Láctea, e as observações científicas começam no mês que vem.",
+   "categoria": "ciencia",
+   "regiao": "Via Láctea",
+   "data": "2026-12-08",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
+   "pais": "Espaço",
+   "i18n": {
+    "es": {
+     "titulo": "El nuevo telescopio de la NASA publica sus primeras imágenes del universo",
+     "resumo": "El Telescopio Espacial Roman, lanzado en agosto, tiene un campo de visión más de cien veces mayor que el del Hubble. Las primeras fotos muestran nebulosas y el centro de la Vía Láctea; la ciencia comienza el mes próximo.",
+     "regiao": "Vía Láctea",
+     "pais": "Espacio"
+    },
+    "en": {
+     "titulo": "NASA's new Roman telescope releases its first images",
+     "resumo": "The Roman Space Telescope, launched in August, has a field of view more than 100 times wider than Hubble's. Its first photos show nebulae and the Milky Way's core, and science operations start next month.",
+     "regiao": "Milky Way",
+     "pais": "Space"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/45/13/1200x675_cmsv2_eabbe00e-1846-50a8-a24a-164e75988290-10024513.jpg",
+   "credito": "Imagem: NASA/STScI/Caltech/IPAC via AP"
+  },
+  {
+   "id": "cadeado-naufragio-gales",
+   "titulo": "Tomografia revela segredo de cadeado de naufrágio de 1583 sem abri-lo",
+   "resumo": "Pesquisadores da Universidade de Cardiff e do Museu do País de Gales reconstruíram o mecanismo interno de um cadeado de latão do século 16. Assim descobriram o código da peça, ANCE, sem danificá-la.",
+   "categoria": "ciencia",
+   "regiao": "País de Gales",
+   "data": "2026-12-05",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+   "pais": "Reino Unido",
+   "lat": 51.48,
+   "lon": -3.94,
+   "i18n": {
+    "es": {
+     "titulo": "Una tomografía revela el secreto de un candado de un naufragio de 1583 sin abrirlo",
+     "resumo": "Investigadores de la Universidad de Cardiff y del Museo de Gales reconstruyeron el mecanismo interno de un candado de latón del siglo XVI. Así descubrieron su código, ANCE, sin dañarlo.",
+     "regiao": "Gales",
+     "pais": "Reino Unido"
+    },
+    "en": {
+     "titulo": "Scans crack a 1583 shipwreck padlock's code without opening it",
+     "resumo": "Cardiff University and Museum Wales researchers rebuilt the inner workings of a 16th-century brass padlock using micro-CT. They found its code, ANCE, without damaging it.",
+     "regiao": "Wales",
+     "pais": "UK"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/ann-francis-treasure-hoard-brass-lock.webp",
+   "credito": "Foto: Amgueddfa Cymru"
+  },
   {
    "id": "bebedouros-animais-maranhao",
    "titulo": "Estudante de 16 anos mantém bebedouros para animais silvestres no Maranhão",
@@ -11,7 +243,6 @@
    "fonte": "Terra",
    "url": "https://www.terra.com.br/planeta/meio-ambiente/estudante-de-16-anos-cria-bebedouros-para-animais-silvestres-no-interior-do-maranhao,a5fed2bed549ae6ff3e6e31efd6d507asyi7i9ob.html",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -3.63,
    "lon": -44.38,
    "i18n": {
@@ -117,239 +348,6 @@
    },
    "img": "https://agencia.fapesp.br/files/post/59748.jpg",
    "credito": "Foto: arquivo pessoal"
-  },
-  {
-   "id": "gato-caixa-viaja-965km",
-   "titulo": "Gato entra em caixa de devolução e viaja quase mil km, mas volta para casa",
-   "resumo": "A gata Blueberry se escondeu numa caixa e foi parar a cerca de 965 km de casa, nos Estados Unidos. Um funcionário da transportadora a encontrou, e uma rede de resgate garantiu sua volta à família.",
-   "categoria": "animais",
-   "regiao": "Nebraska",
-   "data": "2026-12-05",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/vida-e-estilo/gato-entra-escondido-em-caixa-da-amazon-e-viaja-quase-mil-quilometros-pelos-eua,0dbea35c67bc94dab89acfc802f6a582uybgk1ls.html",
-   "pais": "Estados Unidos",
-   "lat": 41.26,
-   "lon": -95.93,
-   "i18n": {
-    "es": {
-     "titulo": "Un gato se mete en una caja de devolución, viaja casi mil km y vuelve a casa",
-     "resumo": "Blueberry se escondió en una caja y terminó a unos 965 km de casa, en Estados Unidos. Un empleado de la transportista lo encontró y una red de rescate garantizó su regreso a la familia.",
-     "regiao": "Nebraska",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Cat hides in a return box, travels nearly 1,000 km and makes it home",
-     "resumo": "Blueberry hid in a box and ended up about 965 km from home in the US. A delivery worker found the cat, and a rescue network arranged its return to the family.",
-     "regiao": "Nebraska",
-     "pais": "USA"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/05/gato-vb423vlofof5.png",
-   "credito": "Foto: reprodução/KFYR-TV"
-  },
-  {
-   "id": "coalas-voltam-brisbane",
-   "titulo": "De nenhum a mais de 25: coalas voltam a reserva de Brisbane",
-   "resumo": "Numa reserva onde ninguém via coalas havia mais de 20 anos, pesquisadores da Universidade de Queensland soltaram animais resgatados e saudáveis. A população passou de zero para mais de 25, e o método já é usado em outras áreas da cidade.",
-   "categoria": "animais",
-   "regiao": "Brisbane",
-   "data": "2026-12-07",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
-   "pais": "Austrália",
-   "destaque": true,
-   "lat": -27.57,
-   "lon": 152.94,
-   "i18n": {
-    "es": {
-     "titulo": "De cero a más de 25: los koalas vuelven a una reserva de Brisbane",
-     "resumo": "En una reserva donde nadie veía koalas desde hacía más de 20 años, investigadores de la Universidad de Queensland liberaron ejemplares rescatados y sanos. La población pasó de cero a más de 25 y el método ya se aplica en otras zonas.",
-     "regiao": "Brisbane",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "From zero to more than 25: koalas return to a Brisbane reserve",
-     "resumo": "At a reserve where no koala had been seen in over 20 years, University of Queensland researchers released healthy rescued animals. The population has grown from zero to more than 25, and the method is now used elsewhere in the city.",
-     "regiao": "Brisbane",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/185e9092b98a5549455937c43c8418c8?impolicy=wcms_watermark_news&cropH=864&cropW=1536&xPos=0&yPos=412&width=862&height=485&imformat=generic",
-   "credito": "Foto: Sean FitzGibbon"
-  },
-  {
-   "id": "macadamia-mais-antiga",
-   "titulo": "Jardim perto de Sydney pode ter a macadâmia cultivada mais antiga do mundo",
-   "resumo": "A árvore de cerca de 180 anos e 17 metros ainda dá frutos. Testes genéticos a ligaram a uma população selvagem quase desaparecida, e mudas feitas dela já foram plantadas em Brisbane.",
-   "categoria": "meio-ambiente",
-   "regiao": "Camden (Nova Gales do Sul)",
-   "data": "2026-12-07",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590",
-   "pais": "Austrália",
-   "lat": -34.05,
-   "lon": 150.7,
-   "i18n": {
-    "es": {
-     "titulo": "Un jardín cerca de Sídney podría tener la macadamia cultivada más antigua del mundo",
-     "resumo": "El árbol, de unos 180 años y 17 metros, todavía da frutos. Pruebas genéticas lo vincularon con una población silvestre casi desaparecida, y ya se plantaron esquejes en Brisbane.",
-     "regiao": "Camden (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Garden near Sydney may hold the world's oldest cultivated macadamia",
-     "resumo": "The roughly 180-year-old, 17-metre tree still bears nuts. Genetic tests linked it to a nearly vanished wild population, and cuttings have been planted in Brisbane.",
-     "regiao": "Camden (New South Wales)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/c7234746019ce82931c36aee67966009?impolicy=wcms_watermark_news&cropH=2797&cropW=4972&xPos=6&yPos=458&width=862&height=485&imformat=generic",
-   "credito": "Foto: Euan Mills"
-  },
-  {
-   "id": "predios-milao-casca-arroz",
-   "titulo": "Prédios populares de Milão ganham isolamento de casca de arroz e energia solar",
-   "resumo": "Quatro torres com 187 apartamentos receberam painéis externos de casca de arroz e palha e placas solares no telhado. Segundo a agência de habitação, a classificação energética subiu de G para A.",
-   "categoria": "meio-ambiente",
-   "regiao": "Milão",
-   "data": "2026-12-06",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/06/a-15m-green-renovation-meet-the-milan-pensioners-who-heat-their-homes-with-rice-waste-and-",
-   "pais": "Itália",
-   "lat": 45.44,
-   "lon": 9.15,
-   "i18n": {
-    "es": {
-     "titulo": "Edificios populares de Milán reciben aislamiento de cáscara de arroz y energía solar",
-     "resumo": "Cuatro torres con 187 viviendas recibieron paneles exteriores de cáscara de arroz y paja y placas solares en el techo. Según la agencia de vivienda, la calificación energética pasó de G a A.",
-     "regiao": "Milán",
-     "pais": "Italia"
-    },
-    "en": {
-     "titulo": "Milan social housing gets rice-husk insulation and solar power",
-     "resumo": "Four towers with 187 flats received exterior panels made of rice husks and straw plus rooftop solar. According to the housing agency, their energy rating jumped from G to A.",
-     "regiao": "Milan",
-     "pais": "Italy"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/11/77/1200x675_cmsv2_8c621a42-e771-5552-92ab-7ed41c0228b1-10021177.jpg",
-   "credito": "Foto: Beatrice Arenella/Ricehouse"
-  },
-  {
-   "id": "app-previne-enxaqueca",
-   "titulo": "Treino de 10 minutos por dia no celular ajuda a prevenir enxaqueca",
-   "resumo": "Num estudo norueguês com 279 adultos, quem usou um aplicativo de biofeedback com sensores teve quase um dia de enxaqueca a menos por mês. 44% reduziram as crises em pelo menos 30%, contra 30% no grupo de comparação.",
-   "categoria": "saude",
-   "regiao": "Noruega",
-   "data": "2026-12-05",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/05/smartphone-based-training-could-help-prevent-migraines-norwegian-study-finds",
-   "pais": "Noruega",
-   "lat": 63.43,
-   "lon": 10.39,
-   "i18n": {
-    "es": {
-     "titulo": "Un entrenamiento de 10 minutos al día en el móvil ayuda a prevenir la migraña",
-     "resumo": "En un estudio noruego con 279 adultos, quienes usaron una app de biofeedback con sensores tuvieron casi un día menos de migraña al mes. El 44% redujo las crisis al menos un 30%, frente al 30% del grupo de comparación.",
-     "regiao": "Noruega",
-     "pais": "Noruega"
-    },
-    "en": {
-     "titulo": "Ten minutes a day of phone-based training helps prevent migraines",
-     "resumo": "In a Norwegian trial of 279 adults, those using a biofeedback app with sensors had almost one fewer migraine day a month. 44% cut attacks by at least 30%, against 30% in the comparison group.",
-     "regiao": "Norway",
-     "pais": "Norway"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/02/99/1200x675_cmsv2_102e52d5-d856-5232-818e-cd9bebefceaf-10020299.jpg",
-   "credito": "Imagem: Canva"
-  },
-  {
-   "id": "aves-marfim-40-mil-anos",
-   "titulo": "Arqueólogos acham duas aves de marfim com 40 mil anos na Alemanha",
-   "resumo": "As miniaturas, de cerca de 2 centímetros, foram esculpidas em marfim de mamute e encontradas na caverna Hohle Fels. Podem ser do mesmo artista e foram eleitas o achado do ano; estão em exposição até abril de 2027.",
-   "categoria": "ciencia",
-   "regiao": "Jura da Suábia",
-   "data": "2026-12-05",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-   "pais": "Alemanha",
-   "lat": 48.38,
-   "lon": 9.75,
-   "i18n": {
-    "es": {
-     "titulo": "Arqueólogos hallan dos aves de marfil de 40 mil años en Alemania",
-     "resumo": "Las miniaturas, de unos 2 centímetros, se tallaron en marfil de mamut y se hallaron en la cueva Hohle Fels. Podrían ser del mismo artista y fueron elegidas hallazgo del año; se exhiben hasta abril de 2027.",
-     "regiao": "Jura de Suabia",
-     "pais": "Alemania"
-    },
-    "en": {
-     "titulo": "Archaeologists find two 40,000-year-old ivory birds in Germany",
-     "resumo": "The tiny figurines, about 2 cm long, were carved from mammoth ivory and found in Hohle Fels cave. They may be by the same artist, were named find of the year and are on show until April 2027.",
-     "regiao": "Swabian Jura",
-     "pais": "Germany"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/hohle-fels-bird-figurines.webp",
-   "credito": "Foto: Ralf Ehmann/Universidade de Tübingen"
-  },
-  {
-   "id": "escultura-usp-pessoas-com-deficiencia",
-   "titulo": "USP ganha escultura de artista cego em homenagem às pessoas com deficiência",
-   "resumo": "A obra em bronze de Rogério Ratão, que perdeu a visão aos 18 anos, foi inaugurada nos jardins da FAU-USP no Dia Internacional da Pessoa com Deficiência. Faz parte de um projeto que cria réplicas táteis dos monumentos da universidade.",
-   "categoria": "sociedade",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-04",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/diversidade/usp-ganha-escultura-em-homenagem-as-pessoas-com-deficiencia/",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
-   "i18n": {
-    "es": {
-     "titulo": "La USP recibe una escultura de un artista ciego en homenaje a las personas con discapacidad",
-     "resumo": "La obra en bronce de Rogério Ratão, que perdió la vista a los 18 años, se inauguró en los jardines de la FAU-USP en el Día Internacional de las Personas con Discapacidad. Forma parte de un proyecto que crea réplicas táctiles de los monumentos de la universidad.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "University of São Paulo unveils sculpture by blind artist honouring people with disabilities",
-     "resumo": "The bronze work by Rogério Ratão, who lost his sight at 18, was unveiled in the FAU-USP gardens on the International Day of Persons with Disabilities. It is part of a project making tactile replicas of the university's monuments.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261204_sentir-para-conhecer-estatua.jpg",
-   "credito": "Foto: Marcos Santos/USP Imagens"
-  },
-  {
-   "id": "ia-sem-retreino-ime-usp",
-   "titulo": "Método da USP corrige bajulação e grosseria de IAs sem novo treinamento",
-   "resumo": "Pesquisadores do IME-USP criaram uma técnica que ajusta diretamente o modelo para reduzir comportamentos como bajulação, invenção de fatos e grosseria. Em dois modelos abertos, a nota média desses problemas caiu de 83 para 3, sem perda de desempenho geral.",
-   "categoria": "tecnologia",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-03",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/metodo-ajusta-o-comportamento-de-ias-sem-exigir-novo-treinamento/59740",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
-   "i18n": {
-    "es": {
-     "titulo": "Un método de la USP corrige la adulación y la grosería de las IA sin reentrenarlas",
-     "resumo": "Investigadores del IME-USP crearon una técnica que ajusta directamente el modelo para reducir conductas como la adulación, la invención de datos y la grosería. En dos modelos abiertos, la puntuación media de esos problemas bajó de 83 a 3, sin perder rendimiento general.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "USP method curbs AI flattery and rudeness without retraining",
-     "resumo": "Researchers at USP's IME built a technique that edits a model directly to reduce behaviours like flattery, made-up facts and rudeness. In two open models, the average score for these problems fell from 83 to 3 with no loss of general performance.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59740.jpg",
-   "credito": "Imagem: DC Studio/Magnific"
   }
  ]
 }
