@@ -11,15 +11,42 @@ on:
         options: [teste, publicar]
         default: teste
 
+permissions:
+  contents: write
+
 jobs:
   reel:
     runs-on: ubuntu-latest
     # No agendamento só publica com o interruptor IG_AUTO ligado (Settings > Secrets and variables > Actions > Variables)
     if: github.event_name == 'workflow_dispatch' || vars.IG_AUTO == 'on'
+    env:
+      MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
     steps:
       - uses: actions/checkout@v4
+      # Refaz o Reel aqui, onde as fotos das notícias carregam (na rotina das 5h47 elas não carregam)
+      - uses: actions/setup-node@v4
+        if: env.MODO == 'publicar'
+        with: { node-version: 22 }
+      - name: Reel com fotos
+        if: env.MODO == 'publicar'
+        run: |
+          npm i --no-save playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+          sudo apt-get install -y ffmpeg fonts-inter fonts-jetbrains-mono >/dev/null
+          NODE_PATH=$PWD/node_modules python3 tools/social.py /tmp/kit
+          git add social/reel.mp4
+          if ! git diff --cached --quiet; then
+            git -c user.name=dosedobem-bot -c user.email=bot@users.noreply.github.com commit -qm "Reel do dia com fotos"
+            git push
+            # espera o site publicar o vídeo novo (até 10 min)
+            T=$(stat -c%s social/reel.mp4)
+            for i in $(seq 1 40); do
+              S=$(curl -sIL "https://dosedobem.com.br/social/reel.mp4?t=$RANDOM" | awk 'tolower($1)=="content-length:"{v=$2} END{print v+0}')
+              [ "$S" = "$T" ] && echo "Vídeo novo no ar." && break
+              sleep 15
+            done
+          fi
       - name: Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841440872775712"   # @dosedobemoficial
-        run: python3 tools/instagram.py "${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}"
+        run: python3 tools/instagram.py "$MODO"
