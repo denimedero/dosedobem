@@ -1,6 +1,10 @@
 name: Instagram (Reel do dia)
 
 on:
+  # Publica assim que a rotina da manhã sobe a edição nova (o horário agendado do GitHub atrasa muito)
+  push:
+    branches: [main]
+    paths: [noticias.json]
   schedule:
     - cron: "0 10 * * *"   # 7h em Brasília
     - cron: "30 11 * * *"  # reserva, 8h30 (o GitHub às vezes atrasa ou pula; não publica duas vezes)
@@ -18,10 +22,11 @@ permissions:
 jobs:
   reel:
     runs-on: ubuntu-latest
-    # No agendamento só publica com o interruptor IG_AUTO ligado (Settings > Secrets and variables > Actions > Variables)
+    # Automático (edição nova ou horário) só publica com o interruptor IG_AUTO ligado (Settings > Secrets and variables > Actions > Variables)
     if: github.event_name == 'workflow_dispatch' || vars.IG_AUTO == 'on'
+    concurrency: instagram
     env:
-      MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
+      MODO: ${{ github.event_name == 'workflow_dispatch' && inputs.modo || 'publicar' }}
     steps:
       - uses: actions/checkout@v4
       # Refaz o Reel aqui, onde as fotos das notícias carregam (na rotina das 5h47 elas não carregam)
