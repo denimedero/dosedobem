@@ -1,353 +1,380 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "noticias": [
   {
-   "id": "recorde-doacao-sangue-hemorio",
-   "titulo": "Mutirão no Hemorio bate recorde nacional com 615 bolsas de sangue",
-   "resumo": "A campanha, feita no aniversário de um canal esportivo, formou fila na rampa do hemocentro e trouxe muitos doadores de primeira viagem. O reforço chega antes das festas de fim de ano, quando as doações chegam a cair 30%.",
-   "categoria": "saude",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-06",
-   "fonte": "CNN Brasil",
-   "url": "https://www.cnnbrasil.com.br/saude/campanha-de-doacao-de-sangue-da-cazetv-com-hemorio-bate-recorde-nacional/",
+   "id": "cao-milagre-sobral",
+   "titulo": "Cão caramelo preso em tubulação é resgatado e ganha lar e nome: Milagre",
+   "resumo": "Em Sobral (CE), bombeiros cavaram até alcançar o cachorro, que tinha entrado num cano de drenagem de um bufê. Assustado mas saudável, ele foi adotado pela dona do local, que o batizou de Milagre.",
+   "categoria": "animais",
+   "regiao": "Sobral (CE)",
+   "data": "2026-12-08",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/sobral/2026/12/08/cao-caramelo-e-resgatado-apos-ficar-preso-em-tubulacao-de-esgoto.html",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -22.91,
-   "lon": -43.19,
+   "lat": -3.69,
+   "lon": -40.35,
    "i18n": {
     "es": {
-     "titulo": "Una jornada en el Hemorio bate el récord nacional con 615 bolsas de sangre",
-     "resumo": "La campaña, organizada por el aniversario de un canal deportivo, formó filas en el centro de sangre y atrajo a muchos donantes primerizos. El refuerzo llega antes de las fiestas, cuando las donaciones caen hasta un 30%.",
-     "regiao": "Río de Janeiro (RJ)",
+     "titulo": "Un perro atrapado en una tubería es rescatado y gana hogar y nombre: Milagro",
+     "resumo": "En Sobral (Ceará), los bomberos cavaron hasta llegar al perro, que se había metido en un caño de drenaje de un salón de fiestas. Asustado pero sano, fue adoptado por la dueña del lugar, que lo llamó Milagre.",
+     "regiao": "Sobral (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Rio blood drive sets a national record with 615 bags",
-     "resumo": "The campaign, held for a sports channel's anniversary, drew a queue at the blood centre and many first-time donors. The boost comes before the holidays, when donations can drop by up to 30%.",
-     "regiao": "Rio de Janeiro (RJ)",
+     "titulo": "Dog stuck in a drain pipe is rescued and gets a home and a name: Miracle",
+     "resumo": "In Sobral, Ceará, firefighters dug down to reach a dog that had crawled into a drainage pipe at a party venue. Scared but healthy, he was adopted by the owner, who named him Milagre (Miracle).",
+     "regiao": "Sobral (CE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/05_12_2026_CazeTV-Hemorio_Fotos_RodrigoGorosito-12.jpg?w=1200&h=630&crop=1",
-   "credito": "Foto: Rodrigo Gorosito/SESRJ"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/08/856x642/1_cao_caramelo_resgatado-43296439.jpg",
+   "credito": "Foto: reprodução/CBMCE"
   },
   {
-   "id": "liderancas-indigenas-mulheres-ceara",
-   "titulo": "Ceará tem a maior proporção de mulheres à frente de comunidades indígenas",
-   "resumo": "Segundo levantamento do IBGE, 70 das 120 lideranças indígenas do estado são mulheres, ou 58%, o maior percentual do país. Nas terras demarcadas, elas são mais de três quartos dos líderes.",
-   "categoria": "sociedade",
-   "regiao": "Ceará",
-   "data": "2026-12-07",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/07/ce-tem-maior-percentual-de-liderancas-indigenas-femininas-do-pais.html",
-   "pais": "Brasil",
-   "lat": -3.74,
-   "lon": -38.65,
-   "i18n": {
-    "es": {
-     "titulo": "Ceará tiene la mayor proporción de mujeres al frente de comunidades indígenas",
-     "resumo": "Según un relevamiento del IBGE, 70 de los 120 liderazgos indígenas del estado son mujeres, el 58%, el porcentaje más alto del país. En las tierras demarcadas, superan las tres cuartas partes.",
-     "regiao": "Ceará",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Ceará has Brazil's highest share of women leading Indigenous communities",
-     "resumo": "According to an IBGE survey, 70 of the state's 120 Indigenous leaders are women, or 58%, the highest share in the country. In demarcated lands, women are more than three-quarters of leaders.",
-     "regiao": "Ceará",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2024/07/31/818x460/1_elmano___de___freitas___governador___assina___a___posse___de___146__professores____indigenas___128_-29383017.jpg",
-   "credito": "Foto ilustrativa: Fábio Lima/O Povo"
-  },
-  {
-   "id": "primeira-mulher-precursora-paraquedista",
-   "titulo": "Brasiliense é a primeira mulher a concluir curso de elite de paraquedistas",
-   "resumo": "A tenente Isadora Daniel de Pinho, de 26 anos, terminou o Curso de Precursor do Exército, que durou 24 semanas: de 32 alunos, só 12 concluíram. Ela cumpriu exatamente os mesmos padrões exigidos dos colegas.",
-   "categoria": "sociedade",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-06",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7542862-brasiliense-e-a-primeira-mulher-a-concluir-o-curso-de-precursor-paraquedista.html",
-   "pais": "Brasil",
-   "lat": -22.86,
-   "lon": -43.4,
-   "i18n": {
-    "es": {
-     "titulo": "Una joven de Brasilia es la primera mujer en completar un curso de élite paracaidista",
-     "resumo": "La teniente Isadora Daniel de Pinho, de 26 años, terminó el Curso de Precursor del Ejército, de 24 semanas: de 32 alumnos, solo 12 lo completaron. Cumplió exactamente los mismos estándares que sus compañeros.",
-     "regiao": "Río de Janeiro (RJ)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "First woman completes Brazil's elite paratrooper pathfinder course",
-     "resumo": "Lieutenant Isadora Daniel de Pinho, 26, finished the Army's 24-week pathfinder course, which only 12 of 32 students completed. She met exactly the same standards as her male peers.",
-     "regiao": "Rio de Janeiro (RJ)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/19/675x450/1_ed19112026--115-68264440.jpg?20261204210129?20261204210129",
-   "credito": "Foto: Ed Alves/CB/D.A Press"
-  },
-  {
-   "id": "lontras-voltam-seul",
-   "titulo": "Lontras voltam a Seul depois de dadas como extintas na cidade",
-   "resumo": "Pesquisadores contaram 27 lontras na capital sul-coreana em 2026, 80% a mais que quatro anos antes. A cidade removeu mais de 90% dos muros de concreto substituíveis nas margens e multiplicou as árvores ao longo dos rios.",
+   "id": "nova-especie-siphonops-maria",
+   "titulo": "Nova espécie de anfíbio homenageia mulher escravizada que replantou a Floresta da Tijuca",
+   "resumo": "A cecília Siphonops maria, um anfíbio sem patas que vive sob a terra, foi descrita na Mata Atlântica do Rio. O nome lembra Maria, uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores na Tijuca no século 19.",
    "categoria": "animais",
-   "regiao": "Seul",
+   "regiao": "Rio de Janeiro (RJ)",
    "data": "2026-12-08",
    "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-   "pais": "Coreia do Sul",
-   "destaque": true,
-   "lat": 37.53,
-   "lon": 126.98,
+   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+   "pais": "Brasil",
+   "lat": -22.95,
+   "lon": -43.28,
    "i18n": {
     "es": {
-     "titulo": "Las nutrias vuelven a Seúl tras darse por extintas en la ciudad",
-     "resumo": "Investigadores contaron 27 nutrias en la capital surcoreana en 2026, un 80% más que cuatro años antes. La ciudad retiró más del 90% de los muros de hormigón reemplazables de las orillas y multiplicó los árboles junto a los ríos.",
-     "regiao": "Seúl",
-     "pais": "Corea del Sur"
+     "titulo": "Una nueva especie de anfibio honra a una mujer esclavizada que replantó el bosque de Tijuca",
+     "resumo": "La cecilia Siphonops maria, un anfibio sin patas que vive bajo tierra, fue descrita en la Mata Atlántica de Río. Su nombre recuerda a María, una de las 11 personas esclavizadas que plantaron más de 100 mil árboles en Tijuca en el siglo XIX.",
+     "regiao": "Río de Janeiro (RJ)",
+     "pais": "Brasil"
     },
     "en": {
-     "titulo": "Otters return to Seoul after being declared extinct in the city",
-     "resumo": "Researchers counted 27 otters in the South Korean capital in 2026, 80% more than four years earlier. The city removed over 90% of replaceable concrete riverbanks and greatly expanded waterside trees.",
-     "regiao": "Seoul",
-     "pais": "South Korea"
+     "titulo": "New amphibian species honours an enslaved woman who replanted Rio's Tijuca Forest",
+     "resumo": "The caecilian Siphonops maria, a legless burrowing amphibian, was described in Rio's Atlantic Forest. It is named for Maria, one of 11 enslaved people who planted more than 100,000 trees in Tijuca in the 19th century.",
+     "regiao": "Rio de Janeiro (RJ)",
+     "pais": "Brazil"
     }
    },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-1200x800.jpg",
-   "credito": "Foto: hangnamori/iNaturalist (CC BY-NC 4.0)"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08202312/c2-1200x800.jpg",
+   "credito": "Foto: Miguel Relvas Ugalde"
   },
   {
-   "id": "caes-farejadores-museus",
-   "titulo": "Cães farejadores protegem acervos de museus contra pragas na Austrália",
-   "resumo": "Tarlie e Stan são treinados para achar besouros e traças que destroem tecidos e objetos históricos. Desde 2023, já inspecionaram mais de 25 mil peças, com 95% de acerto segundo a treinadora.",
+   "id": "araras-lear-estabilidade",
+   "titulo": "Censo conta quase 2,5 mil araras-azuis-de-lear na Caatinga",
+   "resumo": "O levantamento do ICMBio encontrou 2.476 aves em 2026, mais de dez vezes as 228 do primeiro censo, em 2001. Os pesquisadores veem sinal de estabilidade e acharam três novos dormitórios da espécie, que segue ameaçada.",
    "categoria": "animais",
-   "regiao": "Adelaide",
-   "data": "2026-12-08",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640",
-   "pais": "Austrália",
-   "lat": -34.93,
-   "lon": 138.6,
+   "regiao": "Bahia",
+   "data": "2026-12-07",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7550483-araras-azuis-de-lear-apresenta-sinais-de-estabilidade-aponta-censo.html",
+   "pais": "Brasil",
+   "lat": -10.0,
+   "lon": -39.0,
    "i18n": {
     "es": {
-     "titulo": "Perros rastreadores protegen colecciones de museos contra plagas en Australia",
-     "resumo": "Tarlie y Stan están entrenados para detectar escarabajos y polillas que destruyen telas y objetos históricos. Desde 2023 revisaron más de 25 mil piezas, con un 95% de acierto según su guía.",
-     "regiao": "Adelaida",
-     "pais": "Australia"
+     "titulo": "Un censo cuenta casi 2.500 guacamayos de Lear en la Caatinga",
+     "resumo": "El relevamiento del ICMBio halló 2.476 aves en 2026, más de diez veces las 228 del primer censo, en 2001. Los investigadores ven señales de estabilidad y encontraron tres nuevos dormideros de la especie, que sigue amenazada.",
+     "regiao": "Bahía",
+     "pais": "Brasil"
     },
     "en": {
-     "titulo": "Sniffer dogs protect museum collections from pests in Australia",
-     "resumo": "Tarlie and Stan are trained to find beetles and moths that destroy textiles and historic objects. Since 2023 they have screened more than 25,000 items, with 95% accuracy according to their handler.",
-     "regiao": "Adelaide",
-     "pais": "Australia"
+     "titulo": "Census counts nearly 2,500 Lear's macaws in Brazil's Caatinga",
+     "resumo": "ICMBio's survey found 2,476 birds in 2026, more than ten times the 228 in the first census in 2001. Researchers see signs of stability and found three new roosts for the still-threatened species.",
+     "regiao": "Bahia",
+     "pais": "Brazil"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/363d103fefe96b4a96ef1a69028d3dc4?impolicy=wcms_watermark_news&cropH=2450&cropW=4356&xPos=0&yPos=227&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Ashlin Blieschke"
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/07/675x450/1_lear-s-macaw-anodorhynchus-leari--cropped--68382985.jpg",
+   "credito": "Foto: João Quental/Wikipédia"
   },
   {
-   "id": "billie-cadela-70-brinquedos",
-   "titulo": "Cadela adotada de abrigo reconhece 70 brinquedos pelo nome",
-   "resumo": "Billie, uma mestiça de 5 anos, é a primeira cadela australiana reconhecida por um programa de pesquisa de uma universidade de Budapeste como 'aprendiz de palavras talentosa'. Só cerca de 70 cães no mundo têm esse título.",
-   "categoria": "animais",
-   "regiao": "Sydney",
+   "id": "agricultura-biossalina-sume",
+   "titulo": "Água salobra vira plantação no sertão da Paraíba",
+   "resumo": "A Embrapa e o MCTI inauguraram em Sumé a primeira unidade que usa a água salgada que sobra da dessalinização para produzir alimentos e mudas. Cinquenta famílias da comunidade participam, e o projeto prevê 50 unidades no Nordeste até 2028.",
+   "categoria": "sociedade",
+   "regiao": "Sumé (PB)",
    "data": "2026-12-08",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350",
-   "pais": "Austrália",
-   "lat": -33.87,
-   "lon": 151.21,
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina",
+   "pais": "Brasil",
+   "lat": -7.67,
+   "lon": -36.88,
    "i18n": {
     "es": {
-     "titulo": "Una perra adoptada de un refugio reconoce 70 juguetes por su nombre",
-     "resumo": "Billie, una mestiza de 5 años, es la primera perra australiana reconocida por un programa de investigación de una universidad de Budapest como 'aprendiz de palabras talentosa'. Solo unos 70 perros en el mundo tienen ese título.",
-     "regiao": "Sídney",
-     "pais": "Australia"
+     "titulo": "El agua salobre se convierte en cultivo en el semiárido de Paraíba",
+     "resumo": "Embrapa y el MCTI inauguraron en Sumé la primera unidad que usa el agua salada sobrante de la desalinización para producir alimentos y plantines. Participan 50 familias y el proyecto prevé 50 unidades en el Nordeste hasta 2028.",
+     "regiao": "Sumé (PB)",
+     "pais": "Brasil"
     },
     "en": {
-     "titulo": "Rescue dog knows 70 toys by name",
-     "resumo": "Billie, a five-year-old cross-breed, is the first Australian dog recognised by a Budapest university research programme as a 'gifted word learner'. Only about 70 dogs worldwide hold that title.",
-     "regiao": "Sydney",
-     "pais": "Australia"
+     "titulo": "Brackish water turned into crops in Brazil's semi-arid Paraíba",
+     "resumo": "Embrapa and the Science Ministry opened in Sumé the first unit using leftover salty water from desalination to grow food and seedlings. Fifty local families take part, and 50 units are planned across the Northeast by 2028.",
+     "regiao": "Sumé (PB)",
+     "pais": "Brazil"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/e5d7c1e19c47c1a6f6b25bd1e11be0ca?impolicy=wcms_watermark_news&cropH=803&cropW=1428&xPos=0&yPos=57&width=862&height=485&imformat=generic",
-   "credito": "Foto: Katrina Bronar"
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina/@@download/image/sal_terra.jpeg",
+   "credito": "Foto: Embrapa/divulgação"
   },
   {
-   "id": "telescopio-roman-primeiras-imagens",
-   "titulo": "Novo telescópio da NASA divulga suas primeiras imagens do universo",
-   "resumo": "O Telescópio Espacial Roman, lançado em agosto, tem campo de visão mais de cem vezes maior que o do Hubble. As primeiras fotos mostram nebulosas e o centro da Via Láctea, e as observações científicas começam no mês que vem.",
-   "categoria": "ciencia",
-   "regiao": "Via Láctea",
+   "id": "atencao-primaria-colabora-aps",
+   "titulo": "Postos de saúde nas ilhas levam atendimento a 82% dos ribeirinhos no Pará",
+   "resumo": "Em Abaetetuba, a cobertura da atenção básica nas ilhas subiu de 10% para 82% em cinco anos, com nove unidades e um posto fluvial. A experiência está entre as 21 iniciativas reconhecidas por uma rede da Fiocruz e do Ministério da Saúde.",
+   "categoria": "saude",
+   "regiao": "Abaetetuba (PA)",
+   "data": "2026-12-07",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reconhece-21-experiencias-inovadoras-na-atencao-primaria",
+   "pais": "Brasil",
+   "lat": -1.72,
+   "lon": -48.88,
+   "i18n": {
+    "es": {
+     "titulo": "Puestos de salud en las islas llevan atención al 82% de los ribereños en Pará",
+     "resumo": "En Abaetetuba, la cobertura de atención primaria en las islas pasó del 10% al 82% en cinco años, con nueve unidades y un puesto fluvial. La experiencia está entre las 21 iniciativas reconocidas por una red de Fiocruz y el Ministerio de Salud.",
+     "regiao": "Abaetetuba (PA)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Island clinics bring care to 82% of river communities in Pará",
+     "resumo": "In Abaetetuba, primary care coverage on the islands rose from 10% to 82% in five years, with nine clinics and a floating unit. It is among 21 initiatives recognised by a Fiocruz and Health Ministry network.",
+     "regiao": "Abaetetuba (PA)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reconhece-21-experiencias-inovadoras-na-atencao-primaria/rede-colabora-aps-atencao-primaria-1.jpg/@@images/7ce16ef9-a8ad-4e3e-a164-b980075ee460.jpeg",
+   "credito": "Foto: Eduardo Levy/Colabora APS"
+  },
+  {
+   "id": "oleo-medicinal-premio-innovare",
+   "titulo": "Projeto que transforma maconha apreendida em óleo medicinal ganha prêmio nacional",
+   "resumo": "Em vez de incinerar a droga, o projeto da Justiça Federal, da UFRGS, da PF e do MPF extrai canabidiol para produzir óleo medicinal. A iniciativa venceu o Prêmio Innovare; a produção em larga escala ainda depende de novas etapas de validação.",
+   "categoria": "saude",
+   "regiao": "Porto Alegre (RS)",
+   "data": "2026-12-08",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/projeto-do-trf4-e-da-ufrgs-que-transforma-maconha-apreendida-em-oleo-medicinal-vence-premio-nacional,a8838270dd7380ffbda9029dc28a272fqw7dee8p.html",
+   "pais": "Brasil",
+   "lat": -30.03,
+   "lon": -51.22,
+   "i18n": {
+    "es": {
+     "titulo": "Un proyecto que convierte marihuana incautada en aceite medicinal gana un premio nacional",
+     "resumo": "En lugar de incinerar la droga, el proyecto de la Justicia Federal, la UFRGS, la Policía Federal y la Fiscalía extrae cannabidiol para producir aceite medicinal. Ganó el Premio Innovare; la producción a gran escala aún requiere validaciones.",
+     "regiao": "Porto Alegre (RS)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Project turning seized cannabis into medicinal oil wins national award",
+     "resumo": "Instead of burning seized cannabis, a project by Brazil's federal courts, UFRGS, police and prosecutors extracts cannabidiol to make medicinal oil. It won the Innovare Prize; large-scale production still needs further validation.",
+     "regiao": "Porto Alegre (RS)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/08/2080263006-padrao-de-publicacao-para-site-57.png",
+   "credito": "Imagem: reprodução/Porto Alegre 24 Horas"
+  },
+  {
+   "id": "medico-reencontra-paciente-recife",
+   "titulo": "Médico que abriu caminho para ambulância no trânsito reencontra paciente salva",
+   "resumo": "Em novembro, o médico Johny Barbosa correu entre os carros parados em Recife para liberar a passagem de uma ambulância. A paciente, Sara, teve alta dias depois e foi visitá-lo no hospital para agradecer.",
+   "categoria": "saude",
+   "regiao": "Recife (PE)",
+   "data": "2026-12-08",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/videos/medico-que-pediu-passagem-para-ambulancia-no-transito-reencontra-paciente-que-ajudou-a-salvar,b48743a1966291267bd4293124a22e34o6k22zbk.html",
+   "pais": "Brasil",
+   "lat": -8.05,
+   "lon": -34.88,
+   "i18n": {
+    "es": {
+     "titulo": "El médico que abrió paso a una ambulancia en el tráfico reencuentra a la paciente salvada",
+     "resumo": "En noviembre, el médico Johny Barbosa corrió entre los autos detenidos en Recife para abrir paso a una ambulancia. La paciente, Sara, recibió el alta días después y fue a visitarlo al hospital para agradecerle.",
+     "regiao": "Recife (PE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Doctor who cleared traffic for an ambulance meets the patient he helped save",
+     "resumo": "In November, doctor Johny Barbosa ran between stopped cars in Recife to clear the way for an ambulance. The patient, Sara, was discharged days later and visited him at the hospital to say thanks.",
+     "regiao": "Recife (PE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/08/medico-sem-txt-vf0x2cwlbl0w.jpg",
+   "credito": "Foto: Johny Barbosa/arquivo pessoal"
+  },
+  {
+   "id": "buraco-ozonio-fecha",
+   "titulo": "Buraco na camada de ozônio sobre a Antártida se fecha, e a perda ficou na média",
+   "resumo": "Segundo o serviço europeu Copernicus, o buraco se fechou em 5 de dezembro. Cerca de 99% das substâncias que destroem o ozônio já foram eliminadas, e a camada deve se recuperar sobre a Antártida até 2066.",
+   "categoria": "meio-ambiente",
+   "regiao": "Antártida",
    "data": "2026-12-08",
    "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
+   "url": "https://www.euronews.com/2026/12/08/encouraging-sign-antarcticas-near-record-ozone-hole-closes-as-the-polar-vortex-weakens",
+   "pais": "Antártida",
+   "lat": -75.0,
+   "lon": 0.0,
+   "i18n": {
+    "es": {
+     "titulo": "El agujero de ozono sobre la Antártida se cierra y la pérdida quedó en la media",
+     "resumo": "Según el servicio europeo Copernicus, el agujero se cerró el 5 de diciembre. Cerca del 99% de las sustancias que destruyen el ozono ya se eliminaron, y la capa debería recuperarse sobre la Antártida hacia 2066.",
+     "regiao": "Antártida",
+     "pais": "Antártida"
+    },
+    "en": {
+     "titulo": "Antarctic ozone hole closes, with ozone loss near average",
+     "resumo": "According to Europe's Copernicus service, the hole closed on 5 December. About 99% of ozone-depleting substances have been phased out, and the layer over Antarctica is expected to recover by 2066.",
+     "regiao": "Antarctica",
+     "pais": "Antarctica"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/54/11/1200x675_cmsv2_4aae4884-80a2-5427-aad9-996391dd40e9-10025411.jpg",
+   "credito": "Foto: Paul Summers/Unsplash"
+  },
+  {
+   "id": "bisoes-resgatados-polonia",
+   "titulo": "Bombeiros e voluntários salvam nove bisões atolados na Polônia",
+   "resumo": "Os animais estavam presos num pântano lamacento. Uma equipe de bombeiros, voluntários e guardas florestais usou cordas e guinchos e, depois de três horas, todos os nove voltaram para a floresta.",
+   "categoria": "animais",
+   "regiao": "Mirosławiec",
+   "data": "2026-12-08",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison",
+   "pais": "Polônia",
+   "destaque": true,
+   "lat": 53.35,
+   "lon": 16.08,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos y voluntarios salvan a nueve bisontes atascados en Polonia",
+     "resumo": "Los animales estaban atrapados en un pantano. Un equipo de bomberos, voluntarios y guardas forestales usó cuerdas y cabrestantes y, tras tres horas, los nueve volvieron al bosque.",
+     "regiao": "Mirosławiec",
+     "pais": "Polonia"
+    },
+    "en": {
+     "titulo": "Firefighters and volunteers free nine bison stuck in Polish mud",
+     "resumo": "The animals were trapped in a muddy swamp. A team of firefighters, volunteers and forestry workers used ropes and winches, and after three hours all nine returned to the woods.",
+     "regiao": "Mirosławiec",
+     "pais": "Poland"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/60/65/1200x675_cmsv2_89492046-4803-5aad-9de3-f59b0eb2651e-10026065.jpg",
+   "credito": "Imagem: Euronews"
+  },
+  {
+   "id": "meninos-surfistas-salvam-turista",
+   "titulo": "Meninos de 10 e 12 anos usam pranchas para salvar turista no mar",
+   "resumo": "Na Austrália Ocidental, Hendrix e Ryder viram uma turista presa numa corrente e remaram até ela, mantendo-a flutuando até a areia. O clube de salva-vidas local vai instalar boias de resgate de acesso público nas praias de risco.",
+   "categoria": "sociedade",
+   "regiao": "Denmark (Austrália Ocidental)",
+   "data": "2026-12-09",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-09/young-grommets-save-drowning-woman-in-ocean/107463132",
+   "pais": "Austrália",
+   "lat": -34.96,
+   "lon": 117.35,
+   "i18n": {
+    "es": {
+     "titulo": "Niños de 10 y 12 años usan sus tablas para salvar a una turista en el mar",
+     "resumo": "En Australia Occidental, Hendrix y Ryder vieron a una turista atrapada en una corriente y remaron hasta ella, manteniéndola a flote hasta la orilla. El club de socorristas instalará boyas de rescate de acceso público.",
+     "regiao": "Denmark (Australia Occidental)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Boys aged 10 and 12 use surfboards to save a tourist at sea",
+     "resumo": "In Western Australia, Hendrix and Ryder spotted a tourist caught in a rip and paddled out, keeping her afloat until they reached shore. The local lifesaving club will install public rescue tubes at risky beaches.",
+     "regiao": "Denmark (Western Australia)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/c64d2871e7a148eb0913751346bfac52?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC Great Southern/Andrew Chounding"
+  },
+  {
+   "id": "rovers-marte-recordes",
+   "titulo": "Robôs da NASA em Marte fecham o ano com recordes",
+   "resumo": "O Perseverance passou de 45 km rodados, a maior distância já percorrida por um veículo da NASA em outro planeta. O Curiosity vai se tornar a sonda há mais tempo em operação na superfície de outro planeta no dia 23 de dezembro.",
+   "categoria": "ciencia",
+   "regiao": "Marte",
+   "data": "2026-12-08",
+   "fonte": "NASA",
+   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
    "pais": "Espaço",
    "i18n": {
     "es": {
-     "titulo": "El nuevo telescopio de la NASA publica sus primeras imágenes del universo",
-     "resumo": "El Telescopio Espacial Roman, lanzado en agosto, tiene un campo de visión más de cien veces mayor que el del Hubble. Las primeras fotos muestran nebulosas y el centro de la Vía Láctea; la ciencia comienza el mes próximo.",
-     "regiao": "Vía Láctea",
+     "titulo": "Los robots de la NASA en Marte cierran el año con récords",
+     "resumo": "Perseverance superó los 45 km recorridos, la mayor distancia de un vehículo de la NASA en otro planeta. Curiosity se convertirá el 23 de diciembre en la nave que más tiempo ha operado en la superficie de otro planeta.",
+     "regiao": "Marte",
      "pais": "Espacio"
     },
     "en": {
-     "titulo": "NASA's new Roman telescope releases its first images",
-     "resumo": "The Roman Space Telescope, launched in August, has a field of view more than 100 times wider than Hubble's. Its first photos show nebulae and the Milky Way's core, and science operations start next month.",
-     "regiao": "Milky Way",
+     "titulo": "NASA's Mars rovers close out a year of records",
+     "resumo": "Perseverance passed 45 km driven, NASA's longest distance on another world. On 23 December, Curiosity will become the longest-operating spacecraft on another planet's surface.",
+     "regiao": "Mars",
      "pais": "Space"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/02/45/13/1200x675_cmsv2_eabbe00e-1846-50a8-a24a-164e75988290-10024513.jpg",
-   "credito": "Imagem: NASA/STScI/Caltech/IPAC via AP"
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+   "credito": "Foto: NASA/JPL-Caltech/MSSS"
   },
   {
-   "id": "cadeado-naufragio-gales",
-   "titulo": "Tomografia revela segredo de cadeado de naufrágio de 1583 sem abri-lo",
-   "resumo": "Pesquisadores da Universidade de Cardiff e do Museu do País de Gales reconstruíram o mecanismo interno de um cadeado de latão do século 16. Assim descobriram o código da peça, ANCE, sem danificá-la.",
+   "id": "atividade-curta-demencia",
+   "titulo": "Subir escadas e carregar compras com pressa ligado a menor risco de demência",
+   "resumo": "Num estudo com mais de 30 mil pessoas acompanhadas por cerca de sete anos, uns 2 minutos por dia de esforço intenso no cotidiano estiveram associados a 28% menos risco de demência. Os autores lembram que o estudo é observacional e não prova causa.",
+   "categoria": "saude",
+   "regiao": "Mundo",
+   "data": "2026-12-09",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/climbing-stairs-or-carrying-groceries-short-bursts-of-everyday-activity-could-help-protect",
+   "pais": "Mundo",
+   "i18n": {
+    "es": {
+     "titulo": "Subir escaleras y cargar la compra deprisa, ligado a menor riesgo de demencia",
+     "resumo": "En un estudio con más de 30 mil personas seguidas unos siete años, cerca de 2 minutos al día de esfuerzo intenso cotidiano se asociaron a un 28% menos de riesgo de demencia. Los autores aclaran que es observacional y no prueba causa.",
+     "regiao": "Mundo",
+     "pais": "Mundo"
+    },
+    "en": {
+     "titulo": "Short bursts of everyday activity linked to lower dementia risk",
+     "resumo": "In a study of over 30,000 people followed for about seven years, around 2 minutes a day of vigorous everyday activity was associated with 28% lower dementia risk. The authors note it is observational and does not prove cause.",
+     "regiao": "World",
+     "pais": "World"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/57/44/1200x675_cmsv2_9337ba2e-998e-5d63-8b0a-f167c61e4c9a-10025744.jpg",
+   "credito": "Imagem: Canva"
+  },
+  {
+   "id": "luz-reflexao-temporal-technion",
+   "titulo": "Físicos observam pela primeira vez a luz 'refletida no tempo'",
+   "resumo": "Uma equipe do Technion, em Israel, mudou as propriedades de um material em menos de oito femtossegundos e viu um eco de luz infravermelha voltar pelo caminho de entrada. O resultado foi publicado na revista Science.",
    "categoria": "ciencia",
-   "regiao": "País de Gales",
-   "data": "2026-12-05",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-   "pais": "Reino Unido",
-   "lat": 51.48,
-   "lon": -3.94,
+   "regiao": "Haifa",
+   "data": "2026-12-08",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/physics/time-reversal-waves-optical-light/",
+   "pais": "Israel",
+   "lat": 32.78,
+   "lon": 35.02,
    "i18n": {
     "es": {
-     "titulo": "Una tomografía revela el secreto de un candado de un naufragio de 1583 sin abrirlo",
-     "resumo": "Investigadores de la Universidad de Cardiff y del Museo de Gales reconstruyeron el mecanismo interno de un candado de latón del siglo XVI. Así descubrieron su código, ANCE, sin dañarlo.",
-     "regiao": "Gales",
-     "pais": "Reino Unido"
+     "titulo": "Físicos observan por primera vez la luz 'reflejada en el tiempo'",
+     "resumo": "Un equipo del Technion, en Israel, cambió las propiedades de un material en menos de ocho femtosegundos y vio un eco de luz infrarroja volver por el camino de entrada. El resultado se publicó en Science.",
+     "regiao": "Haifa",
+     "pais": "Israel"
     },
     "en": {
-     "titulo": "Scans crack a 1583 shipwreck padlock's code without opening it",
-     "resumo": "Cardiff University and Museum Wales researchers rebuilt the inner workings of a 16th-century brass padlock using micro-CT. They found its code, ANCE, without damaging it.",
-     "regiao": "Wales",
-     "pais": "UK"
+     "titulo": "Physicists observe light 'reflected in time' for the first time",
+     "resumo": "A Technion team in Israel switched a material's properties in under eight femtoseconds and saw an echo of infrared light travel back along its path. The result was published in Science.",
+     "regiao": "Haifa",
+     "pais": "Israel"
     }
    },
-   "img": "https://www.sciencedaily.com/images/1920/ann-francis-treasure-hoard-brass-lock.webp",
-   "credito": "Foto: Amgueddfa Cymru"
-  },
-  {
-   "id": "bebedouros-animais-maranhao",
-   "titulo": "Estudante de 16 anos mantém bebedouros para animais silvestres no Maranhão",
-   "resumo": "Desde 2024, Eric Rian Medeiros abastece cinco pontos de água na mata durante a seca, com mais de 250 litros por semana. Câmeras já flagraram jaguatiricas, tamanduás e catetos bebendo nos recipientes.",
-   "categoria": "animais",
-   "regiao": "Cantanhede (MA)",
-   "data": "2026-12-04",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/planeta/meio-ambiente/estudante-de-16-anos-cria-bebedouros-para-animais-silvestres-no-interior-do-maranhao,a5fed2bed549ae6ff3e6e31efd6d507asyi7i9ob.html",
-   "pais": "Brasil",
-   "lat": -3.63,
-   "lon": -44.38,
-   "i18n": {
-    "es": {
-     "titulo": "Un estudiante de 16 años mantiene bebederos para animales silvestres en Maranhão",
-     "resumo": "Desde 2024, Eric Rian Medeiros abastece cinco puntos de agua en el bosque durante la sequía, con más de 250 litros por semana. Las cámaras ya captaron ocelotes, osos hormigueros y pecaríes bebiendo.",
-     "regiao": "Cantanhede (MA)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "16-year-old keeps water stations for wild animals in Maranhão",
-     "resumo": "Since 2024, Eric Rian Medeiros has refilled five water points in the forest during the dry season, with more than 250 litres a week. Cameras have caught ocelots, anteaters and peccaries drinking there.",
-     "regiao": "Cantanhede (MA)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/01/homem-(2)-r17subvn88xi.png",
-   "credito": "Foto: Instagram/aventuras.na.mata"
-  },
-  {
-   "id": "cantareira-triplica",
-   "titulo": "Com chuvas constantes, Cantareira triplica a água guardada em um ano",
-   "resumo": "O sistema que abastece a Grande São Paulo tem cerca de 620 bilhões de litros, contra 198 bilhões um ano antes. Foi a maior recuperação de primavera desde o início dos registros, em 2000.",
-   "categoria": "meio-ambiente",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-05",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/sao-paulo/cantareira-volume-de-agua-armazenada-triplica-em-1-ano-com-chuva-constante",
-   "pais": "Brasil",
-   "lat": -23.1,
-   "lon": -46.4,
-   "i18n": {
-    "es": {
-     "titulo": "Con lluvias constantes, el Cantareira triplica el agua almacenada en un año",
-     "resumo": "El sistema que abastece al Gran São Paulo tiene unos 620 mil millones de litros, frente a 198 mil millones un año antes. Es la mayor recuperación de primavera desde que hay registros, en 2000.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Steady rain triples water stored in São Paulo's Cantareira system",
-     "resumo": "The system that supplies Greater São Paulo now holds about 620 billion litres, up from 198 billion a year earlier. It is the biggest spring recovery since records began in 2000.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/ZyUBbeAE2dD-ve_nffR2HLIVRjChLuSZ5KBlKwmeO8w/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/cantareira-etaguarau02.jpg",
-   "credito": "Foto: William Cardoso/Metrópoles"
-  },
-  {
-   "id": "cadernos-carolina-ufmg",
-   "titulo": "UFMG vai restaurar 17 cadernos com manuscritos de Carolina Maria de Jesus",
-   "resumo": "Em acordo com o Ministério da Cultura, a universidade fará a conservação e a digitalização dos cadernos da escritora ao longo de 24 meses, abrindo o acesso ao público. Depois, o material ganhará uma exposição.",
-   "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-07",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/cultura/2026/12/7549999-ufmg-restaura-17-cadernos-com-manuscritos-de-carolina-maria-de-jesus.html",
-   "pais": "Brasil",
-   "lat": -19.87,
-   "lon": -43.96,
-   "i18n": {
-    "es": {
-     "titulo": "La UFMG restaurará 17 cuadernos manuscritos de Carolina Maria de Jesus",
-     "resumo": "En acuerdo con el Ministerio de Cultura, la universidad conservará y digitalizará los cuadernos de la escritora durante 24 meses y los abrirá al público. Después habrá una exposición.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "UFMG to restore 17 notebooks handwritten by Carolina Maria de Jesus",
-     "resumo": "Under an agreement with the Culture Ministry, the university will conserve and digitise the writer's notebooks over 24 months and open them to the public. An exhibition will follow.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/06/1000x1000/1_wmc2cjesusonline-68376880.jpg?20261206175738?20261206175738",
-   "credito": "Imagem: reprodução"
-  },
-  {
-   "id": "premio-inovacao-unesp-fraceto",
-   "titulo": "Pesquisador da Unesp vence prêmio nacional de inovação",
-   "resumo": "Leonardo Fraceto ficou em primeiro lugar no Prêmio Confap com herbicidas nanoencapsulados, que em laboratório funcionaram com doses até 80 vezes menores. A tecnologia já foi transferida para uma empresa nascida na universidade.",
-   "categoria": "ciencia",
-   "regiao": "Sorocaba (SP)",
-   "data": "2026-12-04",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/pesquisador-da-unesp-vence-premio-nacional-de-inovacao-empresarial/59748",
-   "pais": "Brasil",
-   "lat": -23.5,
-   "lon": -47.46,
-   "i18n": {
-    "es": {
-     "titulo": "Un investigador de la Unesp gana un premio nacional de innovación",
-     "resumo": "Leonardo Fraceto obtuvo el primer lugar en el Premio Confap con herbicidas nanoencapsulados que, en laboratorio, funcionaron con dosis hasta 80 veces menores. La tecnología ya pasó a una empresa surgida de la universidad.",
-     "regiao": "Sorocaba (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Unesp researcher wins national innovation award",
-     "resumo": "Leonardo Fraceto took first place in the Confap Prize for nano-encapsulated herbicides that worked in the lab at doses up to 80 times lower. The technology has been transferred to a university spin-off.",
-     "regiao": "Sorocaba (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59748.jpg",
-   "credito": "Foto: arquivo pessoal"
+   "img": "https://assets.newatlas.com/dims4/default/355d01f/2147483647/strip/true/crop/2000x1050+0+225/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F0c%2F58%2Fa6a8e61340f89811319cf4038ee3%2Fwaves-light-reversal.jpg&na.image_optimisation=0",
+   "credito": "Ilustração: alex_west/Getty Images/Canva"
   }
  ]
 }
