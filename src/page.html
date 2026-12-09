@@ -51,6 +51,17 @@ button{font-family:inherit}
 .flang{display:flex;gap:14px;flex-wrap:wrap}
 .flang button{all:unset;cursor:pointer;color:inherit}
 .flang button[aria-current="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.igb{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:42px;min-width:42px;padding:0 11px;border-radius:999px;color:var(--ink);text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);font:500 .9rem var(--body);white-space:nowrap}
+.igb:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.igb svg{width:18px;height:18px;flex:none}
+.igb span{display:none}
+@media (min-width:1080px){.igb{padding:0 15px 0 13px}.igb span{display:inline}}
+@media (max-width:420px){.navr{gap:4px}.igb{height:38px;min-width:38px;padding:0}.logo{white-space:nowrap}.navr .bt.dark{padding:0 11px;font-size:.86rem}.nav .in{gap:8px}.logo{font-size:.98rem}}
+@media (max-width:380px){.navr .langsel{display:none}}
+.figl{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 16px 9px 12px;border-radius:999px;color:var(--ink);text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);font:500 .92rem var(--body)}
+.figl:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.figl svg{width:20px;height:20px;flex:none;color:var(--sun-ink,var(--ink))}
+.figl small{font:400 .76rem var(--mono);color:var(--muted)}
 @media (max-width:400px){.streak{display:none}}
 @media (min-width:640px){.navr .bt.ghost{display:inline-flex}}
 
@@ -397,6 +408,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,96px);padding-
     <div class="navr">
       <span class="streak" title="Dias seguidos que você abriu o Dose do Bem"><i></i><span id="streakN">1 dia</span></span>
       <label class="langsel"><span class="sr" data-t="langL">Idioma</span><select id="langSel"><option value="pt">PT</option><option value="es">ES</option><option value="en">EN</option></select></label>
+      <a class="igb" href="https://www.instagram.com/dosedobemoficial/" target="_blank" rel="noopener" aria-label="Siga o Dose do Bem no Instagram" title="@dosedobemoficial"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span data-t="igS">Siga no Instagram</span></a>
       <button type="button" class="bt ghost" id="openX" data-t="explore">Explorar</button>
       <button type="button" class="bt dark" id="openS2" data-t="today">Dose de hoje</button>
     </div>
@@ -554,6 +566,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,96px);padding-
       <div class="fbrand">
         <a class="logo" href="#" aria-label="Dose do Bem"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v2.6M12 19.9v2.6M1.5 12h2.6M19.9 12h2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g><circle cx="12" cy="12" r="6.1" fill="var(--sun)"/><g class="face" fill="var(--on-sun)"><g class="eyes"><ellipse cx="10.1" cy="11.2" rx=".85" ry="1"/><ellipse cx="13.9" cy="11.2" rx=".85" ry="1"/></g><path d="M9.9 13.4q2.1 1.9 4.2 0" fill="none" stroke="var(--on-sun)" stroke-width=".95" stroke-linecap="round"/></g></svg><span data-t="brand">Dose do Bem</span></a>
         <p data-t="fP">Notícias boas, checadas e com fonte. Uma dose por dia.</p>
+        <a class="figl" href="https://www.instagram.com/dosedobemoficial/" target="_blank" rel="noopener" aria-label="Siga o Dose do Bem no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span><span data-t="igF">Siga no Instagram</span> <small>@dosedobemoficial</small></span></a>
       </div>
       <div class="fcol"><h4 data-t="fRead">Ler</h4><button type="button" data-goto="dose" data-t="today">Dose de hoje</button><a href="#noticias" data-t="fAll">Todas as notícias</a><a href="#boaacao" data-t="fBa">Boa ação do dia</a><a href="#rede" data-t="fNet">Rede do Bem</a><button type="button" data-goto="mapa" data-t="fMap">Mapa do bem</button></div>
       <div class="fcol" id="fTemas"><h4>Temas</h4></div>
@@ -595,7 +608,7 @@ const CATN={
  es:{todas:"Todas",saude:"Salud",ciencia:"Ciencia",sociedade:"Sociedad","meio-ambiente":"Medio ambiente",animais:"Animales",tecnologia:"Tecnología"},
  en:{todas:"All",saude:"Health",ciencia:"Science",sociedade:"Society","meio-ambiente":"Environment",animais:"Animals",tecnologia:"Technology"}};
 const D={
- pt:{brand:"Dose do Bem",gm:"Bom dia",ga:"Boa tarde",ge:"Boa noite",day1:"1 dia",days:"{n} dias",streakT:"Dias seguidos que você abriu o Dose do Bem",
+ pt:{brand:"Dose do Bem",igA:"Siga o Dose do Bem no Instagram",gm:"Bom dia",ga:"Boa tarde",ge:"Boa noite",day1:"1 dia",days:"{n} dias",streakT:"Dias seguidos que você abriu o Dose do Bem",
   ed:"Edição de {d}",themes:"Temas",pick:"Escolha do editor",readOn:"Ler em",copyL:"Copiar para compartilhar",emptyCat:"Nenhuma notícia deste tema na edição de hoje.",
   read:"lidas",done:"Edição de hoje completa",shareT:"Vi no Dose do Bem, só notícias boas.",copied:"Copiado! Cole no WhatsApp ou onde quiser.",
   copyFail:"Não consegui copiar. Segure o título para selecionar.",soon:"O envio diário ainda está em preparação. Em breve!",n1:"notícia",nN:"notícias",
@@ -621,7 +634,7 @@ const D={
   q4:"¿Con qué frecuencia se actualiza?",a4:"La idea es tener una edición nueva cada día. Esta es la edición del <span id=\"faqDate\">día</span>.",
   q5:"¿Puedo compartir?",a5:"Puedes y debes. Cada noticia tiene un botón para compartir: genera una imagen lista para Historias y lleva directo a WhatsApp, X y Facebook. La dosis del día también viene en video para Reels.",
   nlE:"Cada mañana",nlH:"Recibe la dosis del día en tu móvil.",nlP:"Cinco noticias buenas, un minuto de lectura, antes de que se enfríe el café.",nlB:"Quiero recibirla",
-  fP:"Noticias buenas, verificadas y con fuente. Una dosis al día.",fRead:"Leer",fAll:"Todas las noticias",fMap:"Mapa del bien",fSrc:"Fuentes"},
+  fP:"Noticias buenas, verificadas y con fuente. Una dosis al día.",igS:"Síguenos en Instagram",igF:"Síguenos en Instagram",igA:"Sigue a Dose do Bem en Instagram",fRead:"Leer",fAll:"Todas las noticias",fMap:"Mapa del bien",fSrc:"Fuentes"},
  en:{brand:"Dose of Good",gm:"Good morning",ga:"Good afternoon",ge:"Good evening",day1:"1 day",days:"{n} days",streakT:"Days in a row you opened Dose of Good",
   ed:"Edition of {d}",themes:"Topics",pick:"Editor's pick",readOn:"Read on",copyL:"Copy to share",emptyCat:"No stories on this topic in today's edition.",
   read:"read",done:"Today's edition complete",shareT:"Seen on Dose of Good, only good news.",copied:"Copied! Paste it on WhatsApp or anywhere you like.",
@@ -641,7 +654,7 @@ const D={
   q4:"How often is it updated?",a4:"The plan is a new edition every day. This is the edition of <span id=\"faqDate\">today</span>.",
   q5:"Can I share it?",a5:"Please do. Every story has a share button: it makes an image ready for Stories and goes straight to WhatsApp, X and Facebook. The daily dose also comes as a video for Reels.",
   nlE:"Every morning",nlH:"Get the daily dose on your phone.",nlP:"Five good news stories, one minute of reading, before your coffee gets cold.",nlB:"Sign me up",
-  fP:"Good news, checked and sourced. One dose a day.",fRead:"Read",fAll:"All news",fMap:"Map of good",fSrc:"Sources"}};
+  fP:"Good news, checked and sourced. One dose a day.",igS:"Follow on Instagram",igF:"Follow us on Instagram",igA:"Follow Dose do Bem on Instagram",fRead:"Read",fAll:"All news",fMap:"Map of good",fSrc:"Sources"}};
 
 const SH={pt:{shr:"Compartilhar",shDose:"Compartilhar a dose",shImg:"Postar a imagem",shImgS:"Stories, Instagram, WhatsApp…",shReel:"Baixar o Reel do dia",shReelS:"Vídeo vertical para Reels e TikTok",shWa:"WhatsApp",shX:"X",shFb:"Facebook",shDl:"Baixar imagem",shCp:"Copiar link",shLine:"Notícias boas todo dia",shToday:"{n} notícias boas para começar o dia",shMsg:"Vi no Dose do Bem, só notícias boas ☀️",shDoseMsg:"☀️ Minha dose de notícias boas de hoje:",shTip:"<b>Para levar as pessoas ao site:</b> ao postar a imagem, o link já fica copiado. No Stories, toque no ícone de adesivos, escolha <b>Link</b> e cole. No feed do Instagram o link não fica clicável: cole no primeiro comentário ou escreva “link na bio”. WhatsApp, X e Facebook já levam o link clicável.",shLinkOk:"Link copiado! No Stories, use o adesivo Link e cole."},
 es:{shr:"Compartir",shDose:"Compartir la dosis",shImg:"Publicar la imagen",shImgS:"Historias, Instagram, WhatsApp…",shReel:"Descargar el Reel del día",shReelS:"Video vertical para Reels y TikTok",shWa:"WhatsApp",shX:"X",shFb:"Facebook",shDl:"Descargar imagen",shCp:"Copiar enlace",shLine:"Noticias buenas cada día",shToday:"{n} noticias buenas para empezar el día",shMsg:"Lo vi en Dosis de Bien, solo noticias buenas ☀️",shDoseMsg:"☀️ Mi dosis de noticias buenas de hoy:",shTip:"<b>Para llevar a la gente al sitio:</b> al publicar la imagen, el enlace ya queda copiado. En Historias, toca el ícono de stickers, elige <b>Enlace</b> y pega. En el feed de Instagram el enlace no es clicable: pégalo en el primer comentario o escribe “link en la bio”. WhatsApp, X y Facebook ya llevan el enlace clicable.",shLinkOk:"¡Enlace copiado! En Historias, usa el sticker Enlace y pega."},
@@ -669,6 +682,7 @@ function setLang(l,init){
   els.forEach(el=>{const k=el.dataset.t; const v=l==="pt"?(D.pt[k]!=null&&k==="brand"?D.pt[k]:ORIG[k]):(D[l][k]!=null?D[l][k]:ORIG[k]); if(el.innerHTML!==v) el.innerHTML=v;});
   CATS=CATN[l];
   document.documentElement.lang=LOC[l]; document.title=t("title");
+  document.querySelectorAll(".igb,.figl").forEach(a=>a.setAttribute("aria-label",t("igA")));
   const em=document.getElementById("nemail"); if(em){em.placeholder=t("email");em.setAttribute("aria-label",t("email"));}
   const sel=document.getElementById("langSel"); if(sel) sel.value=l;
   document.querySelectorAll(".flang [data-lang]").forEach(b=>b.setAttribute("aria-current",b.dataset.lang===l?"true":"false"));
