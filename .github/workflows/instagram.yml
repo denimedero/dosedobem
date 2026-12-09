@@ -29,12 +29,18 @@ jobs:
       MODO: ${{ github.event_name == 'workflow_dispatch' && inputs.modo || 'publicar' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Já publicou hoje?
+        if: env.MODO == 'publicar'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841440872775712"
+        run: python3 tools/instagram.py checar | tail -1 >> "$GITHUB_ENV"
       # Refaz o Reel aqui, onde as fotos das notícias carregam (na rotina das 5h47 elas não carregam)
       - uses: actions/setup-node@v4
-        if: env.MODO == 'publicar'
+        if: env.MODO == 'publicar' && env.FEITO != '1'
         with: { node-version: 22 }
       - name: Reel com fotos
-        if: env.MODO == 'publicar'
+        if: env.MODO == 'publicar' && env.FEITO != '1'
         run: |
           npm i --no-save playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
           sudo apt-get install -y ffmpeg fonts-inter fonts-jetbrains-mono >/dev/null
@@ -52,6 +58,7 @@ jobs:
             done
           fi
       - name: Instagram
+        if: env.FEITO != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841440872775712"   # @dosedobemoficial

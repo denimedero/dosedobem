@@ -61,6 +61,12 @@ def main():
     me = call("GET", IG_ID, fields="username,media_count")
     print(f"Conta: @{me.get('username')} ({me.get('media_count')} posts)")
     hoje = datetime.datetime.now(BRT).date()
+    if modo == "checar":  # só diz se o Reel de hoje já saiu (para o robô não refazer o vídeo à toa)
+        feito = any(datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(BRT).date() == hoje
+                    and "#dosedobem" in (m.get("caption") or "")
+                    for m in call("GET", f"{IG_ID}/media", fields="timestamp,caption", limit=5).get("data", []))
+        print("FEITO=1" if feito or data["atualizado"] != hoje.isoformat() else "FEITO=0")
+        return
     if modo != "publicar":
         print("Modo teste: nada foi publicado.\n\nLegenda de hoje:\n" + texto)
         return
