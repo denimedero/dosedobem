@@ -1,64 +1,320 @@
 {
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "noticias": [
   {
-   "id": "cao-milagre-sobral",
-   "titulo": "Cão caramelo preso em tubulação é resgatado e ganha lar e nome: Milagre",
-   "resumo": "Em Sobral (CE), bombeiros cavaram até alcançar o cachorro, que tinha entrado num cano de drenagem de um bufê. Assustado mas saudável, ele foi adotado pela dona do local, que o batizou de Milagre.",
-   "categoria": "animais",
-   "regiao": "Sobral (CE)",
-   "data": "2026-12-08",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/sobral/2026/12/08/cao-caramelo-e-resgatado-apos-ficar-preso-em-tubulacao-de-esgoto.html",
+   "id": "agrofloresta-organica-tome-acu",
+   "titulo": "Na Amazônia, cultivo orgânico no meio da floresta favorece o solo",
+   "resumo": "Pesquisas do Cena-USP com cientistas japoneses em Tomé-Açu (PA) mostram que os sistemas agroflorestais orgânicos de uma cooperativa com cerca de 165 famílias tiveram menos doenças causadas por fungos. O modelo ajuda a manter a renda dos agricultores com a floresta de pé; os resultados químicos ainda são preliminares.",
+   "categoria": "meio-ambiente",
+   "regiao": "Tomé-Açu (PA)",
+   "data": "2026-12-10",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/na-amazonia-cultivo-organico-em-meio-a-floresta-favorece-o-solo-e-muda-perfil-nutricional-de-frutas/59796",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -3.69,
-   "lon": -40.35,
+   "lat": -2.42,
+   "lon": -48.15,
    "i18n": {
     "es": {
-     "titulo": "Un perro atrapado en una tubería es rescatado y gana hogar y nombre: Milagro",
-     "resumo": "En Sobral (Ceará), los bomberos cavaron hasta llegar al perro, que se había metido en un caño de drenaje de un salón de fiestas. Asustado pero sano, fue adoptado por la dueña del lugar, que lo llamó Milagre.",
-     "regiao": "Sobral (CE)",
+     "titulo": "En la Amazonía, el cultivo orgánico en medio del bosque favorece el suelo",
+     "resumo": "Investigaciones del Cena-USP con científicos japoneses en Tomé-Açu (Pará) muestran que los sistemas agroforestales orgánicos de una cooperativa de unas 165 familias tuvieron menos enfermedades causadas por hongos. El modelo ayuda a mantener los ingresos de los agricultores con el bosque en pie; los resultados químicos aún son preliminares.",
+     "regiao": "Tomé-Açu (PA)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Dog stuck in a drain pipe is rescued and gets a home and a name: Miracle",
-     "resumo": "In Sobral, Ceará, firefighters dug down to reach a dog that had crawled into a drainage pipe at a party venue. Scared but healthy, he was adopted by the owner, who named him Milagre (Miracle).",
-     "regiao": "Sobral (CE)",
+     "titulo": "In the Amazon, organic farming inside the forest is good for the soil",
+     "resumo": "Studies by USP's Cena institute and Japanese scientists in Tomé-Açu, Pará, found that organic agroforestry plots run by a cooperative of about 165 families had less fungal disease. The model helps keep farmers' income steady while the forest stays standing; the chemical results are still preliminary.",
+     "regiao": "Tomé-Açu (PA)",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/08/856x642/1_cao_caramelo_resgatado-43296439.jpg",
-   "credito": "Foto: reprodução/CBMCE"
+   "img": "https://agencia.fapesp.br/files/post/59796.jpg",
+   "credito": "Foto: Rafael Dextro/CENA-USP"
   },
   {
-   "id": "nova-especie-siphonops-maria",
-   "titulo": "Nova espécie de anfíbio homenageia mulher escravizada que replantou a Floresta da Tijuca",
-   "resumo": "A cecília Siphonops maria, um anfíbio sem patas que vive sob a terra, foi descrita na Mata Atlântica do Rio. O nome lembra Maria, uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores na Tijuca no século 19.",
-   "categoria": "animais",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-08",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+   "id": "pe-de-meia-licenciaturas",
+   "titulo": "Mais alunos de alto desempenho escolhem ser professores",
+   "resumo": "Um estudo de impacto independente do BID mostra que o Pé-de-Meia Licenciaturas aumentou em 40% em dois anos as matrículas presenciais de estudantes com nota alta no Enem em cursos de formação de professores. A fatia desses alunos entre os ingressantes subiu de 11,6% para 20,3%.",
+   "categoria": "sociedade",
+   "regiao": "Nacional",
+   "data": "2026-12-09",
+   "fonte": "Agência Gov (EBC)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/matriculas-de-estudantes-de-alto-desempenho-crescem-40-pelo-pe-de-meia-licenciaturas",
    "pais": "Brasil",
-   "lat": -22.95,
-   "lon": -43.28,
+   "lat": -15.79,
+   "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "Una nueva especie de anfibio honra a una mujer esclavizada que replantó el bosque de Tijuca",
-     "resumo": "La cecilia Siphonops maria, un anfibio sin patas que vive bajo tierra, fue descrita en la Mata Atlántica de Río. Su nombre recuerda a María, una de las 11 personas esclavizadas que plantaron más de 100 mil árboles en Tijuca en el siglo XIX.",
-     "regiao": "Río de Janeiro (RJ)",
+     "titulo": "Más estudiantes de alto rendimiento eligen ser docentes",
+     "resumo": "Un estudio de impacto independiente del BID muestra que el programa Pé-de-Meia Licenciaturas aumentó en un 40% en dos años las matrículas presenciales de estudiantes con nota alta en el Enem en carreras de formación docente. La proporción de estos alumnos entre los ingresantes pasó del 11,6% al 20,3%.",
+     "regiao": "Nacional",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "New amphibian species honours an enslaved woman who replanted Rio's Tijuca Forest",
-     "resumo": "The caecilian Siphonops maria, a legless burrowing amphibian, was described in Rio's Atlantic Forest. It is named for Maria, one of 11 enslaved people who planted more than 100,000 trees in Tijuca in the 19th century.",
-     "regiao": "Rio de Janeiro (RJ)",
+     "titulo": "More top students are choosing to become teachers",
+     "resumo": "An independent impact study by the Inter-American Development Bank found that Brazil's Pé-de-Meia Licenciaturas grants raised in-person enrolment of high-scoring students in teacher-training degrees by 40% over two years. Their share of new entrants rose from 11.6% to 20.3%.",
+     "regiao": "Nationwide",
      "pais": "Brazil"
     }
    },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08202312/c2-1200x800.jpg",
-   "credito": "Foto: Miguel Relvas Ugalde"
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/matriculas-de-estudantes-de-alto-desempenho-crescem-40-pelo-pe-de-meia-licenciaturas/@@download/image/6874262d-e1ed-4383-8258-07e7a3e4a31c.png",
+   "credito": "Foto: MEC/Divulgação"
+  },
+  {
+   "id": "semaforos-adaptativos-usp",
+   "titulo": "Semáforos inteligentes da USP dão mais tempo para pedestres atravessarem",
+   "resumo": "A Poli-USP, com o LSI-TEC, criou câmeras de baixo custo que detectam quem está atravessando e estendem o tempo do sinal. O sistema foi testado em quatro pontos de São Paulo, incluindo a frente do Hospital Universitário, e ainda conta ciclistas e patinetes para ajudar no planejamento da cidade.",
+   "categoria": "tecnologia",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-08",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/atualidades/semaforos-adaptativos-da-usp-priorizam-pedestres-e-mapeiam-fluxo-de-ciclistas-e-patinetes-em-sao-paulo/",
+   "pais": "Brasil",
+   "lat": -23.56,
+   "lon": -46.73,
+   "i18n": {
+    "es": {
+     "titulo": "Semáforos inteligentes de la USP dan más tiempo a los peatones para cruzar",
+     "resumo": "La Escuela Politécnica de la USP, con el LSI-TEC, creó cámaras de bajo costo que detectan a quien está cruzando y extienden el tiempo del semáforo. El sistema se probó en cuatro puntos de São Paulo, incluido el frente del Hospital Universitario, y además cuenta ciclistas y patinetes para ayudar a planificar la ciudad.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "USP's smart traffic lights give pedestrians more time to cross",
+     "resumo": "Engineers at the University of São Paulo and LSI-TEC built low-cost cameras that spot people crossing and extend the green light. The system was tested at four São Paulo intersections, including outside the university hospital, and also counts cyclists and scooters to help city planning.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261208_semaforo.jpg",
+   "credito": "Foto: Marcos Santos/USP Imagens"
+  },
+  {
+   "id": "professores-finalistas-global-teacher-prize",
+   "titulo": "Dois professores brasileiros estão entre os finalistas do 'Nobel da Educação'",
+   "resumo": "Rodrigo da Vitória Gomes, que ensina química numa escola dentro de um presídio em Linhares (ES), viu o projeto crescer de 100 para 300 alunos. Paulo Jubilut, com vídeos de biologia que somam cerca de 700 milhões de visualizações, também está entre os 50 finalistas do Global Teacher Prize.",
+   "categoria": "sociedade",
+   "regiao": "Linhares (ES)",
+   "data": "2026-12-08",
+   "fonte": "Terra (Estadão Conteúdo)",
+   "url": "https://www.terra.com.br/noticias/educacao/dois-professores-brasileiros-estao-entre-os-finalistas-do-nobel-da-educacao,46f5c91a2e3f73e2906a36cd7ac06732ppi5ll2n.html",
+   "pais": "Brasil",
+   "lat": -19.39,
+   "lon": -40.07,
+   "i18n": {
+    "es": {
+     "titulo": "Dos profesores brasileños están entre los finalistas del 'Nobel de la Educación'",
+     "resumo": "Rodrigo da Vitória Gomes, que enseña química en una escuela dentro de una cárcel en Linhares (Espírito Santo), vio crecer su proyecto de 100 a 300 alumnos. Paulo Jubilut, con videos de biología que suman unos 700 millones de vistas, también está entre los 50 finalistas del Global Teacher Prize.",
+     "regiao": "Linhares (ES)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Two Brazilian teachers are finalists for the 'Nobel of teaching'",
+     "resumo": "Rodrigo da Vitória Gomes, who teaches chemistry at a school inside a prison in Linhares, Espírito Santo, has seen his project grow from 100 to 300 students. Paulo Jubilut, whose biology videos have about 700 million views, is also among the 50 Global Teacher Prize finalists.",
+     "regiao": "Linhares (ES)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/08/62210110-ajywrgb55fdkhb2yavzbohjhiy.jpg",
+   "credito": "Foto: Reprodução/Estadão"
+  },
+  {
+   "id": "gana-creditos-floresta-leaf",
+   "titulo": "Gana é o primeiro país africano a receber pagamento por reduzir o desmatamento",
+   "resumo": "Gana se qualificou para receber financiamento climático da coalizão LEAF por proteger e restaurar florestas em cerca de 2,5 milhões de hectares. Os créditos devem valer US$ 43 milhões, e pelo menos dois terços do valor líquido irão para agricultores, povos indígenas e comunidades locais.",
+   "categoria": "meio-ambiente",
+   "regiao": "Gana",
+   "data": "2026-12-10",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+   "pais": "Gana",
+   "destaque": true,
+   "lat": 7.95,
+   "lon": -1.02,
+   "i18n": {
+    "es": {
+     "titulo": "Ghana, primer país africano en cobrar por reducir la deforestación",
+     "resumo": "Ghana calificó para recibir financiamiento climático de la coalición LEAF por proteger y restaurar bosques en unos 2,5 millones de hectáreas. Los créditos valdrían 43 millones de dólares, y al menos dos tercios del monto neto irán a agricultores, pueblos indígenas y comunidades locales.",
+     "regiao": "Ghana",
+     "pais": "Ghana"
+    },
+    "en": {
+     "titulo": "Ghana becomes the first African country to be paid for cutting deforestation",
+     "resumo": "Ghana has qualified for climate finance from the LEAF Coalition for protecting and restoring forests across about 2.5 million hectares. The credits are expected to be worth $43 million, with at least two-thirds of net proceeds going to farmers, Indigenous groups and local communities.",
+     "regiao": "Ghana",
+     "pais": "Ghana"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-1200x800.jpg",
+   "credito": "Foto: Ibn Shiraz/Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "id": "hera-pilota-sozinha",
+   "titulo": "Sonda europeia Hera aprende a pilotar sozinha perto de asteroides",
+   "resumo": "Pela primeira vez numa missão europeia de espaço profundo, a sonda Hera mudou de rota sem supervisão da Terra, usando as próprias câmeras para calcular a manobra ao redor dos asteroides Didymos e Dimorphos. O sistema de navegação foi desenvolvido por um consórcio liderado pela espanhola GMV.",
+   "categoria": "tecnologia",
+   "regiao": "Espaço profundo",
+   "data": "2026-12-09",
+   "fonte": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+   "pais": "Espaço",
+   "i18n": {
+    "es": {
+     "titulo": "La sonda europea Hera aprende a pilotarse sola cerca de asteroides",
+     "resumo": "Por primera vez en una misión europea de espacio profundo, la sonda Hera cambió de rumbo sin supervisión desde la Tierra, usando sus propias cámaras para calcular la maniobra alrededor de los asteroides Didymos y Dimorphos. El sistema de navegación lo desarrolló un consorcio liderado por la española GMV.",
+     "regiao": "Espacio profundo",
+     "pais": "Espacio"
+    },
+    "en": {
+     "titulo": "Europe's Hera probe learns to fly itself near asteroids",
+     "resumo": "In a first for a European deep-space mission, the Hera spacecraft changed course with no supervision from Earth, using its own cameras to work out the manoeuvre around the asteroids Didymos and Dimorphos. The guidance system was built by a consortium led by Spain's GMV.",
+     "regiao": "Deep space",
+     "pais": "Space"
+    }
+   },
+   "img": "https://media.esa.int/global/public/common/image/2026/12/403004/image-thumb__403004__social_share/hera-milani-gif-reverse.dc34fb59.jpg",
+   "credito": "Imagem: ESA"
+  },
+  {
+   "id": "chandra-par-buracos-negros",
+   "titulo": "Telescópio Chandra confirma o par de buracos negros mais próximo já visto tão longe",
+   "resumo": "Dados do Chandra e do VLT confirmaram dois buracos negros supermassivos separados por apenas 570 anos-luz, numa época em que o universo tinha cerca de 2 bilhões de anos. Uma lente gravitacional ampliou a imagem e tornou a observação possível.",
+   "categoria": "ciencia",
+   "regiao": "Universo distante",
+   "data": "2026-12-09",
+   "fonte": "NASA",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "pais": "Espaço",
+   "i18n": {
+    "es": {
+     "titulo": "El telescopio Chandra confirma el par de agujeros negros más cercano visto a tanta distancia",
+     "resumo": "Datos del Chandra y del VLT confirmaron dos agujeros negros supermasivos separados por solo 570 años luz, cuando el universo tenía unos 2.000 millones de años. Una lente gravitacional amplió la imagen e hizo posible la observación.",
+     "regiao": "Universo lejano",
+     "pais": "Espacio"
+    },
+    "en": {
+     "titulo": "Chandra confirms record-breaking close pair of distant black holes",
+     "resumo": "Chandra and VLT data confirm two supermassive black holes just 570 light-years apart, seen when the universe was about 2 billion years old. A gravitational lens magnified the system and made the observation possible.",
+     "regiao": "Distant universe",
+     "pais": "Space"
+    }
+   },
+   "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn_illus_labeled.jpg?w=1024&h=682&fit=clip",
+   "credito": "Ilustração: NASA/CXC/SAO/M.Weiss"
+  },
+  {
+   "id": "mumia-panchita-lima",
+   "titulo": "Múmia Panchita, de 4800 a.C., é a mais antiga já datada na região de Lima",
+   "resumo": "A datação por radiocarbono mostrou que a jovem de 15 a 18 anos encontrada em 2018 num sítio arqueológico de Lima viveu por volta de 4800 a.C., bem antes dos 3.500 anos estimados. É a múmia mais antiga com data confirmada na região.",
+   "categoria": "ciencia",
+   "regiao": "Lima",
+   "data": "2026-12-09",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/mummy-panchita-dated-to-4800-bc-oldest-confirmed-in-lima-area",
+   "pais": "Peru",
+   "lat": -12.05,
+   "lon": -77.04,
+   "i18n": {
+    "es": {
+     "titulo": "La momia Panchita, de 4800 a.C., es la más antigua fechada en la zona de Lima",
+     "resumo": "La datación por radiocarbono mostró que la joven de 15 a 18 años hallada en 2018 en una huaca de Lima vivió alrededor del 4800 a.C., mucho antes de los 3.500 años estimados. Es la momia más antigua con fecha confirmada en la zona.",
+     "regiao": "Lima",
+     "pais": "Perú"
+    },
+    "en": {
+     "titulo": "Mummy 'Panchita', from 4800 BC, is the oldest confirmed in the Lima area",
+     "resumo": "Radiocarbon dating shows that the young woman, aged 15 to 18, found in 2018 at a Lima archaeological site lived around 4800 BC, far earlier than the 3,500 years first estimated. She is the oldest mummy with a confirmed date in the area.",
+     "regiao": "Lima",
+     "pais": "Peru"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/76/33/1200x675_cmsv2_9779ca43-3ec8-5df5-80db-7a5dace0db9a-10027633.jpg",
+   "credito": "Foto ilustrativa (arquivo): AP Photo"
+  },
+  {
+   "id": "escorpiao-novo-chile",
+   "titulo": "Nova espécie de escorpião é descoberta a 4 mil metros nos Andes chilenos",
+   "resumo": "Pesquisadores do Chile e da Argentina descreveram o Brachistosternus ascotan, um escorpião de 3 a 4 cm encontrado à noite com lâmpadas ultravioleta nas encostas vulcânicas de Ollagüe. O nome homenageia a região de Ascotán.",
+   "categoria": "animais",
+   "regiao": "Ollagüe",
+   "data": "2026-12-10",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+   "pais": "Chile",
+   "lat": -21.22,
+   "lon": -68.25,
+   "i18n": {
+    "es": {
+     "titulo": "Descubren una nueva especie de escorpión a 4.000 metros en los Andes chilenos",
+     "resumo": "Investigadores de Chile y Argentina describieron Brachistosternus ascotan, un escorpión de 3 a 4 cm hallado de noche con lámparas ultravioleta en las laderas volcánicas de Ollagüe. Su nombre homenajea la zona de Ascotán.",
+     "regiao": "Ollagüe",
+     "pais": "Chile"
+    },
+    "en": {
+     "titulo": "New scorpion species found 4,000 metres up in the Chilean Andes",
+     "resumo": "Researchers from Chile and Argentina described Brachistosternus ascotan, a 3-4 cm scorpion found at night with ultraviolet lamps on the volcanic slopes of Ollagüe. It is named after the Ascotán area.",
+     "regiao": "Ollagüe",
+     "pais": "Chile"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan-1200x800.jpg",
+   "credito": "Foto: Ojanguren-Affilastro et al., 2026 (CC BY 4.0)"
+  },
+  {
+   "id": "bens-culturais-recuperados-america-latina",
+   "titulo": "América Latina recupera mais de 37 mil peças do seu patrimônio cultural",
+   "resumo": "Segundo a Unesco, países da América Latina e do Caribe recuperaram 37.042 bens culturais entre 2015 e 2023, dois terços deles no México e no Peru. Entre os casos, 3.971 machados de cobre voltaram ao México após uma investigação internacional.",
+   "categoria": "sociedade",
+   "regiao": "América Latina e Caribe",
+   "data": "2026-12-08",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/12/1855105",
+   "pais": "América Latina",
+   "i18n": {
+    "es": {
+     "titulo": "América Latina recupera más de 37.000 piezas de su patrimonio cultural",
+     "resumo": "Según la Unesco, los países de América Latina y el Caribe recuperaron 37.042 bienes culturales entre 2015 y 2023, dos tercios de ellos en México y Perú. Entre los casos, 3.971 hachas de cobre volvieron a México tras una investigación internacional.",
+     "regiao": "América Latina y el Caribe",
+     "pais": "América Latina"
+    },
+    "en": {
+     "titulo": "Latin America recovers more than 37,000 pieces of its cultural heritage",
+     "resumo": "According to UNESCO, Latin American and Caribbean countries recovered 37,042 cultural assets between 2015 and 2023, two-thirds of them in Mexico and Peru. In one case, 3,971 copper axes were returned to Mexico after an international investigation.",
+     "regiao": "Latin America and the Caribbean",
+     "pais": "Latin America"
+    }
+   },
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia-01.jpg/image770x420cropped.jpg",
+   "credito": "Foto: Adobe Stock/Simonmayer"
+  },
+  {
+   "id": "australia-renovaveis-mais-barato",
+   "titulo": "Rede elétrica movida a energia renovável é a mais barata para a Austrália",
+   "resumo": "O relatório GenCost da agência científica CSIRO aponta que solar e eólica seguem como as fontes novas mais baratas do país e que uma rede com cerca de 80% de renováveis seria a opção de menor custo em 2050. O preço das baterias continua caindo.",
+   "categoria": "meio-ambiente",
+   "regiao": "Austrália",
+   "data": "2026-12-08",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
+   "pais": "Austrália",
+   "lat": -35.28,
+   "lon": 149.13,
+   "i18n": {
+    "es": {
+     "titulo": "Una red eléctrica basada en renovables es la más barata para Australia",
+     "resumo": "El informe GenCost de la agencia científica CSIRO indica que la solar y la eólica siguen siendo las fuentes nuevas más baratas del país y que una red con cerca de un 80% de renovables sería la opción de menor costo en 2050. El precio de las baterías sigue bajando.",
+     "regiao": "Australia",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "A mostly renewable power grid is the cheapest option for Australia",
+     "resumo": "The GenCost report from the national science agency CSIRO finds solar and onshore wind remain the cheapest new generation in Australia, and that a grid running on about 80% renewables would be the lowest-cost option in 2050. Battery prices keep falling.",
+     "regiao": "Australia",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/66eec6196ac1c28498067e5be6faab2f?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Thomas Darker"
   },
   {
    "id": "araras-lear-estabilidade",
@@ -90,91 +346,33 @@
    "credito": "Foto: João Quental/Wikipédia"
   },
   {
-   "id": "agricultura-biossalina-sume",
-   "titulo": "Água salobra vira plantação no sertão da Paraíba",
-   "resumo": "A Embrapa e o MCTI inauguraram em Sumé a primeira unidade que usa a água salgada que sobra da dessalinização para produzir alimentos e mudas. Cinquenta famílias da comunidade participam, e o projeto prevê 50 unidades no Nordeste até 2028.",
-   "categoria": "sociedade",
-   "regiao": "Sumé (PB)",
+   "id": "nova-especie-siphonops-maria",
+   "titulo": "Nova espécie de anfíbio homenageia mulher escravizada que replantou a Floresta da Tijuca",
+   "resumo": "A cecília Siphonops maria, um anfíbio sem patas que vive sob a terra, foi descrita na Mata Atlântica do Rio. O nome lembra Maria, uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores na Tijuca no século 19.",
+   "categoria": "animais",
+   "regiao": "Rio de Janeiro (RJ)",
    "data": "2026-12-08",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
    "pais": "Brasil",
-   "lat": -7.67,
-   "lon": -36.88,
+   "lat": -22.95,
+   "lon": -43.28,
    "i18n": {
     "es": {
-     "titulo": "El agua salobre se convierte en cultivo en el semiárido de Paraíba",
-     "resumo": "Embrapa y el MCTI inauguraron en Sumé la primera unidad que usa el agua salada sobrante de la desalinización para producir alimentos y plantines. Participan 50 familias y el proyecto prevé 50 unidades en el Nordeste hasta 2028.",
-     "regiao": "Sumé (PB)",
+     "titulo": "Una nueva especie de anfibio honra a una mujer esclavizada que replantó el bosque de Tijuca",
+     "resumo": "La cecilia Siphonops maria, un anfibio sin patas que vive bajo tierra, fue descrita en la Mata Atlántica de Río. Su nombre recuerda a María, una de las 11 personas esclavizadas que plantaron más de 100 mil árboles en Tijuca en el siglo XIX.",
+     "regiao": "Río de Janeiro (RJ)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brackish water turned into crops in Brazil's semi-arid Paraíba",
-     "resumo": "Embrapa and the Science Ministry opened in Sumé the first unit using leftover salty water from desalination to grow food and seedlings. Fifty local families take part, and 50 units are planned across the Northeast by 2028.",
-     "regiao": "Sumé (PB)",
+     "titulo": "New amphibian species honours an enslaved woman who replanted Rio's Tijuca Forest",
+     "resumo": "The caecilian Siphonops maria, a legless burrowing amphibian, was described in Rio's Atlantic Forest. It is named for Maria, one of 11 enslaved people who planted more than 100,000 trees in Tijuca in the 19th century.",
+     "regiao": "Rio de Janeiro (RJ)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina/@@download/image/sal_terra.jpeg",
-   "credito": "Foto: Embrapa/divulgação"
-  },
-  {
-   "id": "atencao-primaria-colabora-aps",
-   "titulo": "Postos de saúde nas ilhas levam atendimento a 82% dos ribeirinhos no Pará",
-   "resumo": "Em Abaetetuba, a cobertura da atenção básica nas ilhas subiu de 10% para 82% em cinco anos, com nove unidades e um posto fluvial. A experiência está entre as 21 iniciativas reconhecidas por uma rede da Fiocruz e do Ministério da Saúde.",
-   "categoria": "saude",
-   "regiao": "Abaetetuba (PA)",
-   "data": "2026-12-07",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reconhece-21-experiencias-inovadoras-na-atencao-primaria",
-   "pais": "Brasil",
-   "lat": -1.72,
-   "lon": -48.88,
-   "i18n": {
-    "es": {
-     "titulo": "Puestos de salud en las islas llevan atención al 82% de los ribereños en Pará",
-     "resumo": "En Abaetetuba, la cobertura de atención primaria en las islas pasó del 10% al 82% en cinco años, con nueve unidades y un puesto fluvial. La experiencia está entre las 21 iniciativas reconocidas por una red de Fiocruz y el Ministerio de Salud.",
-     "regiao": "Abaetetuba (PA)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Island clinics bring care to 82% of river communities in Pará",
-     "resumo": "In Abaetetuba, primary care coverage on the islands rose from 10% to 82% in five years, with nine clinics and a floating unit. It is among 21 initiatives recognised by a Fiocruz and Health Ministry network.",
-     "regiao": "Abaetetuba (PA)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reconhece-21-experiencias-inovadoras-na-atencao-primaria/rede-colabora-aps-atencao-primaria-1.jpg/@@images/7ce16ef9-a8ad-4e3e-a164-b980075ee460.jpeg",
-   "credito": "Foto: Eduardo Levy/Colabora APS"
-  },
-  {
-   "id": "oleo-medicinal-premio-innovare",
-   "titulo": "Projeto que transforma maconha apreendida em óleo medicinal ganha prêmio nacional",
-   "resumo": "Em vez de incinerar a droga, o projeto da Justiça Federal, da UFRGS, da PF e do MPF extrai canabidiol para produzir óleo medicinal. A iniciativa venceu o Prêmio Innovare; a produção em larga escala ainda depende de novas etapas de validação.",
-   "categoria": "saude",
-   "regiao": "Porto Alegre (RS)",
-   "data": "2026-12-08",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/projeto-do-trf4-e-da-ufrgs-que-transforma-maconha-apreendida-em-oleo-medicinal-vence-premio-nacional,a8838270dd7380ffbda9029dc28a272fqw7dee8p.html",
-   "pais": "Brasil",
-   "lat": -30.03,
-   "lon": -51.22,
-   "i18n": {
-    "es": {
-     "titulo": "Un proyecto que convierte marihuana incautada en aceite medicinal gana un premio nacional",
-     "resumo": "En lugar de incinerar la droga, el proyecto de la Justicia Federal, la UFRGS, la Policía Federal y la Fiscalía extrae cannabidiol para producir aceite medicinal. Ganó el Premio Innovare; la producción a gran escala aún requiere validaciones.",
-     "regiao": "Porto Alegre (RS)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Project turning seized cannabis into medicinal oil wins national award",
-     "resumo": "Instead of burning seized cannabis, a project by Brazil's federal courts, UFRGS, police and prosecutors extracts cannabidiol to make medicinal oil. It won the Innovare Prize; large-scale production still needs further validation.",
-     "regiao": "Porto Alegre (RS)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/08/2080263006-padrao-de-publicacao-para-site-57.png",
-   "credito": "Imagem: reprodução/Porto Alegre 24 Horas"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08202312/c2-1200x800.jpg",
+   "credito": "Foto: Miguel Relvas Ugalde"
   },
   {
    "id": "medico-reencontra-paciente-recife",
@@ -204,177 +402,6 @@
    },
    "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/08/medico-sem-txt-vf0x2cwlbl0w.jpg",
    "credito": "Foto: Johny Barbosa/arquivo pessoal"
-  },
-  {
-   "id": "buraco-ozonio-fecha",
-   "titulo": "Buraco na camada de ozônio sobre a Antártida se fecha, e a perda ficou na média",
-   "resumo": "Segundo o serviço europeu Copernicus, o buraco se fechou em 5 de dezembro. Cerca de 99% das substâncias que destroem o ozônio já foram eliminadas, e a camada deve se recuperar sobre a Antártida até 2066.",
-   "categoria": "meio-ambiente",
-   "regiao": "Antártida",
-   "data": "2026-12-08",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/08/encouraging-sign-antarcticas-near-record-ozone-hole-closes-as-the-polar-vortex-weakens",
-   "pais": "Antártida",
-   "lat": -75.0,
-   "lon": 0.0,
-   "i18n": {
-    "es": {
-     "titulo": "El agujero de ozono sobre la Antártida se cierra y la pérdida quedó en la media",
-     "resumo": "Según el servicio europeo Copernicus, el agujero se cerró el 5 de diciembre. Cerca del 99% de las sustancias que destruyen el ozono ya se eliminaron, y la capa debería recuperarse sobre la Antártida hacia 2066.",
-     "regiao": "Antártida",
-     "pais": "Antártida"
-    },
-    "en": {
-     "titulo": "Antarctic ozone hole closes, with ozone loss near average",
-     "resumo": "According to Europe's Copernicus service, the hole closed on 5 December. About 99% of ozone-depleting substances have been phased out, and the layer over Antarctica is expected to recover by 2066.",
-     "regiao": "Antarctica",
-     "pais": "Antarctica"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/54/11/1200x675_cmsv2_4aae4884-80a2-5427-aad9-996391dd40e9-10025411.jpg",
-   "credito": "Foto: Paul Summers/Unsplash"
-  },
-  {
-   "id": "bisoes-resgatados-polonia",
-   "titulo": "Bombeiros e voluntários salvam nove bisões atolados na Polônia",
-   "resumo": "Os animais estavam presos num pântano lamacento. Uma equipe de bombeiros, voluntários e guardas florestais usou cordas e guinchos e, depois de três horas, todos os nove voltaram para a floresta.",
-   "categoria": "animais",
-   "regiao": "Mirosławiec",
-   "data": "2026-12-08",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison",
-   "pais": "Polônia",
-   "destaque": true,
-   "lat": 53.35,
-   "lon": 16.08,
-   "i18n": {
-    "es": {
-     "titulo": "Bomberos y voluntarios salvan a nueve bisontes atascados en Polonia",
-     "resumo": "Los animales estaban atrapados en un pantano. Un equipo de bomberos, voluntarios y guardas forestales usó cuerdas y cabrestantes y, tras tres horas, los nueve volvieron al bosque.",
-     "regiao": "Mirosławiec",
-     "pais": "Polonia"
-    },
-    "en": {
-     "titulo": "Firefighters and volunteers free nine bison stuck in Polish mud",
-     "resumo": "The animals were trapped in a muddy swamp. A team of firefighters, volunteers and forestry workers used ropes and winches, and after three hours all nine returned to the woods.",
-     "regiao": "Mirosławiec",
-     "pais": "Poland"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/60/65/1200x675_cmsv2_89492046-4803-5aad-9de3-f59b0eb2651e-10026065.jpg",
-   "credito": "Imagem: Euronews"
-  },
-  {
-   "id": "meninos-surfistas-salvam-turista",
-   "titulo": "Meninos de 10 e 12 anos usam pranchas para salvar turista no mar",
-   "resumo": "Na Austrália Ocidental, Hendrix e Ryder viram uma turista presa numa corrente e remaram até ela, mantendo-a flutuando até a areia. O clube de salva-vidas local vai instalar boias de resgate de acesso público nas praias de risco.",
-   "categoria": "sociedade",
-   "regiao": "Denmark (Austrália Ocidental)",
-   "data": "2026-12-09",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-09/young-grommets-save-drowning-woman-in-ocean/107463132",
-   "pais": "Austrália",
-   "lat": -34.96,
-   "lon": 117.35,
-   "i18n": {
-    "es": {
-     "titulo": "Niños de 10 y 12 años usan sus tablas para salvar a una turista en el mar",
-     "resumo": "En Australia Occidental, Hendrix y Ryder vieron a una turista atrapada en una corriente y remaron hasta ella, manteniéndola a flote hasta la orilla. El club de socorristas instalará boyas de rescate de acceso público.",
-     "regiao": "Denmark (Australia Occidental)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Boys aged 10 and 12 use surfboards to save a tourist at sea",
-     "resumo": "In Western Australia, Hendrix and Ryder spotted a tourist caught in a rip and paddled out, keeping her afloat until they reached shore. The local lifesaving club will install public rescue tubes at risky beaches.",
-     "regiao": "Denmark (Western Australia)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/c64d2871e7a148eb0913751346bfac52?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC Great Southern/Andrew Chounding"
-  },
-  {
-   "id": "rovers-marte-recordes",
-   "titulo": "Robôs da NASA em Marte fecham o ano com recordes",
-   "resumo": "O Perseverance passou de 45 km rodados, a maior distância já percorrida por um veículo da NASA em outro planeta. O Curiosity vai se tornar a sonda há mais tempo em operação na superfície de outro planeta no dia 23 de dezembro.",
-   "categoria": "ciencia",
-   "regiao": "Marte",
-   "data": "2026-12-08",
-   "fonte": "NASA",
-   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
-   "pais": "Espaço",
-   "i18n": {
-    "es": {
-     "titulo": "Los robots de la NASA en Marte cierran el año con récords",
-     "resumo": "Perseverance superó los 45 km recorridos, la mayor distancia de un vehículo de la NASA en otro planeta. Curiosity se convertirá el 23 de diciembre en la nave que más tiempo ha operado en la superficie de otro planeta.",
-     "regiao": "Marte",
-     "pais": "Espacio"
-    },
-    "en": {
-     "titulo": "NASA's Mars rovers close out a year of records",
-     "resumo": "Perseverance passed 45 km driven, NASA's longest distance on another world. On 23 December, Curiosity will become the longest-operating spacecraft on another planet's surface.",
-     "regiao": "Mars",
-     "pais": "Space"
-    }
-   },
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
-   "credito": "Foto: NASA/JPL-Caltech/MSSS"
-  },
-  {
-   "id": "atividade-curta-demencia",
-   "titulo": "Subir escadas e carregar compras com pressa ligado a menor risco de demência",
-   "resumo": "Num estudo com mais de 30 mil pessoas acompanhadas por cerca de sete anos, uns 2 minutos por dia de esforço intenso no cotidiano estiveram associados a 28% menos risco de demência. Os autores lembram que o estudo é observacional e não prova causa.",
-   "categoria": "saude",
-   "regiao": "Mundo",
-   "data": "2026-12-09",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/09/climbing-stairs-or-carrying-groceries-short-bursts-of-everyday-activity-could-help-protect",
-   "pais": "Mundo",
-   "i18n": {
-    "es": {
-     "titulo": "Subir escaleras y cargar la compra deprisa, ligado a menor riesgo de demencia",
-     "resumo": "En un estudio con más de 30 mil personas seguidas unos siete años, cerca de 2 minutos al día de esfuerzo intenso cotidiano se asociaron a un 28% menos de riesgo de demencia. Los autores aclaran que es observacional y no prueba causa.",
-     "regiao": "Mundo",
-     "pais": "Mundo"
-    },
-    "en": {
-     "titulo": "Short bursts of everyday activity linked to lower dementia risk",
-     "resumo": "In a study of over 30,000 people followed for about seven years, around 2 minutes a day of vigorous everyday activity was associated with 28% lower dementia risk. The authors note it is observational and does not prove cause.",
-     "regiao": "World",
-     "pais": "World"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/57/44/1200x675_cmsv2_9337ba2e-998e-5d63-8b0a-f167c61e4c9a-10025744.jpg",
-   "credito": "Imagem: Canva"
-  },
-  {
-   "id": "luz-reflexao-temporal-technion",
-   "titulo": "Físicos observam pela primeira vez a luz 'refletida no tempo'",
-   "resumo": "Uma equipe do Technion, em Israel, mudou as propriedades de um material em menos de oito femtossegundos e viu um eco de luz infravermelha voltar pelo caminho de entrada. O resultado foi publicado na revista Science.",
-   "categoria": "ciencia",
-   "regiao": "Haifa",
-   "data": "2026-12-08",
-   "fonte": "New Atlas",
-   "url": "https://newatlas.com/physics/time-reversal-waves-optical-light/",
-   "pais": "Israel",
-   "lat": 32.78,
-   "lon": 35.02,
-   "i18n": {
-    "es": {
-     "titulo": "Físicos observan por primera vez la luz 'reflejada en el tiempo'",
-     "resumo": "Un equipo del Technion, en Israel, cambió las propiedades de un material en menos de ocho femtosegundos y vio un eco de luz infrarroja volver por el camino de entrada. El resultado se publicó en Science.",
-     "regiao": "Haifa",
-     "pais": "Israel"
-    },
-    "en": {
-     "titulo": "Physicists observe light 'reflected in time' for the first time",
-     "resumo": "A Technion team in Israel switched a material's properties in under eight femtoseconds and saw an echo of infrared light travel back along its path. The result was published in Science.",
-     "regiao": "Haifa",
-     "pais": "Israel"
-    }
-   },
-   "img": "https://assets.newatlas.com/dims4/default/355d01f/2147483647/strip/true/crop/2000x1050+0+225/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F0c%2F58%2Fa6a8e61340f89811319cf4038ee3%2Fwaves-light-reversal.jpg&na.image_optimisation=0",
-   "credito": "Ilustração: alex_west/Getty Images/Canva"
   }
  ]
 }
