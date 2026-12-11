@@ -1,407 +1,382 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "noticias": [
   {
-   "id": "agrofloresta-organica-tome-acu",
-   "titulo": "Na Amazônia, cultivo orgânico no meio da floresta favorece o solo",
-   "resumo": "Pesquisas do Cena-USP com cientistas japoneses em Tomé-Açu (PA) mostram que os sistemas agroflorestais orgânicos de uma cooperativa com cerca de 165 famílias tiveram menos doenças causadas por fungos. O modelo ajuda a manter a renda dos agricultores com a floresta de pé; os resultados químicos ainda são preliminares.",
-   "categoria": "meio-ambiente",
-   "regiao": "Tomé-Açu (PA)",
-   "data": "2026-12-10",
+   "id": "paes-indigenas-800-anos-amazonia",
+   "titulo": "Pães enterrados há até 800 anos revelam tecnologia indígena na Amazônia",
+   "resumo": "Um estudo publicado na Science por pesquisadores do MAE-USP, do Instituto Max Planck, da Ufam e do Instituto Mamirauá analisou 44 pães guardados sob o solo no Amazonas. Os mais antigos são dos séculos 13 a 15, e cinco estavam numa espécie de 'padaria subterrânea', mostrando como povos indígenas conservavam alimentos.",
+   "categoria": "ciencia",
+   "regiao": "Tapauá (AM)",
+   "data": "2026-12-11",
    "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/na-amazonia-cultivo-organico-em-meio-a-floresta-favorece-o-solo-e-muda-perfil-nutricional-de-frutas/59796",
+   "url": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -2.42,
-   "lon": -48.15,
+   "lat": -5.62,
+   "lon": -63.18,
    "i18n": {
     "es": {
-     "titulo": "En la Amazonía, el cultivo orgánico en medio del bosque favorece el suelo",
-     "resumo": "Investigaciones del Cena-USP con científicos japoneses en Tomé-Açu (Pará) muestran que los sistemas agroforestales orgánicos de una cooperativa de unas 165 familias tuvieron menos enfermedades causadas por hongos. El modelo ayuda a mantener los ingresos de los agricultores con el bosque en pie; los resultados químicos aún son preliminares.",
-     "regiao": "Tomé-Açu (PA)",
+     "titulo": "Panes enterrados hace hasta 800 años revelan tecnología indígena en la Amazonía",
+     "resumo": "Un estudio publicado en Science por investigadores del MAE-USP, el Instituto Max Planck, la Ufam y el Instituto Mamirauá analizó 44 panes guardados bajo el suelo en Amazonas. Los más antiguos son de los siglos XIII a XV, y cinco estaban en una especie de 'panadería subterránea', lo que muestra cómo los pueblos indígenas conservaban alimentos.",
+     "regiao": "Tapauá (AM)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "In the Amazon, organic farming inside the forest is good for the soil",
-     "resumo": "Studies by USP's Cena institute and Japanese scientists in Tomé-Açu, Pará, found that organic agroforestry plots run by a cooperative of about 165 families had less fungal disease. The model helps keep farmers' income steady while the forest stays standing; the chemical results are still preliminary.",
-     "regiao": "Tomé-Açu (PA)",
+     "titulo": "Breads buried up to 800 years ago reveal Indigenous technology in the Amazon",
+     "resumo": "A study in Science by researchers from USP's archaeology museum, the Max Planck Institute, the Federal University of Amazonas and the Mamirauá Institute analysed 44 breads stored underground in Amazonas. The oldest date from the 13th to 15th centuries, and five were found in a kind of 'underground bakery', showing how Indigenous peoples preserved food.",
+     "regiao": "Tapauá (AM)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agencia.fapesp.br/files/post/59796.jpg",
-   "credito": "Foto: Rafael Dextro/CENA-USP"
+   "img": "https://agencia.fapesp.br/files/post/59803.jpg",
+   "credito": "Foto: Gilton Mendes dos Santos"
   },
   {
-   "id": "pe-de-meia-licenciaturas",
-   "titulo": "Mais alunos de alto desempenho escolhem ser professores",
-   "resumo": "Um estudo de impacto independente do BID mostra que o Pé-de-Meia Licenciaturas aumentou em 40% em dois anos as matrículas presenciais de estudantes com nota alta no Enem em cursos de formação de professores. A fatia desses alunos entre os ingressantes subiu de 11,6% para 20,3%.",
+   "id": "bonecos-presidio-criancas-hias",
+   "titulo": "Crianças internadas em Fortaleza ganham 400 bonecos bordados por detentas",
+   "resumo": "Cerca de 400 bonecos de pano foram entregues a pacientes do Hospital Infantil Albert Sabin pelo projeto voluntário À Flor da Pele. Os bordados foram feitos por 160 internas do Instituto Penal Feminino Auri Moura Costa, e cada boneco vem com certidão de nascimento e um livrinho de histórias.",
    "categoria": "sociedade",
-   "regiao": "Nacional",
+   "regiao": "Fortaleza (CE)",
    "data": "2026-12-09",
-   "fonte": "Agência Gov (EBC)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/matriculas-de-estudantes-de-alto-desempenho-crescem-40-pelo-pe-de-meia-licenciaturas",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/09/pacientes-do-hias-ganham-bonecos-feitos-por-internos-do-sistema-prisional.html",
    "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
+   "lat": -3.73,
+   "lon": -38.53,
    "i18n": {
     "es": {
-     "titulo": "Más estudiantes de alto rendimiento eligen ser docentes",
-     "resumo": "Un estudio de impacto independiente del BID muestra que el programa Pé-de-Meia Licenciaturas aumentó en un 40% en dos años las matrículas presenciales de estudiantes con nota alta en el Enem en carreras de formación docente. La proporción de estos alumnos entre los ingresantes pasó del 11,6% al 20,3%.",
-     "regiao": "Nacional",
+     "titulo": "Niños internados en Fortaleza reciben 400 muñecos bordados por reclusas",
+     "resumo": "Unos 400 muñecos de tela fueron entregados a pacientes del Hospital Infantil Albert Sabin por el proyecto voluntario À Flor da Pele. Los bordados los hicieron 160 internas de una cárcel femenina de Ceará, y cada muñeco viene con partida de nacimiento y un librito de cuentos.",
+     "regiao": "Fortaleza (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "More top students are choosing to become teachers",
-     "resumo": "An independent impact study by the Inter-American Development Bank found that Brazil's Pé-de-Meia Licenciaturas grants raised in-person enrolment of high-scoring students in teacher-training degrees by 40% over two years. Their share of new entrants rose from 11.6% to 20.3%.",
-     "regiao": "Nationwide",
+     "titulo": "Children in a Fortaleza hospital get 400 dolls embroidered by women inmates",
+     "resumo": "About 400 cloth dolls were handed out to patients at the Albert Sabin Children's Hospital by the volunteer project À Flor da Pele. The embroidery was done by 160 inmates of a women's prison in Ceará, and each doll comes with a birth certificate and a storybook.",
+     "regiao": "Fortaleza (CE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/matriculas-de-estudantes-de-alto-desempenho-crescem-40-pelo-pe-de-meia-licenciaturas/@@download/image/6874262d-e1ed-4383-8258-07e7a3e4a31c.png",
-   "credito": "Foto: MEC/Divulgação"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/09/856x642/1_2z3a6883-43302059.jpg",
+   "credito": "Foto: Fabio Lima/O Povo"
   },
   {
-   "id": "semaforos-adaptativos-usp",
-   "titulo": "Semáforos inteligentes da USP dão mais tempo para pedestres atravessarem",
-   "resumo": "A Poli-USP, com o LSI-TEC, criou câmeras de baixo custo que detectam quem está atravessando e estendem o tempo do sinal. O sistema foi testado em quatro pontos de São Paulo, incluindo a frente do Hospital Universitário, e ainda conta ciclistas e patinetes para ajudar no planejamento da cidade.",
-   "categoria": "tecnologia",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-08",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/atualidades/semaforos-adaptativos-da-usp-priorizam-pedestres-e-mapeiam-fluxo-de-ciclistas-e-patinetes-em-sao-paulo/",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
-   "i18n": {
-    "es": {
-     "titulo": "Semáforos inteligentes de la USP dan más tiempo a los peatones para cruzar",
-     "resumo": "La Escuela Politécnica de la USP, con el LSI-TEC, creó cámaras de bajo costo que detectan a quien está cruzando y extienden el tiempo del semáforo. El sistema se probó en cuatro puntos de São Paulo, incluido el frente del Hospital Universitario, y además cuenta ciclistas y patinetes para ayudar a planificar la ciudad.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "USP's smart traffic lights give pedestrians more time to cross",
-     "resumo": "Engineers at the University of São Paulo and LSI-TEC built low-cost cameras that spot people crossing and extend the green light. The system was tested at four São Paulo intersections, including outside the university hospital, and also counts cyclists and scooters to help city planning.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261208_semaforo.jpg",
-   "credito": "Foto: Marcos Santos/USP Imagens"
-  },
-  {
-   "id": "professores-finalistas-global-teacher-prize",
-   "titulo": "Dois professores brasileiros estão entre os finalistas do 'Nobel da Educação'",
-   "resumo": "Rodrigo da Vitória Gomes, que ensina química numa escola dentro de um presídio em Linhares (ES), viu o projeto crescer de 100 para 300 alunos. Paulo Jubilut, com vídeos de biologia que somam cerca de 700 milhões de visualizações, também está entre os 50 finalistas do Global Teacher Prize.",
-   "categoria": "sociedade",
-   "regiao": "Linhares (ES)",
-   "data": "2026-12-08",
-   "fonte": "Terra (Estadão Conteúdo)",
-   "url": "https://www.terra.com.br/noticias/educacao/dois-professores-brasileiros-estao-entre-os-finalistas-do-nobel-da-educacao,46f5c91a2e3f73e2906a36cd7ac06732ppi5ll2n.html",
-   "pais": "Brasil",
-   "lat": -19.39,
-   "lon": -40.07,
-   "i18n": {
-    "es": {
-     "titulo": "Dos profesores brasileños están entre los finalistas del 'Nobel de la Educación'",
-     "resumo": "Rodrigo da Vitória Gomes, que enseña química en una escuela dentro de una cárcel en Linhares (Espírito Santo), vio crecer su proyecto de 100 a 300 alumnos. Paulo Jubilut, con videos de biología que suman unos 700 millones de vistas, también está entre los 50 finalistas del Global Teacher Prize.",
-     "regiao": "Linhares (ES)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Two Brazilian teachers are finalists for the 'Nobel of teaching'",
-     "resumo": "Rodrigo da Vitória Gomes, who teaches chemistry at a school inside a prison in Linhares, Espírito Santo, has seen his project grow from 100 to 300 students. Paulo Jubilut, whose biology videos have about 700 million views, is also among the 50 Global Teacher Prize finalists.",
-     "regiao": "Linhares (ES)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/08/62210110-ajywrgb55fdkhb2yavzbohjhiy.jpg",
-   "credito": "Foto: Reprodução/Estadão"
-  },
-  {
-   "id": "gana-creditos-floresta-leaf",
-   "titulo": "Gana é o primeiro país africano a receber pagamento por reduzir o desmatamento",
-   "resumo": "Gana se qualificou para receber financiamento climático da coalizão LEAF por proteger e restaurar florestas em cerca de 2,5 milhões de hectares. Os créditos devem valer US$ 43 milhões, e pelo menos dois terços do valor líquido irão para agricultores, povos indígenas e comunidades locais.",
-   "categoria": "meio-ambiente",
-   "regiao": "Gana",
-   "data": "2026-12-10",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
-   "pais": "Gana",
-   "destaque": true,
-   "lat": 7.95,
-   "lon": -1.02,
-   "i18n": {
-    "es": {
-     "titulo": "Ghana, primer país africano en cobrar por reducir la deforestación",
-     "resumo": "Ghana calificó para recibir financiamiento climático de la coalición LEAF por proteger y restaurar bosques en unos 2,5 millones de hectáreas. Los créditos valdrían 43 millones de dólares, y al menos dos tercios del monto neto irán a agricultores, pueblos indígenas y comunidades locales.",
-     "regiao": "Ghana",
-     "pais": "Ghana"
-    },
-    "en": {
-     "titulo": "Ghana becomes the first African country to be paid for cutting deforestation",
-     "resumo": "Ghana has qualified for climate finance from the LEAF Coalition for protecting and restoring forests across about 2.5 million hectares. The credits are expected to be worth $43 million, with at least two-thirds of net proceeds going to farmers, Indigenous groups and local communities.",
-     "regiao": "Ghana",
-     "pais": "Ghana"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-1200x800.jpg",
-   "credito": "Foto: Ibn Shiraz/Wikimedia Commons (CC BY-SA 4.0)"
-  },
-  {
-   "id": "hera-pilota-sozinha",
-   "titulo": "Sonda europeia Hera aprende a pilotar sozinha perto de asteroides",
-   "resumo": "Pela primeira vez numa missão europeia de espaço profundo, a sonda Hera mudou de rota sem supervisão da Terra, usando as próprias câmeras para calcular a manobra ao redor dos asteroides Didymos e Dimorphos. O sistema de navegação foi desenvolvido por um consórcio liderado pela espanhola GMV.",
-   "categoria": "tecnologia",
-   "regiao": "Espaço profundo",
-   "data": "2026-12-09",
-   "fonte": "ESA",
-   "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
-   "pais": "Espaço",
-   "i18n": {
-    "es": {
-     "titulo": "La sonda europea Hera aprende a pilotarse sola cerca de asteroides",
-     "resumo": "Por primera vez en una misión europea de espacio profundo, la sonda Hera cambió de rumbo sin supervisión desde la Tierra, usando sus propias cámaras para calcular la maniobra alrededor de los asteroides Didymos y Dimorphos. El sistema de navegación lo desarrolló un consorcio liderado por la española GMV.",
-     "regiao": "Espacio profundo",
-     "pais": "Espacio"
-    },
-    "en": {
-     "titulo": "Europe's Hera probe learns to fly itself near asteroids",
-     "resumo": "In a first for a European deep-space mission, the Hera spacecraft changed course with no supervision from Earth, using its own cameras to work out the manoeuvre around the asteroids Didymos and Dimorphos. The guidance system was built by a consortium led by Spain's GMV.",
-     "regiao": "Deep space",
-     "pais": "Space"
-    }
-   },
-   "img": "https://media.esa.int/global/public/common/image/2026/12/403004/image-thumb__403004__social_share/hera-milani-gif-reverse.dc34fb59.jpg",
-   "credito": "Imagem: ESA"
-  },
-  {
-   "id": "chandra-par-buracos-negros",
-   "titulo": "Telescópio Chandra confirma o par de buracos negros mais próximo já visto tão longe",
-   "resumo": "Dados do Chandra e do VLT confirmaram dois buracos negros supermassivos separados por apenas 570 anos-luz, numa época em que o universo tinha cerca de 2 bilhões de anos. Uma lente gravitacional ampliou a imagem e tornou a observação possível.",
-   "categoria": "ciencia",
-   "regiao": "Universo distante",
-   "data": "2026-12-09",
-   "fonte": "NASA",
-   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "pais": "Espaço",
-   "i18n": {
-    "es": {
-     "titulo": "El telescopio Chandra confirma el par de agujeros negros más cercano visto a tanta distancia",
-     "resumo": "Datos del Chandra y del VLT confirmaron dos agujeros negros supermasivos separados por solo 570 años luz, cuando el universo tenía unos 2.000 millones de años. Una lente gravitacional amplió la imagen e hizo posible la observación.",
-     "regiao": "Universo lejano",
-     "pais": "Espacio"
-    },
-    "en": {
-     "titulo": "Chandra confirms record-breaking close pair of distant black holes",
-     "resumo": "Chandra and VLT data confirm two supermassive black holes just 570 light-years apart, seen when the universe was about 2 billion years old. A gravitational lens magnified the system and made the observation possible.",
-     "regiao": "Distant universe",
-     "pais": "Space"
-    }
-   },
-   "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn_illus_labeled.jpg?w=1024&h=682&fit=clip",
-   "credito": "Ilustração: NASA/CXC/SAO/M.Weiss"
-  },
-  {
-   "id": "mumia-panchita-lima",
-   "titulo": "Múmia Panchita, de 4800 a.C., é a mais antiga já datada na região de Lima",
-   "resumo": "A datação por radiocarbono mostrou que a jovem de 15 a 18 anos encontrada em 2018 num sítio arqueológico de Lima viveu por volta de 4800 a.C., bem antes dos 3.500 anos estimados. É a múmia mais antiga com data confirmada na região.",
-   "categoria": "ciencia",
-   "regiao": "Lima",
-   "data": "2026-12-09",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/09/mummy-panchita-dated-to-4800-bc-oldest-confirmed-in-lima-area",
-   "pais": "Peru",
-   "lat": -12.05,
-   "lon": -77.04,
-   "i18n": {
-    "es": {
-     "titulo": "La momia Panchita, de 4800 a.C., es la más antigua fechada en la zona de Lima",
-     "resumo": "La datación por radiocarbono mostró que la joven de 15 a 18 años hallada en 2018 en una huaca de Lima vivió alrededor del 4800 a.C., mucho antes de los 3.500 años estimados. Es la momia más antigua con fecha confirmada en la zona.",
-     "regiao": "Lima",
-     "pais": "Perú"
-    },
-    "en": {
-     "titulo": "Mummy 'Panchita', from 4800 BC, is the oldest confirmed in the Lima area",
-     "resumo": "Radiocarbon dating shows that the young woman, aged 15 to 18, found in 2018 at a Lima archaeological site lived around 4800 BC, far earlier than the 3,500 years first estimated. She is the oldest mummy with a confirmed date in the area.",
-     "regiao": "Lima",
-     "pais": "Peru"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/76/33/1200x675_cmsv2_9779ca43-3ec8-5df5-80db-7a5dace0db9a-10027633.jpg",
-   "credito": "Foto ilustrativa (arquivo): AP Photo"
-  },
-  {
-   "id": "escorpiao-novo-chile",
-   "titulo": "Nova espécie de escorpião é descoberta a 4 mil metros nos Andes chilenos",
-   "resumo": "Pesquisadores do Chile e da Argentina descreveram o Brachistosternus ascotan, um escorpião de 3 a 4 cm encontrado à noite com lâmpadas ultravioleta nas encostas vulcânicas de Ollagüe. O nome homenageia a região de Ascotán.",
-   "categoria": "animais",
-   "regiao": "Ollagüe",
-   "data": "2026-12-10",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
-   "pais": "Chile",
-   "lat": -21.22,
-   "lon": -68.25,
-   "i18n": {
-    "es": {
-     "titulo": "Descubren una nueva especie de escorpión a 4.000 metros en los Andes chilenos",
-     "resumo": "Investigadores de Chile y Argentina describieron Brachistosternus ascotan, un escorpión de 3 a 4 cm hallado de noche con lámparas ultravioleta en las laderas volcánicas de Ollagüe. Su nombre homenajea la zona de Ascotán.",
-     "regiao": "Ollagüe",
-     "pais": "Chile"
-    },
-    "en": {
-     "titulo": "New scorpion species found 4,000 metres up in the Chilean Andes",
-     "resumo": "Researchers from Chile and Argentina described Brachistosternus ascotan, a 3-4 cm scorpion found at night with ultraviolet lamps on the volcanic slopes of Ollagüe. It is named after the Ascotán area.",
-     "regiao": "Ollagüe",
-     "pais": "Chile"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan-1200x800.jpg",
-   "credito": "Foto: Ojanguren-Affilastro et al., 2026 (CC BY 4.0)"
-  },
-  {
-   "id": "bens-culturais-recuperados-america-latina",
-   "titulo": "América Latina recupera mais de 37 mil peças do seu patrimônio cultural",
-   "resumo": "Segundo a Unesco, países da América Latina e do Caribe recuperaram 37.042 bens culturais entre 2015 e 2023, dois terços deles no México e no Peru. Entre os casos, 3.971 machados de cobre voltaram ao México após uma investigação internacional.",
-   "categoria": "sociedade",
-   "regiao": "América Latina e Caribe",
-   "data": "2026-12-08",
-   "fonte": "ONU News",
-   "url": "https://news.un.org/pt/story/2026/12/1855105",
-   "pais": "América Latina",
-   "i18n": {
-    "es": {
-     "titulo": "América Latina recupera más de 37.000 piezas de su patrimonio cultural",
-     "resumo": "Según la Unesco, los países de América Latina y el Caribe recuperaron 37.042 bienes culturales entre 2015 y 2023, dos tercios de ellos en México y Perú. Entre los casos, 3.971 hachas de cobre volvieron a México tras una investigación internacional.",
-     "regiao": "América Latina y el Caribe",
-     "pais": "América Latina"
-    },
-    "en": {
-     "titulo": "Latin America recovers more than 37,000 pieces of its cultural heritage",
-     "resumo": "According to UNESCO, Latin American and Caribbean countries recovered 37,042 cultural assets between 2015 and 2023, two-thirds of them in Mexico and Peru. In one case, 3,971 copper axes were returned to Mexico after an international investigation.",
-     "regiao": "Latin America and the Caribbean",
-     "pais": "Latin America"
-    }
-   },
-   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia-01.jpg/image770x420cropped.jpg",
-   "credito": "Foto: Adobe Stock/Simonmayer"
-  },
-  {
-   "id": "australia-renovaveis-mais-barato",
-   "titulo": "Rede elétrica movida a energia renovável é a mais barata para a Austrália",
-   "resumo": "O relatório GenCost da agência científica CSIRO aponta que solar e eólica seguem como as fontes novas mais baratas do país e que uma rede com cerca de 80% de renováveis seria a opção de menor custo em 2050. O preço das baterias continua caindo.",
-   "categoria": "meio-ambiente",
-   "regiao": "Austrália",
-   "data": "2026-12-08",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
-   "pais": "Austrália",
-   "lat": -35.28,
-   "lon": 149.13,
-   "i18n": {
-    "es": {
-     "titulo": "Una red eléctrica basada en renovables es la más barata para Australia",
-     "resumo": "El informe GenCost de la agencia científica CSIRO indica que la solar y la eólica siguen siendo las fuentes nuevas más baratas del país y que una red con cerca de un 80% de renovables sería la opción de menor costo en 2050. El precio de las baterías sigue bajando.",
-     "regiao": "Australia",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "A mostly renewable power grid is the cheapest option for Australia",
-     "resumo": "The GenCost report from the national science agency CSIRO finds solar and onshore wind remain the cheapest new generation in Australia, and that a grid running on about 80% renewables would be the lowest-cost option in 2050. Battery prices keep falling.",
-     "regiao": "Australia",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/66eec6196ac1c28498067e5be6faab2f?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Thomas Darker"
-  },
-  {
-   "id": "araras-lear-estabilidade",
-   "titulo": "Censo conta quase 2,5 mil araras-azuis-de-lear na Caatinga",
-   "resumo": "O levantamento do ICMBio encontrou 2.476 aves em 2026, mais de dez vezes as 228 do primeiro censo, em 2001. Os pesquisadores veem sinal de estabilidade e acharam três novos dormitórios da espécie, que segue ameaçada.",
-   "categoria": "animais",
-   "regiao": "Bahia",
-   "data": "2026-12-07",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7550483-araras-azuis-de-lear-apresenta-sinais-de-estabilidade-aponta-censo.html",
-   "pais": "Brasil",
-   "lat": -10.0,
-   "lon": -39.0,
-   "i18n": {
-    "es": {
-     "titulo": "Un censo cuenta casi 2.500 guacamayos de Lear en la Caatinga",
-     "resumo": "El relevamiento del ICMBio halló 2.476 aves en 2026, más de diez veces las 228 del primer censo, en 2001. Los investigadores ven señales de estabilidad y encontraron tres nuevos dormideros de la especie, que sigue amenazada.",
-     "regiao": "Bahía",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Census counts nearly 2,500 Lear's macaws in Brazil's Caatinga",
-     "resumo": "ICMBio's survey found 2,476 birds in 2026, more than ten times the 228 in the first census in 2001. Researchers see signs of stability and found three new roosts for the still-threatened species.",
-     "regiao": "Bahia",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/07/675x450/1_lear-s-macaw-anodorhynchus-leari--cropped--68382985.jpg",
-   "credito": "Foto: João Quental/Wikipédia"
-  },
-  {
-   "id": "nova-especie-siphonops-maria",
-   "titulo": "Nova espécie de anfíbio homenageia mulher escravizada que replantou a Floresta da Tijuca",
-   "resumo": "A cecília Siphonops maria, um anfíbio sem patas que vive sob a terra, foi descrita na Mata Atlântica do Rio. O nome lembra Maria, uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores na Tijuca no século 19.",
-   "categoria": "animais",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-08",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
-   "pais": "Brasil",
-   "lat": -22.95,
-   "lon": -43.28,
-   "i18n": {
-    "es": {
-     "titulo": "Una nueva especie de anfibio honra a una mujer esclavizada que replantó el bosque de Tijuca",
-     "resumo": "La cecilia Siphonops maria, un anfibio sin patas que vive bajo tierra, fue descrita en la Mata Atlántica de Río. Su nombre recuerda a María, una de las 11 personas esclavizadas que plantaron más de 100 mil árboles en Tijuca en el siglo XIX.",
-     "regiao": "Río de Janeiro (RJ)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "New amphibian species honours an enslaved woman who replanted Rio's Tijuca Forest",
-     "resumo": "The caecilian Siphonops maria, a legless burrowing amphibian, was described in Rio's Atlantic Forest. It is named for Maria, one of 11 enslaved people who planted more than 100,000 trees in Tijuca in the 19th century.",
-     "regiao": "Rio de Janeiro (RJ)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08202312/c2-1200x800.jpg",
-   "credito": "Foto: Miguel Relvas Ugalde"
-  },
-  {
-   "id": "medico-reencontra-paciente-recife",
-   "titulo": "Médico que abriu caminho para ambulância no trânsito reencontra paciente salva",
-   "resumo": "Em novembro, o médico Johny Barbosa correu entre os carros parados em Recife para liberar a passagem de uma ambulância. A paciente, Sara, teve alta dias depois e foi visitá-lo no hospital para agradecer.",
+   "id": "ubs-indigenas-palmeira-dos-indios",
+   "titulo": "Aldeias de Alagoas ganham duas unidades de saúde indígena",
+   "resumo": "Duas Unidades Básicas de Saúde Indígena foram abertas nas aldeias Boqueirão e Coité, em Palmeira dos Índios (AL), para atender cerca de 150 indígenas com equipes de 52 profissionais. A aldeia Boqueirão também recebeu uma solução de esgotamento sanitário com biodigestor.",
    "categoria": "saude",
-   "regiao": "Recife (PE)",
-   "data": "2026-12-08",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/videos/medico-que-pediu-passagem-para-ambulancia-no-transito-reencontra-paciente-que-ajudou-a-salvar,b48743a1966291267bd4293124a22e34o6k22zbk.html",
+   "regiao": "Palmeira dos Índios (AL)",
+   "data": "2026-12-10",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/novas-unidades-de-saude-indigena-reforcam-acesso-a-atencao-primaria-em-aldeias-de-alagoas",
    "pais": "Brasil",
-   "lat": -8.05,
-   "lon": -34.88,
+   "lat": -9.41,
+   "lon": -36.63,
    "i18n": {
     "es": {
-     "titulo": "El médico que abrió paso a una ambulancia en el tráfico reencuentra a la paciente salvada",
-     "resumo": "En noviembre, el médico Johny Barbosa corrió entre los autos detenidos en Recife para abrir paso a una ambulancia. La paciente, Sara, recibió el alta días después y fue a visitarlo al hospital para agradecerle.",
-     "regiao": "Recife (PE)",
+     "titulo": "Aldeas de Alagoas reciben dos unidades de salud indígena",
+     "resumo": "Se abrieron dos Unidades Básicas de Salud Indígena en las aldeas Boqueirão y Coité, en Palmeira dos Índios (Alagoas), para atender a unas 150 personas indígenas con equipos de 52 profesionales. La aldea Boqueirão también recibió una solución de saneamiento con biodigestor.",
+     "regiao": "Palmeira dos Índios (AL)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Doctor who cleared traffic for an ambulance meets the patient he helped save",
-     "resumo": "In November, doctor Johny Barbosa ran between stopped cars in Recife to clear the way for an ambulance. The patient, Sara, was discharged days later and visited him at the hospital to say thanks.",
-     "regiao": "Recife (PE)",
+     "titulo": "Indigenous villages in Alagoas get two new health clinics",
+     "resumo": "Two primary health clinics for Indigenous people opened in the Boqueirão and Coité villages in Palmeira dos Índios, Alagoas, serving about 150 people with teams of 52 professionals. Boqueirão also received a sanitation system with a biodigester.",
+     "regiao": "Palmeira dos Índios (AL)",
      "pais": "Brazil"
     }
    },
-   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/08/medico-sem-txt-vf0x2cwlbl0w.jpg",
-   "credito": "Foto: Johny Barbosa/arquivo pessoal"
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/novas-unidades-de-saude-indigena-reforcam-acesso-a-atencao-primaria-em-aldeias-de-alagoas/saude-indigena.jpg/@@images/71884468-ca7d-49b3-895f-1172e0125614.jpeg",
+   "credito": "Foto: Yakoman Celestino/MS"
+  },
+  {
+   "id": "lobo-guara-resgatado-papuda",
+   "titulo": "Lobo-guará debilitado é resgatado e levado para tratamento no DF",
+   "resumo": "Um lobo-guará encontrado fraco na região da Papuda, em São Sebastião (DF), foi resgatado pelo Batalhão de Polícia Militar Ambiental. O animal foi levado ao Hospital e Centro de Reabilitação da Fauna Silvestre para receber cuidados veterinários.",
+   "categoria": "animais",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-10",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552615-lobo-guara-e-resgatado-pela-policia-militar-na-papuda.html",
+   "pais": "Brasil",
+   "lat": -15.92,
+   "lon": -47.77,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan a un aguará guazú debilitado y lo llevan a tratamiento en Brasilia",
+     "resumo": "Un aguará guazú (lobo de crin) encontrado débil en la zona de la Papuda, en São Sebastião (Distrito Federal), fue rescatado por la policía ambiental. El animal fue llevado al hospital y centro de rehabilitación de fauna silvestre para recibir atención veterinaria.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Weak maned wolf is rescued and taken for treatment in Brasília",
+     "resumo": "A maned wolf found weak near the Papuda complex in São Sebastião, in Brazil's Federal District, was rescued by the environmental military police. It was taken to the wildlife hospital and rehabilitation centre for veterinary care.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/10/675x450/1_blurred-frame-68411416.jpg",
+   "credito": "Foto: Divulgação/PMDF"
+  },
+  {
+   "id": "brinquedos-drive-thru-solidario-df",
+   "titulo": "Drive-thru solidário arrecada 20 mil brinquedos para o Natal em Brasília",
+   "resumo": "Servidores do governo do DF e moradores doaram cerca de 20 mil brinquedos numa campanha na Praça do Buriti. Os presentes serão entregues às crianças no almoço de Natal dos Restaurantes Comunitários, em 17 de dezembro.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-10",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552555-servidores-do-gdf-arrecadam-20-mil-brinquedos-no-drive-thru-solidario.html",
+   "pais": "Brasil",
+   "lat": -15.8,
+   "lon": -47.86,
+   "i18n": {
+    "es": {
+     "titulo": "Un drive-thru solidario reúne 20.000 juguetes para la Navidad en Brasilia",
+     "resumo": "Funcionarios del gobierno del Distrito Federal y vecinos donaron unos 20.000 juguetes en una campaña en la Praça do Buriti. Los regalos se entregarán a los niños en el almuerzo de Navidad de los Restaurantes Comunitarios, el 17 de diciembre.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Charity drive-thru collects 20,000 toys for Christmas in Brasília",
+     "resumo": "Federal District civil servants and residents donated about 20,000 toys in a drive-thru campaign at Praça do Buriti. The gifts will go to children at the community restaurants' Christmas lunch on 17 December.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/10/675x450/1_55701429378-f074e357ff-o-68410905.jpg",
+   "credito": "Foto: Tony Oliveira/Agência Brasília"
+  },
+  {
+   "id": "unb-nota-maxima-enade",
+   "titulo": "UnB tira nota máxima em 12 de 13 cursos avaliados no Enade",
+   "resumo": "Segundo os resultados divulgados pelo Inep, a Universidade de Brasília alcançou conceito 5, o mais alto, em 12 das 13 avaliações do Enade 2025. O único curso que não chegou ao topo, Ciências Contábeis, ficou com nota 4.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-10",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7552599-unb-alcanca-conceito-maximo-em-12-avaliacoes-do-enade-2025.html",
+   "pais": "Brasil",
+   "lat": -15.76,
+   "lon": -47.87,
+   "i18n": {
+    "es": {
+     "titulo": "La UnB obtiene la nota máxima en 12 de 13 carreras evaluadas en el Enade",
+     "resumo": "Según los resultados publicados por el Inep, la Universidad de Brasilia obtuvo el concepto 5, el más alto, en 12 de las 13 evaluaciones del Enade 2025. La única carrera que no llegó al máximo, Contabilidad, obtuvo nota 4.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "University of Brasília earns top grade in 12 of 13 courses assessed",
+     "resumo": "According to results released by Brazil's education research institute Inep, the University of Brasília earned the top score of 5 in 12 of its 13 assessments in the 2025 national student exam (Enade). The only course that missed the top, Accounting, scored 4.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/17/675x450/1_unb-68240012.jpg",
+   "credito": "Foto: Divulgação/Secom UnB"
+  },
+  {
+   "id": "ganho-peso-gravidez-ritmo",
+   "titulo": "Acompanhar o ritmo do ganho de peso na gravidez ajuda a proteger o bebê",
+   "resumo": "Um estudo da Faculdade de Saúde Pública da USP com a London School of Hygiene & Tropical Medicine, com 3.770 gestantes, associou ganho de peso abaixo do esperado a mais partos prematuros e bebês de baixo peso, e ganho excessivo a bebês muito grandes. Os autores dizem que o método pode ajudar o pré-natal no SUS.",
+   "categoria": "saude",
+   "regiao": "Jundiaí e Araraquara (SP)",
+   "data": "2026-12-09",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/avaliar-o-ritmo-do-ganho-de-peso-na-gravidez-ajuda-a-identificar-riscos-para-o-bebe/59785",
+   "pais": "Brasil",
+   "lat": -23.19,
+   "lon": -46.88,
+   "i18n": {
+    "es": {
+     "titulo": "Seguir el ritmo de aumento de peso en el embarazo ayuda a proteger al bebé",
+     "resumo": "Un estudio de la Facultad de Salud Pública de la USP con la London School of Hygiene & Tropical Medicine, con 3.770 embarazadas, asoció un aumento de peso menor al esperado con más partos prematuros y bebés de bajo peso, y un aumento excesivo con bebés muy grandes. Los autores dicen que el método puede ayudar al control prenatal en el sistema público.",
+     "regiao": "Jundiaí y Araraquara (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Tracking the pace of weight gain in pregnancy helps protect babies",
+     "resumo": "A study by USP's School of Public Health and the London School of Hygiene & Tropical Medicine, covering 3,770 pregnant women, linked lower-than-expected weight gain to more preterm births and low birth weight, and excessive gain to very large babies. The authors say the method could improve prenatal care in Brazil's public health system.",
+     "regiao": "Jundiaí and Araraquara (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agencia.fapesp.br/files/post/59785.jpg",
+   "credito": "Foto: Divulgação"
+  },
+  {
+   "id": "onca-volta-la-macarena",
+   "titulo": "Onça-pintada volta a ser registrada na Colômbia após mais de dez anos",
+   "resumo": "Moradores de uma vereda de La Macarena, com câmeras e gravadores instalados em 18 fazendas num projeto do Instituto Humboldt, registraram de novo uma onça-pintada depois de mais de uma década. O monitoramento comunitário já identificou 205 espécies, 46 delas inéditas no parque vizinho.",
+   "categoria": "animais",
+   "regiao": "La Macarena",
+   "data": "2026-12-10",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/lifestyle/vuelven-a-encontrar-un-jaguar-en-la-macarena-despues-de-mas-de-diez-anos-ya-se-registraron-205-nid10122026/",
+   "pais": "Colômbia",
+   "destaque": true,
+   "lat": 2.18,
+   "lon": -73.79,
+   "i18n": {
+    "es": {
+     "titulo": "El jaguar vuelve a ser registrado en Colombia después de más de diez años",
+     "resumo": "Vecinos de una vereda de La Macarena, con cámaras trampa y grabadoras instaladas en 18 fincas en un proyecto del Instituto Humboldt, volvieron a registrar un jaguar después de más de una década. El monitoreo comunitario ya identificó 205 especies, 46 de ellas sin registro previo en el parque vecino.",
+     "regiao": "La Macarena",
+     "pais": "Colombia"
+    },
+    "en": {
+     "titulo": "Jaguar recorded again in Colombia after more than ten years",
+     "resumo": "Residents of a rural area of La Macarena, using camera traps and recorders on 18 farms in a Humboldt Institute project, recorded a jaguar again after more than a decade. The community monitoring has logged 205 species, 46 of them new records for the neighbouring national park.",
+     "regiao": "La Macarena",
+     "pais": "Colombia"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/la-comparacion-de-la-pisada-del-jaguar-con-un-BYXVUVNDYVECPJN6VU4IEIQ7XA.png?auth=1165b8e9dd6c07fbc40b728202e3375616db61c00c8acdc0b392e3c0039985ae&width=1200&height=800&quality=70&smart=true",
+   "credito": "Imagem: reprodução/La Nación"
+  },
+  {
+   "id": "exercicio-esclerose-multipla-recaidas",
+   "titulo": "Exercício físico está associado a menos recaídas na esclerose múltipla",
+   "resumo": "Uma análise de 87 estudos controlados, com mais de 5 mil pessoas com esclerose múltipla, liderada pelo Centro Médico Universitário de Hamburgo, mostrou recaídas em menos de 5% de quem se exercitava, contra quase 7% nos grupos de controle. A atividade física também se mostrou segura.",
+   "categoria": "saude",
+   "regiao": "Hamburgo",
+   "data": "2026-12-09",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/09/el-ejercicio-fisico-previene-las-recaidas-en-personas-con-esclerosis-multiple/",
+   "pais": "Alemanha",
+   "lat": 53.59,
+   "lon": 9.98,
+   "i18n": {
+    "es": {
+     "titulo": "El ejercicio físico se asocia con menos recaídas en la esclerosis múltiple",
+     "resumo": "Un análisis de 87 ensayos controlados, con más de 5.000 personas con esclerosis múltiple, liderado por el Centro Médico Universitario de Hamburgo, mostró recaídas en menos del 5% de quienes hacían ejercicio, frente a casi el 7% en los grupos de control. La actividad física también resultó segura.",
+     "regiao": "Hamburgo",
+     "pais": "Alemania"
+    },
+    "en": {
+     "titulo": "Exercise is linked to fewer relapses in multiple sclerosis",
+     "resumo": "An analysis of 87 controlled trials with more than 5,000 people with multiple sclerosis, led by Hamburg's University Medical Center, found relapses in under 5% of those who exercised versus almost 7% in control groups. Exercise also proved safe.",
+     "regiao": "Hamburg",
+     "pais": "Germany"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/ZSSUYBIPH5BFNB2TXCSN7U3RNQ.jpg?auth=9f859e30e1867c0701ba0393b3efbf9ce5b5de3e953761acf79644ec3992c4e1&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa: Infobae"
+  },
+  {
+   "id": "cobra-nova-especie-mexico-1965",
+   "titulo": "Cobra guardada em museu desde 1965 era uma espécie nova",
+   "resumo": "Um estudante da Universidade de Illinois percebeu que um exemplar coletado em 1965 no México era uma cobra-de-jardim desconhecida, agora chamada Thamnophis citlaltepetl. Expedições às florestas nubladas de Hidalgo e Veracruz encontraram mais seis indivíduos vivos.",
+   "categoria": "animais",
+   "regiao": "Hidalgo e Veracruz",
+   "data": "2026-12-09",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+   "pais": "México",
+   "lat": 19.03,
+   "lon": -97.27,
+   "i18n": {
+    "es": {
+     "titulo": "Una serpiente guardada en un museo desde 1965 era una especie nueva",
+     "resumo": "Un estudiante de la Universidad de Illinois notó que un ejemplar recolectado en 1965 en México era una culebra desconocida, ahora llamada Thamnophis citlaltepetl. Expediciones a los bosques nublados de Hidalgo y Veracruz hallaron seis individuos más.",
+     "regiao": "Hidalgo y Veracruz",
+     "pais": "México"
+    },
+    "en": {
+     "titulo": "Snake kept in a museum since 1965 turns out to be a new species",
+     "resumo": "A University of Illinois student realised that a specimen collected in Mexico in 1965 was an unknown garter snake, now named Thamnophis citlaltepetl. Expeditions to the cloud forests of Hidalgo and Veracruz found six more living individuals.",
+     "regiao": "Hidalgo and Veracruz",
+     "pais": "Mexico"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/student-holding-thamnophis-citlaltepetl-snake-specimen.webp",
+   "credito": "Foto: Fred Zwicky"
+  },
+  {
+   "id": "bepicolombo-chega-mercurio",
+   "titulo": "BepiColombo vira a primeira missão com duas sondas em Mercúrio",
+   "resumo": "As sondas MPO, da Agência Espacial Europeia, e Mio, da agência japonesa JAXA, se separaram com sucesso perto de Mercúrio. É a primeira vez que duas naves estudam o planeta ao mesmo tempo; as observações científicas começam em 2027.",
+   "categoria": "ciencia",
+   "regiao": "Mercúrio",
+   "data": "2026-12-10",
+   "fonte": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "pais": "Espaço",
+   "i18n": {
+    "es": {
+     "titulo": "BepiColombo se convierte en la primera misión con dos sondas en Mercurio",
+     "resumo": "Las sondas MPO, de la Agencia Espacial Europea, y Mio, de la agencia japonesa JAXA, se separaron con éxito cerca de Mercurio. Es la primera vez que dos naves estudian el planeta al mismo tiempo; las observaciones científicas comienzan en 2027.",
+     "regiao": "Mercurio",
+     "pais": "Espacio"
+    },
+    "en": {
+     "titulo": "BepiColombo becomes the first two-spacecraft mission at Mercury",
+     "resumo": "ESA's MPO and JAXA's Mio orbiters successfully separated near Mercury. It is the first time two spacecraft will study the planet at once; science operations begin in 2027.",
+     "regiao": "Mercury",
+     "pais": "Space"
+    }
+   },
+   "img": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__social_share/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.77d36221.jpg",
+   "credito": "Imagem: ESA/BepiColombo"
+  },
+  {
+   "id": "voluntarios-nasa-coautores-ciencia",
+   "titulo": "Mais de mil voluntários já assinaram artigos científicos com a NASA",
+   "resumo": "Pessoas comuns que participam dos 42 projetos de ciência cidadã da NASA já são coautoras de artigos revisados por pares, e 30 desses trabalhos têm um voluntário como primeiro autor. Elas ajudaram a encontrar cometas, anãs marrons e criadouros de mosquito.",
+   "categoria": "sociedade",
+   "regiao": "Estados Unidos",
+   "data": "2026-12-10",
+   "fonte": "NASA",
+   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "pais": "Estados Unidos",
+   "lat": 38.88,
+   "lon": -77.02,
+   "i18n": {
+    "es": {
+     "titulo": "Más de mil voluntarios ya firmaron artículos científicos con la NASA",
+     "resumo": "Personas comunes que participan en los 42 proyectos de ciencia ciudadana de la NASA ya son coautoras de artículos revisados por pares, y 30 de esos trabajos tienen a un voluntario como primer autor. Ayudaron a encontrar cometas, enanas marrones y criaderos de mosquitos.",
+     "regiao": "Estados Unidos",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "More than 1,000 volunteers have co-authored scientific papers with NASA",
+     "resumo": "Members of the public taking part in NASA's 42 citizen-science projects have co-authored peer-reviewed papers, and 30 of those papers have a volunteer as lead author. They have helped find comets, brown dwarfs and mosquito breeding sites.",
+     "regiao": "United States",
+     "pais": "USA"
+    }
+   },
+   "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip",
+   "credito": "Imagem: NASA"
+  },
+  {
+   "id": "estacoes-meteorologicas-outback",
+   "titulo": "Estações meteorológicas solares levam dados do tempo ao interior da Austrália",
+   "resumo": "Cinco novas estações movidas a energia solar foram instaladas em fazendas remotas do sul da Austrália, somando nove. Elas medem vento, chuva e temperatura em tempo real, com dados abertos que ajudam moradores a enfrentar a seca.",
+   "categoria": "meio-ambiente",
+   "regiao": "Austrália Meridional",
+   "data": "2026-12-11",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-11/outback-weather-stations-filling-data-gaps-for-remote-residents/107472948",
+   "pais": "Austrália",
+   "lat": -29.01,
+   "lon": 134.75,
+   "i18n": {
+    "es": {
+     "titulo": "Estaciones meteorológicas solares llevan datos del clima al interior de Australia",
+     "resumo": "Se instalaron cinco nuevas estaciones alimentadas con energía solar en estancias remotas del sur de Australia, que ya suman nueve. Miden viento, lluvia y temperatura en tiempo real, con datos abiertos que ayudan a los vecinos a enfrentar la sequía.",
+     "regiao": "Australia Meridional",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Solar weather stations bring forecasts to remote outback Australia",
+     "resumo": "Five new solar-powered weather stations have been installed on remote South Australian stations, bringing the total to nine. They measure wind, rain and temperature in real time, with open data that helps residents prepare for drought.",
+     "regiao": "South Australia",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/4c9e184618cc6812f00415a8c3850a4a?impolicy=wcms_watermark_news&cropH=1683&cropW=2992&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "Foto: SA Arid Lands Landscape Board"
   }
  ]
 }
