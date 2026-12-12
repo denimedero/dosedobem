@@ -1,6 +1,356 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "noticias": [
+  {
+   "id": "programa-na-real-2-milhoes",
+   "titulo": "Programa nascido no Ceará já chegou a 2 milhões de adolescentes",
+   "resumo": "Criado em 2019 nas escolas cearenses para prevenir o consumo de álcool antes dos 18 anos, o programa Na Real alcançou 2 milhões de adolescentes no país. Hoje está em 5.650 escolas de 560 municípios, em nove estados e no Distrito Federal.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-10",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/10/programa-iniciado-no-ce-alcanca-2-milhoes-de-adolescentes-no-brasil.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -3.73,
+   "lon": -38.53,
+   "i18n": {
+    "es": {
+     "titulo": "Un programa nacido en Ceará ya llegó a 2 millones de adolescentes",
+     "resumo": "Creado en 2019 en las escuelas de Ceará para prevenir el consumo de alcohol antes de los 18 años, el programa Na Real alcanzó a 2 millones de adolescentes en Brasil. Hoy está en 5.650 escuelas de 560 municipios, en nueve estados y el Distrito Federal.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Programme born in Ceará has now reached 2 million teenagers",
+     "resumo": "Created in Ceará schools in 2019 to prevent drinking before age 18, the Na Real programme has reached 2 million adolescents across Brazil. It now runs in 5,650 schools in 560 municipalities, in nine states and the Federal District.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/10/856x642/1_na_real_ce_escola-43317092.jpeg",
+   "credito": "Foto: Reprodução/Seduc-CE"
+  },
+  {
+   "id": "aluno-ceara-primeiro-ita",
+   "titulo": "Estudante cearense fica em 1º lugar geral no vestibular do ITA",
+   "resumo": "Felipe Brandão Souto, de Fortaleza, foi o primeiro colocado no vestibular 2027 do Instituto Tecnológico de Aeronáutica, com nota máxima em matemática e na redação. Em 2025 ele já tinha ganhado prata na Olimpíada Internacional de Física, em Paris.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-09",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/09/aluno-do-ceara-conquista-1-lugar-geral-no-vestibular-do-ita-2027.html",
+   "pais": "Brasil",
+   "lat": -3.75,
+   "lon": -38.5,
+   "i18n": {
+    "es": {
+     "titulo": "Un estudiante de Ceará queda en el 1.er puesto general del examen del ITA",
+     "resumo": "Felipe Brandão Souto, de Fortaleza, obtuvo el primer lugar en el examen de ingreso 2027 del Instituto Tecnológico de Aeronáutica, con nota máxima en matemáticas y en redacción. En 2025 ya había ganado plata en la Olimpiada Internacional de Física, en París.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Student from Ceará takes first place in Brazil's top engineering school exam",
+     "resumo": "Felipe Brandão Souto, from Fortaleza, came first overall in the 2027 entrance exam of the Aeronautics Institute of Technology (ITA), with top marks in maths and the essay. In 2025 he won silver at the International Physics Olympiad in Paris.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/png/2026/12/09/856x642/1_2eaf74fa_dc19_4e1e_8a94_bdead5e0ca80-43301073.png?20261209120934?20261209120934",
+   "credito": "Foto: Divulgação/Colégio Christus"
+  },
+  {
+   "id": "artesao-cego-lustres-cristal",
+   "titulo": "Artesão que perdeu a visão cria lustres com milhares de cristais pelo tato",
+   "resumo": "Márcio de Oliveira, de 47 anos, de Ponta Grossa (PR), deixou a marcenaria ao ficar cego e passou a montar lustres de cristal só com as mãos. A maior peça tem cerca de 4 metros e 17 mil cristais, e ele conta que o trabalho o ajudou a sair da depressão.",
+   "categoria": "sociedade",
+   "regiao": "Ponta Grossa (PR)",
+   "data": "2026-12-11",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/artesao-cego-cria-lustres-com-milhares-de-cristais-e-encontra-no-trabalho-uma-nova-motivacao-e-o-que-me-da-esperanca,82cad4b9f31738a263ec57a0f7a1a69dqcxpfuct.html",
+   "pais": "Brasil",
+   "lat": -25.09,
+   "lon": -50.16,
+   "i18n": {
+    "es": {
+     "titulo": "Un artesano que perdió la vista crea lámparas con miles de cristales al tacto",
+     "resumo": "Márcio de Oliveira, de 47 años, de Ponta Grossa (Paraná), dejó la carpintería al quedarse ciego y empezó a armar lámparas de cristal solo con las manos. Su pieza más grande mide unos 4 metros y tiene 17.000 cristales, y cuenta que el trabajo lo ayudó a salir de la depresión.",
+     "regiao": "Ponta Grossa (PR)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Blind craftsman builds crystal chandeliers by touch",
+     "resumo": "Márcio de Oliveira, 47, from Ponta Grossa in Paraná, gave up carpentry when he lost his sight and began assembling crystal chandeliers with his hands alone. His largest piece is about 4 metres tall with 17,000 crystals, and he says the work helped him out of depression.",
+     "regiao": "Ponta Grossa (PR)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/10/marcio-lustres-1ji28rtvc0ldi.jpg",
+   "credito": "Foto: Arquivo pessoal"
+  },
+  {
+   "id": "bruaca-renda-mae-atipica",
+   "titulo": "Bruaca, quitute tradicional do Ceará, vira fonte de renda para mãe atípica",
+   "resumo": "Vanderly Moura, de 42 anos, moradora do Mondubim, em Fortaleza, começou a vender bruacas para ter renda enquanto cuida do filho com deficiência e hoje faz de 30 a 40 por dia. Em novembro, a Assembleia do Ceará reconheceu a bruaca como patrimônio cultural e gastronômico do estado.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-10",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/vidaearte/2026/12/10/simples-versatil-e-afetiva-a-tradicional-bruaca-fonte-de-renda-para-muitos-conquistou-o-paladar-e-a-cultura-do-ceara.html",
+   "pais": "Brasil",
+   "lat": -3.8,
+   "lon": -38.58,
+   "i18n": {
+    "es": {
+     "titulo": "La bruaca, bocado tradicional de Ceará, se vuelve fuente de ingresos para una madre",
+     "resumo": "Vanderly Moura, de 42 años, vecina del barrio Mondubim, en Fortaleza, empezó a vender bruacas para tener ingresos mientras cuida a su hijo con discapacidad y hoy hace de 30 a 40 al día. En noviembre, la Asamblea de Ceará reconoció la bruaca como patrimonio cultural y gastronómico del estado.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Bruaca, a traditional Ceará snack, becomes a lifeline for a caregiving mum",
+     "resumo": "Vanderly Moura, 42, from the Mondubim neighbourhood of Fortaleza, started selling bruacas to earn money while caring for her disabled son and now makes 30 to 40 a day. In November, Ceará's legislature recognised the bruaca as part of the state's cultural and culinary heritage.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/09/856x642/1_comes_e_bebes_bruaca_18-43303629.jpg",
+   "credito": "Foto: Fernanda Barros/O Povo"
+  },
+  {
+   "id": "usp-ia-menos-respostas-prejudiciais",
+   "titulo": "Método da USP deixa inteligências artificiais mais seguras sem retreiná-las",
+   "resumo": "Pesquisadores do IME-USP criaram uma técnica que ajusta o comportamento de modelos de IA sem novo treinamento, reduzindo alucinações, respostas nocivas e bajulação em testes. O trabalho foi aceito na NeurIPS, uma das principais conferências da área; os autores lembram que os erros não são eliminados por completo.",
+   "categoria": "tecnologia",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-09",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/ciencias/estudo-da-usp-reduz-respostas-prejudiciais-de-modelos-de-inteligencia-artificial/",
+   "pais": "Brasil",
+   "lat": -23.56,
+   "lon": -46.73,
+   "i18n": {
+    "es": {
+     "titulo": "Un método de la USP hace más seguras las inteligencias artificiales sin reentrenarlas",
+     "resumo": "Investigadores del IME-USP crearon una técnica que ajusta el comportamiento de modelos de IA sin nuevo entrenamiento, reduciendo alucinaciones, respuestas dañinas y adulación en pruebas. El trabajo fue aceptado en NeurIPS, una de las principales conferencias del área; los autores recuerdan que los errores no se eliminan por completo.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "USP method makes AI models safer without retraining them",
+     "resumo": "Researchers at USP's maths and statistics institute developed a technique that adjusts AI model behaviour without retraining, cutting hallucinations, harmful replies and sycophancy in tests. The work was accepted at NeurIPS, a leading AI conference; the authors note that errors are not eliminated entirely.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261209_ia.jpg",
+   "credito": "Imagem ilustrativa gerada por IA: Rawpixel/Magnific"
+  },
+  {
+   "id": "macacos-patas-serengeti",
+   "titulo": "Macacos raros que se temiam quase extintos reaparecem no Serengeti",
+   "resumo": "O macaco-patas-do-sul, criticamente ameaçado, voltou a ser visto no oeste do Serengeti, na Tanzânia, depois de quase dois anos sem registros. Foram observados grupos de até 40 animais, incluindo seis fêmeas com filhotes.",
+   "categoria": "animais",
+   "regiao": "Serengeti",
+   "data": "2026-12-11",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+   "pais": "Tanzânia",
+   "destaque": true,
+   "lat": -2.33,
+   "lon": 34.83,
+   "i18n": {
+    "es": {
+     "titulo": "Monos raros que se temían casi extintos reaparecen en el Serengueti",
+     "resumo": "El mono patas del sur, en peligro crítico, volvió a ser visto en el oeste del Serengueti, en Tanzania, tras casi dos años sin registros. Se observaron grupos de hasta 40 animales, incluidas seis hembras con crías.",
+     "regiao": "Serengueti",
+     "pais": "Tanzania"
+    },
+    "en": {
+     "titulo": "Rare patas monkeys feared nearly extinct are spotted again in the Serengeti",
+     "resumo": "The critically endangered southern patas monkey has been seen again in Tanzania's western Serengeti after almost two years without records. Groups of up to 40 animals were observed, including six females with babies.",
+     "regiao": "Serengeti",
+     "pais": "Tanzania"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11045413/MatGoodman_Patas-1200x800.jpg",
+   "credito": "Foto: MatGoodman"
+  },
+  {
+   "id": "arvores-natal-reserva-belgica",
+   "titulo": "Na Bélgica, cortar árvores de Natal ajuda a proteger uma reserva natural",
+   "resumo": "Todo ano, centenas de voluntários da ONG Natuurpunt levam para casa pinheiros que invadem a reserva de Heiberg, em Herentals. Ao retirar mais de 300 árvores, mantêm aberta a charneca onde vivem líquens raros, vespas, noitibós e cotovias.",
+   "categoria": "meio-ambiente",
+   "regiao": "Herentals",
+   "data": "2026-12-11",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/11/can-christmas-trees-help-protect-nature-belgian-initiative-turns-festive-tradition-green",
+   "pais": "Bélgica",
+   "lat": 51.18,
+   "lon": 4.83,
+   "i18n": {
+    "es": {
+     "titulo": "En Bélgica, cortar árboles de Navidad ayuda a proteger una reserva natural",
+     "resumo": "Cada año, cientos de voluntarios de la ONG Natuurpunt se llevan a casa pinos que invaden la reserva de Heiberg, en Herentals. Al retirar más de 300 árboles, mantienen abierto el brezal donde viven líquenes raros, avispas, chotacabras y alondras.",
+     "regiao": "Herentals",
+     "pais": "Bélgica"
+    },
+    "en": {
+     "titulo": "In Belgium, cutting Christmas trees helps protect a nature reserve",
+     "resumo": "Every year, hundreds of Natuurpunt volunteers take home pine trees that are invading the Heiberg reserve in Herentals. Removing more than 300 trees keeps open the heathland that is home to rare lichens, wasps, nightjars and woodlarks.",
+     "regiao": "Herentals",
+     "pais": "Belgium"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/72/62/1200x675_cmsv2_1b05f298-cc28-5c53-afb8-9cd5d3266f44-10027262.jpg",
+   "credito": "Foto: Evelyn Dom/Euronews"
+  },
+  {
+   "id": "rae-primeira-diretora",
+   "titulo": "Real Academia Espanhola elege sua primeira diretora em mais de 300 anos",
+   "resumo": "A linguista Inés Fernández-Ordóñez foi eleita a primeira mulher a dirigir a Real Academia Espanhola, fundada em 1713 e responsável pelo dicionário do idioma. Ela terá mandato de quatro anos.",
+   "categoria": "sociedade",
+   "regiao": "Madri",
+   "data": "2026-12-10",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/10/rae-elects-ines-fernandez-ordonez-as-first-female-director-since-its-founding-in-1713",
+   "pais": "Espanha",
+   "lat": 40.42,
+   "lon": -3.7,
+   "i18n": {
+    "es": {
+     "titulo": "La Real Academia Española elige a su primera directora en más de 300 años",
+     "resumo": "La lingüista Inés Fernández-Ordóñez fue elegida la primera mujer en dirigir la Real Academia Española, fundada en 1713 y responsable del diccionario de la lengua. Tendrá un mandato de cuatro años.",
+     "regiao": "Madrid",
+     "pais": "España"
+    },
+    "en": {
+     "titulo": "Spain's Royal Academy elects its first woman director in over 300 years",
+     "resumo": "Linguist Inés Fernández-Ordóñez has been elected the first woman to lead the Royal Spanish Academy, founded in 1713 and responsible for the Spanish dictionary. She will serve a four-year term.",
+     "regiao": "Madrid",
+     "pais": "Spain"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/94/84/1200x675_cmsv2_8220e514-d1e1-5f0e-a765-75b89df5b1d0-10029484.jpg",
+   "credito": "Foto: Cortesia RAE"
+  },
+  {
+   "id": "atlas-celulas-pele-eczema",
+   "titulo": "Mapa de 3,7 milhões de células da pele pode guiar tratamentos para eczema e psoríase",
+   "resumo": "Cientistas do Instituto Wellcome Sanger montaram um atlas aberto com cerca de 3,7 milhões de células de mais de 100 amostras de pele humana. Eles identificaram 26 microambientes, seis ligados a doenças inflamatórias, o que pode orientar novos tratamentos.",
+   "categoria": "ciencia",
+   "regiao": "Cambridge",
+   "data": "2026-12-10",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/ciencia/2026/12/10/crearon-un-mapa-de-la-piel-humana-que-podria-orientar-nuevos-tratamientos-contra-el-eccema-y-la-psoriasis/",
+   "pais": "Reino Unido",
+   "lat": 52.08,
+   "lon": 0.19,
+   "i18n": {
+    "es": {
+     "titulo": "Un mapa de 3,7 millones de células de la piel puede guiar tratamientos contra el eccema y la psoriasis",
+     "resumo": "Científicos del Instituto Wellcome Sanger construyeron un atlas abierto con unos 3,7 millones de células de más de 100 muestras de piel humana. Identificaron 26 microambientes, seis vinculados a enfermedades inflamatorias, lo que puede orientar nuevos tratamientos.",
+     "regiao": "Cambridge",
+     "pais": "Reino Unido"
+    },
+    "en": {
+     "titulo": "Map of 3.7 million skin cells could guide eczema and psoriasis treatments",
+     "resumo": "Scientists at the Wellcome Sanger Institute built an open atlas of about 3.7 million cells from more than 100 human skin samples. They identified 26 cell neighbourhoods, six linked to inflammatory disease, which could guide new treatments.",
+     "regiao": "Cambridge",
+     "pais": "United Kingdom"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/DN2OUL2US5CJLCG6H4VIHUBWMM.png?auth=50040e359a488593c4b773cbede64d6321984cc683aa3f09ed3cbabce0d49783&smart=true&width=1200&height=630&quality=85",
+   "credito": "Imagem ilustrativa: Infobae"
+  },
+  {
+   "id": "benin-indice-natureza",
+   "titulo": "Benin fica em 2º lugar em novo índice mundial de cuidado com a natureza",
+   "resumo": "No novo Índice de Relação com a Natureza do PNUD, que avaliou 152 países, o Benin ficou atrás apenas da Finlândia. Mais de um terço do território do país africano está protegido, acima da meta global de 30% para 2030.",
+   "categoria": "meio-ambiente",
+   "regiao": "Benin",
+   "data": "2026-12-12",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+   "pais": "Benin",
+   "lat": 9.31,
+   "lon": 2.32,
+   "i18n": {
+    "es": {
+     "titulo": "Benín queda 2.º en un nuevo índice mundial de cuidado de la naturaleza",
+     "resumo": "En el nuevo Índice de Relación con la Naturaleza del PNUD, que evaluó 152 países, Benín quedó detrás solo de Finlandia. Más de un tercio del territorio del país africano está protegido, por encima de la meta global del 30% para 2030.",
+     "regiao": "Benín",
+     "pais": "Benín"
+    },
+    "en": {
+     "titulo": "Benin ranks second on a new global index of care for nature",
+     "resumo": "On UNDP's new Nature Relationship Index covering 152 countries, Benin came second only to Finland. More than a third of the West African country's land is protected, above the global 30% target for 2030.",
+     "regiao": "Benin",
+     "pais": "Benin"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-1200x800.jpg",
+   "credito": "Foto: Rhett A. Butler/Mongabay"
+  },
+  {
+   "id": "hana-bath-ouro-patinacao",
+   "titulo": "Australiana de 16 anos faz história com ouro na patinação artística",
+   "resumo": "Hana Bath venceu a final do Grand Prix Júnior da ISU, na China, ganhando tanto o programa curto quanto o livre. Ela se tornou a primeira australiana a conquistar uma final de Grand Prix no individual e treina no Japão de olho nos Jogos de Inverno de 2030.",
+   "categoria": "sociedade",
+   "regiao": "Chongqing (China)",
+   "data": "2026-12-12",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286",
+   "pais": "Austrália",
+   "lat": 29.56,
+   "lon": 106.55,
+   "i18n": {
+    "es": {
+     "titulo": "Una australiana de 16 años hace historia con oro en patinaje artístico",
+     "resumo": "Hana Bath ganó la final del Grand Prix Júnior de la ISU, en China, imponiéndose tanto en el programa corto como en el libre. Se convirtió en la primera australiana en ganar una final de Grand Prix individual y entrena en Japón con la mira en los Juegos de Invierno de 2030.",
+     "regiao": "Chongqing (China)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Australian 16-year-old makes history with figure skating gold",
+     "resumo": "Hana Bath won the ISU Junior Grand Prix Final in China, taking both the short and free programmes. She is the first Australian to win an individual Grand Prix final and trains in Japan with an eye on the 2030 Winter Olympics.",
+     "regiao": "Chongqing (China)",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/7cefc3cc9f17f316c033cfb2963e2155?impolicy=wcms_watermark_news&cropH=1963&cropW=3489&xPos=0&yPos=182&width=862&height=485&imformat=generic",
+   "credito": "Foto: Tang Xinyu/VCG/Getty Images"
+  },
+  {
+   "id": "loris-bangka-resgate",
+   "titulo": "Centro na Indonésia já devolveu à natureza 86 lóris resgatados",
+   "resumo": "O centro de resgate Alobi, na ilha de Bangka, salvou mais de 90 lóris-lentos desde 2015 e soltou 86 deles; agora abre uma nova unidade de reabilitação. Um estudo de 2026 indica que o lóri de Bangka, listado como 'possivelmente extinto', ainda sobrevive.",
+   "categoria": "animais",
+   "regiao": "Ilha de Bangka",
+   "data": "2026-12-11",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+   "pais": "Indonésia",
+   "lat": -2.13,
+   "lon": 106.11,
+   "i18n": {
+    "es": {
+     "titulo": "Un centro en Indonesia ya devolvió a la naturaleza 86 loris rescatados",
+     "resumo": "El centro de rescate Alobi, en la isla de Bangka, salvó a más de 90 loris perezosos desde 2015 y liberó a 86; ahora abre una nueva unidad de rehabilitación. Un estudio de 2026 indica que el loris de Bangka, catalogado como 'posiblemente extinto', aún sobrevive.",
+     "regiao": "Isla de Bangka",
+     "pais": "Indonesia"
+    },
+    "en": {
+     "titulo": "Indonesian centre has returned 86 rescued slow lorises to the wild",
+     "resumo": "The Alobi rescue centre on Bangka Island has saved more than 90 slow lorises since 2015 and released 86 of them; it is now opening a new rehabilitation facility. A 2026 study suggests the Bangka slow loris, listed as 'possibly extinct', still survives.",
+     "regiao": "Bangka Island",
+     "pais": "Indonesia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104339/Kukang-bangka.jpg",
+   "credito": "Foto: Mongabay Indonésia"
+  },
   {
    "id": "paes-indigenas-800-anos-amazonia",
    "titulo": "Pães enterrados há até 800 anos revelam tecnologia indígena na Amazônia",
@@ -11,7 +361,6 @@
    "fonte": "Agência FAPESP",
    "url": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -5.62,
    "lon": -63.18,
    "i18n": {
@@ -59,324 +408,6 @@
    },
    "img": "https://www.opovo.com.br/_midias/jpg/2026/12/09/856x642/1_2z3a6883-43302059.jpg",
    "credito": "Foto: Fabio Lima/O Povo"
-  },
-  {
-   "id": "ubs-indigenas-palmeira-dos-indios",
-   "titulo": "Aldeias de Alagoas ganham duas unidades de saúde indígena",
-   "resumo": "Duas Unidades Básicas de Saúde Indígena foram abertas nas aldeias Boqueirão e Coité, em Palmeira dos Índios (AL), para atender cerca de 150 indígenas com equipes de 52 profissionais. A aldeia Boqueirão também recebeu uma solução de esgotamento sanitário com biodigestor.",
-   "categoria": "saude",
-   "regiao": "Palmeira dos Índios (AL)",
-   "data": "2026-12-10",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/novas-unidades-de-saude-indigena-reforcam-acesso-a-atencao-primaria-em-aldeias-de-alagoas",
-   "pais": "Brasil",
-   "lat": -9.41,
-   "lon": -36.63,
-   "i18n": {
-    "es": {
-     "titulo": "Aldeas de Alagoas reciben dos unidades de salud indígena",
-     "resumo": "Se abrieron dos Unidades Básicas de Salud Indígena en las aldeas Boqueirão y Coité, en Palmeira dos Índios (Alagoas), para atender a unas 150 personas indígenas con equipos de 52 profesionales. La aldea Boqueirão también recibió una solución de saneamiento con biodigestor.",
-     "regiao": "Palmeira dos Índios (AL)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Indigenous villages in Alagoas get two new health clinics",
-     "resumo": "Two primary health clinics for Indigenous people opened in the Boqueirão and Coité villages in Palmeira dos Índios, Alagoas, serving about 150 people with teams of 52 professionals. Boqueirão also received a sanitation system with a biodigester.",
-     "regiao": "Palmeira dos Índios (AL)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/novas-unidades-de-saude-indigena-reforcam-acesso-a-atencao-primaria-em-aldeias-de-alagoas/saude-indigena.jpg/@@images/71884468-ca7d-49b3-895f-1172e0125614.jpeg",
-   "credito": "Foto: Yakoman Celestino/MS"
-  },
-  {
-   "id": "lobo-guara-resgatado-papuda",
-   "titulo": "Lobo-guará debilitado é resgatado e levado para tratamento no DF",
-   "resumo": "Um lobo-guará encontrado fraco na região da Papuda, em São Sebastião (DF), foi resgatado pelo Batalhão de Polícia Militar Ambiental. O animal foi levado ao Hospital e Centro de Reabilitação da Fauna Silvestre para receber cuidados veterinários.",
-   "categoria": "animais",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-10",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552615-lobo-guara-e-resgatado-pela-policia-militar-na-papuda.html",
-   "pais": "Brasil",
-   "lat": -15.92,
-   "lon": -47.77,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan a un aguará guazú debilitado y lo llevan a tratamiento en Brasilia",
-     "resumo": "Un aguará guazú (lobo de crin) encontrado débil en la zona de la Papuda, en São Sebastião (Distrito Federal), fue rescatado por la policía ambiental. El animal fue llevado al hospital y centro de rehabilitación de fauna silvestre para recibir atención veterinaria.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Weak maned wolf is rescued and taken for treatment in Brasília",
-     "resumo": "A maned wolf found weak near the Papuda complex in São Sebastião, in Brazil's Federal District, was rescued by the environmental military police. It was taken to the wildlife hospital and rehabilitation centre for veterinary care.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/10/675x450/1_blurred-frame-68411416.jpg",
-   "credito": "Foto: Divulgação/PMDF"
-  },
-  {
-   "id": "brinquedos-drive-thru-solidario-df",
-   "titulo": "Drive-thru solidário arrecada 20 mil brinquedos para o Natal em Brasília",
-   "resumo": "Servidores do governo do DF e moradores doaram cerca de 20 mil brinquedos numa campanha na Praça do Buriti. Os presentes serão entregues às crianças no almoço de Natal dos Restaurantes Comunitários, em 17 de dezembro.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-10",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552555-servidores-do-gdf-arrecadam-20-mil-brinquedos-no-drive-thru-solidario.html",
-   "pais": "Brasil",
-   "lat": -15.8,
-   "lon": -47.86,
-   "i18n": {
-    "es": {
-     "titulo": "Un drive-thru solidario reúne 20.000 juguetes para la Navidad en Brasilia",
-     "resumo": "Funcionarios del gobierno del Distrito Federal y vecinos donaron unos 20.000 juguetes en una campaña en la Praça do Buriti. Los regalos se entregarán a los niños en el almuerzo de Navidad de los Restaurantes Comunitarios, el 17 de diciembre.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Charity drive-thru collects 20,000 toys for Christmas in Brasília",
-     "resumo": "Federal District civil servants and residents donated about 20,000 toys in a drive-thru campaign at Praça do Buriti. The gifts will go to children at the community restaurants' Christmas lunch on 17 December.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/10/675x450/1_55701429378-f074e357ff-o-68410905.jpg",
-   "credito": "Foto: Tony Oliveira/Agência Brasília"
-  },
-  {
-   "id": "unb-nota-maxima-enade",
-   "titulo": "UnB tira nota máxima em 12 de 13 cursos avaliados no Enade",
-   "resumo": "Segundo os resultados divulgados pelo Inep, a Universidade de Brasília alcançou conceito 5, o mais alto, em 12 das 13 avaliações do Enade 2025. O único curso que não chegou ao topo, Ciências Contábeis, ficou com nota 4.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-10",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7552599-unb-alcanca-conceito-maximo-em-12-avaliacoes-do-enade-2025.html",
-   "pais": "Brasil",
-   "lat": -15.76,
-   "lon": -47.87,
-   "i18n": {
-    "es": {
-     "titulo": "La UnB obtiene la nota máxima en 12 de 13 carreras evaluadas en el Enade",
-     "resumo": "Según los resultados publicados por el Inep, la Universidad de Brasilia obtuvo el concepto 5, el más alto, en 12 de las 13 evaluaciones del Enade 2025. La única carrera que no llegó al máximo, Contabilidad, obtuvo nota 4.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "University of Brasília earns top grade in 12 of 13 courses assessed",
-     "resumo": "According to results released by Brazil's education research institute Inep, the University of Brasília earned the top score of 5 in 12 of its 13 assessments in the 2025 national student exam (Enade). The only course that missed the top, Accounting, scored 4.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/11/17/675x450/1_unb-68240012.jpg",
-   "credito": "Foto: Divulgação/Secom UnB"
-  },
-  {
-   "id": "ganho-peso-gravidez-ritmo",
-   "titulo": "Acompanhar o ritmo do ganho de peso na gravidez ajuda a proteger o bebê",
-   "resumo": "Um estudo da Faculdade de Saúde Pública da USP com a London School of Hygiene & Tropical Medicine, com 3.770 gestantes, associou ganho de peso abaixo do esperado a mais partos prematuros e bebês de baixo peso, e ganho excessivo a bebês muito grandes. Os autores dizem que o método pode ajudar o pré-natal no SUS.",
-   "categoria": "saude",
-   "regiao": "Jundiaí e Araraquara (SP)",
-   "data": "2026-12-09",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/avaliar-o-ritmo-do-ganho-de-peso-na-gravidez-ajuda-a-identificar-riscos-para-o-bebe/59785",
-   "pais": "Brasil",
-   "lat": -23.19,
-   "lon": -46.88,
-   "i18n": {
-    "es": {
-     "titulo": "Seguir el ritmo de aumento de peso en el embarazo ayuda a proteger al bebé",
-     "resumo": "Un estudio de la Facultad de Salud Pública de la USP con la London School of Hygiene & Tropical Medicine, con 3.770 embarazadas, asoció un aumento de peso menor al esperado con más partos prematuros y bebés de bajo peso, y un aumento excesivo con bebés muy grandes. Los autores dicen que el método puede ayudar al control prenatal en el sistema público.",
-     "regiao": "Jundiaí y Araraquara (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Tracking the pace of weight gain in pregnancy helps protect babies",
-     "resumo": "A study by USP's School of Public Health and the London School of Hygiene & Tropical Medicine, covering 3,770 pregnant women, linked lower-than-expected weight gain to more preterm births and low birth weight, and excessive gain to very large babies. The authors say the method could improve prenatal care in Brazil's public health system.",
-     "regiao": "Jundiaí and Araraquara (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59785.jpg",
-   "credito": "Foto: Divulgação"
-  },
-  {
-   "id": "onca-volta-la-macarena",
-   "titulo": "Onça-pintada volta a ser registrada na Colômbia após mais de dez anos",
-   "resumo": "Moradores de uma vereda de La Macarena, com câmeras e gravadores instalados em 18 fazendas num projeto do Instituto Humboldt, registraram de novo uma onça-pintada depois de mais de uma década. O monitoramento comunitário já identificou 205 espécies, 46 delas inéditas no parque vizinho.",
-   "categoria": "animais",
-   "regiao": "La Macarena",
-   "data": "2026-12-10",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/lifestyle/vuelven-a-encontrar-un-jaguar-en-la-macarena-despues-de-mas-de-diez-anos-ya-se-registraron-205-nid10122026/",
-   "pais": "Colômbia",
-   "destaque": true,
-   "lat": 2.18,
-   "lon": -73.79,
-   "i18n": {
-    "es": {
-     "titulo": "El jaguar vuelve a ser registrado en Colombia después de más de diez años",
-     "resumo": "Vecinos de una vereda de La Macarena, con cámaras trampa y grabadoras instaladas en 18 fincas en un proyecto del Instituto Humboldt, volvieron a registrar un jaguar después de más de una década. El monitoreo comunitario ya identificó 205 especies, 46 de ellas sin registro previo en el parque vecino.",
-     "regiao": "La Macarena",
-     "pais": "Colombia"
-    },
-    "en": {
-     "titulo": "Jaguar recorded again in Colombia after more than ten years",
-     "resumo": "Residents of a rural area of La Macarena, using camera traps and recorders on 18 farms in a Humboldt Institute project, recorded a jaguar again after more than a decade. The community monitoring has logged 205 species, 46 of them new records for the neighbouring national park.",
-     "regiao": "La Macarena",
-     "pais": "Colombia"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/la-comparacion-de-la-pisada-del-jaguar-con-un-BYXVUVNDYVECPJN6VU4IEIQ7XA.png?auth=1165b8e9dd6c07fbc40b728202e3375616db61c00c8acdc0b392e3c0039985ae&width=1200&height=800&quality=70&smart=true",
-   "credito": "Imagem: reprodução/La Nación"
-  },
-  {
-   "id": "exercicio-esclerose-multipla-recaidas",
-   "titulo": "Exercício físico está associado a menos recaídas na esclerose múltipla",
-   "resumo": "Uma análise de 87 estudos controlados, com mais de 5 mil pessoas com esclerose múltipla, liderada pelo Centro Médico Universitário de Hamburgo, mostrou recaídas em menos de 5% de quem se exercitava, contra quase 7% nos grupos de controle. A atividade física também se mostrou segura.",
-   "categoria": "saude",
-   "regiao": "Hamburgo",
-   "data": "2026-12-09",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/09/el-ejercicio-fisico-previene-las-recaidas-en-personas-con-esclerosis-multiple/",
-   "pais": "Alemanha",
-   "lat": 53.59,
-   "lon": 9.98,
-   "i18n": {
-    "es": {
-     "titulo": "El ejercicio físico se asocia con menos recaídas en la esclerosis múltiple",
-     "resumo": "Un análisis de 87 ensayos controlados, con más de 5.000 personas con esclerosis múltiple, liderado por el Centro Médico Universitario de Hamburgo, mostró recaídas en menos del 5% de quienes hacían ejercicio, frente a casi el 7% en los grupos de control. La actividad física también resultó segura.",
-     "regiao": "Hamburgo",
-     "pais": "Alemania"
-    },
-    "en": {
-     "titulo": "Exercise is linked to fewer relapses in multiple sclerosis",
-     "resumo": "An analysis of 87 controlled trials with more than 5,000 people with multiple sclerosis, led by Hamburg's University Medical Center, found relapses in under 5% of those who exercised versus almost 7% in control groups. Exercise also proved safe.",
-     "regiao": "Hamburg",
-     "pais": "Germany"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/ZSSUYBIPH5BFNB2TXCSN7U3RNQ.jpg?auth=9f859e30e1867c0701ba0393b3efbf9ce5b5de3e953761acf79644ec3992c4e1&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa: Infobae"
-  },
-  {
-   "id": "cobra-nova-especie-mexico-1965",
-   "titulo": "Cobra guardada em museu desde 1965 era uma espécie nova",
-   "resumo": "Um estudante da Universidade de Illinois percebeu que um exemplar coletado em 1965 no México era uma cobra-de-jardim desconhecida, agora chamada Thamnophis citlaltepetl. Expedições às florestas nubladas de Hidalgo e Veracruz encontraram mais seis indivíduos vivos.",
-   "categoria": "animais",
-   "regiao": "Hidalgo e Veracruz",
-   "data": "2026-12-09",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-   "pais": "México",
-   "lat": 19.03,
-   "lon": -97.27,
-   "i18n": {
-    "es": {
-     "titulo": "Una serpiente guardada en un museo desde 1965 era una especie nueva",
-     "resumo": "Un estudiante de la Universidad de Illinois notó que un ejemplar recolectado en 1965 en México era una culebra desconocida, ahora llamada Thamnophis citlaltepetl. Expediciones a los bosques nublados de Hidalgo y Veracruz hallaron seis individuos más.",
-     "regiao": "Hidalgo y Veracruz",
-     "pais": "México"
-    },
-    "en": {
-     "titulo": "Snake kept in a museum since 1965 turns out to be a new species",
-     "resumo": "A University of Illinois student realised that a specimen collected in Mexico in 1965 was an unknown garter snake, now named Thamnophis citlaltepetl. Expeditions to the cloud forests of Hidalgo and Veracruz found six more living individuals.",
-     "regiao": "Hidalgo and Veracruz",
-     "pais": "Mexico"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/student-holding-thamnophis-citlaltepetl-snake-specimen.webp",
-   "credito": "Foto: Fred Zwicky"
-  },
-  {
-   "id": "bepicolombo-chega-mercurio",
-   "titulo": "BepiColombo vira a primeira missão com duas sondas em Mercúrio",
-   "resumo": "As sondas MPO, da Agência Espacial Europeia, e Mio, da agência japonesa JAXA, se separaram com sucesso perto de Mercúrio. É a primeira vez que duas naves estudam o planeta ao mesmo tempo; as observações científicas começam em 2027.",
-   "categoria": "ciencia",
-   "regiao": "Mercúrio",
-   "data": "2026-12-10",
-   "fonte": "ESA",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-   "pais": "Espaço",
-   "i18n": {
-    "es": {
-     "titulo": "BepiColombo se convierte en la primera misión con dos sondas en Mercurio",
-     "resumo": "Las sondas MPO, de la Agencia Espacial Europea, y Mio, de la agencia japonesa JAXA, se separaron con éxito cerca de Mercurio. Es la primera vez que dos naves estudian el planeta al mismo tiempo; las observaciones científicas comienzan en 2027.",
-     "regiao": "Mercurio",
-     "pais": "Espacio"
-    },
-    "en": {
-     "titulo": "BepiColombo becomes the first two-spacecraft mission at Mercury",
-     "resumo": "ESA's MPO and JAXA's Mio orbiters successfully separated near Mercury. It is the first time two spacecraft will study the planet at once; science operations begin in 2027.",
-     "regiao": "Mercury",
-     "pais": "Space"
-    }
-   },
-   "img": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__social_share/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.77d36221.jpg",
-   "credito": "Imagem: ESA/BepiColombo"
-  },
-  {
-   "id": "voluntarios-nasa-coautores-ciencia",
-   "titulo": "Mais de mil voluntários já assinaram artigos científicos com a NASA",
-   "resumo": "Pessoas comuns que participam dos 42 projetos de ciência cidadã da NASA já são coautoras de artigos revisados por pares, e 30 desses trabalhos têm um voluntário como primeiro autor. Elas ajudaram a encontrar cometas, anãs marrons e criadouros de mosquito.",
-   "categoria": "sociedade",
-   "regiao": "Estados Unidos",
-   "data": "2026-12-10",
-   "fonte": "NASA",
-   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-   "pais": "Estados Unidos",
-   "lat": 38.88,
-   "lon": -77.02,
-   "i18n": {
-    "es": {
-     "titulo": "Más de mil voluntarios ya firmaron artículos científicos con la NASA",
-     "resumo": "Personas comunes que participan en los 42 proyectos de ciencia ciudadana de la NASA ya son coautoras de artículos revisados por pares, y 30 de esos trabajos tienen a un voluntario como primer autor. Ayudaron a encontrar cometas, enanas marrones y criaderos de mosquitos.",
-     "regiao": "Estados Unidos",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "More than 1,000 volunteers have co-authored scientific papers with NASA",
-     "resumo": "Members of the public taking part in NASA's 42 citizen-science projects have co-authored peer-reviewed papers, and 30 of those papers have a volunteer as lead author. They have helped find comets, brown dwarfs and mosquito breeding sites.",
-     "regiao": "United States",
-     "pais": "USA"
-    }
-   },
-   "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip",
-   "credito": "Imagem: NASA"
-  },
-  {
-   "id": "estacoes-meteorologicas-outback",
-   "titulo": "Estações meteorológicas solares levam dados do tempo ao interior da Austrália",
-   "resumo": "Cinco novas estações movidas a energia solar foram instaladas em fazendas remotas do sul da Austrália, somando nove. Elas medem vento, chuva e temperatura em tempo real, com dados abertos que ajudam moradores a enfrentar a seca.",
-   "categoria": "meio-ambiente",
-   "regiao": "Austrália Meridional",
-   "data": "2026-12-11",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-11/outback-weather-stations-filling-data-gaps-for-remote-residents/107472948",
-   "pais": "Austrália",
-   "lat": -29.01,
-   "lon": 134.75,
-   "i18n": {
-    "es": {
-     "titulo": "Estaciones meteorológicas solares llevan datos del clima al interior de Australia",
-     "resumo": "Se instalaron cinco nuevas estaciones alimentadas con energía solar en estancias remotas del sur de Australia, que ya suman nueve. Miden viento, lluvia y temperatura en tiempo real, con datos abiertos que ayudan a los vecinos a enfrentar la sequía.",
-     "regiao": "Australia Meridional",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Solar weather stations bring forecasts to remote outback Australia",
-     "resumo": "Five new solar-powered weather stations have been installed on remote South Australian stations, bringing the total to nine. They measure wind, rain and temperature in real time, with open data that helps residents prepare for drought.",
-     "regiao": "South Australia",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/4c9e184618cc6812f00415a8c3850a4a?impolicy=wcms_watermark_news&cropH=1683&cropW=2992&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Foto: SA Arid Lands Landscape Board"
   }
  ]
 }
