@@ -1,6 +1,298 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "noticias": [
+  {
+   "id": "sp-zero-transmissao-vertical-hiv",
+   "titulo": "São Paulo zera transmissão de HIV de mãe para bebê pela 1ª vez desde 1985",
+   "resumo": "A cidade de São Paulo não registrou nenhum caso de transmissão vertical do HIV em 2026, algo inédito em quatro décadas. A prefeitura atribui o resultado ao reforço dos protocolos de cuidado na rede municipal de HIV/IST.",
+   "categoria": "saude",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-11",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/saude/apos-4-decadas-sp-nao-registra-casos-de-transmissao-vertical-de-hiv/",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -23.55,
+   "lon": -46.63,
+   "i18n": {
+    "es": {
+     "titulo": "São Paulo llega a cero transmisión de VIH de madre a bebé por primera vez desde 1985",
+     "resumo": "La ciudad de São Paulo no registró ningún caso de transmisión vertical del VIH en 2026, algo inédito en cuatro décadas. La alcaldía atribuye el resultado al refuerzo de los protocolos de atención en su red municipal de VIH/ITS.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "São Paulo records zero mother-to-baby HIV transmission for the first time since 1985",
+     "resumo": "The city of São Paulo recorded no cases of vertical HIV transmission in 2026, a first in four decades. City health officials credit stronger care protocols in the municipal HIV/STI network.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/hiv.jpg?w=1200&h=630&crop=1",
+   "credito": "Foto: sellyhutapea/Getty Images"
+  },
+  {
+   "id": "icmbio-11-novas-rppns",
+   "titulo": "Brasil ganha 11 novas reservas naturais criadas por proprietários",
+   "resumo": "Em evento em Pirenópolis (GO), o ICMBio criou 11 novas Reservas Particulares do Patrimônio Natural e ampliou outra. O mosaico Veadeiros-Paranã, com 51 unidades de conservação e mais de 1 milhão de hectares de Cerrado, também foi reconhecido.",
+   "categoria": "meio-ambiente",
+   "regiao": "Pirenópolis (GO)",
+   "data": "2026-12-10",
+   "fonte": "ICMBio",
+   "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-cria-11-novas-rppns-e-firma-acordo-de-cooperacao-com-o-ibama",
+   "pais": "Brasil",
+   "lat": -15.85,
+   "lon": -48.96,
+   "i18n": {
+    "es": {
+     "titulo": "Brasil suma 11 nuevas reservas naturales creadas por propietarios",
+     "resumo": "En un evento en Pirenópolis (Goiás), el ICMBio creó 11 nuevas Reservas Particulares del Patrimonio Natural y amplió otra. También se reconoció el mosaico Veadeiros-Paranã, con 51 unidades de conservación y más de 1 millón de hectáreas de Cerrado.",
+     "regiao": "Pirenópolis (GO)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil gains 11 new nature reserves created by landowners",
+     "resumo": "At an event in Pirenópolis, Goiás, Brazil's conservation agency ICMBio created 11 new private natural heritage reserves and expanded another. The Veadeiros-Paranã mosaic, with 51 protected areas covering more than 1 million hectares of Cerrado, was also recognised.",
+     "regiao": "Pirenópolis (GO)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-cria-11-novas-rppns-e-firma-acordo-de-cooperacao-com-o-ibama/copy5_of_CAPA1.png/@@images/3a6735f1-27e2-41e4-9ad8-0a0ee4f82032.png",
+   "credito": "Foto: Bella Montiel/ICMBio"
+  },
+  {
+   "id": "imagem-sacra-congonhas-volta",
+   "titulo": "Imagem de padroeira furtada há 30 anos vai voltar para comunidade em Minas",
+   "resumo": "A imagem de Nossa Senhora da Soledade, levada em 1996 de uma capela tombada no distrito de Lobo Leite, em Congonhas (MG), foi localizada em São Paulo por um trabalho conjunto do Iepha-MG e do Iphan. Depois de apresentada em Belo Horizonte, ela volta ao altar da comunidade.",
+   "categoria": "sociedade",
+   "regiao": "Congonhas (MG)",
+   "data": "2026-12-12",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7553460-comunidade-em-congonhas-tera-de-volta-imagem-sacra-furtada-ha-30-anos.html",
+   "pais": "Brasil",
+   "lat": -20.5,
+   "lon": -43.86,
+   "i18n": {
+    "es": {
+     "titulo": "La imagen de una patrona robada hace 30 años volverá a su comunidad en Minas",
+     "resumo": "La imagen de Nuestra Señora de la Soledad, robada en 1996 de una capilla protegida en el distrito de Lobo Leite, en Congonhas (Minas Gerais), fue localizada en São Paulo gracias al trabajo conjunto de los institutos de patrimonio estatal y federal. Tras presentarse en Belo Horizonte, volverá al altar de la comunidad.",
+     "regiao": "Congonhas (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Patron saint statue stolen 30 years ago is going home to a Minas Gerais village",
+     "resumo": "A statue of Our Lady of Solitude, stolen in 1996 from a listed chapel in Lobo Leite, Congonhas, was found in São Paulo through joint work by state and federal heritage bodies. After being shown in Belo Horizonte, it will return to the community's altar.",
+     "regiao": "Congonhas (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/11/1000x1000/1_imagen-lobo-leite-68422136.jpg?20261211225436?20261211225436",
+   "credito": "Foto: MPMG/Divulgação"
+  },
+  {
+   "id": "alunos-restauram-esculturas-sacras",
+   "titulo": "Alunos de escola de ofícios restauram quatro imagens sacras centenárias no Ceará",
+   "resumo": "Quinze estudantes da Escola de Artes e Ofícios Thomaz Pompeu Sobrinho, em Fortaleza, restauraram quatro esculturas barrocas de madeira dos séculos 19 e 20, da Catedral de Fortaleza e do Museu Sacro de Aquiraz. As peças serão expostas em março de 2027.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-11",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/11/quatro-esculturas-sacras-do-ceara-sao-restauradas-em-fortaleza.html",
+   "pais": "Brasil",
+   "lat": -3.72,
+   "lon": -38.52,
+   "i18n": {
+    "es": {
+     "titulo": "Alumnos de una escuela de oficios restauran cuatro imágenes sacras centenarias en Ceará",
+     "resumo": "Quince estudiantes de la Escuela de Artes y Oficios Thomaz Pompeu Sobrinho, en Fortaleza, restauraron cuatro esculturas barrocas de madera de los siglos XIX y XX, de la Catedral de Fortaleza y del Museo Sacro de Aquiraz. Las piezas se expondrán en marzo de 2027.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Crafts students restore four century-old sacred statues in Ceará",
+     "resumo": "Fifteen students at the Thomaz Pompeu Sobrinho School of Arts and Crafts in Fortaleza restored four baroque wooden statues from the 19th and 20th centuries belonging to Fortaleza Cathedral and a sacred art museum in Aquiraz. The pieces will go on show in March 2027.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/10/856x642/1_restauracao_estatuas_sacras_5-43314948.jpg",
+   "credito": "Foto: Jonathan Morais/Especial para O Povo"
+  },
+  {
+   "id": "usp-42-cursos-excelentes-enade",
+   "titulo": "Em sua estreia no Enade, USP tem 42 de 48 cursos avaliados como excelentes",
+   "resumo": "Na primeira vez que participou do exame nacional, a Universidade de São Paulo teve 42 dos 48 cursos avaliados com o conceito máximo, 'Excelente', e outros quatro como 'Muito bom', em campi de São Paulo, Ribeirão Preto, Bauru, Piracicaba e São Carlos.",
+   "categoria": "sociedade",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-11",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/institucional/42-dos-cursos-de-graduacao-da-usp-foram-considerados-excelentes-no-enade/",
+   "pais": "Brasil",
+   "lat": -23.56,
+   "lon": -46.73,
+   "i18n": {
+    "es": {
+     "titulo": "En su debut en el Enade, la USP tiene 42 de 48 carreras evaluadas como excelentes",
+     "resumo": "La primera vez que participó en el examen nacional, la Universidad de São Paulo obtuvo la calificación máxima, 'Excelente', en 42 de las 48 carreras evaluadas, y otras cuatro como 'Muy buenas', en campus de São Paulo, Ribeirão Preto, Bauru, Piracicaba y São Carlos.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "In its Enade debut, USP has 42 of 48 courses rated excellent",
+     "resumo": "Taking part in Brazil's national student exam for the first time, the University of São Paulo had 42 of its 48 assessed courses rated 'Excellent', the top grade, and four more rated 'Very good', across campuses in São Paulo, Ribeirão Preto, Bauru, Piracicaba and São Carlos.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261211_enade-destaque2.jpg",
+   "credito": "Foto: Marcos Santos e Cecília Bastos/USP Imagens"
+  },
+  {
+   "id": "implantes-paralisia-47-pacientes",
+   "titulo": "Implantes devolvem movimento às pernas de 47 pessoas com paralisia",
+   "resumo": "Num estudo da Kessler Foundation publicado na PNAS, todas as 47 pessoas com lesão medular completa conseguiram mover voluntariamente ao menos uma articulação das pernas durante a estimulação elétrica da medula. Algumas estavam paralisadas havia décadas.",
+   "categoria": "saude",
+   "regiao": "Nova Jersey",
+   "data": "2026-12-11",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/11/unos-implantes-devuelven-la-movilidad-de-las-piernas-a-47-pacientes-con-paralisis-medular/",
+   "pais": "Estados Unidos",
+   "destaque": true,
+   "lat": 40.79,
+   "lon": -74.24,
+   "i18n": {
+    "es": {
+     "titulo": "Implantes devuelven movimiento a las piernas de 47 personas con parálisis",
+     "resumo": "En un estudio de la Kessler Foundation publicado en PNAS, las 47 personas con lesión medular completa lograron mover voluntariamente al menos una articulación de las piernas durante la estimulación eléctrica de la médula. Algunas llevaban décadas paralizadas.",
+     "regiao": "Nueva Jersey",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Implants restore leg movement to 47 people with paralysis",
+     "resumo": "In a Kessler Foundation study published in PNAS, all 47 people with complete spinal cord injuries were able to voluntarily move at least one leg joint during spinal cord stimulation. Some had been paralysed for decades.",
+     "regiao": "New Jersey",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/KZEEFKKWDJDYHM55H5MJUMPEIM.jpg?auth=f28b4637d6bec9fb20b8e54a65acec4385957bad0c3ec52c5962acc6b56da7af&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa: Infobae"
+  },
+  {
+   "id": "bomba-cardiaca-coracao-recupera",
+   "titulo": "Bombas cardíacas ajudam corações a se recuperar e evitam transplantes",
+   "resumo": "Um estudo internacional com mais de 600 pacientes que tiveram a bomba cardíaca removida após a melhora do coração mostrou que 91% estavam vivos um ano depois e 58% seguiam sem transplante nem nova bomba após dez anos.",
+   "categoria": "saude",
+   "regiao": "Chicago",
+   "data": "2026-12-11",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/11/las-bombas-cardiacas-podrian-ayudar-al-corazon-a-recuperarse-y-evitar-trasplantes/",
+   "pais": "Estados Unidos",
+   "lat": 41.9,
+   "lon": -87.62,
+   "i18n": {
+    "es": {
+     "titulo": "Las bombas cardíacas ayudan a que el corazón se recupere y evitan trasplantes",
+     "resumo": "Un estudio internacional con más de 600 pacientes a los que se les retiró la bomba cardíaca tras mejorar su corazón mostró que el 91% seguía vivo un año después y el 58% continuaba sin trasplante ni nueva bomba a los diez años.",
+     "regiao": "Chicago",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Heart pumps help hearts recover and avoid transplants",
+     "resumo": "An international study of more than 600 patients whose heart pumps were removed after their hearts improved found 91% were alive a year later, and 58% were still free of a transplant or new pump after ten years.",
+     "regiao": "Chicago",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/Q2RXJ24PIBGNRHDU6ORSHSINJU.jpg?auth=d2bbca06096f4799a20d3b6778557d41e8a51a2e25d565c36c2655b77e0442ba&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa: Infobae"
+  },
+  {
+   "id": "roupa-estetoscopio-singapura",
+   "titulo": "Roupa com 'estetoscópio' embutido escuta coração e pulmões sem fio",
+   "resumo": "Pesquisadores da Universidade Nacional de Singapura teceram microfones finíssimos e um computador de fibra em roupas. Testada em 10 pacientes com insuficiência cardíaca e 20 recém-nascidos, inclusive prematuros, a peça teve desempenho comparável ao de um estetoscópio digital.",
+   "categoria": "tecnologia",
+   "regiao": "Singapura",
+   "data": "2026-12-11",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/medical-devices/fiwas-wireless-wearable-stethoscope-clothing/",
+   "pais": "Singapura",
+   "lat": 1.3,
+   "lon": 103.78,
+   "i18n": {
+    "es": {
+     "titulo": "Una prenda con 'estetoscopio' integrado escucha corazón y pulmones sin cables",
+     "resumo": "Investigadores de la Universidad Nacional de Singapur tejieron micrófonos finísimos y una computadora de fibra en la ropa. Probada en 10 pacientes con insuficiencia cardíaca y 20 recién nacidos, incluidos prematuros, tuvo un rendimiento comparable al de un estetoscopio digital.",
+     "regiao": "Singapur",
+     "pais": "Singapur"
+    },
+    "en": {
+     "titulo": "Clothing with a built-in 'stethoscope' listens to heart and lungs wirelessly",
+     "resumo": "Researchers at the National University of Singapore wove ultra-thin fibre microphones and a fibre computer into clothing. Tested on 10 heart-failure patients and 20 newborns, including premature babies, it performed on par with a digital stethoscope.",
+     "regiao": "Singapore",
+     "pais": "Singapore"
+    }
+   },
+   "img": "https://assets.newatlas.com/dims4/default/dc307f9/2147483647/strip/true/crop/5781x3035+0+409/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa2%2F88%2F1d761a034ab19ec3fb1667a67313%2For20mediaphoto202.jpeg&na.image_optimisation=0",
+   "credito": "Foto: National University of Singapore"
+  },
+  {
+   "id": "higgs-dois-muons-cern",
+   "titulo": "CERN encontra a evidência mais forte de um decaimento raro do bóson de Higgs",
+   "resumo": "O experimento ATLAS, no Grande Colisor de Hádrons, reuniu a evidência mais forte até agora de que o bóson de Higgs pode se transformar em dois múons, algo que acontece cerca de uma vez a cada 5 mil. O resultado, de 4,3 desvios-padrão, confirma o previsto pelo Modelo Padrão.",
+   "categoria": "ciencia",
+   "regiao": "CERN, Genebra",
+   "data": "2026-12-12",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+   "pais": "Suíça",
+   "lat": 46.23,
+   "lon": 6.05,
+   "i18n": {
+    "es": {
+     "titulo": "El CERN encuentra la evidencia más sólida de una desintegración rara del bosón de Higgs",
+     "resumo": "El experimento ATLAS, en el Gran Colisionador de Hadrones, reunió la evidencia más sólida hasta ahora de que el bosón de Higgs puede convertirse en dos muones, algo que ocurre aproximadamente una vez cada 5.000. El resultado, de 4,3 desviaciones estándar, coincide con lo previsto por el Modelo Estándar.",
+     "regiao": "CERN, Ginebra",
+     "pais": "Suiza"
+    },
+    "en": {
+     "titulo": "CERN finds strongest evidence yet of a rare Higgs boson decay",
+     "resumo": "The ATLAS experiment at the Large Hadron Collider has gathered the strongest evidence so far that the Higgs boson can decay into two muons, which happens about once in 5,000 times. The 4.3-sigma result matches Standard Model predictions.",
+     "regiao": "CERN, Geneva",
+     "pais": "Switzerland"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
+   "credito": "Ilustração gerada por IA: ScienceDaily"
+  },
+  {
+   "id": "kai-colless-campeao-parasurfe",
+   "titulo": "Paralisado aos 15 anos, jovem australiano vira tetracampeão mundial de parasurfe",
+   "resumo": "Kai Colless ficou paralisado por uma malformação rara na medula e passou por uma cirurgia de 14 horas que salvou sua vida. Quatro meses depois de deixar o hospital, venceu sua primeira prova de parasurfe, e hoje soma quatro títulos mundiais seguidos.",
+   "categoria": "sociedade",
+   "regiao": "Gold Coast",
+   "data": "2026-12-13",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446",
+   "pais": "Austrália",
+   "lat": -28.1,
+   "lon": 153.45,
+   "i18n": {
+    "es": {
+     "titulo": "Paralizado a los 15 años, un joven australiano es tetracampeón mundial de parasurf",
+     "resumo": "Kai Colless quedó paralizado por una malformación rara en la médula y pasó por una cirugía de 14 horas que le salvó la vida. Cuatro meses después de salir del hospital ganó su primera competencia de parasurf, y hoy suma cuatro títulos mundiales seguidos.",
+     "regiao": "Gold Coast",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Paralysed at 15, young Australian becomes four-time para surfing world champion",
+     "resumo": "Kai Colless was paralysed by a rare spinal malformation and underwent a 14-hour operation that saved his life. Four months after leaving hospital he won his first para surfing event, and he has now won four world titles in a row.",
+     "regiao": "Gold Coast",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/57f7d36b999b349ac2de67b9a03ac8fc?impolicy=wcms_watermark_news&cropH=810&cropW=1440&xPos=0&yPos=315&width=862&height=485&imformat=generic",
+   "credito": "Foto: reprodução/Instagram"
+  },
   {
    "id": "programa-na-real-2-milhoes",
    "titulo": "Programa nascido no Ceará já chegou a 2 milhões de adolescentes",
@@ -11,7 +303,6 @@
    "fonte": "O Povo",
    "url": "https://www.opovo.com.br/noticias/ceara/2026/12/10/programa-iniciado-no-ce-alcanca-2-milhoes-de-adolescentes-no-brasil.html",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -3.73,
    "lon": -38.53,
    "i18n": {
@@ -61,93 +352,6 @@
    "credito": "Foto: Divulgação/Colégio Christus"
   },
   {
-   "id": "artesao-cego-lustres-cristal",
-   "titulo": "Artesão que perdeu a visão cria lustres com milhares de cristais pelo tato",
-   "resumo": "Márcio de Oliveira, de 47 anos, de Ponta Grossa (PR), deixou a marcenaria ao ficar cego e passou a montar lustres de cristal só com as mãos. A maior peça tem cerca de 4 metros e 17 mil cristais, e ele conta que o trabalho o ajudou a sair da depressão.",
-   "categoria": "sociedade",
-   "regiao": "Ponta Grossa (PR)",
-   "data": "2026-12-11",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/artesao-cego-cria-lustres-com-milhares-de-cristais-e-encontra-no-trabalho-uma-nova-motivacao-e-o-que-me-da-esperanca,82cad4b9f31738a263ec57a0f7a1a69dqcxpfuct.html",
-   "pais": "Brasil",
-   "lat": -25.09,
-   "lon": -50.16,
-   "i18n": {
-    "es": {
-     "titulo": "Un artesano que perdió la vista crea lámparas con miles de cristales al tacto",
-     "resumo": "Márcio de Oliveira, de 47 años, de Ponta Grossa (Paraná), dejó la carpintería al quedarse ciego y empezó a armar lámparas de cristal solo con las manos. Su pieza más grande mide unos 4 metros y tiene 17.000 cristales, y cuenta que el trabajo lo ayudó a salir de la depresión.",
-     "regiao": "Ponta Grossa (PR)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Blind craftsman builds crystal chandeliers by touch",
-     "resumo": "Márcio de Oliveira, 47, from Ponta Grossa in Paraná, gave up carpentry when he lost his sight and began assembling crystal chandeliers with his hands alone. His largest piece is about 4 metres tall with 17,000 crystals, and he says the work helped him out of depression.",
-     "regiao": "Ponta Grossa (PR)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/10/marcio-lustres-1ji28rtvc0ldi.jpg",
-   "credito": "Foto: Arquivo pessoal"
-  },
-  {
-   "id": "bruaca-renda-mae-atipica",
-   "titulo": "Bruaca, quitute tradicional do Ceará, vira fonte de renda para mãe atípica",
-   "resumo": "Vanderly Moura, de 42 anos, moradora do Mondubim, em Fortaleza, começou a vender bruacas para ter renda enquanto cuida do filho com deficiência e hoje faz de 30 a 40 por dia. Em novembro, a Assembleia do Ceará reconheceu a bruaca como patrimônio cultural e gastronômico do estado.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-10",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/vidaearte/2026/12/10/simples-versatil-e-afetiva-a-tradicional-bruaca-fonte-de-renda-para-muitos-conquistou-o-paladar-e-a-cultura-do-ceara.html",
-   "pais": "Brasil",
-   "lat": -3.8,
-   "lon": -38.58,
-   "i18n": {
-    "es": {
-     "titulo": "La bruaca, bocado tradicional de Ceará, se vuelve fuente de ingresos para una madre",
-     "resumo": "Vanderly Moura, de 42 años, vecina del barrio Mondubim, en Fortaleza, empezó a vender bruacas para tener ingresos mientras cuida a su hijo con discapacidad y hoy hace de 30 a 40 al día. En noviembre, la Asamblea de Ceará reconoció la bruaca como patrimonio cultural y gastronómico del estado.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Bruaca, a traditional Ceará snack, becomes a lifeline for a caregiving mum",
-     "resumo": "Vanderly Moura, 42, from the Mondubim neighbourhood of Fortaleza, started selling bruacas to earn money while caring for her disabled son and now makes 30 to 40 a day. In November, Ceará's legislature recognised the bruaca as part of the state's cultural and culinary heritage.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/09/856x642/1_comes_e_bebes_bruaca_18-43303629.jpg",
-   "credito": "Foto: Fernanda Barros/O Povo"
-  },
-  {
-   "id": "usp-ia-menos-respostas-prejudiciais",
-   "titulo": "Método da USP deixa inteligências artificiais mais seguras sem retreiná-las",
-   "resumo": "Pesquisadores do IME-USP criaram uma técnica que ajusta o comportamento de modelos de IA sem novo treinamento, reduzindo alucinações, respostas nocivas e bajulação em testes. O trabalho foi aceito na NeurIPS, uma das principais conferências da área; os autores lembram que os erros não são eliminados por completo.",
-   "categoria": "tecnologia",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-09",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/ciencias/estudo-da-usp-reduz-respostas-prejudiciais-de-modelos-de-inteligencia-artificial/",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
-   "i18n": {
-    "es": {
-     "titulo": "Un método de la USP hace más seguras las inteligencias artificiales sin reentrenarlas",
-     "resumo": "Investigadores del IME-USP crearon una técnica que ajusta el comportamiento de modelos de IA sin nuevo entrenamiento, reduciendo alucinaciones, respuestas dañinas y adulación en pruebas. El trabajo fue aceptado en NeurIPS, una de las principales conferencias del área; los autores recuerdan que los errores no se eliminan por completo.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "USP method makes AI models safer without retraining them",
-     "resumo": "Researchers at USP's maths and statistics institute developed a technique that adjusts AI model behaviour without retraining, cutting hallucinations, harmful replies and sycophancy in tests. The work was accepted at NeurIPS, a leading AI conference; the authors note that errors are not eliminated entirely.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261209_ia.jpg",
-   "credito": "Imagem ilustrativa gerada por IA: Rawpixel/Magnific"
-  },
-  {
    "id": "macacos-patas-serengeti",
    "titulo": "Macacos raros que se temiam quase extintos reaparecem no Serengeti",
    "resumo": "O macaco-patas-do-sul, criticamente ameaçado, voltou a ser visto no oeste do Serengeti, na Tanzânia, depois de quase dois anos sem registros. Foram observados grupos de até 40 animais, incluindo seis fêmeas com filhotes.",
@@ -157,7 +361,6 @@
    "fonte": "Mongabay",
    "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
    "pais": "Tanzânia",
-   "destaque": true,
    "lat": -2.33,
    "lon": 34.83,
    "i18n": {
@@ -205,209 +408,6 @@
    },
    "img": "https://images.euronews.com/articles/stories/10/02/72/62/1200x675_cmsv2_1b05f298-cc28-5c53-afb8-9cd5d3266f44-10027262.jpg",
    "credito": "Foto: Evelyn Dom/Euronews"
-  },
-  {
-   "id": "rae-primeira-diretora",
-   "titulo": "Real Academia Espanhola elege sua primeira diretora em mais de 300 anos",
-   "resumo": "A linguista Inés Fernández-Ordóñez foi eleita a primeira mulher a dirigir a Real Academia Espanhola, fundada em 1713 e responsável pelo dicionário do idioma. Ela terá mandato de quatro anos.",
-   "categoria": "sociedade",
-   "regiao": "Madri",
-   "data": "2026-12-10",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/10/rae-elects-ines-fernandez-ordonez-as-first-female-director-since-its-founding-in-1713",
-   "pais": "Espanha",
-   "lat": 40.42,
-   "lon": -3.7,
-   "i18n": {
-    "es": {
-     "titulo": "La Real Academia Española elige a su primera directora en más de 300 años",
-     "resumo": "La lingüista Inés Fernández-Ordóñez fue elegida la primera mujer en dirigir la Real Academia Española, fundada en 1713 y responsable del diccionario de la lengua. Tendrá un mandato de cuatro años.",
-     "regiao": "Madrid",
-     "pais": "España"
-    },
-    "en": {
-     "titulo": "Spain's Royal Academy elects its first woman director in over 300 years",
-     "resumo": "Linguist Inés Fernández-Ordóñez has been elected the first woman to lead the Royal Spanish Academy, founded in 1713 and responsible for the Spanish dictionary. She will serve a four-year term.",
-     "regiao": "Madrid",
-     "pais": "Spain"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/94/84/1200x675_cmsv2_8220e514-d1e1-5f0e-a765-75b89df5b1d0-10029484.jpg",
-   "credito": "Foto: Cortesia RAE"
-  },
-  {
-   "id": "atlas-celulas-pele-eczema",
-   "titulo": "Mapa de 3,7 milhões de células da pele pode guiar tratamentos para eczema e psoríase",
-   "resumo": "Cientistas do Instituto Wellcome Sanger montaram um atlas aberto com cerca de 3,7 milhões de células de mais de 100 amostras de pele humana. Eles identificaram 26 microambientes, seis ligados a doenças inflamatórias, o que pode orientar novos tratamentos.",
-   "categoria": "ciencia",
-   "regiao": "Cambridge",
-   "data": "2026-12-10",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/ciencia/2026/12/10/crearon-un-mapa-de-la-piel-humana-que-podria-orientar-nuevos-tratamientos-contra-el-eccema-y-la-psoriasis/",
-   "pais": "Reino Unido",
-   "lat": 52.08,
-   "lon": 0.19,
-   "i18n": {
-    "es": {
-     "titulo": "Un mapa de 3,7 millones de células de la piel puede guiar tratamientos contra el eccema y la psoriasis",
-     "resumo": "Científicos del Instituto Wellcome Sanger construyeron un atlas abierto con unos 3,7 millones de células de más de 100 muestras de piel humana. Identificaron 26 microambientes, seis vinculados a enfermedades inflamatorias, lo que puede orientar nuevos tratamientos.",
-     "regiao": "Cambridge",
-     "pais": "Reino Unido"
-    },
-    "en": {
-     "titulo": "Map of 3.7 million skin cells could guide eczema and psoriasis treatments",
-     "resumo": "Scientists at the Wellcome Sanger Institute built an open atlas of about 3.7 million cells from more than 100 human skin samples. They identified 26 cell neighbourhoods, six linked to inflammatory disease, which could guide new treatments.",
-     "regiao": "Cambridge",
-     "pais": "United Kingdom"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/DN2OUL2US5CJLCG6H4VIHUBWMM.png?auth=50040e359a488593c4b773cbede64d6321984cc683aa3f09ed3cbabce0d49783&smart=true&width=1200&height=630&quality=85",
-   "credito": "Imagem ilustrativa: Infobae"
-  },
-  {
-   "id": "benin-indice-natureza",
-   "titulo": "Benin fica em 2º lugar em novo índice mundial de cuidado com a natureza",
-   "resumo": "No novo Índice de Relação com a Natureza do PNUD, que avaliou 152 países, o Benin ficou atrás apenas da Finlândia. Mais de um terço do território do país africano está protegido, acima da meta global de 30% para 2030.",
-   "categoria": "meio-ambiente",
-   "regiao": "Benin",
-   "data": "2026-12-12",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-   "pais": "Benin",
-   "lat": 9.31,
-   "lon": 2.32,
-   "i18n": {
-    "es": {
-     "titulo": "Benín queda 2.º en un nuevo índice mundial de cuidado de la naturaleza",
-     "resumo": "En el nuevo Índice de Relación con la Naturaleza del PNUD, que evaluó 152 países, Benín quedó detrás solo de Finlandia. Más de un tercio del territorio del país africano está protegido, por encima de la meta global del 30% para 2030.",
-     "regiao": "Benín",
-     "pais": "Benín"
-    },
-    "en": {
-     "titulo": "Benin ranks second on a new global index of care for nature",
-     "resumo": "On UNDP's new Nature Relationship Index covering 152 countries, Benin came second only to Finland. More than a third of the West African country's land is protected, above the global 30% target for 2030.",
-     "regiao": "Benin",
-     "pais": "Benin"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-1200x800.jpg",
-   "credito": "Foto: Rhett A. Butler/Mongabay"
-  },
-  {
-   "id": "hana-bath-ouro-patinacao",
-   "titulo": "Australiana de 16 anos faz história com ouro na patinação artística",
-   "resumo": "Hana Bath venceu a final do Grand Prix Júnior da ISU, na China, ganhando tanto o programa curto quanto o livre. Ela se tornou a primeira australiana a conquistar uma final de Grand Prix no individual e treina no Japão de olho nos Jogos de Inverno de 2030.",
-   "categoria": "sociedade",
-   "regiao": "Chongqing (China)",
-   "data": "2026-12-12",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286",
-   "pais": "Austrália",
-   "lat": 29.56,
-   "lon": 106.55,
-   "i18n": {
-    "es": {
-     "titulo": "Una australiana de 16 años hace historia con oro en patinaje artístico",
-     "resumo": "Hana Bath ganó la final del Grand Prix Júnior de la ISU, en China, imponiéndose tanto en el programa corto como en el libre. Se convirtió en la primera australiana en ganar una final de Grand Prix individual y entrena en Japón con la mira en los Juegos de Invierno de 2030.",
-     "regiao": "Chongqing (China)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Australian 16-year-old makes history with figure skating gold",
-     "resumo": "Hana Bath won the ISU Junior Grand Prix Final in China, taking both the short and free programmes. She is the first Australian to win an individual Grand Prix final and trains in Japan with an eye on the 2030 Winter Olympics.",
-     "regiao": "Chongqing (China)",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/7cefc3cc9f17f316c033cfb2963e2155?impolicy=wcms_watermark_news&cropH=1963&cropW=3489&xPos=0&yPos=182&width=862&height=485&imformat=generic",
-   "credito": "Foto: Tang Xinyu/VCG/Getty Images"
-  },
-  {
-   "id": "loris-bangka-resgate",
-   "titulo": "Centro na Indonésia já devolveu à natureza 86 lóris resgatados",
-   "resumo": "O centro de resgate Alobi, na ilha de Bangka, salvou mais de 90 lóris-lentos desde 2015 e soltou 86 deles; agora abre uma nova unidade de reabilitação. Um estudo de 2026 indica que o lóri de Bangka, listado como 'possivelmente extinto', ainda sobrevive.",
-   "categoria": "animais",
-   "regiao": "Ilha de Bangka",
-   "data": "2026-12-11",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
-   "pais": "Indonésia",
-   "lat": -2.13,
-   "lon": 106.11,
-   "i18n": {
-    "es": {
-     "titulo": "Un centro en Indonesia ya devolvió a la naturaleza 86 loris rescatados",
-     "resumo": "El centro de rescate Alobi, en la isla de Bangka, salvó a más de 90 loris perezosos desde 2015 y liberó a 86; ahora abre una nueva unidad de rehabilitación. Un estudio de 2026 indica que el loris de Bangka, catalogado como 'posiblemente extinto', aún sobrevive.",
-     "regiao": "Isla de Bangka",
-     "pais": "Indonesia"
-    },
-    "en": {
-     "titulo": "Indonesian centre has returned 86 rescued slow lorises to the wild",
-     "resumo": "The Alobi rescue centre on Bangka Island has saved more than 90 slow lorises since 2015 and released 86 of them; it is now opening a new rehabilitation facility. A 2026 study suggests the Bangka slow loris, listed as 'possibly extinct', still survives.",
-     "regiao": "Bangka Island",
-     "pais": "Indonesia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104339/Kukang-bangka.jpg",
-   "credito": "Foto: Mongabay Indonésia"
-  },
-  {
-   "id": "paes-indigenas-800-anos-amazonia",
-   "titulo": "Pães enterrados há até 800 anos revelam tecnologia indígena na Amazônia",
-   "resumo": "Um estudo publicado na Science por pesquisadores do MAE-USP, do Instituto Max Planck, da Ufam e do Instituto Mamirauá analisou 44 pães guardados sob o solo no Amazonas. Os mais antigos são dos séculos 13 a 15, e cinco estavam numa espécie de 'padaria subterrânea', mostrando como povos indígenas conservavam alimentos.",
-   "categoria": "ciencia",
-   "regiao": "Tapauá (AM)",
-   "data": "2026-12-11",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
-   "pais": "Brasil",
-   "lat": -5.62,
-   "lon": -63.18,
-   "i18n": {
-    "es": {
-     "titulo": "Panes enterrados hace hasta 800 años revelan tecnología indígena en la Amazonía",
-     "resumo": "Un estudio publicado en Science por investigadores del MAE-USP, el Instituto Max Planck, la Ufam y el Instituto Mamirauá analizó 44 panes guardados bajo el suelo en Amazonas. Los más antiguos son de los siglos XIII a XV, y cinco estaban en una especie de 'panadería subterránea', lo que muestra cómo los pueblos indígenas conservaban alimentos.",
-     "regiao": "Tapauá (AM)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Breads buried up to 800 years ago reveal Indigenous technology in the Amazon",
-     "resumo": "A study in Science by researchers from USP's archaeology museum, the Max Planck Institute, the Federal University of Amazonas and the Mamirauá Institute analysed 44 breads stored underground in Amazonas. The oldest date from the 13th to 15th centuries, and five were found in a kind of 'underground bakery', showing how Indigenous peoples preserved food.",
-     "regiao": "Tapauá (AM)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59803.jpg",
-   "credito": "Foto: Gilton Mendes dos Santos"
-  },
-  {
-   "id": "bonecos-presidio-criancas-hias",
-   "titulo": "Crianças internadas em Fortaleza ganham 400 bonecos bordados por detentas",
-   "resumo": "Cerca de 400 bonecos de pano foram entregues a pacientes do Hospital Infantil Albert Sabin pelo projeto voluntário À Flor da Pele. Os bordados foram feitos por 160 internas do Instituto Penal Feminino Auri Moura Costa, e cada boneco vem com certidão de nascimento e um livrinho de histórias.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-09",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/09/pacientes-do-hias-ganham-bonecos-feitos-por-internos-do-sistema-prisional.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.53,
-   "i18n": {
-    "es": {
-     "titulo": "Niños internados en Fortaleza reciben 400 muñecos bordados por reclusas",
-     "resumo": "Unos 400 muñecos de tela fueron entregados a pacientes del Hospital Infantil Albert Sabin por el proyecto voluntario À Flor da Pele. Los bordados los hicieron 160 internas de una cárcel femenina de Ceará, y cada muñeco viene con partida de nacimiento y un librito de cuentos.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Children in a Fortaleza hospital get 400 dolls embroidered by women inmates",
-     "resumo": "About 400 cloth dolls were handed out to patients at the Albert Sabin Children's Hospital by the volunteer project À Flor da Pele. The embroidery was done by 160 inmates of a women's prison in Ceará, and each doll comes with a birth certificate and a storybook.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/09/856x642/1_2z3a6883-43302059.jpg",
-   "credito": "Foto: Fabio Lima/O Povo"
   }
  ]
 }
