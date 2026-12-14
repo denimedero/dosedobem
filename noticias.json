@@ -1,151 +1,326 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "noticias": [
   {
-   "id": "sp-zero-transmissao-vertical-hiv",
-   "titulo": "São Paulo zera transmissão de HIV de mãe para bebê pela 1ª vez desde 1985",
-   "resumo": "A cidade de São Paulo não registrou nenhum caso de transmissão vertical do HIV em 2026, algo inédito em quatro décadas. A prefeitura atribui o resultado ao reforço dos protocolos de cuidado na rede municipal de HIV/IST.",
-   "categoria": "saude",
-   "regiao": "São Paulo (SP)",
+   "id": "brasil-8-milhoes-hectares-recuperacao",
+   "titulo": "Brasil já tem 8,3 milhões de hectares de vegetação nativa em recuperação",
+   "resumo": "Segundo o Ministério do Meio Ambiente, a área em recuperação equivale a cerca de 69% da meta de 12 milhões de hectares para 2030, a maior parte em reservas legais e áreas de preservação permanente. Um novo painel público, hospedado pelo Inpe, passa a acompanhar esses dados.",
+   "categoria": "meio-ambiente",
+   "regiao": "Nacional",
    "data": "2026-12-11",
-   "fonte": "CNN Brasil",
-   "url": "https://www.cnnbrasil.com.br/saude/apos-4-decadas-sp-nao-registra-casos-de-transmissao-vertical-de-hiv/",
+   "fonte": "Agência Gov (EBC)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -23.55,
-   "lon": -46.63,
+   "lat": -15.79,
+   "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "São Paulo llega a cero transmisión de VIH de madre a bebé por primera vez desde 1985",
-     "resumo": "La ciudad de São Paulo no registró ningún caso de transmisión vertical del VIH en 2026, algo inédito en cuatro décadas. La alcaldía atribuye el resultado al refuerzo de los protocolos de atención en su red municipal de VIH/ITS.",
-     "regiao": "São Paulo (SP)",
+     "titulo": "Brasil ya tiene 8,3 millones de hectáreas de vegetación nativa en recuperación",
+     "resumo": "Según el Ministerio de Medio Ambiente, el área en recuperación equivale a cerca del 69% de la meta de 12 millones de hectáreas para 2030, en su mayoría reservas legales y áreas de preservación permanente. Un nuevo panel público, alojado por el Inpe, pasa a seguir estos datos.",
+     "regiao": "Nacional",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "São Paulo records zero mother-to-baby HIV transmission for the first time since 1985",
-     "resumo": "The city of São Paulo recorded no cases of vertical HIV transmission in 2026, a first in four decades. City health officials credit stronger care protocols in the municipal HIV/STI network.",
-     "regiao": "São Paulo (SP)",
+     "titulo": "Brazil now has 8.3 million hectares of native vegetation in recovery",
+     "resumo": "According to the Environment Ministry, the area being restored is about 69% of the 12-million-hectare target for 2030, mostly legal forest reserves and permanent protection areas. A new public dashboard hosted by the space research institute INPE will track the data.",
+     "regiao": "Nationwide",
      "pais": "Brazil"
     }
    },
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/hiv.jpg?w=1200&h=630&crop=1",
-   "credito": "Foto: sellyhutapea/Getty Images"
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa/@@download/image/screen_9f79b4c35b059b16_1765624072000.webp",
+   "credito": "Foto: Gilvan Alves/TV Brasil"
   },
   {
-   "id": "icmbio-11-novas-rppns",
-   "titulo": "Brasil ganha 11 novas reservas naturais criadas por proprietários",
-   "resumo": "Em evento em Pirenópolis (GO), o ICMBio criou 11 novas Reservas Particulares do Patrimônio Natural e ampliou outra. O mosaico Veadeiros-Paranã, com 51 unidades de conservação e mais de 1 milhão de hectares de Cerrado, também foi reconhecido.",
-   "categoria": "meio-ambiente",
-   "regiao": "Pirenópolis (GO)",
-   "data": "2026-12-10",
-   "fonte": "ICMBio",
-   "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-cria-11-novas-rppns-e-firma-acordo-de-cooperacao-com-o-ibama",
-   "pais": "Brasil",
-   "lat": -15.85,
-   "lon": -48.96,
-   "i18n": {
-    "es": {
-     "titulo": "Brasil suma 11 nuevas reservas naturales creadas por propietarios",
-     "resumo": "En un evento en Pirenópolis (Goiás), el ICMBio creó 11 nuevas Reservas Particulares del Patrimonio Natural y amplió otra. También se reconoció el mosaico Veadeiros-Paranã, con 51 unidades de conservación y más de 1 millón de hectáreas de Cerrado.",
-     "regiao": "Pirenópolis (GO)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil gains 11 new nature reserves created by landowners",
-     "resumo": "At an event in Pirenópolis, Goiás, Brazil's conservation agency ICMBio created 11 new private natural heritage reserves and expanded another. The Veadeiros-Paranã mosaic, with 51 protected areas covering more than 1 million hectares of Cerrado, was also recognised.",
-     "regiao": "Pirenópolis (GO)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-cria-11-novas-rppns-e-firma-acordo-de-cooperacao-com-o-ibama/copy5_of_CAPA1.png/@@images/3a6735f1-27e2-41e4-9ad8-0a0ee4f82032.png",
-   "credito": "Foto: Bella Montiel/ICMBio"
-  },
-  {
-   "id": "imagem-sacra-congonhas-volta",
-   "titulo": "Imagem de padroeira furtada há 30 anos vai voltar para comunidade em Minas",
-   "resumo": "A imagem de Nossa Senhora da Soledade, levada em 1996 de uma capela tombada no distrito de Lobo Leite, em Congonhas (MG), foi localizada em São Paulo por um trabalho conjunto do Iepha-MG e do Iphan. Depois de apresentada em Belo Horizonte, ela volta ao altar da comunidade.",
+   "id": "policial-ajuda-parto-gama",
+   "titulo": "Policial ajuda em parto de emergência e reanima bebê no Gama (DF)",
+   "resumo": "A subtenente da PM Rosana Assis ajudou uma mulher a dar à luz em plena rua no Gama. O bebê nasceu sem chorar e arroxeado, mas se recuperou com estímulos e massagem nas costas; depois foi levado pelo Samu ao hospital.",
    "categoria": "sociedade",
-   "regiao": "Congonhas (MG)",
+   "regiao": "Gama (DF)",
    "data": "2026-12-12",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2026/12/7553460-comunidade-em-congonhas-tera-de-volta-imagem-sacra-furtada-ha-30-anos.html",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7553528-com-habilidades-tecnicas-policial-ajuda-em-parto-emergencial-no-gama.html",
    "pais": "Brasil",
-   "lat": -20.5,
-   "lon": -43.86,
+   "lat": -16.02,
+   "lon": -48.06,
    "i18n": {
     "es": {
-     "titulo": "La imagen de una patrona robada hace 30 años volverá a su comunidad en Minas",
-     "resumo": "La imagen de Nuestra Señora de la Soledad, robada en 1996 de una capilla protegida en el distrito de Lobo Leite, en Congonhas (Minas Gerais), fue localizada en São Paulo gracias al trabajo conjunto de los institutos de patrimonio estatal y federal. Tras presentarse en Belo Horizonte, volverá al altar de la comunidad.",
-     "regiao": "Congonhas (MG)",
+     "titulo": "Una policía ayuda en un parto de emergencia y reanima a un bebé en Gama",
+     "resumo": "La subteniente de la policía militar Rosana Assis ayudó a una mujer a dar a luz en plena calle en Gama (Distrito Federal). El bebé nació sin llorar y amoratado, pero se recuperó con estímulos y masajes en la espalda; luego el Samu lo llevó al hospital.",
+     "regiao": "Gama (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Patron saint statue stolen 30 years ago is going home to a Minas Gerais village",
-     "resumo": "A statue of Our Lady of Solitude, stolen in 1996 from a listed chapel in Lobo Leite, Congonhas, was found in São Paulo through joint work by state and federal heritage bodies. After being shown in Belo Horizonte, it will return to the community's altar.",
-     "regiao": "Congonhas (MG)",
+     "titulo": "Police officer helps with emergency birth and revives a baby near Brasília",
+     "resumo": "Military police officer Rosana Assis helped a woman give birth in the street in Gama, Federal District. The baby was born not crying and turning purple, but recovered with stimulation and back massage before paramedics took mother and child to hospital.",
+     "regiao": "Gama (DF)",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/11/1000x1000/1_imagen-lobo-leite-68422136.jpg?20261211225436?20261211225436",
-   "credito": "Foto: MPMG/Divulgação"
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/12/675x450/1_pmmm-68422584.jpg",
+   "credito": "Foto: Soinp/Divulgação"
   },
   {
-   "id": "alunos-restauram-esculturas-sacras",
-   "titulo": "Alunos de escola de ofícios restauram quatro imagens sacras centenárias no Ceará",
-   "resumo": "Quinze estudantes da Escola de Artes e Ofícios Thomaz Pompeu Sobrinho, em Fortaleza, restauraram quatro esculturas barrocas de madeira dos séculos 19 e 20, da Catedral de Fortaleza e do Museu Sacro de Aquiraz. As peças serão expostas em março de 2027.",
+   "id": "prf-salva-bebe-engasgado-ceara",
+   "titulo": "Policiais rodoviários salvam bebê de 11 meses que se engasgou no Ceará",
+   "resumo": "Os pais correram de carro até um posto da PRF em Itaitinga (CE) com o filho engasgado. Os agentes fizeram as manobras de primeiros socorros, e o bebê foi levado a um hospital da região e passa bem.",
+   "categoria": "sociedade",
+   "regiao": "Itaitinga (CE)",
+   "data": "2026-12-12",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/videos/policiais-rodoviarios-salvam-a-vida-de-bebe-de-11-meses-que-sofreu-engasgo-no-ceara,d6d7c40c37b056dd97485568684918e8rv6nlfsy.html",
+   "pais": "Brasil",
+   "lat": -3.97,
+   "lon": -38.53,
+   "i18n": {
+    "es": {
+     "titulo": "Policías de carretera salvan a un bebé de 11 meses que se atragantó en Ceará",
+     "resumo": "Los padres llegaron en auto a un puesto de la Policía Federal de Carreteras en Itaitinga (Ceará) con su hijo atragantado. Los agentes hicieron las maniobras de primeros auxilios, y el bebé fue llevado a un hospital de la región y está bien.",
+     "regiao": "Itaitinga (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Highway police save an 11-month-old baby from choking in Ceará",
+     "resumo": "Parents drove their choking son to a federal highway police post in Itaitinga, Ceará. Officers performed first-aid manoeuvres, and the baby was taken to a local hospital and is doing well.",
+     "regiao": "Itaitinga (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/12/bebe-sem-txt-to1rzuqvlnw2.jpg",
+   "credito": "Imagem: PRF Ceará/MyHood"
+  },
+  {
+   "id": "bicho-preguica-resgatado-sp",
+   "titulo": "Bicho-preguiça perdido em avenida movimentada é resgatado em São Paulo",
+   "resumo": "Policiais militares salvaram uma preguiça que atravessava o trânsito na Avenida Chica Luiza, na zona norte da capital paulista. O animal foi levado para avaliação veterinária e deve voltar ao seu habitat.",
+   "categoria": "animais",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-12",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/bicho-preguica-e-encontrado-em-avenida-movimentada-e-e-resgatado-por-pms-em-sp,65efd16c7b2a1b6e78a50cdab9f7aa83qlyfht22.html",
+   "pais": "Brasil",
+   "lat": -23.47,
+   "lon": -46.65,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan en São Paulo a un perezoso perdido en una avenida transitada",
+     "resumo": "Policías militares salvaron a un perezoso que cruzaba el tráfico en la Avenida Chica Luiza, en la zona norte de São Paulo. El animal fue llevado a evaluación veterinaria y debe volver a su hábitat.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Sloth lost on a busy avenue is rescued in São Paulo",
+     "resumo": "Military police rescued a sloth crossing traffic on Avenida Chica Luiza in northern São Paulo. The animal was taken for a veterinary check and is expected to be returned to its habitat.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/12/resgate-bicho-preguica-sohuh2bruw4w.jpg",
+   "credito": "Foto: Divulgação/PM-SP"
+  },
+  {
+   "id": "aluno-volta-cursinho-como-professor",
+   "titulo": "Primeiro da família na universidade pública, jovem volta ao cursinho comunitário como professor",
+   "resumo": "Daniel Pereira, de 19 anos, estudou no cursinho comunitário Preparando o Futuro, criado por moradores da Brasilândia, em São Paulo, e hoje cursa Letras na Unifesp. Agora ele dá aulas voluntárias de interpretação de texto no mesmo projeto.",
+   "categoria": "sociedade",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-13",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/educacao/primeiro-da-familia-em-universidade-publica-aluno-retorna-a-cursinho-comunitario-como-professor-devolver-o-que-foi-me-dado,b9fd77713a1b99d4b75926416cbfbf21a9eenopq.html",
+   "pais": "Brasil",
+   "lat": -23.46,
+   "lon": -46.69,
+   "i18n": {
+    "es": {
+     "titulo": "Primero de su familia en la universidad pública, un joven vuelve a su preuniversitario comunitario como profesor",
+     "resumo": "Daniel Pereira, de 19 años, estudió en el preuniversitario comunitario Preparando o Futuro, creado por vecinos de Brasilândia, en São Paulo, y hoy estudia Letras en la Unifesp. Ahora da clases voluntarias de comprensión de textos en el mismo proyecto.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "First in his family at a public university, young man returns to his community prep course as a teacher",
+     "resumo": "Daniel Pereira, 19, studied at Preparando o Futuro, a free prep course founded by residents of Brasilândia in São Paulo, and now studies languages and literature at Unifesp. He volunteers there teaching reading comprehension.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/16_9-(29)-1jym2tcxgo5kn.jpg",
+   "credito": "Foto: Arquivo pessoal"
+  },
+  {
+   "id": "nicolly-aprovada-ita-novamente",
+   "titulo": "Mulher trans que estudou no Ceará é aprovada pela segunda vez no ITA",
+   "resumo": "Nicolly Nicolau, de 23 anos, ex-aluna de um colégio de Fortaleza, foi aprovada para a turma de 2027 do Instituto Tecnológico de Aeronáutica. Ela já tinha passado em 2025, mas saiu depois de um mês por dificuldades de adaptação, e voltou a conquistar a vaga.",
    "categoria": "sociedade",
    "regiao": "Fortaleza (CE)",
    "data": "2026-12-11",
    "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/11/quatro-esculturas-sacras-do-ceara-sao-restauradas-em-fortaleza.html",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/11/mulher-trans-que-estudou-no-ceara-e-aprovada-pela-segunda-vez-no-ita.html",
    "pais": "Brasil",
-   "lat": -3.72,
-   "lon": -38.52,
+   "lat": -3.73,
+   "lon": -38.49,
    "i18n": {
     "es": {
-     "titulo": "Alumnos de una escuela de oficios restauran cuatro imágenes sacras centenarias en Ceará",
-     "resumo": "Quince estudiantes de la Escuela de Artes y Oficios Thomaz Pompeu Sobrinho, en Fortaleza, restauraron cuatro esculturas barrocas de madera de los siglos XIX y XX, de la Catedral de Fortaleza y del Museo Sacro de Aquiraz. Las piezas se expondrán en marzo de 2027.",
+     "titulo": "Una mujer trans que estudió en Ceará aprueba por segunda vez el examen del ITA",
+     "resumo": "Nicolly Nicolau, de 23 años, exalumna de un colegio de Fortaleza, fue aprobada para la promoción 2027 del Instituto Tecnológico de Aeronáutica. Ya había ingresado en 2025, pero dejó la carrera tras un mes por dificultades de adaptación, y volvió a conquistar la plaza.",
      "regiao": "Fortaleza (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Crafts students restore four century-old sacred statues in Ceará",
-     "resumo": "Fifteen students at the Thomaz Pompeu Sobrinho School of Arts and Crafts in Fortaleza restored four baroque wooden statues from the 19th and 20th centuries belonging to Fortaleza Cathedral and a sacred art museum in Aquiraz. The pieces will go on show in March 2027.",
+     "titulo": "Trans woman from Ceará wins a place at Brazil's top engineering school for the second time",
+     "resumo": "Nicolly Nicolau, 23, a former student at a Fortaleza school, has been admitted to the 2027 class of the Aeronautics Institute of Technology (ITA). She first got in in 2025 but left after a month because of adjustment difficulties, and has now won her place again.",
      "regiao": "Fortaleza (CE)",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/10/856x642/1_restauracao_estatuas_sacras_5-43314948.jpg",
-   "credito": "Foto: Jonathan Morais/Especial para O Povo"
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/11/856x642/1_nicolly_ita-43321415.jpeg",
+   "credito": "Foto: Arquivo pessoal/reprodução"
   },
   {
-   "id": "usp-42-cursos-excelentes-enade",
-   "titulo": "Em sua estreia no Enade, USP tem 42 de 48 cursos avaliados como excelentes",
-   "resumo": "Na primeira vez que participou do exame nacional, a Universidade de São Paulo teve 42 dos 48 cursos avaliados com o conceito máximo, 'Excelente', e outros quatro como 'Muito bom', em campi de São Paulo, Ribeirão Preto, Bauru, Piracicaba e São Carlos.",
-   "categoria": "sociedade",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-11",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/institucional/42-dos-cursos-de-graduacao-da-usp-foram-considerados-excelentes-no-enade/",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
+   "id": "camara-funeraria-sahure-egito",
+   "titulo": "Arqueólogos encontram a verdadeira câmara funerária do faraó Sahure",
+   "resumo": "Uma equipe egípcio-alemã liderada pela Universidade de Würzburg identificou a câmara funerária original do faraó Sahure, em Abusir, corrigindo identificações feitas desde 1837. No local, foram achados grandes fragmentos do sarcófago de basalto.",
+   "categoria": "ciencia",
+   "regiao": "Abusir",
+   "data": "2026-12-13",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye",
+   "pais": "Egito",
+   "destaque": true,
+   "lat": 29.9,
+   "lon": 31.2,
    "i18n": {
     "es": {
-     "titulo": "En su debut en el Enade, la USP tiene 42 de 48 carreras evaluadas como excelentes",
-     "resumo": "La primera vez que participó en el examen nacional, la Universidad de São Paulo obtuvo la calificación máxima, 'Excelente', en 42 de las 48 carreras evaluadas, y otras cuatro como 'Muy buenas', en campus de São Paulo, Ribeirão Preto, Bauru, Piracicaba y São Carlos.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
+     "titulo": "Arqueólogos hallan la verdadera cámara funeraria del faraón Sahure",
+     "resumo": "Un equipo egipcio-alemán liderado por la Universidad de Wurzburgo identificó la cámara funeraria original del faraón Sahure, en Abusir, corrigiendo identificaciones hechas desde 1837. En el lugar se hallaron grandes fragmentos del sarcófago de basalto.",
+     "regiao": "Abusir",
+     "pais": "Egipto"
     },
     "en": {
-     "titulo": "In its Enade debut, USP has 42 of 48 courses rated excellent",
-     "resumo": "Taking part in Brazil's national student exam for the first time, the University of São Paulo had 42 of its 48 assessed courses rated 'Excellent', the top grade, and four more rated 'Very good', across campuses in São Paulo, Ribeirão Preto, Bauru, Piracicaba and São Carlos.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
+     "titulo": "Archaeologists find Pharaoh Sahure's true burial chamber",
+     "resumo": "An Egyptian-German team led by the University of Würzburg has identified Pharaoh Sahure's original burial chamber at Abusir, correcting identifications made since 1837. Large fragments of the basalt sarcophagus were found at the site.",
+     "regiao": "Abusir",
+     "pais": "Egypt"
     }
    },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261211_enade-destaque2.jpg",
-   "credito": "Foto: Marcos Santos e Cecília Bastos/USP Imagens"
+   "img": "https://images.euronews.com/articles/stories/10/03/23/64/1200x675_cmsv2_bf49bdd4-e8b5-5618-b8f8-2261fbea2ac4-10032364.jpg",
+   "credito": "Foto: El Sayed Shoura/Abusir Project"
+  },
+  {
+   "id": "cracovia-160-morcegos-resgatados",
+   "titulo": "Guardas de Cracóvia resgatam 160 morcegos gelados em varandas vazias",
+   "resumo": "Depois do alerta de um pedestre, a patrulha animal da guarda municipal de Cracóvia, na Polônia, recolheu 160 morcegos que estavam com frio em sacadas de apartamentos desocupados e os entregou a especialistas em fauna silvestre.",
+   "categoria": "animais",
+   "regiao": "Cracóvia",
+   "data": "2026-12-13",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/13/krakow-municipal-guards-rescue-160-bats-found-on-balconies-of-empty-flats",
+   "pais": "Polônia",
+   "lat": 50.06,
+   "lon": 19.94,
+   "i18n": {
+    "es": {
+     "titulo": "Guardias de Cracovia rescatan a 160 murciélagos helados en balcones vacíos",
+     "resumo": "Tras el aviso de un transeúnte, la patrulla animal de la guardia municipal de Cracovia, en Polonia, recogió 160 murciélagos que pasaban frío en balcones de pisos desocupados y los entregó a especialistas en fauna silvestre.",
+     "regiao": "Cracovia",
+     "pais": "Polonia"
+    },
+    "en": {
+     "titulo": "Kraków city guards rescue 160 chilled bats from empty balconies",
+     "resumo": "After a tip from a passer-by, Kraków's municipal animal patrol collected 160 cold bats from the balconies of unoccupied flats and handed them to wildlife care specialists.",
+     "regiao": "Kraków",
+     "pais": "Poland"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/03/26/14/1200x675_cmsv2_62211ec3-a959-5ac5-abb3-e86155f521b8-10032614.jpg",
+   "credito": "Foto: Straż Miejska Miasta Krakowa/Facebook"
+  },
+  {
+   "id": "cancer-intestino-sobrevida-dobra",
+   "titulo": "Terapia dobra a sobrevida de pacientes com um tipo de câncer de intestino",
+   "resumo": "Segundo um oncologista do hospital Charité, de Berlim, uma análise de cerca de 700 pacientes de seis países europeus com câncer colorretal metastático com a mutação BRAF mostrou que a terapia combinada dobrou a sobrevida mediana, inclusive em idosos.",
+   "categoria": "saude",
+   "regiao": "Berlim",
+   "data": "2026-12-13",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/13/charite-oncologist-reports-major-progress-in-bowel-and-pancreatic-cancer-therapy",
+   "pais": "Alemanha",
+   "lat": 52.52,
+   "lon": 13.38,
+   "i18n": {
+    "es": {
+     "titulo": "Una terapia duplica la supervivencia de pacientes con un tipo de cáncer de colon",
+     "resumo": "Según un oncólogo del hospital Charité, de Berlín, un análisis de unos 700 pacientes de seis países europeos con cáncer colorrectal metastásico con la mutación BRAF mostró que la terapia combinada duplicó la supervivencia mediana, también en personas mayores.",
+     "regiao": "Berlín",
+     "pais": "Alemania"
+    },
+    "en": {
+     "titulo": "Therapy doubles survival for patients with a type of bowel cancer",
+     "resumo": "According to an oncologist at Berlin's Charité hospital, an analysis of about 700 patients in six European countries with BRAF-mutated metastatic colorectal cancer found the combination therapy doubled median survival, including in older patients.",
+     "regiao": "Berlin",
+     "pais": "Germany"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/82/01/1200x675_cmsv2_3896383c-c473-5f3e-817b-464562ec51e0-10028201.jpg",
+   "credito": "Foto ilustrativa: AP Photo"
+  },
+  {
+   "id": "irmas-arrernte-galeria-alice-springs",
+   "titulo": "Irmãs aborígenes abrem galeria e centro cultural em Alice Springs",
+   "resumo": "As irmãs Gorey, artistas arrernte do leste, inauguraram a No Fixed Gallery no centro de Alice Springs, na Austrália. O espaço, montado pela própria família, vai expor arte e receber oficinas de língua e cultura indígena.",
+   "categoria": "sociedade",
+   "regiao": "Alice Springs",
+   "data": "2026-12-14",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278",
+   "pais": "Austrália",
+   "lat": -23.7,
+   "lon": 133.88,
+   "i18n": {
+    "es": {
+     "titulo": "Hermanas aborígenes abren una galería y centro cultural en Alice Springs",
+     "resumo": "Las hermanas Gorey, artistas arrernte del este, inauguraron la No Fixed Gallery en el centro de Alice Springs, Australia. El espacio, acondicionado por la propia familia, expondrá arte y acogerá talleres de lengua y cultura indígena.",
+     "regiao": "Alice Springs",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Aboriginal sisters open a gallery and cultural hub in Alice Springs",
+     "resumo": "The Gorey sisters, Eastern Arrernte artists, have opened No Fixed Gallery in central Alice Springs. The space, fitted out by the family themselves, will show art and host Indigenous language and culture workshops.",
+     "regiao": "Alice Springs",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/f82a7f09e506d09d86293fe152c445ce?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=10&width=862&height=485",
+   "credito": "Foto: ABC News/Xavier Martin"
+  },
+  {
+   "id": "vomito-fossil-plesiossauro",
+   "titulo": "Cientistas identificam pela primeira vez 'vômito' fossilizado de plesiossauro",
+   "resumo": "Mais de 20 regurgitalitos encontrados em amostras de rocha do Mar do Norte, na Noruega, mostram que esses répteis marinhos do Jurássico comiam moluscos no fundo do mar e expeliam os restos em águas rasas. É a primeira identificação desse tipo para plesiossauros.",
+   "categoria": "ciencia",
+   "regiao": "Mar do Norte",
+   "data": "2026-12-13",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "pais": "Noruega",
+   "lat": 60.64,
+   "lon": 3.72,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos identifican por primera vez 'vómito' fosilizado de plesiosaurio",
+     "resumo": "Más de 20 regurgitalitos hallados en muestras de roca del Mar del Norte, en Noruega, muestran que estos reptiles marinos del Jurásico comían moluscos en el fondo del mar y expulsaban los restos en aguas poco profundas. Es la primera identificación de este tipo para plesiosaurios.",
+     "regiao": "Mar del Norte",
+     "pais": "Noruega"
+    },
+    "en": {
+     "titulo": "Scientists identify fossilised plesiosaur 'vomit' for the first time",
+     "resumo": "More than 20 regurgitalites found in rock cores from Norway's North Sea show that these Jurassic marine reptiles ate seabed shellfish and expelled the remains in shallow water. It is the first such identification for plesiosaurs.",
+     "regiao": "North Sea",
+     "pais": "Norway"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/plesiosaurs-feeding-on-sea-floor.webp",
+   "credito": "Ilustração (com IA): Lente Artemieff"
   },
   {
    "id": "implantes-paralisia-47-pacientes",
@@ -157,7 +332,6 @@
    "fonte": "Infobae",
    "url": "https://www.infobae.com/salud/2026/12/11/unos-implantes-devuelven-la-movilidad-de-las-piernas-a-47-pacientes-con-paralisis-medular/",
    "pais": "Estados Unidos",
-   "destaque": true,
    "lat": 40.79,
    "lon": -74.24,
    "i18n": {
@@ -205,209 +379,6 @@
    },
    "img": "https://www.infobae.com/resizer/v2/Q2RXJ24PIBGNRHDU6ORSHSINJU.jpg?auth=d2bbca06096f4799a20d3b6778557d41e8a51a2e25d565c36c2655b77e0442ba&smart=true&width=1200&height=630&quality=85",
    "credito": "Foto ilustrativa: Infobae"
-  },
-  {
-   "id": "roupa-estetoscopio-singapura",
-   "titulo": "Roupa com 'estetoscópio' embutido escuta coração e pulmões sem fio",
-   "resumo": "Pesquisadores da Universidade Nacional de Singapura teceram microfones finíssimos e um computador de fibra em roupas. Testada em 10 pacientes com insuficiência cardíaca e 20 recém-nascidos, inclusive prematuros, a peça teve desempenho comparável ao de um estetoscópio digital.",
-   "categoria": "tecnologia",
-   "regiao": "Singapura",
-   "data": "2026-12-11",
-   "fonte": "New Atlas",
-   "url": "https://newatlas.com/medical-devices/fiwas-wireless-wearable-stethoscope-clothing/",
-   "pais": "Singapura",
-   "lat": 1.3,
-   "lon": 103.78,
-   "i18n": {
-    "es": {
-     "titulo": "Una prenda con 'estetoscopio' integrado escucha corazón y pulmones sin cables",
-     "resumo": "Investigadores de la Universidad Nacional de Singapur tejieron micrófonos finísimos y una computadora de fibra en la ropa. Probada en 10 pacientes con insuficiencia cardíaca y 20 recién nacidos, incluidos prematuros, tuvo un rendimiento comparable al de un estetoscopio digital.",
-     "regiao": "Singapur",
-     "pais": "Singapur"
-    },
-    "en": {
-     "titulo": "Clothing with a built-in 'stethoscope' listens to heart and lungs wirelessly",
-     "resumo": "Researchers at the National University of Singapore wove ultra-thin fibre microphones and a fibre computer into clothing. Tested on 10 heart-failure patients and 20 newborns, including premature babies, it performed on par with a digital stethoscope.",
-     "regiao": "Singapore",
-     "pais": "Singapore"
-    }
-   },
-   "img": "https://assets.newatlas.com/dims4/default/dc307f9/2147483647/strip/true/crop/5781x3035+0+409/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa2%2F88%2F1d761a034ab19ec3fb1667a67313%2For20mediaphoto202.jpeg&na.image_optimisation=0",
-   "credito": "Foto: National University of Singapore"
-  },
-  {
-   "id": "higgs-dois-muons-cern",
-   "titulo": "CERN encontra a evidência mais forte de um decaimento raro do bóson de Higgs",
-   "resumo": "O experimento ATLAS, no Grande Colisor de Hádrons, reuniu a evidência mais forte até agora de que o bóson de Higgs pode se transformar em dois múons, algo que acontece cerca de uma vez a cada 5 mil. O resultado, de 4,3 desvios-padrão, confirma o previsto pelo Modelo Padrão.",
-   "categoria": "ciencia",
-   "regiao": "CERN, Genebra",
-   "data": "2026-12-12",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-   "pais": "Suíça",
-   "lat": 46.23,
-   "lon": 6.05,
-   "i18n": {
-    "es": {
-     "titulo": "El CERN encuentra la evidencia más sólida de una desintegración rara del bosón de Higgs",
-     "resumo": "El experimento ATLAS, en el Gran Colisionador de Hadrones, reunió la evidencia más sólida hasta ahora de que el bosón de Higgs puede convertirse en dos muones, algo que ocurre aproximadamente una vez cada 5.000. El resultado, de 4,3 desviaciones estándar, coincide con lo previsto por el Modelo Estándar.",
-     "regiao": "CERN, Ginebra",
-     "pais": "Suiza"
-    },
-    "en": {
-     "titulo": "CERN finds strongest evidence yet of a rare Higgs boson decay",
-     "resumo": "The ATLAS experiment at the Large Hadron Collider has gathered the strongest evidence so far that the Higgs boson can decay into two muons, which happens about once in 5,000 times. The 4.3-sigma result matches Standard Model predictions.",
-     "regiao": "CERN, Geneva",
-     "pais": "Switzerland"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
-   "credito": "Ilustração gerada por IA: ScienceDaily"
-  },
-  {
-   "id": "kai-colless-campeao-parasurfe",
-   "titulo": "Paralisado aos 15 anos, jovem australiano vira tetracampeão mundial de parasurfe",
-   "resumo": "Kai Colless ficou paralisado por uma malformação rara na medula e passou por uma cirurgia de 14 horas que salvou sua vida. Quatro meses depois de deixar o hospital, venceu sua primeira prova de parasurfe, e hoje soma quatro títulos mundiais seguidos.",
-   "categoria": "sociedade",
-   "regiao": "Gold Coast",
-   "data": "2026-12-13",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446",
-   "pais": "Austrália",
-   "lat": -28.1,
-   "lon": 153.45,
-   "i18n": {
-    "es": {
-     "titulo": "Paralizado a los 15 años, un joven australiano es tetracampeón mundial de parasurf",
-     "resumo": "Kai Colless quedó paralizado por una malformación rara en la médula y pasó por una cirugía de 14 horas que le salvó la vida. Cuatro meses después de salir del hospital ganó su primera competencia de parasurf, y hoy suma cuatro títulos mundiales seguidos.",
-     "regiao": "Gold Coast",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Paralysed at 15, young Australian becomes four-time para surfing world champion",
-     "resumo": "Kai Colless was paralysed by a rare spinal malformation and underwent a 14-hour operation that saved his life. Four months after leaving hospital he won his first para surfing event, and he has now won four world titles in a row.",
-     "regiao": "Gold Coast",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/57f7d36b999b349ac2de67b9a03ac8fc?impolicy=wcms_watermark_news&cropH=810&cropW=1440&xPos=0&yPos=315&width=862&height=485&imformat=generic",
-   "credito": "Foto: reprodução/Instagram"
-  },
-  {
-   "id": "programa-na-real-2-milhoes",
-   "titulo": "Programa nascido no Ceará já chegou a 2 milhões de adolescentes",
-   "resumo": "Criado em 2019 nas escolas cearenses para prevenir o consumo de álcool antes dos 18 anos, o programa Na Real alcançou 2 milhões de adolescentes no país. Hoje está em 5.650 escolas de 560 municípios, em nove estados e no Distrito Federal.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-10",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/10/programa-iniciado-no-ce-alcanca-2-milhoes-de-adolescentes-no-brasil.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.53,
-   "i18n": {
-    "es": {
-     "titulo": "Un programa nacido en Ceará ya llegó a 2 millones de adolescentes",
-     "resumo": "Creado en 2019 en las escuelas de Ceará para prevenir el consumo de alcohol antes de los 18 años, el programa Na Real alcanzó a 2 millones de adolescentes en Brasil. Hoy está en 5.650 escuelas de 560 municipios, en nueve estados y el Distrito Federal.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Programme born in Ceará has now reached 2 million teenagers",
-     "resumo": "Created in Ceará schools in 2019 to prevent drinking before age 18, the Na Real programme has reached 2 million adolescents across Brazil. It now runs in 5,650 schools in 560 municipalities, in nine states and the Federal District.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/10/856x642/1_na_real_ce_escola-43317092.jpeg",
-   "credito": "Foto: Reprodução/Seduc-CE"
-  },
-  {
-   "id": "aluno-ceara-primeiro-ita",
-   "titulo": "Estudante cearense fica em 1º lugar geral no vestibular do ITA",
-   "resumo": "Felipe Brandão Souto, de Fortaleza, foi o primeiro colocado no vestibular 2027 do Instituto Tecnológico de Aeronáutica, com nota máxima em matemática e na redação. Em 2025 ele já tinha ganhado prata na Olimpíada Internacional de Física, em Paris.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-09",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/09/aluno-do-ceara-conquista-1-lugar-geral-no-vestibular-do-ita-2027.html",
-   "pais": "Brasil",
-   "lat": -3.75,
-   "lon": -38.5,
-   "i18n": {
-    "es": {
-     "titulo": "Un estudiante de Ceará queda en el 1.er puesto general del examen del ITA",
-     "resumo": "Felipe Brandão Souto, de Fortaleza, obtuvo el primer lugar en el examen de ingreso 2027 del Instituto Tecnológico de Aeronáutica, con nota máxima en matemáticas y en redacción. En 2025 ya había ganado plata en la Olimpiada Internacional de Física, en París.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Student from Ceará takes first place in Brazil's top engineering school exam",
-     "resumo": "Felipe Brandão Souto, from Fortaleza, came first overall in the 2027 entrance exam of the Aeronautics Institute of Technology (ITA), with top marks in maths and the essay. In 2025 he won silver at the International Physics Olympiad in Paris.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/png/2026/12/09/856x642/1_2eaf74fa_dc19_4e1e_8a94_bdead5e0ca80-43301073.png?20261209120934?20261209120934",
-   "credito": "Foto: Divulgação/Colégio Christus"
-  },
-  {
-   "id": "macacos-patas-serengeti",
-   "titulo": "Macacos raros que se temiam quase extintos reaparecem no Serengeti",
-   "resumo": "O macaco-patas-do-sul, criticamente ameaçado, voltou a ser visto no oeste do Serengeti, na Tanzânia, depois de quase dois anos sem registros. Foram observados grupos de até 40 animais, incluindo seis fêmeas com filhotes.",
-   "categoria": "animais",
-   "regiao": "Serengeti",
-   "data": "2026-12-11",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
-   "pais": "Tanzânia",
-   "lat": -2.33,
-   "lon": 34.83,
-   "i18n": {
-    "es": {
-     "titulo": "Monos raros que se temían casi extintos reaparecen en el Serengueti",
-     "resumo": "El mono patas del sur, en peligro crítico, volvió a ser visto en el oeste del Serengueti, en Tanzania, tras casi dos años sin registros. Se observaron grupos de hasta 40 animales, incluidas seis hembras con crías.",
-     "regiao": "Serengueti",
-     "pais": "Tanzania"
-    },
-    "en": {
-     "titulo": "Rare patas monkeys feared nearly extinct are spotted again in the Serengeti",
-     "resumo": "The critically endangered southern patas monkey has been seen again in Tanzania's western Serengeti after almost two years without records. Groups of up to 40 animals were observed, including six females with babies.",
-     "regiao": "Serengeti",
-     "pais": "Tanzania"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11045413/MatGoodman_Patas-1200x800.jpg",
-   "credito": "Foto: MatGoodman"
-  },
-  {
-   "id": "arvores-natal-reserva-belgica",
-   "titulo": "Na Bélgica, cortar árvores de Natal ajuda a proteger uma reserva natural",
-   "resumo": "Todo ano, centenas de voluntários da ONG Natuurpunt levam para casa pinheiros que invadem a reserva de Heiberg, em Herentals. Ao retirar mais de 300 árvores, mantêm aberta a charneca onde vivem líquens raros, vespas, noitibós e cotovias.",
-   "categoria": "meio-ambiente",
-   "regiao": "Herentals",
-   "data": "2026-12-11",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/11/can-christmas-trees-help-protect-nature-belgian-initiative-turns-festive-tradition-green",
-   "pais": "Bélgica",
-   "lat": 51.18,
-   "lon": 4.83,
-   "i18n": {
-    "es": {
-     "titulo": "En Bélgica, cortar árboles de Navidad ayuda a proteger una reserva natural",
-     "resumo": "Cada año, cientos de voluntarios de la ONG Natuurpunt se llevan a casa pinos que invaden la reserva de Heiberg, en Herentals. Al retirar más de 300 árboles, mantienen abierto el brezal donde viven líquenes raros, avispas, chotacabras y alondras.",
-     "regiao": "Herentals",
-     "pais": "Bélgica"
-    },
-    "en": {
-     "titulo": "In Belgium, cutting Christmas trees helps protect a nature reserve",
-     "resumo": "Every year, hundreds of Natuurpunt volunteers take home pine trees that are invading the Heiberg reserve in Herentals. Removing more than 300 trees keeps open the heathland that is home to rare lichens, wasps, nightjars and woodlarks.",
-     "regiao": "Herentals",
-     "pais": "Belgium"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/72/62/1200x675_cmsv2_1b05f298-cc28-5c53-afb8-9cd5d3266f44-10027262.jpg",
-   "credito": "Foto: Evelyn Dom/Euronews"
   }
  ]
 }
