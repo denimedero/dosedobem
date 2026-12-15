@@ -1,6 +1,211 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "noticias": [
+  {
+   "id": "pai-botijao-formatura-medicina",
+   "titulo": "Entregador de gás sobe ao palco com botijão na formatura do filho médico",
+   "resumo": "Para pagar a faculdade de medicina de Pedro, em Olinda (PE), o pai, Plábio Medeiros, vendeu o carro da família e seguiu entregando gás. Na formatura, ele subiu ao palco carregando um botijão, e a foto viralizou. O irmão advogado também ajudou a custear os estudos.",
+   "categoria": "sociedade",
+   "regiao": "Olinda (PE)",
+   "data": "2026-12-14",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/nacional/2026/12/7554070-pai-leva-botijao-de-gas-para-comemorar-formatura-de-medicina-do-filho.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -8.01,
+   "lon": -34.86,
+   "i18n": {
+    "es": {
+     "titulo": "Un repartidor de gas sube al escenario con una garrafa en la graduación de su hijo médico",
+     "resumo": "Para pagar la carrera de medicina de Pedro, en Olinda (Pernambuco), su padre, Plábio Medeiros, vendió el auto familiar y siguió repartiendo gas. En la graduación subió al escenario cargando una garrafa, y la foto se hizo viral. El hermano abogado también ayudó a costear los estudios.",
+     "regiao": "Olinda (PE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Gas delivery man walks on stage with a gas cylinder at his son's medical graduation",
+     "resumo": "To pay for Pedro's medical degree in Olinda, Pernambuco, his father Plábio Medeiros sold the family car and kept delivering cooking gas. At the graduation he walked on stage carrying a gas cylinder, and the photo went viral. Pedro's lawyer brother also helped pay for his studies.",
+     "regiao": "Olinda (PE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/14/7554070-105bae4cd1d142dbad6877d210f94d13-68431355.jpg",
+   "credito": "Foto: reprodução/redes sociais"
+  },
+  {
+   "id": "postos-amigos-primeira-infancia-fortaleza",
+   "titulo": "41 postos de saúde de Fortaleza ganham selo de amigos da primeira infância",
+   "resumo": "As unidades foram certificadas pelo programa Unidade Amiga da Primeira Infância, criado em 2018 com apoio do Unicef. Elas oferecem acompanhamento contínuo das crianças até os dois anos, com nove consultas que cobrem amamentação, vacinas, saúde bucal e desenvolvimento.",
+   "categoria": "saude",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-14",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/14/postos-de-fortaleza-obtem-selo-unidade-amiga-da-primeira-infancia.html",
+   "pais": "Brasil",
+   "lat": -3.74,
+   "lon": -38.54,
+   "i18n": {
+    "es": {
+     "titulo": "41 centros de salud de Fortaleza reciben el sello de amigos de la primera infancia",
+     "resumo": "Las unidades fueron certificadas por el programa Unidad Amiga de la Primera Infancia, creado en 2018 con apoyo de Unicef. Ofrecen seguimiento continuo de los niños hasta los dos años, con nueve consultas que cubren lactancia, vacunas, salud bucal y desarrollo.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "41 Fortaleza health clinics certified as early-childhood friendly",
+     "resumo": "The clinics were certified under the Early Childhood Friendly Unit programme, created in 2018 with UNICEF support. They offer continuous care for children up to age two, with nine check-ups covering breastfeeding, vaccines, oral health and development.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/14/856x642/1_2z3a8247-43335224.jpg",
+   "credito": "Foto: Fábio Lima/O Povo"
+  },
+  {
+   "id": "refugiados-emprego-formal-alta",
+   "titulo": "Contratação de refugiados com carteira assinada cresce 33,5% no Brasil",
+   "resumo": "As 75 empresas do Fórum Empresas com Refugiados contrataram formalmente 22.656 pessoas refugiadas em 2026. Entre elas está o venezuelano Pedro Zamora, que chegou pela Operação Acolhida, hoje é educador social no Rio e conseguiu trazer as irmãs para o país.",
+   "categoria": "sociedade",
+   "regiao": "Rio de Janeiro (RJ)",
+   "data": "2026-12-13",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/economia/2026/12/7553627-refugiados-conquistam-espaco-no-mercado-de-trabalho.html",
+   "pais": "Brasil",
+   "lat": -22.91,
+   "lon": -43.17,
+   "i18n": {
+    "es": {
+     "titulo": "La contratación formal de refugiados crece un 33,5% en Brasil",
+     "resumo": "Las 75 empresas del Foro de Empresas con Refugiados contrataron formalmente a 22.656 personas refugiadas en 2026. Entre ellas está el venezolano Pedro Zamora, que llegó por la Operación Acogida, hoy es educador social en Río y logró traer a sus hermanas al país.",
+     "regiao": "Río de Janeiro (RJ)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Formal hiring of refugees in Brazil rises 33.5%",
+     "resumo": "The 75 companies in Brazil's Business Forum with Refugees formally hired 22,656 refugees in 2026. Among them is Venezuelan Pedro Zamora, who arrived through the Operation Welcome programme, now works as a social educator in Rio and has brought his sisters to the country.",
+     "regiao": "Rio de Janeiro (RJ)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/12/675x450/1_venezuelano-pedro-luis-zamora--1--68426049.jpg?20261212205700?20261212205700",
+   "credito": "Foto: Arquivo pessoal"
+  },
+  {
+   "id": "transplante-pulmao-bebe-madri",
+   "titulo": "Bebê de seis meses recebe transplante duplo de pulmão inédito em Madri",
+   "resumo": "No Hospital La Paz, a pequena Julieta, que nasceu com uma doença genética nos pulmões, tornou-se a pessoa mais jovem do mundo a receber um transplante de pulmão. Depois de meses na UTI, ela já respira com pouco oxigênio e deve passar o primeiro Natal em casa.",
+   "categoria": "saude",
+   "regiao": "Madri",
+   "data": "2026-12-14",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/madrid-hospital-performs-worlds-youngest-double-lung-transplant-on-six-month-old-baby",
+   "pais": "Espanha",
+   "destaque": true,
+   "lat": 40.48,
+   "lon": -3.69,
+   "i18n": {
+    "es": {
+     "titulo": "Una bebé de seis meses recibe un trasplante doble de pulmón inédito en Madrid",
+     "resumo": "En el Hospital La Paz, la pequeña Julieta, que nació con una enfermedad genética en los pulmones, se convirtió en la persona más joven del mundo en recibir un trasplante de pulmón. Tras meses en la UCI, ya respira con poco oxígeno y pasará su primera Navidad en casa.",
+     "regiao": "Madrid",
+     "pais": "España"
+    },
+    "en": {
+     "titulo": "Six-month-old baby gets a pioneering double lung transplant in Madrid",
+     "resumo": "At La Paz Hospital, baby Julieta, born with a genetic lung disease, became the youngest person in the world to receive a lung transplant. After months in intensive care she now breathes with little oxygen and is expected to spend her first Christmas at home.",
+     "regiao": "Madrid",
+     "pais": "Spain"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/03/23/95/1200x675_cmsv2_ca83ee66-73da-5503-88ae-36e5ab24895c-10032395.jpg",
+   "credito": "Foto: Hospital La Paz"
+  },
+  {
+   "id": "portugal-77-por-cento-renovavel",
+   "titulo": "Portugal gera 76,9% da eletricidade de novembro com fontes renováveis",
+   "resumo": "Segundo a associação de energias renováveis APREN, o vento foi a maior fonte do mês, seguido da água e do sol. Em novembro houve 105 horas abastecidas só com energia limpa, e no ano o país já soma 73,7% de eletricidade renovável.",
+   "categoria": "meio-ambiente",
+   "regiao": "Portugal continental",
+   "data": "2026-12-14",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/portugal-generates-over-75-of-november-electricity-from-renewable-sources",
+   "pais": "Portugal",
+   "lat": 39.5,
+   "lon": -8.0,
+   "i18n": {
+    "es": {
+     "titulo": "Portugal genera el 76,9% de su electricidad de noviembre con fuentes renovables",
+     "resumo": "Según la asociación de energías renovables APREN, el viento fue la mayor fuente del mes, seguido del agua y el sol. En noviembre hubo 105 horas abastecidas solo con energía limpia, y en el año el país ya suma un 73,7% de electricidad renovable.",
+     "regiao": "Portugal continental",
+     "pais": "Portugal"
+    },
+    "en": {
+     "titulo": "Portugal generates 76.9% of November's electricity from renewables",
+     "resumo": "According to the renewable energy association APREN, wind was the largest source, followed by hydro and solar. November saw 105 hours powered entirely by clean energy, and the year-to-date renewable share stands at 73.7%.",
+     "regiao": "Mainland Portugal",
+     "pais": "Portugal"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/03/38/13/1200x675_cmsv2_d28c8423-d209-55ae-a026-a20c2e07bd02-10033813.jpg",
+   "credito": "Foto: AP (arquivo)"
+  },
+  {
+   "id": "albatroz-wisdom-75-anos",
+   "titulo": "Wisdom, a ave selvagem mais velha do mundo, volta ao ninho aos 75 anos",
+   "resumo": "A albatroz-de-laysan Wisdom retornou à colônia onde nasceu, no Atol Midway, e já constrói um ninho com o novo parceiro, com quem teve um filhote em 2025. Ao longo da vida, ela pode ter posto até 60 ovos e criado cerca de 40 filhotes.",
+   "categoria": "animais",
+   "regiao": "Atol Midway, Havaí",
+   "data": "2026-12-14",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/biology/world-oldest-wild-bird-wisdom/",
+   "pais": "Estados Unidos",
+   "lat": 28.21,
+   "lon": -177.38,
+   "i18n": {
+    "es": {
+     "titulo": "Wisdom, el ave silvestre más vieja del mundo, vuelve al nido a los 75 años",
+     "resumo": "La albatros de Laysan Wisdom regresó a la colonia donde nació, en el atolón Midway, y ya construye un nido con su nueva pareja, con la que tuvo un pichón en 2025. A lo largo de su vida pudo haber puesto hasta 60 huevos y criado unos 40 pichones.",
+     "regiao": "Atolón Midway, Hawái",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Wisdom, the world's oldest wild bird, returns to nest at 75",
+     "resumo": "Wisdom the Laysan albatross has returned to the Midway Atoll colony where she hatched and is building a nest with the new mate she raised a chick with in 2025. Over her life she may have laid up to 60 eggs and raised around 40 chicks.",
+     "regiao": "Midway Atoll, Hawaii",
+     "pais": "USA"
+    }
+   },
+   "img": "https://assets.newatlas.com/dims4/default/564d07e/2147483647/strip/true/crop/7008x3679+0+132/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F27%2F12%2F56b221d34e08a8f31522b03a50e9%2Fwisdom-the-moli-queen-with-chick-54356727564.jpg&na.image_optimisation=0",
+   "credito": "Foto: USFWS Pacific/domínio público"
+  },
+  {
+   "id": "caranguejo-reencontrado-durban",
+   "titulo": "Caranguejo sumido desde 1880 reaparece em manguezal da África do Sul",
+   "resumo": "Uma câmera instalada num manguezal da baía de Durban filmou o caranguejo-violinista Cranuca inversa, sem registro confirmado no país havia mais de 140 anos. O projeto usa câmeras e inteligência artificial para avaliar se os manguezais restaurados voltaram a funcionar como ecossistemas.",
+   "categoria": "animais",
+   "regiao": "Durban",
+   "data": "2026-12-14",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+   "pais": "África do Sul",
+   "lat": -29.88,
+   "lon": 31.03,
+   "i18n": {
+    "es": {
+     "titulo": "Un cangrejo desaparecido desde 1880 reaparece en un manglar de Sudáfrica",
+     "resumo": "Una cámara instalada en un manglar de la bahía de Durban filmó al cangrejo violinista Cranuca inversa, sin registro confirmado en el país desde hacía más de 140 años. El proyecto usa cámaras e inteligencia artificial para evaluar si los manglares restaurados vuelven a funcionar como ecosistemas.",
+     "regiao": "Durban",
+     "pais": "Sudáfrica"
+    },
+    "en": {
+     "titulo": "Crab unseen since 1880 reappears in a South African mangrove",
+     "resumo": "A camera on a mangrove floor in Durban Bay filmed the fiddler crab Cranuca inversa, which had not been confirmed in the country for more than 140 years. The project uses cameras and AI to check whether restored mangroves are working as ecosystems again.",
+     "regiao": "Durban",
+     "pais": "South Africa"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0.jpg",
+   "credito": "Foto ilustrativa: Dayma/iNaturalist (CC BY-NC 4.0)"
+  },
   {
    "id": "brasil-8-milhoes-hectares-recuperacao",
    "titulo": "Brasil já tem 8,3 milhões de hectares de vegetação nativa em recuperação",
@@ -11,7 +216,6 @@
    "fonte": "Agência Gov (EBC)",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -15.79,
    "lon": -47.88,
    "i18n": {
@@ -30,64 +234,6 @@
    },
    "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa/@@download/image/screen_9f79b4c35b059b16_1765624072000.webp",
    "credito": "Foto: Gilvan Alves/TV Brasil"
-  },
-  {
-   "id": "policial-ajuda-parto-gama",
-   "titulo": "Policial ajuda em parto de emergência e reanima bebê no Gama (DF)",
-   "resumo": "A subtenente da PM Rosana Assis ajudou uma mulher a dar à luz em plena rua no Gama. O bebê nasceu sem chorar e arroxeado, mas se recuperou com estímulos e massagem nas costas; depois foi levado pelo Samu ao hospital.",
-   "categoria": "sociedade",
-   "regiao": "Gama (DF)",
-   "data": "2026-12-12",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7553528-com-habilidades-tecnicas-policial-ajuda-em-parto-emergencial-no-gama.html",
-   "pais": "Brasil",
-   "lat": -16.02,
-   "lon": -48.06,
-   "i18n": {
-    "es": {
-     "titulo": "Una policía ayuda en un parto de emergencia y reanima a un bebé en Gama",
-     "resumo": "La subteniente de la policía militar Rosana Assis ayudó a una mujer a dar a luz en plena calle en Gama (Distrito Federal). El bebé nació sin llorar y amoratado, pero se recuperó con estímulos y masajes en la espalda; luego el Samu lo llevó al hospital.",
-     "regiao": "Gama (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Police officer helps with emergency birth and revives a baby near Brasília",
-     "resumo": "Military police officer Rosana Assis helped a woman give birth in the street in Gama, Federal District. The baby was born not crying and turning purple, but recovered with stimulation and back massage before paramedics took mother and child to hospital.",
-     "regiao": "Gama (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/12/675x450/1_pmmm-68422584.jpg",
-   "credito": "Foto: Soinp/Divulgação"
-  },
-  {
-   "id": "prf-salva-bebe-engasgado-ceara",
-   "titulo": "Policiais rodoviários salvam bebê de 11 meses que se engasgou no Ceará",
-   "resumo": "Os pais correram de carro até um posto da PRF em Itaitinga (CE) com o filho engasgado. Os agentes fizeram as manobras de primeiros socorros, e o bebê foi levado a um hospital da região e passa bem.",
-   "categoria": "sociedade",
-   "regiao": "Itaitinga (CE)",
-   "data": "2026-12-12",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/videos/policiais-rodoviarios-salvam-a-vida-de-bebe-de-11-meses-que-sofreu-engasgo-no-ceara,d6d7c40c37b056dd97485568684918e8rv6nlfsy.html",
-   "pais": "Brasil",
-   "lat": -3.97,
-   "lon": -38.53,
-   "i18n": {
-    "es": {
-     "titulo": "Policías de carretera salvan a un bebé de 11 meses que se atragantó en Ceará",
-     "resumo": "Los padres llegaron en auto a un puesto de la Policía Federal de Carreteras en Itaitinga (Ceará) con su hijo atragantado. Los agentes hicieron las maniobras de primeros auxilios, y el bebé fue llevado a un hospital de la región y está bien.",
-     "regiao": "Itaitinga (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Highway police save an 11-month-old baby from choking in Ceará",
-     "resumo": "Parents drove their choking son to a federal highway police post in Itaitinga, Ceará. Officers performed first-aid manoeuvres, and the baby was taken to a local hospital and is doing well.",
-     "regiao": "Itaitinga (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/12/bebe-sem-txt-to1rzuqvlnw2.jpg",
-   "credito": "Imagem: PRF Ceará/MyHood"
   },
   {
    "id": "bicho-preguica-resgatado-sp",
@@ -119,64 +265,6 @@
    "credito": "Foto: Divulgação/PM-SP"
   },
   {
-   "id": "aluno-volta-cursinho-como-professor",
-   "titulo": "Primeiro da família na universidade pública, jovem volta ao cursinho comunitário como professor",
-   "resumo": "Daniel Pereira, de 19 anos, estudou no cursinho comunitário Preparando o Futuro, criado por moradores da Brasilândia, em São Paulo, e hoje cursa Letras na Unifesp. Agora ele dá aulas voluntárias de interpretação de texto no mesmo projeto.",
-   "categoria": "sociedade",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-13",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/educacao/primeiro-da-familia-em-universidade-publica-aluno-retorna-a-cursinho-comunitario-como-professor-devolver-o-que-foi-me-dado,b9fd77713a1b99d4b75926416cbfbf21a9eenopq.html",
-   "pais": "Brasil",
-   "lat": -23.46,
-   "lon": -46.69,
-   "i18n": {
-    "es": {
-     "titulo": "Primero de su familia en la universidad pública, un joven vuelve a su preuniversitario comunitario como profesor",
-     "resumo": "Daniel Pereira, de 19 años, estudió en el preuniversitario comunitario Preparando o Futuro, creado por vecinos de Brasilândia, en São Paulo, y hoy estudia Letras en la Unifesp. Ahora da clases voluntarias de comprensión de textos en el mismo proyecto.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "First in his family at a public university, young man returns to his community prep course as a teacher",
-     "resumo": "Daniel Pereira, 19, studied at Preparando o Futuro, a free prep course founded by residents of Brasilândia in São Paulo, and now studies languages and literature at Unifesp. He volunteers there teaching reading comprehension.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/16_9-(29)-1jym2tcxgo5kn.jpg",
-   "credito": "Foto: Arquivo pessoal"
-  },
-  {
-   "id": "nicolly-aprovada-ita-novamente",
-   "titulo": "Mulher trans que estudou no Ceará é aprovada pela segunda vez no ITA",
-   "resumo": "Nicolly Nicolau, de 23 anos, ex-aluna de um colégio de Fortaleza, foi aprovada para a turma de 2027 do Instituto Tecnológico de Aeronáutica. Ela já tinha passado em 2025, mas saiu depois de um mês por dificuldades de adaptação, e voltou a conquistar a vaga.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-11",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/11/mulher-trans-que-estudou-no-ceara-e-aprovada-pela-segunda-vez-no-ita.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.49,
-   "i18n": {
-    "es": {
-     "titulo": "Una mujer trans que estudió en Ceará aprueba por segunda vez el examen del ITA",
-     "resumo": "Nicolly Nicolau, de 23 años, exalumna de un colegio de Fortaleza, fue aprobada para la promoción 2027 del Instituto Tecnológico de Aeronáutica. Ya había ingresado en 2025, pero dejó la carrera tras un mes por dificultades de adaptación, y volvió a conquistar la plaza.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Trans woman from Ceará wins a place at Brazil's top engineering school for the second time",
-     "resumo": "Nicolly Nicolau, 23, a former student at a Fortaleza school, has been admitted to the 2027 class of the Aeronautics Institute of Technology (ITA). She first got in in 2025 but left after a month because of adjustment difficulties, and has now won her place again.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/11/856x642/1_nicolly_ita-43321415.jpeg",
-   "credito": "Foto: Arquivo pessoal/reprodução"
-  },
-  {
    "id": "camara-funeraria-sahure-egito",
    "titulo": "Arqueólogos encontram a verdadeira câmara funerária do faraó Sahure",
    "resumo": "Uma equipe egípcio-alemã liderada pela Universidade de Würzburg identificou a câmara funerária original do faraó Sahure, em Abusir, corrigindo identificações feitas desde 1837. No local, foram achados grandes fragmentos do sarcófago de basalto.",
@@ -186,7 +274,6 @@
    "fonte": "Euronews",
    "url": "https://www.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye",
    "pais": "Egito",
-   "destaque": true,
    "lat": 29.9,
    "lon": 31.2,
    "i18n": {
@@ -234,151 +321,6 @@
    },
    "img": "https://images.euronews.com/articles/stories/10/03/26/14/1200x675_cmsv2_62211ec3-a959-5ac5-abb3-e86155f521b8-10032614.jpg",
    "credito": "Foto: Straż Miejska Miasta Krakowa/Facebook"
-  },
-  {
-   "id": "cancer-intestino-sobrevida-dobra",
-   "titulo": "Terapia dobra a sobrevida de pacientes com um tipo de câncer de intestino",
-   "resumo": "Segundo um oncologista do hospital Charité, de Berlim, uma análise de cerca de 700 pacientes de seis países europeus com câncer colorretal metastático com a mutação BRAF mostrou que a terapia combinada dobrou a sobrevida mediana, inclusive em idosos.",
-   "categoria": "saude",
-   "regiao": "Berlim",
-   "data": "2026-12-13",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/13/charite-oncologist-reports-major-progress-in-bowel-and-pancreatic-cancer-therapy",
-   "pais": "Alemanha",
-   "lat": 52.52,
-   "lon": 13.38,
-   "i18n": {
-    "es": {
-     "titulo": "Una terapia duplica la supervivencia de pacientes con un tipo de cáncer de colon",
-     "resumo": "Según un oncólogo del hospital Charité, de Berlín, un análisis de unos 700 pacientes de seis países europeos con cáncer colorrectal metastásico con la mutación BRAF mostró que la terapia combinada duplicó la supervivencia mediana, también en personas mayores.",
-     "regiao": "Berlín",
-     "pais": "Alemania"
-    },
-    "en": {
-     "titulo": "Therapy doubles survival for patients with a type of bowel cancer",
-     "resumo": "According to an oncologist at Berlin's Charité hospital, an analysis of about 700 patients in six European countries with BRAF-mutated metastatic colorectal cancer found the combination therapy doubled median survival, including in older patients.",
-     "regiao": "Berlin",
-     "pais": "Germany"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/82/01/1200x675_cmsv2_3896383c-c473-5f3e-817b-464562ec51e0-10028201.jpg",
-   "credito": "Foto ilustrativa: AP Photo"
-  },
-  {
-   "id": "irmas-arrernte-galeria-alice-springs",
-   "titulo": "Irmãs aborígenes abrem galeria e centro cultural em Alice Springs",
-   "resumo": "As irmãs Gorey, artistas arrernte do leste, inauguraram a No Fixed Gallery no centro de Alice Springs, na Austrália. O espaço, montado pela própria família, vai expor arte e receber oficinas de língua e cultura indígena.",
-   "categoria": "sociedade",
-   "regiao": "Alice Springs",
-   "data": "2026-12-14",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278",
-   "pais": "Austrália",
-   "lat": -23.7,
-   "lon": 133.88,
-   "i18n": {
-    "es": {
-     "titulo": "Hermanas aborígenes abren una galería y centro cultural en Alice Springs",
-     "resumo": "Las hermanas Gorey, artistas arrernte del este, inauguraron la No Fixed Gallery en el centro de Alice Springs, Australia. El espacio, acondicionado por la propia familia, expondrá arte y acogerá talleres de lengua y cultura indígena.",
-     "regiao": "Alice Springs",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Aboriginal sisters open a gallery and cultural hub in Alice Springs",
-     "resumo": "The Gorey sisters, Eastern Arrernte artists, have opened No Fixed Gallery in central Alice Springs. The space, fitted out by the family themselves, will show art and host Indigenous language and culture workshops.",
-     "regiao": "Alice Springs",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/f82a7f09e506d09d86293fe152c445ce?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=10&width=862&height=485",
-   "credito": "Foto: ABC News/Xavier Martin"
-  },
-  {
-   "id": "vomito-fossil-plesiossauro",
-   "titulo": "Cientistas identificam pela primeira vez 'vômito' fossilizado de plesiossauro",
-   "resumo": "Mais de 20 regurgitalitos encontrados em amostras de rocha do Mar do Norte, na Noruega, mostram que esses répteis marinhos do Jurássico comiam moluscos no fundo do mar e expeliam os restos em águas rasas. É a primeira identificação desse tipo para plesiossauros.",
-   "categoria": "ciencia",
-   "regiao": "Mar do Norte",
-   "data": "2026-12-13",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-   "pais": "Noruega",
-   "lat": 60.64,
-   "lon": 3.72,
-   "i18n": {
-    "es": {
-     "titulo": "Científicos identifican por primera vez 'vómito' fosilizado de plesiosaurio",
-     "resumo": "Más de 20 regurgitalitos hallados en muestras de roca del Mar del Norte, en Noruega, muestran que estos reptiles marinos del Jurásico comían moluscos en el fondo del mar y expulsaban los restos en aguas poco profundas. Es la primera identificación de este tipo para plesiosaurios.",
-     "regiao": "Mar del Norte",
-     "pais": "Noruega"
-    },
-    "en": {
-     "titulo": "Scientists identify fossilised plesiosaur 'vomit' for the first time",
-     "resumo": "More than 20 regurgitalites found in rock cores from Norway's North Sea show that these Jurassic marine reptiles ate seabed shellfish and expelled the remains in shallow water. It is the first such identification for plesiosaurs.",
-     "regiao": "North Sea",
-     "pais": "Norway"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/plesiosaurs-feeding-on-sea-floor.webp",
-   "credito": "Ilustração (com IA): Lente Artemieff"
-  },
-  {
-   "id": "implantes-paralisia-47-pacientes",
-   "titulo": "Implantes devolvem movimento às pernas de 47 pessoas com paralisia",
-   "resumo": "Num estudo da Kessler Foundation publicado na PNAS, todas as 47 pessoas com lesão medular completa conseguiram mover voluntariamente ao menos uma articulação das pernas durante a estimulação elétrica da medula. Algumas estavam paralisadas havia décadas.",
-   "categoria": "saude",
-   "regiao": "Nova Jersey",
-   "data": "2026-12-11",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/11/unos-implantes-devuelven-la-movilidad-de-las-piernas-a-47-pacientes-con-paralisis-medular/",
-   "pais": "Estados Unidos",
-   "lat": 40.79,
-   "lon": -74.24,
-   "i18n": {
-    "es": {
-     "titulo": "Implantes devuelven movimiento a las piernas de 47 personas con parálisis",
-     "resumo": "En un estudio de la Kessler Foundation publicado en PNAS, las 47 personas con lesión medular completa lograron mover voluntariamente al menos una articulación de las piernas durante la estimulación eléctrica de la médula. Algunas llevaban décadas paralizadas.",
-     "regiao": "Nueva Jersey",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Implants restore leg movement to 47 people with paralysis",
-     "resumo": "In a Kessler Foundation study published in PNAS, all 47 people with complete spinal cord injuries were able to voluntarily move at least one leg joint during spinal cord stimulation. Some had been paralysed for decades.",
-     "regiao": "New Jersey",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/KZEEFKKWDJDYHM55H5MJUMPEIM.jpg?auth=f28b4637d6bec9fb20b8e54a65acec4385957bad0c3ec52c5962acc6b56da7af&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa: Infobae"
-  },
-  {
-   "id": "bomba-cardiaca-coracao-recupera",
-   "titulo": "Bombas cardíacas ajudam corações a se recuperar e evitam transplantes",
-   "resumo": "Um estudo internacional com mais de 600 pacientes que tiveram a bomba cardíaca removida após a melhora do coração mostrou que 91% estavam vivos um ano depois e 58% seguiam sem transplante nem nova bomba após dez anos.",
-   "categoria": "saude",
-   "regiao": "Chicago",
-   "data": "2026-12-11",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/11/las-bombas-cardiacas-podrian-ayudar-al-corazon-a-recuperarse-y-evitar-trasplantes/",
-   "pais": "Estados Unidos",
-   "lat": 41.9,
-   "lon": -87.62,
-   "i18n": {
-    "es": {
-     "titulo": "Las bombas cardíacas ayudan a que el corazón se recupere y evitan trasplantes",
-     "resumo": "Un estudio internacional con más de 600 pacientes a los que se les retiró la bomba cardíaca tras mejorar su corazón mostró que el 91% seguía vivo un año después y el 58% continuaba sin trasplante ni nueva bomba a los diez años.",
-     "regiao": "Chicago",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Heart pumps help hearts recover and avoid transplants",
-     "resumo": "An international study of more than 600 patients whose heart pumps were removed after their hearts improved found 91% were alive a year later, and 58% were still free of a transplant or new pump after ten years.",
-     "regiao": "Chicago",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/Q2RXJ24PIBGNRHDU6ORSHSINJU.jpg?auth=d2bbca06096f4799a20d3b6778557d41e8a51a2e25d565c36c2655b77e0442ba&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa: Infobae"
   }
  ]
 }
