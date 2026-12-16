@@ -1,6 +1,269 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "noticias": [
+  {
+   "id": "certidao-nascimento-70-anos-ceara",
+   "titulo": "Aos cerca de 70 anos, mulher recebe sua primeira certidão de nascimento no Ceará",
+   "resumo": "Maria de Lurdes, a Lurdinha, moradora da zona rural de Horizonte (CE), viveu a vida inteira sem documentos. Com apoio do Cras e da Defensoria Pública, a Justiça reconheceu sua filiação, e agora ela pode tirar CPF e identidade e ter acesso a benefícios sociais.",
+   "categoria": "sociedade",
+   "regiao": "Horizonte (CE)",
+   "data": "2026-12-15",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/15/mulher-consegue-certidao-de-nascimento-apos-cerca-de-70-anos.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -4.09,
+   "lon": -38.49,
+   "i18n": {
+    "es": {
+     "titulo": "A unos 70 años, una mujer recibe su primera partida de nacimiento en Ceará",
+     "resumo": "María de Lurdes, Lurdinha, vecina de la zona rural de Horizonte (Ceará), vivió toda su vida sin documentos. Con apoyo de los servicios sociales y la Defensoría Pública, la Justicia reconoció su filiación, y ahora puede tramitar su documento de identidad y acceder a beneficios sociales.",
+     "regiao": "Horizonte (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "At around 70, a woman receives her first birth certificate in Ceará",
+     "resumo": "Maria de Lurdes, known as Lurdinha, from rural Horizonte in Ceará, had lived her whole life without documents. With help from social services and the Public Defender's Office, a court recognised her parentage, and she can now get an ID card and access social benefits.",
+     "regiao": "Horizonte (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/15/856x642/1_defensoria_registro-43340082.jpeg",
+   "credito": "Foto: Leonardo Oliveira/Defensoria Pública do Ceará"
+  },
+  {
+   "id": "mamae-noel-rio-preto",
+   "titulo": "'Mamãe Noel' de Rio Preto passa o ano conectando doadores a quem precisa",
+   "resumo": "Raquel Barbosa dos Santos é conhecida como Mamãe Noel há cerca de 20 anos em São José do Rio Preto (SP). Há cinco anos ela busca doadores para atender cartinhas de quem precisa, como a de uma senhora de 80 anos que pediu uma cesta básica; um dos doadores já adotou 13 crianças.",
+   "categoria": "sociedade",
+   "regiao": "São José do Rio Preto (SP)",
+   "data": "2026-12-15",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/mamae-noel-que-recebeu-cartinha-com-pedido-de-cesta-basica-nao-gosta-de-clima-natalino-natal-para-mim-e-fazer-o-bem-para-alguem,a95790ccf8d63f3a12ff7e114976f45bcfq6wesa.html",
+   "pais": "Brasil",
+   "lat": -20.82,
+   "lon": -49.38,
+   "i18n": {
+    "es": {
+     "titulo": "La 'Mamá Noel' de Rio Preto conecta todo el año a donantes con quienes lo necesitan",
+     "resumo": "Raquel Barbosa dos Santos es conocida como Mamá Noel desde hace unos 20 años en São José do Rio Preto (São Paulo). Hace cinco años busca donantes para atender cartas de personas necesitadas, como la de una señora de 80 años que pidió una canasta de alimentos; un donante ya apadrinó a 13 niños.",
+     "regiao": "São José do Rio Preto (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Rio Preto's 'Mother Christmas' connects donors with people in need all year round",
+     "resumo": "Raquel Barbosa dos Santos has been known as Mamãe Noel for about 20 years in São José do Rio Preto, São Paulo. For five years she has found donors to answer letters from people in need, such as an 80-year-old woman who asked for a food basket; one donor has sponsored 13 children.",
+     "regiao": "São José do Rio Preto (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/14/raquel-barboza-separa-os-presentes-de-natal-que-vao-ser-distribuidos-arquivo-pessoal-1hrjqcmxw6ek2.JPG",
+   "credito": "Foto: Arquivo pessoal"
+  },
+  {
+   "id": "mineiro-reconhecido-nasa-seguranca",
+   "titulo": "Jovem mineiro é reconhecido pela NASA por encontrar falhas de segurança",
+   "resumo": "Um pesquisador independente de 25 anos, natural de Ouro Branco (MG), identificou vulnerabilidades em sistemas da agência espacial americana e recebeu uma carta oficial de reconhecimento pela contribuição.",
+   "categoria": "tecnologia",
+   "regiao": "Ouro Branco (MG)",
+   "data": "2026-12-14",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/byte/mineiro-de-25-anos-recebe-carta-de-reconhecimento-da-nasa-apos-encontrar-falhas-de-seguranca,b3176e7f3167bca7651333c203e915c4s9tc7d99.html",
+   "pais": "Brasil",
+   "lat": -20.52,
+   "lon": -43.69,
+   "i18n": {
+    "es": {
+     "titulo": "Un joven de Minas Gerais es reconocido por la NASA por hallar fallas de seguridad",
+     "resumo": "Un investigador independiente de 25 años, nacido en Ouro Branco (Minas Gerais), identificó vulnerabilidades en sistemas de la agencia espacial estadounidense y recibió una carta oficial de reconocimiento por su contribución.",
+     "regiao": "Ouro Branco (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Young Brazilian is recognised by NASA for finding security flaws",
+     "resumo": "A 25-year-old independent researcher from Ouro Branco, Minas Gerais, found vulnerabilities in the US space agency's systems and received an official letter of recognition for his contribution.",
+     "regiao": "Ouro Branco (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/14/design-sem-nome-(13)-1k22ao31ftoog.png",
+   "credito": "Foto: reprodução/Instagram"
+  },
+  {
+   "id": "australiana-81-anos-everest",
+   "titulo": "Bisavó de 81 anos chega ao acampamento-base do Everest",
+   "resumo": "A australiana Roslyn Hansford treinou por dois anos nas colinas perto de Cairns e, em outubro, alcançou o acampamento-base do Everest, a 5.364 metros, no Nepal. Ela pode ser a mulher mais velha a completar a trilha.",
+   "categoria": "sociedade",
+   "regiao": "Cairns",
+   "data": "2026-12-16",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-16/queensland-great-grandmother-oldest-woman-everest-base-camp-hike/107486962",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -16.92,
+   "lon": 145.77,
+   "i18n": {
+    "es": {
+     "titulo": "Una bisabuela de 81 años llega al campamento base del Everest",
+     "resumo": "La australiana Roslyn Hansford entrenó durante dos años en las colinas cercanas a Cairns y, en octubre, alcanzó el campamento base del Everest, a 5.364 metros, en Nepal. Podría ser la mujer de más edad en completar la ruta.",
+     "regiao": "Cairns",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "81-year-old great-grandmother reaches Everest Base Camp",
+     "resumo": "Australian Roslyn Hansford trained for two years on hills near Cairns and in October reached Everest Base Camp in Nepal, at 5,364 metres. She may be the oldest woman to complete the trek.",
+     "regiao": "Cairns",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/a843d1ec2d996079193f7b6d3f640b97?impolicy=wcms_watermark_news&cropH=658&cropW=1170&xPos=0&yPos=59&width=862&height=485&imformat=generic",
+   "credito": "Foto: Roslyn Hansford/arquivo pessoal"
+  },
+  {
+   "id": "maior-escorpiao-fossil-museu",
+   "titulo": "Fóssil guardado em museu há 150 anos é o maior escorpião já conhecido",
+   "resumo": "Pesquisadores da Universidade de Manchester e do Museu de História Natural de Londres mostraram que o Praearcturus gigas, descrito em 1871 como crustáceo, era um escorpião de cerca de 1 metro que viveu há 415 milhões de anos.",
+   "categoria": "ciencia",
+   "regiao": "Londres",
+   "data": "2026-12-15",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "pais": "Reino Unido",
+   "lat": 51.5,
+   "lon": -0.18,
+   "i18n": {
+    "es": {
+     "titulo": "Un fósil guardado en un museo durante 150 años es el escorpión más grande conocido",
+     "resumo": "Investigadores de la Universidad de Mánchester y del Museo de Historia Natural de Londres mostraron que Praearcturus gigas, descrito en 1871 como crustáceo, era un escorpión de cerca de 1 metro que vivió hace 415 millones de años.",
+     "regiao": "Londres",
+     "pais": "Reino Unido"
+    },
+    "en": {
+     "titulo": "Fossil kept in a museum for 150 years is the largest scorpion ever known",
+     "resumo": "Researchers from the University of Manchester and London's Natural History Museum showed that Praearcturus gigas, described in 1871 as a crustacean, was a scorpion about 1 metre long that lived 415 million years ago.",
+     "regiao": "London",
+     "pais": "United Kingdom"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
+   "credito": "Ilustração: Franz Anthony"
+  },
+  {
+   "id": "ameba-de-fogo-63-graus",
+   "titulo": "'Ameba de fogo' bate recorde de calor para células complexas",
+   "resumo": "Cientistas da Universidade de Syracuse descobriram num parque vulcânico da Califórnia a Incendiamoeba cascadensis, que se divide a 63 °C e resiste a 70 °C. É o maior limite de temperatura já registrado para o crescimento de células complexas.",
+   "categoria": "ciencia",
+   "regiao": "Parque Nacional Lassen, Califórnia",
+   "data": "2026-12-14",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+   "pais": "Estados Unidos",
+   "lat": 40.45,
+   "lon": -121.5,
+   "i18n": {
+    "es": {
+     "titulo": "Una 'ameba de fuego' bate el récord de calor para células complejas",
+     "resumo": "Científicos de la Universidad de Syracuse descubrieron en un parque volcánico de California a Incendiamoeba cascadensis, que se divide a 63 °C y resiste 70 °C. Es el mayor límite de temperatura registrado para el crecimiento de células complejas.",
+     "regiao": "Parque Nacional Lassen, California",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "'Fire amoeba' sets heat record for complex cells",
+     "resumo": "Syracuse University scientists found Incendiamoeba cascadensis in a volcanic park in California. It divides at 63°C and survives 70°C, the highest temperature yet recorded for the growth of complex cells.",
+     "regiao": "Lassen Volcanic National Park, California",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/incendiamoeba-cell-mitosis-lassen-national-park.webp",
+   "credito": "Foto: Felix Mikus; Shutterstock"
+  },
+  {
+   "id": "fossil-crocodilo-taiwan",
+   "titulo": "Fóssil doado por colecionador revela que crocodilos já viveram em Taiwan",
+   "resumo": "Um fragmento de mandíbula com 400 mil a 800 mil anos, doado a um parque de fósseis em Tainan, foi identificado por cientistas da Universidade Nacional de Taiwan como provável crocodilo-de-água-salgada, espécie que não vive mais na ilha.",
+   "categoria": "animais",
+   "regiao": "Tainan",
+   "data": "2026-12-16",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034",
+   "pais": "Taiwan",
+   "lat": 23.0,
+   "lon": 120.3,
+   "i18n": {
+    "es": {
+     "titulo": "Un fósil donado por un coleccionista revela que hubo cocodrilos en Taiwán",
+     "resumo": "Un fragmento de mandíbula de 400.000 a 800.000 años, donado a un parque de fósiles en Tainan, fue identificado por científicos de la Universidad Nacional de Taiwán como probable cocodrilo marino, especie que ya no vive en la isla.",
+     "regiao": "Tainan",
+     "pais": "Taiwán"
+    },
+    "en": {
+     "titulo": "Fossil donated by a collector shows crocodiles once lived in Taiwan",
+     "resumo": "A jawbone fragment 400,000 to 800,000 years old, donated to a fossil park in Tainan, has been identified by National Taiwan University scientists as a probable saltwater crocodile, a species no longer found on the island.",
+     "regiao": "Tainan",
+     "pais": "Taiwan"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/cb4530909b048d4544773c4ea5ca9006?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=180&width=862&height=485&imformat=generic",
+   "credito": "Foto ilustrativa: David White/iNaturalist (CC BY-NC 4.0)"
+  },
+  {
+   "id": "ultrassom-5-minutos-placas-coracao",
+   "titulo": "Ultrassom de 5 minutos pode flagrar sinais iniciais de doença cardíaca",
+   "resumo": "Um estudo do centro de pesquisa cardiovascular CNIC, em Madri, mostrou que mais de 90% das pessoas com placas iniciais nas coronárias também tinham placas visíveis no ultrassom do pescoço e das pernas, um exame rápido que pode ajudar na prevenção.",
+   "categoria": "saude",
+   "regiao": "Madri",
+   "data": "2026-12-15",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
+   "pais": "Espanha",
+   "lat": 40.45,
+   "lon": -3.7,
+   "i18n": {
+    "es": {
+     "titulo": "Una ecografía de 5 minutos puede detectar señales tempranas de enfermedad cardíaca",
+     "resumo": "Un estudio del centro de investigación cardiovascular CNIC, en Madrid, mostró que más del 90% de las personas con placas iniciales en las coronarias también tenían placas visibles en la ecografía del cuello y las piernas, un examen rápido que puede ayudar en la prevención.",
+     "regiao": "Madrid",
+     "pais": "España"
+    },
+    "en": {
+     "titulo": "A 5-minute ultrasound could catch early signs of heart disease",
+     "resumo": "A study by Madrid's CNIC cardiovascular research centre found that more than 90% of people with early coronary plaques also had plaques visible on a quick ultrasound of the neck and legs, a fast test that could help prevention.",
+     "regiao": "Madrid",
+     "pais": "Spain"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/cardiology-human-heart-anatomy.webp",
+   "credito": "Imagem ilustrativa: Shutterstock"
+  },
+  {
+   "id": "naranjal-pereda-patrimonio",
+   "titulo": "Sítio histórico de 300 anos é recuperado na Argentina",
+   "resumo": "O Naranjal de Pereda, perto de Concordia, já foi missão jesuíta, refúgio do general Artigas e fazenda, e ficou abandonado por muito tempo. Recuperado a partir de 2016, foi declarado patrimônio histórico e virou atração turística da província de Entre Ríos.",
+   "categoria": "sociedade",
+   "regiao": "Concordia, Entre Ríos",
+   "data": "2026-12-15",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/sociedad/fue-asentamiento-jesuita-refugio-de-artigas-y-estancia-la-increible-historia-del-naranjal-recuperado-nid15122026/",
+   "pais": "Argentina",
+   "lat": -31.39,
+   "lon": -58.02,
+   "i18n": {
+    "es": {
+     "titulo": "Recuperan un sitio histórico de 300 años en Argentina",
+     "resumo": "El Naranjal de Pereda, cerca de Concordia, fue asentamiento jesuita, refugio de Artigas y estancia, y estuvo mucho tiempo abandonado. Recuperado desde 2016, fue declarado patrimonio histórico y es hoy un atractivo turístico de Entre Ríos.",
+     "regiao": "Concordia, Entre Ríos",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "A 300-year-old historic site is restored in Argentina",
+     "resumo": "Naranjal de Pereda, near Concordia, was once a Jesuit settlement, a refuge for General Artigas and a ranch, then lay abandoned for years. Restored since 2016, it has been declared a historic heritage site and is now a tourist draw in Entre Ríos province.",
+     "regiao": "Concordia, Entre Ríos",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/el-naranjal-de-pereda-hoy-gentileza-municipalidad-JJTPNE6HOFA3ZDGJBT43YD6HTI.jpg?auth=b5708b79606acd679240c8d3a67ee7272d6ce618c30a759437621078ffe68627&width=1200&height=675&quality=85&smart=true",
+   "credito": "Foto: Municipalidad de Concordia"
+  },
   {
    "id": "pai-botijao-formatura-medicina",
    "titulo": "Entregador de gás sobe ao palco com botijão na formatura do filho médico",
@@ -11,7 +274,6 @@
    "fonte": "Estado de Minas",
    "url": "https://www.em.com.br/nacional/2026/12/7554070-pai-leva-botijao-de-gas-para-comemorar-formatura-de-medicina-do-filho.html",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -8.01,
    "lon": -34.86,
    "i18n": {
@@ -99,7 +361,6 @@
    "fonte": "Euronews",
    "url": "https://www.euronews.com/2026/12/14/madrid-hospital-performs-worlds-youngest-double-lung-transplant-on-six-month-old-baby",
    "pais": "Espanha",
-   "destaque": true,
    "lat": 40.48,
    "lon": -3.69,
    "i18n": {
@@ -118,209 +379,6 @@
    },
    "img": "https://images.euronews.com/articles/stories/10/03/23/95/1200x675_cmsv2_ca83ee66-73da-5503-88ae-36e5ab24895c-10032395.jpg",
    "credito": "Foto: Hospital La Paz"
-  },
-  {
-   "id": "portugal-77-por-cento-renovavel",
-   "titulo": "Portugal gera 76,9% da eletricidade de novembro com fontes renováveis",
-   "resumo": "Segundo a associação de energias renováveis APREN, o vento foi a maior fonte do mês, seguido da água e do sol. Em novembro houve 105 horas abastecidas só com energia limpa, e no ano o país já soma 73,7% de eletricidade renovável.",
-   "categoria": "meio-ambiente",
-   "regiao": "Portugal continental",
-   "data": "2026-12-14",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/14/portugal-generates-over-75-of-november-electricity-from-renewable-sources",
-   "pais": "Portugal",
-   "lat": 39.5,
-   "lon": -8.0,
-   "i18n": {
-    "es": {
-     "titulo": "Portugal genera el 76,9% de su electricidad de noviembre con fuentes renovables",
-     "resumo": "Según la asociación de energías renovables APREN, el viento fue la mayor fuente del mes, seguido del agua y el sol. En noviembre hubo 105 horas abastecidas solo con energía limpia, y en el año el país ya suma un 73,7% de electricidad renovable.",
-     "regiao": "Portugal continental",
-     "pais": "Portugal"
-    },
-    "en": {
-     "titulo": "Portugal generates 76.9% of November's electricity from renewables",
-     "resumo": "According to the renewable energy association APREN, wind was the largest source, followed by hydro and solar. November saw 105 hours powered entirely by clean energy, and the year-to-date renewable share stands at 73.7%.",
-     "regiao": "Mainland Portugal",
-     "pais": "Portugal"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/03/38/13/1200x675_cmsv2_d28c8423-d209-55ae-a026-a20c2e07bd02-10033813.jpg",
-   "credito": "Foto: AP (arquivo)"
-  },
-  {
-   "id": "albatroz-wisdom-75-anos",
-   "titulo": "Wisdom, a ave selvagem mais velha do mundo, volta ao ninho aos 75 anos",
-   "resumo": "A albatroz-de-laysan Wisdom retornou à colônia onde nasceu, no Atol Midway, e já constrói um ninho com o novo parceiro, com quem teve um filhote em 2025. Ao longo da vida, ela pode ter posto até 60 ovos e criado cerca de 40 filhotes.",
-   "categoria": "animais",
-   "regiao": "Atol Midway, Havaí",
-   "data": "2026-12-14",
-   "fonte": "New Atlas",
-   "url": "https://newatlas.com/biology/world-oldest-wild-bird-wisdom/",
-   "pais": "Estados Unidos",
-   "lat": 28.21,
-   "lon": -177.38,
-   "i18n": {
-    "es": {
-     "titulo": "Wisdom, el ave silvestre más vieja del mundo, vuelve al nido a los 75 años",
-     "resumo": "La albatros de Laysan Wisdom regresó a la colonia donde nació, en el atolón Midway, y ya construye un nido con su nueva pareja, con la que tuvo un pichón en 2025. A lo largo de su vida pudo haber puesto hasta 60 huevos y criado unos 40 pichones.",
-     "regiao": "Atolón Midway, Hawái",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Wisdom, the world's oldest wild bird, returns to nest at 75",
-     "resumo": "Wisdom the Laysan albatross has returned to the Midway Atoll colony where she hatched and is building a nest with the new mate she raised a chick with in 2025. Over her life she may have laid up to 60 eggs and raised around 40 chicks.",
-     "regiao": "Midway Atoll, Hawaii",
-     "pais": "USA"
-    }
-   },
-   "img": "https://assets.newatlas.com/dims4/default/564d07e/2147483647/strip/true/crop/7008x3679+0+132/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F27%2F12%2F56b221d34e08a8f31522b03a50e9%2Fwisdom-the-moli-queen-with-chick-54356727564.jpg&na.image_optimisation=0",
-   "credito": "Foto: USFWS Pacific/domínio público"
-  },
-  {
-   "id": "caranguejo-reencontrado-durban",
-   "titulo": "Caranguejo sumido desde 1880 reaparece em manguezal da África do Sul",
-   "resumo": "Uma câmera instalada num manguezal da baía de Durban filmou o caranguejo-violinista Cranuca inversa, sem registro confirmado no país havia mais de 140 anos. O projeto usa câmeras e inteligência artificial para avaliar se os manguezais restaurados voltaram a funcionar como ecossistemas.",
-   "categoria": "animais",
-   "regiao": "Durban",
-   "data": "2026-12-14",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-   "pais": "África do Sul",
-   "lat": -29.88,
-   "lon": 31.03,
-   "i18n": {
-    "es": {
-     "titulo": "Un cangrejo desaparecido desde 1880 reaparece en un manglar de Sudáfrica",
-     "resumo": "Una cámara instalada en un manglar de la bahía de Durban filmó al cangrejo violinista Cranuca inversa, sin registro confirmado en el país desde hacía más de 140 años. El proyecto usa cámaras e inteligencia artificial para evaluar si los manglares restaurados vuelven a funcionar como ecosistemas.",
-     "regiao": "Durban",
-     "pais": "Sudáfrica"
-    },
-    "en": {
-     "titulo": "Crab unseen since 1880 reappears in a South African mangrove",
-     "resumo": "A camera on a mangrove floor in Durban Bay filmed the fiddler crab Cranuca inversa, which had not been confirmed in the country for more than 140 years. The project uses cameras and AI to check whether restored mangroves are working as ecosystems again.",
-     "regiao": "Durban",
-     "pais": "South Africa"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0.jpg",
-   "credito": "Foto ilustrativa: Dayma/iNaturalist (CC BY-NC 4.0)"
-  },
-  {
-   "id": "brasil-8-milhoes-hectares-recuperacao",
-   "titulo": "Brasil já tem 8,3 milhões de hectares de vegetação nativa em recuperação",
-   "resumo": "Segundo o Ministério do Meio Ambiente, a área em recuperação equivale a cerca de 69% da meta de 12 milhões de hectares para 2030, a maior parte em reservas legais e áreas de preservação permanente. Um novo painel público, hospedado pelo Inpe, passa a acompanhar esses dados.",
-   "categoria": "meio-ambiente",
-   "regiao": "Nacional",
-   "data": "2026-12-11",
-   "fonte": "Agência Gov (EBC)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa",
-   "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Brasil ya tiene 8,3 millones de hectáreas de vegetación nativa en recuperación",
-     "resumo": "Según el Ministerio de Medio Ambiente, el área en recuperación equivale a cerca del 69% de la meta de 12 millones de hectáreas para 2030, en su mayoría reservas legales y áreas de preservación permanente. Un nuevo panel público, alojado por el Inpe, pasa a seguir estos datos.",
-     "regiao": "Nacional",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil now has 8.3 million hectares of native vegetation in recovery",
-     "resumo": "According to the Environment Ministry, the area being restored is about 69% of the 12-million-hectare target for 2030, mostly legal forest reserves and permanent protection areas. A new public dashboard hosted by the space research institute INPE will track the data.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa/@@download/image/screen_9f79b4c35b059b16_1765624072000.webp",
-   "credito": "Foto: Gilvan Alves/TV Brasil"
-  },
-  {
-   "id": "bicho-preguica-resgatado-sp",
-   "titulo": "Bicho-preguiça perdido em avenida movimentada é resgatado em São Paulo",
-   "resumo": "Policiais militares salvaram uma preguiça que atravessava o trânsito na Avenida Chica Luiza, na zona norte da capital paulista. O animal foi levado para avaliação veterinária e deve voltar ao seu habitat.",
-   "categoria": "animais",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-12",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/bicho-preguica-e-encontrado-em-avenida-movimentada-e-e-resgatado-por-pms-em-sp,65efd16c7b2a1b6e78a50cdab9f7aa83qlyfht22.html",
-   "pais": "Brasil",
-   "lat": -23.47,
-   "lon": -46.65,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan en São Paulo a un perezoso perdido en una avenida transitada",
-     "resumo": "Policías militares salvaron a un perezoso que cruzaba el tráfico en la Avenida Chica Luiza, en la zona norte de São Paulo. El animal fue llevado a evaluación veterinaria y debe volver a su hábitat.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Sloth lost on a busy avenue is rescued in São Paulo",
-     "resumo": "Military police rescued a sloth crossing traffic on Avenida Chica Luiza in northern São Paulo. The animal was taken for a veterinary check and is expected to be returned to its habitat.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/12/resgate-bicho-preguica-sohuh2bruw4w.jpg",
-   "credito": "Foto: Divulgação/PM-SP"
-  },
-  {
-   "id": "camara-funeraria-sahure-egito",
-   "titulo": "Arqueólogos encontram a verdadeira câmara funerária do faraó Sahure",
-   "resumo": "Uma equipe egípcio-alemã liderada pela Universidade de Würzburg identificou a câmara funerária original do faraó Sahure, em Abusir, corrigindo identificações feitas desde 1837. No local, foram achados grandes fragmentos do sarcófago de basalto.",
-   "categoria": "ciencia",
-   "regiao": "Abusir",
-   "data": "2026-12-13",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye",
-   "pais": "Egito",
-   "lat": 29.9,
-   "lon": 31.2,
-   "i18n": {
-    "es": {
-     "titulo": "Arqueólogos hallan la verdadera cámara funeraria del faraón Sahure",
-     "resumo": "Un equipo egipcio-alemán liderado por la Universidad de Wurzburgo identificó la cámara funeraria original del faraón Sahure, en Abusir, corrigiendo identificaciones hechas desde 1837. En el lugar se hallaron grandes fragmentos del sarcófago de basalto.",
-     "regiao": "Abusir",
-     "pais": "Egipto"
-    },
-    "en": {
-     "titulo": "Archaeologists find Pharaoh Sahure's true burial chamber",
-     "resumo": "An Egyptian-German team led by the University of Würzburg has identified Pharaoh Sahure's original burial chamber at Abusir, correcting identifications made since 1837. Large fragments of the basalt sarcophagus were found at the site.",
-     "regiao": "Abusir",
-     "pais": "Egypt"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/03/23/64/1200x675_cmsv2_bf49bdd4-e8b5-5618-b8f8-2261fbea2ac4-10032364.jpg",
-   "credito": "Foto: El Sayed Shoura/Abusir Project"
-  },
-  {
-   "id": "cracovia-160-morcegos-resgatados",
-   "titulo": "Guardas de Cracóvia resgatam 160 morcegos gelados em varandas vazias",
-   "resumo": "Depois do alerta de um pedestre, a patrulha animal da guarda municipal de Cracóvia, na Polônia, recolheu 160 morcegos que estavam com frio em sacadas de apartamentos desocupados e os entregou a especialistas em fauna silvestre.",
-   "categoria": "animais",
-   "regiao": "Cracóvia",
-   "data": "2026-12-13",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/13/krakow-municipal-guards-rescue-160-bats-found-on-balconies-of-empty-flats",
-   "pais": "Polônia",
-   "lat": 50.06,
-   "lon": 19.94,
-   "i18n": {
-    "es": {
-     "titulo": "Guardias de Cracovia rescatan a 160 murciélagos helados en balcones vacíos",
-     "resumo": "Tras el aviso de un transeúnte, la patrulla animal de la guardia municipal de Cracovia, en Polonia, recogió 160 murciélagos que pasaban frío en balcones de pisos desocupados y los entregó a especialistas en fauna silvestre.",
-     "regiao": "Cracovia",
-     "pais": "Polonia"
-    },
-    "en": {
-     "titulo": "Kraków city guards rescue 160 chilled bats from empty balconies",
-     "resumo": "After a tip from a passer-by, Kraków's municipal animal patrol collected 160 cold bats from the balconies of unoccupied flats and handed them to wildlife care specialists.",
-     "regiao": "Kraków",
-     "pais": "Poland"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/03/26/14/1200x675_cmsv2_62211ec3-a959-5ac5-abb3-e86155f521b8-10032614.jpg",
-   "credito": "Foto: Straż Miejska Miasta Krakowa/Facebook"
   }
  ]
 }
