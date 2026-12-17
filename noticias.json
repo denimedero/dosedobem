@@ -1,384 +1,413 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "noticias": [
   {
-   "id": "certidao-nascimento-70-anos-ceara",
-   "titulo": "Aos cerca de 70 anos, mulher recebe sua primeira certidão de nascimento no Ceará",
-   "resumo": "Maria de Lurdes, a Lurdinha, moradora da zona rural de Horizonte (CE), viveu a vida inteira sem documentos. Com apoio do Cras e da Defensoria Pública, a Justiça reconheceu sua filiação, e agora ela pode tirar CPF e identidade e ter acesso a benefícios sociais.",
-   "categoria": "sociedade",
-   "regiao": "Horizonte (CE)",
-   "data": "2026-12-15",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/15/mulher-consegue-certidao-de-nascimento-apos-cerca-de-70-anos.html",
-   "pais": "Brasil",
-   "destaque": true,
-   "lat": -4.09,
-   "lon": -38.49,
-   "i18n": {
-    "es": {
-     "titulo": "A unos 70 años, una mujer recibe su primera partida de nacimiento en Ceará",
-     "resumo": "María de Lurdes, Lurdinha, vecina de la zona rural de Horizonte (Ceará), vivió toda su vida sin documentos. Con apoyo de los servicios sociales y la Defensoría Pública, la Justicia reconoció su filiación, y ahora puede tramitar su documento de identidad y acceder a beneficios sociales.",
-     "regiao": "Horizonte (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "At around 70, a woman receives her first birth certificate in Ceará",
-     "resumo": "Maria de Lurdes, known as Lurdinha, from rural Horizonte in Ceará, had lived her whole life without documents. With help from social services and the Public Defender's Office, a court recognised her parentage, and she can now get an ID card and access social benefits.",
-     "regiao": "Horizonte (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/15/856x642/1_defensoria_registro-43340082.jpeg",
-   "credito": "Foto: Leonardo Oliveira/Defensoria Pública do Ceará"
-  },
-  {
-   "id": "mamae-noel-rio-preto",
-   "titulo": "'Mamãe Noel' de Rio Preto passa o ano conectando doadores a quem precisa",
-   "resumo": "Raquel Barbosa dos Santos é conhecida como Mamãe Noel há cerca de 20 anos em São José do Rio Preto (SP). Há cinco anos ela busca doadores para atender cartinhas de quem precisa, como a de uma senhora de 80 anos que pediu uma cesta básica; um dos doadores já adotou 13 crianças.",
-   "categoria": "sociedade",
-   "regiao": "São José do Rio Preto (SP)",
-   "data": "2026-12-15",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/mamae-noel-que-recebeu-cartinha-com-pedido-de-cesta-basica-nao-gosta-de-clima-natalino-natal-para-mim-e-fazer-o-bem-para-alguem,a95790ccf8d63f3a12ff7e114976f45bcfq6wesa.html",
-   "pais": "Brasil",
-   "lat": -20.82,
-   "lon": -49.38,
-   "i18n": {
-    "es": {
-     "titulo": "La 'Mamá Noel' de Rio Preto conecta todo el año a donantes con quienes lo necesitan",
-     "resumo": "Raquel Barbosa dos Santos es conocida como Mamá Noel desde hace unos 20 años en São José do Rio Preto (São Paulo). Hace cinco años busca donantes para atender cartas de personas necesitadas, como la de una señora de 80 años que pidió una canasta de alimentos; un donante ya apadrinó a 13 niños.",
-     "regiao": "São José do Rio Preto (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Rio Preto's 'Mother Christmas' connects donors with people in need all year round",
-     "resumo": "Raquel Barbosa dos Santos has been known as Mamãe Noel for about 20 years in São José do Rio Preto, São Paulo. For five years she has found donors to answer letters from people in need, such as an 80-year-old woman who asked for a food basket; one donor has sponsored 13 children.",
-     "regiao": "São José do Rio Preto (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/14/raquel-barboza-separa-os-presentes-de-natal-que-vao-ser-distribuidos-arquivo-pessoal-1hrjqcmxw6ek2.JPG",
-   "credito": "Foto: Arquivo pessoal"
-  },
-  {
-   "id": "mineiro-reconhecido-nasa-seguranca",
-   "titulo": "Jovem mineiro é reconhecido pela NASA por encontrar falhas de segurança",
-   "resumo": "Um pesquisador independente de 25 anos, natural de Ouro Branco (MG), identificou vulnerabilidades em sistemas da agência espacial americana e recebeu uma carta oficial de reconhecimento pela contribuição.",
-   "categoria": "tecnologia",
-   "regiao": "Ouro Branco (MG)",
-   "data": "2026-12-14",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/byte/mineiro-de-25-anos-recebe-carta-de-reconhecimento-da-nasa-apos-encontrar-falhas-de-seguranca,b3176e7f3167bca7651333c203e915c4s9tc7d99.html",
-   "pais": "Brasil",
-   "lat": -20.52,
-   "lon": -43.69,
-   "i18n": {
-    "es": {
-     "titulo": "Un joven de Minas Gerais es reconocido por la NASA por hallar fallas de seguridad",
-     "resumo": "Un investigador independiente de 25 años, nacido en Ouro Branco (Minas Gerais), identificó vulnerabilidades en sistemas de la agencia espacial estadounidense y recibió una carta oficial de reconocimiento por su contribución.",
-     "regiao": "Ouro Branco (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Young Brazilian is recognised by NASA for finding security flaws",
-     "resumo": "A 25-year-old independent researcher from Ouro Branco, Minas Gerais, found vulnerabilities in the US space agency's systems and received an official letter of recognition for his contribution.",
-     "regiao": "Ouro Branco (MG)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/14/design-sem-nome-(13)-1k22ao31ftoog.png",
-   "credito": "Foto: reprodução/Instagram"
-  },
-  {
-   "id": "australiana-81-anos-everest",
-   "titulo": "Bisavó de 81 anos chega ao acampamento-base do Everest",
-   "resumo": "A australiana Roslyn Hansford treinou por dois anos nas colinas perto de Cairns e, em outubro, alcançou o acampamento-base do Everest, a 5.364 metros, no Nepal. Ela pode ser a mulher mais velha a completar a trilha.",
-   "categoria": "sociedade",
-   "regiao": "Cairns",
-   "data": "2026-12-16",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-16/queensland-great-grandmother-oldest-woman-everest-base-camp-hike/107486962",
-   "pais": "Austrália",
-   "destaque": true,
-   "lat": -16.92,
-   "lon": 145.77,
-   "i18n": {
-    "es": {
-     "titulo": "Una bisabuela de 81 años llega al campamento base del Everest",
-     "resumo": "La australiana Roslyn Hansford entrenó durante dos años en las colinas cercanas a Cairns y, en octubre, alcanzó el campamento base del Everest, a 5.364 metros, en Nepal. Podría ser la mujer de más edad en completar la ruta.",
-     "regiao": "Cairns",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "81-year-old great-grandmother reaches Everest Base Camp",
-     "resumo": "Australian Roslyn Hansford trained for two years on hills near Cairns and in October reached Everest Base Camp in Nepal, at 5,364 metres. She may be the oldest woman to complete the trek.",
-     "regiao": "Cairns",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/a843d1ec2d996079193f7b6d3f640b97?impolicy=wcms_watermark_news&cropH=658&cropW=1170&xPos=0&yPos=59&width=862&height=485&imformat=generic",
-   "credito": "Foto: Roslyn Hansford/arquivo pessoal"
-  },
-  {
-   "id": "maior-escorpiao-fossil-museu",
-   "titulo": "Fóssil guardado em museu há 150 anos é o maior escorpião já conhecido",
-   "resumo": "Pesquisadores da Universidade de Manchester e do Museu de História Natural de Londres mostraram que o Praearcturus gigas, descrito em 1871 como crustáceo, era um escorpião de cerca de 1 metro que viveu há 415 milhões de anos.",
-   "categoria": "ciencia",
-   "regiao": "Londres",
-   "data": "2026-12-15",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-   "pais": "Reino Unido",
-   "lat": 51.5,
-   "lon": -0.18,
-   "i18n": {
-    "es": {
-     "titulo": "Un fósil guardado en un museo durante 150 años es el escorpión más grande conocido",
-     "resumo": "Investigadores de la Universidad de Mánchester y del Museo de Historia Natural de Londres mostraron que Praearcturus gigas, descrito en 1871 como crustáceo, era un escorpión de cerca de 1 metro que vivió hace 415 millones de años.",
-     "regiao": "Londres",
-     "pais": "Reino Unido"
-    },
-    "en": {
-     "titulo": "Fossil kept in a museum for 150 years is the largest scorpion ever known",
-     "resumo": "Researchers from the University of Manchester and London's Natural History Museum showed that Praearcturus gigas, described in 1871 as a crustacean, was a scorpion about 1 metre long that lived 415 million years ago.",
-     "regiao": "London",
-     "pais": "United Kingdom"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
-   "credito": "Ilustração: Franz Anthony"
-  },
-  {
-   "id": "ameba-de-fogo-63-graus",
-   "titulo": "'Ameba de fogo' bate recorde de calor para células complexas",
-   "resumo": "Cientistas da Universidade de Syracuse descobriram num parque vulcânico da Califórnia a Incendiamoeba cascadensis, que se divide a 63 °C e resiste a 70 °C. É o maior limite de temperatura já registrado para o crescimento de células complexas.",
-   "categoria": "ciencia",
-   "regiao": "Parque Nacional Lassen, Califórnia",
-   "data": "2026-12-14",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-   "pais": "Estados Unidos",
-   "lat": 40.45,
-   "lon": -121.5,
-   "i18n": {
-    "es": {
-     "titulo": "Una 'ameba de fuego' bate el récord de calor para células complejas",
-     "resumo": "Científicos de la Universidad de Syracuse descubrieron en un parque volcánico de California a Incendiamoeba cascadensis, que se divide a 63 °C y resiste 70 °C. Es el mayor límite de temperatura registrado para el crecimiento de células complejas.",
-     "regiao": "Parque Nacional Lassen, California",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "'Fire amoeba' sets heat record for complex cells",
-     "resumo": "Syracuse University scientists found Incendiamoeba cascadensis in a volcanic park in California. It divides at 63°C and survives 70°C, the highest temperature yet recorded for the growth of complex cells.",
-     "regiao": "Lassen Volcanic National Park, California",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/incendiamoeba-cell-mitosis-lassen-national-park.webp",
-   "credito": "Foto: Felix Mikus; Shutterstock"
-  },
-  {
-   "id": "fossil-crocodilo-taiwan",
-   "titulo": "Fóssil doado por colecionador revela que crocodilos já viveram em Taiwan",
-   "resumo": "Um fragmento de mandíbula com 400 mil a 800 mil anos, doado a um parque de fósseis em Tainan, foi identificado por cientistas da Universidade Nacional de Taiwan como provável crocodilo-de-água-salgada, espécie que não vive mais na ilha.",
-   "categoria": "animais",
-   "regiao": "Tainan",
-   "data": "2026-12-16",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034",
-   "pais": "Taiwan",
-   "lat": 23.0,
-   "lon": 120.3,
-   "i18n": {
-    "es": {
-     "titulo": "Un fósil donado por un coleccionista revela que hubo cocodrilos en Taiwán",
-     "resumo": "Un fragmento de mandíbula de 400.000 a 800.000 años, donado a un parque de fósiles en Tainan, fue identificado por científicos de la Universidad Nacional de Taiwán como probable cocodrilo marino, especie que ya no vive en la isla.",
-     "regiao": "Tainan",
-     "pais": "Taiwán"
-    },
-    "en": {
-     "titulo": "Fossil donated by a collector shows crocodiles once lived in Taiwan",
-     "resumo": "A jawbone fragment 400,000 to 800,000 years old, donated to a fossil park in Tainan, has been identified by National Taiwan University scientists as a probable saltwater crocodile, a species no longer found on the island.",
-     "regiao": "Tainan",
-     "pais": "Taiwan"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/cb4530909b048d4544773c4ea5ca9006?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=180&width=862&height=485&imformat=generic",
-   "credito": "Foto ilustrativa: David White/iNaturalist (CC BY-NC 4.0)"
-  },
-  {
-   "id": "ultrassom-5-minutos-placas-coracao",
-   "titulo": "Ultrassom de 5 minutos pode flagrar sinais iniciais de doença cardíaca",
-   "resumo": "Um estudo do centro de pesquisa cardiovascular CNIC, em Madri, mostrou que mais de 90% das pessoas com placas iniciais nas coronárias também tinham placas visíveis no ultrassom do pescoço e das pernas, um exame rápido que pode ajudar na prevenção.",
+   "id": "ia-fiocruz-antecipa-surtos",
+   "titulo": "Inteligência artificial da Fiocruz antecipa surtos antes que virem crise",
+   "resumo": "O sistema de alerta ÆSOP, criado pela Fiocruz com a UFRJ, já detectou 86 ocorrências antes que se tornassem crises de saúde pública, e cerca de 90% das previsões de surtos respiratórios se confirmaram. A ferramenta deve cobrir 75% dos municípios brasileiros até o fim de 2026.",
    "categoria": "saude",
-   "regiao": "Madri",
-   "data": "2026-12-15",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
-   "pais": "Espanha",
-   "lat": 40.45,
-   "lon": -3.7,
-   "i18n": {
-    "es": {
-     "titulo": "Una ecografía de 5 minutos puede detectar señales tempranas de enfermedad cardíaca",
-     "resumo": "Un estudio del centro de investigación cardiovascular CNIC, en Madrid, mostró que más del 90% de las personas con placas iniciales en las coronarias también tenían placas visibles en la ecografía del cuello y las piernas, un examen rápido que puede ayudar en la prevención.",
-     "regiao": "Madrid",
-     "pais": "España"
-    },
-    "en": {
-     "titulo": "A 5-minute ultrasound could catch early signs of heart disease",
-     "resumo": "A study by Madrid's CNIC cardiovascular research centre found that more than 90% of people with early coronary plaques also had plaques visible on a quick ultrasound of the neck and legs, a fast test that could help prevention.",
-     "regiao": "Madrid",
-     "pais": "Spain"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/cardiology-human-heart-anatomy.webp",
-   "credito": "Imagem ilustrativa: Shutterstock"
-  },
-  {
-   "id": "naranjal-pereda-patrimonio",
-   "titulo": "Sítio histórico de 300 anos é recuperado na Argentina",
-   "resumo": "O Naranjal de Pereda, perto de Concordia, já foi missão jesuíta, refúgio do general Artigas e fazenda, e ficou abandonado por muito tempo. Recuperado a partir de 2016, foi declarado patrimônio histórico e virou atração turística da província de Entre Ríos.",
-   "categoria": "sociedade",
-   "regiao": "Concordia, Entre Ríos",
-   "data": "2026-12-15",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/sociedad/fue-asentamiento-jesuita-refugio-de-artigas-y-estancia-la-increible-historia-del-naranjal-recuperado-nid15122026/",
-   "pais": "Argentina",
-   "lat": -31.39,
-   "lon": -58.02,
-   "i18n": {
-    "es": {
-     "titulo": "Recuperan un sitio histórico de 300 años en Argentina",
-     "resumo": "El Naranjal de Pereda, cerca de Concordia, fue asentamiento jesuita, refugio de Artigas y estancia, y estuvo mucho tiempo abandonado. Recuperado desde 2016, fue declarado patrimonio histórico y es hoy un atractivo turístico de Entre Ríos.",
-     "regiao": "Concordia, Entre Ríos",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "A 300-year-old historic site is restored in Argentina",
-     "resumo": "Naranjal de Pereda, near Concordia, was once a Jesuit settlement, a refuge for General Artigas and a ranch, then lay abandoned for years. Restored since 2016, it has been declared a historic heritage site and is now a tourist draw in Entre Ríos province.",
-     "regiao": "Concordia, Entre Ríos",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/el-naranjal-de-pereda-hoy-gentileza-municipalidad-JJTPNE6HOFA3ZDGJBT43YD6HTI.jpg?auth=b5708b79606acd679240c8d3a67ee7272d6ce618c30a759437621078ffe68627&width=1200&height=675&quality=85&smart=true",
-   "credito": "Foto: Municipalidad de Concordia"
-  },
-  {
-   "id": "pai-botijao-formatura-medicina",
-   "titulo": "Entregador de gás sobe ao palco com botijão na formatura do filho médico",
-   "resumo": "Para pagar a faculdade de medicina de Pedro, em Olinda (PE), o pai, Plábio Medeiros, vendeu o carro da família e seguiu entregando gás. Na formatura, ele subiu ao palco carregando um botijão, e a foto viralizou. O irmão advogado também ajudou a custear os estudos.",
-   "categoria": "sociedade",
-   "regiao": "Olinda (PE)",
-   "data": "2026-12-14",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/nacional/2026/12/7554070-pai-leva-botijao-de-gas-para-comemorar-formatura-de-medicina-do-filho.html",
-   "pais": "Brasil",
-   "lat": -8.01,
-   "lon": -34.86,
-   "i18n": {
-    "es": {
-     "titulo": "Un repartidor de gas sube al escenario con una garrafa en la graduación de su hijo médico",
-     "resumo": "Para pagar la carrera de medicina de Pedro, en Olinda (Pernambuco), su padre, Plábio Medeiros, vendió el auto familiar y siguió repartiendo gas. En la graduación subió al escenario cargando una garrafa, y la foto se hizo viral. El hermano abogado también ayudó a costear los estudios.",
-     "regiao": "Olinda (PE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Gas delivery man walks on stage with a gas cylinder at his son's medical graduation",
-     "resumo": "To pay for Pedro's medical degree in Olinda, Pernambuco, his father Plábio Medeiros sold the family car and kept delivering cooking gas. At the graduation he walked on stage carrying a gas cylinder, and the photo went viral. Pedro's lawyer brother also helped pay for his studies.",
-     "regiao": "Olinda (PE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/14/7554070-105bae4cd1d142dbad6877d210f94d13-68431355.jpg",
-   "credito": "Foto: reprodução/redes sociais"
-  },
-  {
-   "id": "postos-amigos-primeira-infancia-fortaleza",
-   "titulo": "41 postos de saúde de Fortaleza ganham selo de amigos da primeira infância",
-   "resumo": "As unidades foram certificadas pelo programa Unidade Amiga da Primeira Infância, criado em 2018 com apoio do Unicef. Elas oferecem acompanhamento contínuo das crianças até os dois anos, com nove consultas que cobrem amamentação, vacinas, saúde bucal e desenvolvimento.",
-   "categoria": "saude",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-14",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/14/postos-de-fortaleza-obtem-selo-unidade-amiga-da-primeira-infancia.html",
-   "pais": "Brasil",
-   "lat": -3.74,
-   "lon": -38.54,
-   "i18n": {
-    "es": {
-     "titulo": "41 centros de salud de Fortaleza reciben el sello de amigos de la primera infancia",
-     "resumo": "Las unidades fueron certificadas por el programa Unidad Amiga de la Primera Infancia, creado en 2018 con apoyo de Unicef. Ofrecen seguimiento continuo de los niños hasta los dos años, con nueve consultas que cubren lactancia, vacunas, salud bucal y desarrollo.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "41 Fortaleza health clinics certified as early-childhood friendly",
-     "resumo": "The clinics were certified under the Early Childhood Friendly Unit programme, created in 2018 with UNICEF support. They offer continuous care for children up to age two, with nine check-ups covering breastfeeding, vaccines, oral health and development.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/14/856x642/1_2z3a8247-43335224.jpg",
-   "credito": "Foto: Fábio Lima/O Povo"
-  },
-  {
-   "id": "refugiados-emprego-formal-alta",
-   "titulo": "Contratação de refugiados com carteira assinada cresce 33,5% no Brasil",
-   "resumo": "As 75 empresas do Fórum Empresas com Refugiados contrataram formalmente 22.656 pessoas refugiadas em 2026. Entre elas está o venezuelano Pedro Zamora, que chegou pela Operação Acolhida, hoje é educador social no Rio e conseguiu trazer as irmãs para o país.",
-   "categoria": "sociedade",
    "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-13",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/economia/2026/12/7553627-refugiados-conquistam-espaco-no-mercado-de-trabalho.html",
+   "data": "2026-12-16",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/saude/ia-da-fiocruz-antecipa-surtos-e-pode-virar-exemplo-para-outros-paises/",
    "pais": "Brasil",
-   "lat": -22.91,
-   "lon": -43.17,
+   "destaque": true,
+   "lat": -22.88,
+   "lon": -43.24,
    "i18n": {
     "es": {
-     "titulo": "La contratación formal de refugiados crece un 33,5% en Brasil",
-     "resumo": "Las 75 empresas del Foro de Empresas con Refugiados contrataron formalmente a 22.656 personas refugiadas en 2026. Entre ellas está el venezolano Pedro Zamora, que llegó por la Operación Acogida, hoy es educador social en Río y logró traer a sus hermanas al país.",
+     "titulo": "Una inteligencia artificial de Fiocruz anticipa brotes antes de que se vuelvan crisis",
+     "resumo": "El sistema de alerta ÆSOP, creado por Fiocruz con la UFRJ, ya detectó 86 eventos antes de que se convirtieran en crisis de salud pública, y cerca del 90% de sus previsiones de brotes respiratorios se confirmaron. Debe cubrir el 75% de los municipios brasileños a fines de 2026.",
      "regiao": "Río de Janeiro (RJ)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Formal hiring of refugees in Brazil rises 33.5%",
-     "resumo": "The 75 companies in Brazil's Business Forum with Refugees formally hired 22,656 refugees in 2026. Among them is Venezuelan Pedro Zamora, who arrived through the Operation Welcome programme, now works as a social educator in Rio and has brought his sisters to the country.",
+     "titulo": "Fiocruz AI spots outbreaks before they become crises",
+     "resumo": "The ÆSOP early-warning system, built by Fiocruz and the Federal University of Rio de Janeiro, has flagged 86 events before they became public health crises, and about 90% of its respiratory outbreak forecasts were confirmed. It is set to cover 75% of Brazilian municipalities by the end of 2026.",
      "regiao": "Rio de Janeiro (RJ)",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/12/675x450/1_venezuelano-pedro-luis-zamora--1--68426049.jpg?20261212205700?20261212205700",
-   "credito": "Foto: Arquivo pessoal"
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/diagnostico_covid_19_fiocruz_01.jpg?w=1200&h=630&crop=1",
+   "credito": "Foto: Itamar Crispim/Fiocruz"
   },
   {
-   "id": "transplante-pulmao-bebe-madri",
-   "titulo": "Bebê de seis meses recebe transplante duplo de pulmão inédito em Madri",
-   "resumo": "No Hospital La Paz, a pequena Julieta, que nasceu com uma doença genética nos pulmões, tornou-se a pessoa mais jovem do mundo a receber um transplante de pulmão. Depois de meses na UTI, ela já respira com pouco oxigênio e deve passar o primeiro Natal em casa.",
+   "id": "biopsia-liquida-antecipa-cancer",
+   "titulo": "Exame de sangue detecta avanço do câncer meses antes dos exames de imagem",
+   "resumo": "No Hospital Sírio-Libanês, uma biópsia líquida identificou resistência ao tratamento em pacientes com câncer de pulmão metastático cerca de cinco meses antes da tomografia, e até nove meses antes no câncer de mama. O estudo teve 48 pacientes, e os autores pedem pesquisas maiores.",
    "categoria": "saude",
-   "regiao": "Madri",
-   "data": "2026-12-14",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/14/madrid-hospital-performs-worlds-youngest-double-lung-transplant-on-six-month-old-baby",
-   "pais": "Espanha",
-   "lat": 40.48,
-   "lon": -3.69,
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-16",
+   "fonte": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/biopsia-liquida-preve-avanco-do-cancer-meses-antes-dos-exames-de-imagem/59837",
+   "pais": "Brasil",
+   "lat": -23.56,
+   "lon": -46.65,
    "i18n": {
     "es": {
-     "titulo": "Una bebé de seis meses recibe un trasplante doble de pulmón inédito en Madrid",
-     "resumo": "En el Hospital La Paz, la pequeña Julieta, que nació con una enfermedad genética en los pulmones, se convirtió en la persona más joven del mundo en recibir un trasplante de pulmón. Tras meses en la UCI, ya respira con poco oxígeno y pasará su primera Navidad en casa.",
-     "regiao": "Madrid",
-     "pais": "España"
+     "titulo": "Un análisis de sangre detecta el avance del cáncer meses antes que las imágenes",
+     "resumo": "En el Hospital Sírio-Libanês, una biopsia líquida identificó resistencia al tratamiento en pacientes con cáncer de pulmón metastásico unos cinco meses antes que la tomografía, y hasta nueve meses antes en el cáncer de mama. El estudio incluyó 48 pacientes, y los autores piden investigaciones más grandes.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
     },
     "en": {
-     "titulo": "Six-month-old baby gets a pioneering double lung transplant in Madrid",
-     "resumo": "At La Paz Hospital, baby Julieta, born with a genetic lung disease, became the youngest person in the world to receive a lung transplant. After months in intensive care she now breathes with little oxygen and is expected to spend her first Christmas at home.",
-     "regiao": "Madrid",
-     "pais": "Spain"
+     "titulo": "Blood test spots cancer progression months before scans",
+     "resumo": "At São Paulo's Sírio-Libanês Hospital, a liquid biopsy flagged treatment resistance in metastatic lung cancer about five months before imaging, and up to nine months earlier in breast cancer. The study involved 48 patients, and the authors call for larger trials.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brazil"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/03/23/95/1200x675_cmsv2_ca83ee66-73da-5503-88ae-36e5ab24895c-10032395.jpg",
-   "credito": "Foto: Hospital La Paz"
+   "img": "https://agencia.fapesp.br/files/post/59837.jpg",
+   "credito": "Imagem ilustrativa: Shutterstock"
+  },
+  {
+   "id": "fiocruz-teste-leishmaniose",
+   "titulo": "Fiocruz cria teste de pele que detecta leishmaniose mesmo sem sintomas",
+   "resumo": "Um pesquisador da Fiocruz Bahia, em parceria com a FDA americana, aprimorou um teste cutâneo que identifica a resposta imune à leishmaniose em pessoas sem sintomas. Em testes de campo na Bahia, ele reconheceu pacientes em tratamento e curados, sem reagir em voluntários não expostos.",
+   "categoria": "ciencia",
+   "regiao": "Presidente Tancredo Neves (BA)",
+   "data": "2026-12-15",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7555003-fiocruz-cria-teste-para-detectar-leishmaniose-sem-sintomas.html",
+   "pais": "Brasil",
+   "lat": -13.53,
+   "lon": -39.43,
+   "i18n": {
+    "es": {
+     "titulo": "Fiocruz crea una prueba cutánea que detecta la leishmaniasis incluso sin síntomas",
+     "resumo": "Un investigador de Fiocruz Bahía, junto con la FDA estadounidense, perfeccionó una prueba cutánea que identifica la respuesta inmune a la leishmaniasis en personas sin síntomas. En pruebas de campo en Bahía reconoció a pacientes en tratamiento y curados, sin reaccionar en voluntarios no expuestos.",
+     "regiao": "Presidente Tancredo Neves (BA)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Fiocruz develops skin test that detects leishmaniasis even without symptoms",
+     "resumo": "A Fiocruz Bahia researcher, working with the US FDA, improved a skin test that picks up the immune response to leishmaniasis in people without symptoms. In field tests in Bahia it identified patients in treatment and those cured, with no reaction in unexposed volunteers.",
+     "regiao": "Presidente Tancredo Neves (BA)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/15/675x450/1_fiocruz-completa-122-anos-ffraz-abr-190522-31-68441853.webp",
+   "credito": "Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "id": "filhote-capivara-resgatado-paranoa",
+   "titulo": "Filhote de capivara ferido é resgatado às margens do Lago Paranoá",
+   "resumo": "Alunos de uma academia perto do Lago Paranoá, em Brasília, viram um filhote de capivara machucado que tinha ficado para trás e chamaram a polícia ambiental. O animal foi levado ao Hospital de Fauna Silvestre para tratar a pata.",
+   "categoria": "animais",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-16",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555637-video-filhote-de-capivara-e-resgatado-nas-margens-do-lago-paranoa.html",
+   "pais": "Brasil",
+   "lat": -15.8,
+   "lon": -47.83,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan a una cría de capibara herida a orillas del lago Paranoá",
+     "resumo": "Alumnos de un gimnasio cerca del lago Paranoá, en Brasilia, vieron a una cría de capibara herida que se había quedado atrás y llamaron a la policía ambiental. El animal fue llevado al hospital de fauna silvestre para tratar su pata.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Injured capybara pup is rescued on the shores of Lake Paranoá",
+     "resumo": "Gym-goers near Lake Paranoá in Brasília spotted an injured capybara pup left behind by its group and called the environmental police. The animal was taken to the wildlife hospital to treat its paw.",
+     "regiao": "Brasília (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_inshot-20261216-171826795-68449175.jpg",
+   "credito": "Foto: Divulgação/PMDF"
+  },
+  {
+   "id": "tamandua-bandeira-resgatado-lago-oeste",
+   "titulo": "Tamanduá-bandeira preso em chácara é resgatado no DF",
+   "resumo": "O Batalhão de Polícia Militar Ambiental resgatou um tamanduá-bandeira que tinha ficado preso numa propriedade rural do Lago Oeste, no Distrito Federal. O animal foi levado ao Zoológico de Brasília para avaliação veterinária.",
+   "categoria": "animais",
+   "regiao": "Lago Oeste (DF)",
+   "data": "2026-12-16",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555648-policia-ambiental-captura-tamandua-bandeira-em-chacara-do-lago-oeste.html",
+   "pais": "Brasil",
+   "lat": -15.58,
+   "lon": -48.0,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan a un oso hormiguero gigante atrapado en una finca de Brasilia",
+     "resumo": "La policía ambiental rescató a un oso hormiguero gigante que había quedado atrapado en una propiedad rural de Lago Oeste, en el Distrito Federal. El animal fue llevado al Zoológico de Brasilia para una evaluación veterinaria.",
+     "regiao": "Lago Oeste (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Giant anteater trapped on a farm is rescued near Brasília",
+     "resumo": "Environmental police rescued a giant anteater trapped on a rural property in Lago Oeste, in Brazil's Federal District. The animal was taken to Brasília Zoo for a veterinary check.",
+     "regiao": "Lago Oeste (DF)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_blurred-frame--23--68449349.jpg",
+   "credito": "Foto: Divulgação/PMDF"
+  },
+  {
+   "id": "professores-mg-ouro-olimpiada-matematica",
+   "titulo": "Três professores de Minas ganham ouro em olimpíada nacional de matemática",
+   "resumo": "Entre 4.570 educadores, três professores mineiros conquistaram medalha de ouro na Olimpíada de Professores de Matemática da Educação Básica. Na escola de um deles, a nota de matemática no Saeb subiu cerca de 19%. O prêmio inclui uma viagem a Xangai.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-16",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7555729-professores-de-mg-conquistam-ouro-em-olimpiada-nacional-de-matematica.html",
+   "pais": "Brasil",
+   "lat": -19.92,
+   "lon": -43.94,
+   "i18n": {
+    "es": {
+     "titulo": "Tres docentes de Minas Gerais ganan oro en una olimpiada nacional de matemáticas",
+     "resumo": "Entre 4.570 educadores, tres profesores de Minas Gerais obtuvieron medalla de oro en la Olimpiada de Profesores de Matemáticas de Educación Básica. En la escuela de uno de ellos, la nota de matemáticas en la evaluación nacional subió cerca de un 19%. El premio incluye un viaje a Shanghái.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Three Minas Gerais teachers win gold in a national maths olympiad",
+     "resumo": "Out of 4,570 educators, three teachers from Minas Gerais won gold in Brazil's Mathematics Olympiad for basic-education teachers. At one of their schools, national maths test scores rose about 19%. The prize includes a trip to Shanghai.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/16/1000x1000/1_professores-sao-premiados-na-olimpiada-de-professores-de-matematica-68450931.jpeg",
+   "credito": "Foto: reprodução/redes sociais"
+  },
+  {
+   "id": "medicina-ufc-sobral-nota-maxima",
+   "titulo": "Medicina da UFC em Sobral é a única do Ceará com nota máxima no Enamed",
+   "resumo": "O curso de medicina da Universidade Federal do Ceará em Sobral tirou conceito 5 no exame nacional. No país, a fatia de cursos de medicina com resultado satisfatório subiu de 70% para 83% em um ano.",
+   "categoria": "sociedade",
+   "regiao": "Sobral (CE)",
+   "data": "2026-12-16",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/16/enamed-curso-de-medicina-da-ufc-em-sobral-e-o-unico-com-conceito-maximo-no-ceara.html",
+   "pais": "Brasil",
+   "lat": -3.69,
+   "lon": -40.35,
+   "i18n": {
+    "es": {
+     "titulo": "Medicina de la UFC en Sobral es la única de Ceará con nota máxima en el Enamed",
+     "resumo": "La carrera de medicina de la Universidad Federal de Ceará en Sobral obtuvo la calificación 5 en el examen nacional. En el país, la proporción de carreras de medicina con resultado satisfactorio subió del 70% al 83% en un año.",
+     "regiao": "Sobral (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Sobral medical school is the only one in Ceará with a top national grade",
+     "resumo": "The Federal University of Ceará's medical course in Sobral earned the top grade of 5 in Brazil's national medical exam. Nationwide, the share of medical courses with satisfactory results rose from 70% to 83% in a year.",
+     "regiao": "Sobral (CE)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/15/856x642/1_ufc_campus_sobral___divulgacao-43343797.jpg",
+   "credito": "Foto: Divulgação/UFC"
+  },
+  {
+   "id": "lewisuchus-precursor-dinossauros",
+   "titulo": "Argentinos acham o esqueleto mais completo de um 'avô' dos dinossauros",
+   "resumo": "Cientistas argentinos descreveram na Nature Ecology and Evolution o exemplar mais completo do Lewisuchus admixtus, precursor dos dinossauros com 236 milhões de anos, encontrado em La Rioja. É o primeiro esqueleto completo do grupo, com o primeiro crânio e mãos inteiras conhecidos.",
+   "categoria": "ciencia",
+   "regiao": "La Rioja",
+   "data": "2026-12-16",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/sociedad/una-bomba-para-la-paleontologia-cientificos-argentinos-hallan-el-ejemplar-mas-completo-del-abuelo-de-nid16122026/",
+   "pais": "Argentina",
+   "destaque": true,
+   "lat": -29.78,
+   "lon": -67.83,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos argentinos hallan el esqueleto más completo de un 'abuelo' de los dinosaurios",
+     "resumo": "Científicos argentinos describieron en Nature Ecology and Evolution el ejemplar más completo de Lewisuchus admixtus, precursor de los dinosaurios de 236 millones de años, hallado en La Rioja. Es el primer esqueleto completo del grupo, con el primer cráneo y manos enteras conocidos.",
+     "regiao": "La Rioja",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Argentine scientists find the most complete skeleton of a dinosaur 'grandparent'",
+     "resumo": "Argentine scientists described in Nature Ecology and Evolution the most complete specimen of Lewisuchus admixtus, a 236-million-year-old dinosaur precursor found in La Rioja. It is the first complete skeleton of its group, with the first known skull and complete hands.",
+     "regiao": "La Rioja",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/describieron-el-ejemplar-mas-completo-de-N7WAEESFH5EJJOMM25QKO3XEVI.JPG?auth=00efc078827e0dfa7ef64b099b2a2d973d0236d0e0d5bff8d9bb336b0855c79f&width=1200&height=675&quality=85&smart=false&focal=1022%2C424",
+   "credito": "Foto: Gentileza/La Nación"
+  },
+  {
+   "id": "primeira-telecirurgia-argentina",
+   "titulo": "Cirurgião em Buenos Aires opera paciente em Córdoba à distância",
+   "resumo": "A Argentina fez sua primeira telecirurgia robótica urológica: de Buenos Aires, o cirurgião Vipul Patel removeu a próstata de um paciente com câncer internado num sanatório de Córdoba. O procedimento foi apresentado a cerca de 1.200 especialistas num congresso mundial.",
+   "categoria": "tecnologia",
+   "regiao": "Córdoba",
+   "data": "2026-12-16",
+   "fonte": "La Nación (Argentina)",
+   "url": "https://www.lanacion.com.ar/sociedad/opero-desde-buenos-aires-a-un-paciente-en-cordoba-asi-fue-la-primera-telecirugia-robotica-urologica-nid15122026/",
+   "pais": "Argentina",
+   "lat": -31.42,
+   "lon": -64.18,
+   "i18n": {
+    "es": {
+     "titulo": "Un cirujano en Buenos Aires opera a distancia a un paciente en Córdoba",
+     "resumo": "Argentina realizó su primera telecirugía robótica urológica: desde Buenos Aires, el cirujano Vipul Patel extirpó la próstata de un paciente con cáncer internado en un sanatorio de Córdoba. El procedimiento se presentó a unos 1.200 especialistas en un congreso mundial.",
+     "regiao": "Córdoba",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Surgeon in Buenos Aires operates on a patient in Córdoba remotely",
+     "resumo": "Argentina has performed its first robotic urological telesurgery: from Buenos Aires, surgeon Vipul Patel removed the prostate of a cancer patient at a hospital in Córdoba. The procedure was shown to about 1,200 specialists at a world congress.",
+     "regiao": "Córdoba",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/sociedad-43o-congreso-mundial-de-endourologia-y-JC2DR53NNBBTHPHKXBAOMFQ6VU.jpg?auth=f424fa71e5584880808b32bba792548c4f21110b00b10673cb3066c54a1d2ff4&width=1200&height=675&quality=85&smart=true",
+   "credito": "Foto: Ricardo Pristupluk/La Nación"
+  },
+  {
+   "id": "nova-especie-musaranho-colorado",
+   "titulo": "Nova espécie de musaranho é o 1º mamífero terrestre descoberto nos EUA em quase 90 anos",
+   "resumo": "Pesquisadores da Universidade do Colorado descreveram o Sorex miipuvuchi, um musaranho que vive a mais de 2.300 metros nas montanhas San Juan. O nome vem da palavra ute para 'pequenino'.",
+   "categoria": "animais",
+   "regiao": "Colorado",
+   "data": "2026-12-15",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/biology/first-us-land-mammal/",
+   "pais": "Estados Unidos",
+   "lat": 37.8,
+   "lon": -107.6,
+   "i18n": {
+    "es": {
+     "titulo": "Una nueva especie de musaraña es el 1.er mamífero terrestre descubierto en EE. UU. en casi 90 años",
+     "resumo": "Investigadores de la Universidad de Colorado describieron Sorex miipuvuchi, una musaraña que vive a más de 2.300 metros en las montañas San Juan. Su nombre viene de la palabra ute para 'pequeñito'.",
+     "regiao": "Colorado",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "New shrew is the first new US land mammal in nearly 90 years",
+     "resumo": "University of Colorado researchers described Sorex miipuvuchi, a shrew living above 2,300 metres in the San Juan Mountains. Its name comes from the Ute word for 'tiny'.",
+     "regiao": "Colorado",
+     "pais": "USA"
+    }
+   },
+   "img": "https://assets.newatlas.com/dims4/default/fb5ee38/2147483647/strip/true/crop/3730x1958+0+420/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F40%2F896baebf44e98c0e64f237a4fd34%2Flocally-endangered-bicolored-shrew-crocidura-depositphotos-195807298-xl.jpg&na.image_optimisation=0",
+   "credito": "Foto ilustrativa: Depositphotos"
+  },
+  {
+   "id": "hong-kong-viveiros-camarao-inteligentes",
+   "titulo": "Hong Kong transforma viveiros de camarão em áreas úmidas inteligentes contra enchentes",
+   "resumo": "Na reserva de Mai Po, viveiros tradicionais ganharam comportas e sensores inteligentes. Durante um supertufão em 2025, os tanques esvaziados absorveram a água da maré, ajudando a proteger mais de 5 mil casas próximas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Mai Po",
+   "data": "2026-12-16",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+   "pais": "Hong Kong",
+   "lat": 22.48,
+   "lon": 114.04,
+   "i18n": {
+    "es": {
+     "titulo": "Hong Kong convierte estanques de camarón en humedales inteligentes contra las inundaciones",
+     "resumo": "En la reserva de Mai Po, estanques tradicionales recibieron compuertas y sensores inteligentes. Durante un supertifón en 2025, los estanques vaciados absorbieron la marejada, ayudando a proteger más de 5.000 casas cercanas.",
+     "regiao": "Mai Po",
+     "pais": "Hong Kong"
+    },
+    "en": {
+     "titulo": "Hong Kong turns shrimp ponds into smart wetlands to curb flooding",
+     "resumo": "At the Mai Po reserve, traditional ponds have been fitted with smart sluice gates and sensors. During a 2025 super typhoon, the drained ponds absorbed storm surge water, helping protect more than 5,000 nearby homes.",
+     "regiao": "Mai Po",
+     "pais": "Hong Kong"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-1200x800.jpg",
+   "credito": "Foto: Caleb Choi/WWF-Hong Kong"
+  },
+  {
+   "id": "ferramentas-pedra-146-mil-anos-china",
+   "titulo": "Ferramentas de pedra de 146 mil anos mostram inovação de humanos antigos na China",
+   "resumo": "Cientistas do Field Museum e da Universidade de Shandong dataram em cerca de 146 mil anos ferramentas do sítio de Lingjing, 20 mil anos mais antigas do que se pensava. O resultado contesta a ideia de que os humanos do leste da Ásia eram tecnologicamente atrasados.",
+   "categoria": "ciencia",
+   "regiao": "Lingjing",
+   "data": "2026-12-16",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "pais": "China",
+   "lat": 34.07,
+   "lon": 113.7,
+   "i18n": {
+    "es": {
+     "titulo": "Herramientas de piedra de 146.000 años muestran la innovación de humanos antiguos en China",
+     "resumo": "Científicos del Field Museum y la Universidad de Shandong dataron en unos 146.000 años herramientas del sitio de Lingjing, 20.000 años más antiguas de lo que se creía. El resultado cuestiona la idea de que los humanos de Asia oriental estaban atrasados tecnológicamente.",
+     "regiao": "Lingjing",
+     "pais": "China"
+    },
+    "en": {
+     "titulo": "146,000-year-old stone tools show early human innovation in China",
+     "resumo": "Scientists from the Field Museum and Shandong University dated tools from the Lingjing site to about 146,000 years ago, 20,000 years older than thought. The result challenges the idea that early East Asian humans lagged behind technologically.",
+     "regiao": "Lingjing",
+     "pais": "China"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
+   "credito": "Foto: Zhanyang Li"
+  },
+  {
+   "id": "etiopia-menos-conflito-elefantes",
+   "titulo": "Torres e lanternas reduzem conflitos entre pessoas e elefantes na Etiópia",
+   "resumo": "No parque nacional de Chebera-Churchura, torres de vigia, lanternas e buzinas de alerta ajudaram a evitar encontros perigosos: não há mortes de pessoas desde 2023, as perdas de plantações caíram 40% e menos elefantes são mortos.",
+   "categoria": "animais",
+   "regiao": "Chebera-Churchura",
+   "data": "2026-12-16",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+   "pais": "Etiópia",
+   "lat": 7.05,
+   "lon": 36.75,
+   "i18n": {
+    "es": {
+     "titulo": "Torres y linternas reducen los conflictos entre personas y elefantes en Etiopía",
+     "resumo": "En el parque nacional de Chebera-Churchura, torres de vigilancia, linternas y bocinas de alerta ayudaron a evitar encuentros peligrosos: no hay muertes de personas desde 2023, las pérdidas de cultivos cayeron un 40% y se matan menos elefantes.",
+     "regiao": "Chebera-Churchura",
+     "pais": "Etiopía"
+    },
+    "en": {
+     "titulo": "Watchtowers and flashlights ease human-elephant conflict in Ethiopia",
+     "resumo": "In Chebera-Churchura National Park, watchtowers, flashlights and warning horns have helped prevent dangerous encounters: no human deaths since 2023, crop losses down 40% and fewer elephants killed.",
+     "regiao": "Chebera-Churchura",
+     "pais": "Ethiopia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-1200x800.jpg",
+   "credito": "Foto: Berihun Tadele"
+  },
+  {
+   "id": "barco-de-lixo-marinho-hobart-sydney",
+   "titulo": "Australiano navega 1.000 km num barco feito de lixo do mar",
+   "resumo": "Samuel McLennan construiu o barco 'Heart' com boias, canos e cordas recolhidos do oceano e navegou de Hobart a Sydney. No caminho, organizou 250 mutirões de limpeza em 140 paradas e conversou com mais de 45 escolas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Hobart–Sydney",
+   "data": "2026-12-17",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032",
+   "pais": "Austrália",
+   "lat": -33.86,
+   "lon": 151.21,
+   "i18n": {
+    "es": {
+     "titulo": "Un australiano navega 1.000 km en un barco hecho con basura del mar",
+     "resumo": "Samuel McLennan construyó el barco 'Heart' con boyas, tubos y cuerdas recogidos del océano y navegó de Hobart a Sídney. En el camino organizó 250 limpiezas costeras en 140 paradas y habló con más de 45 escuelas.",
+     "regiao": "Hobart–Sídney",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Australian sails 1,000 km in a boat made of ocean rubbish",
+     "resumo": "Samuel McLennan built the boat 'Heart' from buoys, pipes and ropes pulled from the sea and sailed it from Hobart to Sydney. Along the way he ran 250 coastal clean-ups at 140 stops and visited more than 45 schools.",
+     "regiao": "Hobart–Sydney",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/0fa957103eb450cd4bbd299dec7ddb84?impolicy=wcms_watermark_news&cropH=1009&cropW=1794&xPos=198&yPos=356&width=862&height=485&imformat=generic",
+   "credito": "Foto: ABC News/Declan Bowring"
   }
  ]
 }
