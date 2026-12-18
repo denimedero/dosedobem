@@ -1,6 +1,296 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "noticias": [
+  {
+   "id": "vacina-vsr-gestantes-um-ano",
+   "titulo": "Vacina de gestantes contra o VSR reduz em 44% os casos graves em bebês",
+   "resumo": "No primeiro ano da vacinação de grávidas contra o vírus sincicial respiratório no SUS, mais de 2,1 milhões de doses foram aplicadas. Os casos graves da doença em bebês com menos de 6 meses caíram 44,2% e as mortes, 38,6%, segundo o Ministério da Saúde.",
+   "categoria": "saude",
+   "regiao": "Nacional",
+   "data": "2026-12-17",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "La vacuna para embarazadas contra el VRS reduce un 44% los casos graves en bebés",
+     "resumo": "En el primer año de vacunación de embarazadas contra el virus respiratorio sincitial en el sistema público de salud de Brasil se aplicaron más de 2,1 millones de dosis. Los casos graves en bebés menores de 6 meses cayeron un 44,2% y las muertes un 38,6%, según el Ministerio de Salud.",
+     "regiao": "Nacional",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Maternal RSV vaccine cuts severe cases in babies by 44% in Brazil",
+     "resumo": "In the first year of vaccinating pregnant women against respiratory syncytial virus in Brazil's public health system, more than 2.1 million doses were given. Severe cases in babies under 6 months fell 44.2% and deaths 38.6%, according to the Health Ministry.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr/vaciancao-de-gravidas.jpg/@@images/6d8531ee-8f0f-43c4-94a2-990fa576605f.jpeg",
+   "credito": "Foto: Matheus Damascena/MS"
+  },
+  {
+   "id": "malaria-menor-nivel-47-anos",
+   "titulo": "Casos de malária no Brasil caem ao menor nível em 47 anos",
+   "resumo": "O país registrou cerca de 118 mil casos em 2025, 15% menos que no ano anterior, e 2026 pode fechar abaixo de 100 mil. Entre indígenas, a queda foi de 34% desde 2023. A meta é eliminar a doença até 2035.",
+   "categoria": "saude",
+   "regiao": "Amazônia",
+   "data": "2026-12-17",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao",
+   "pais": "Brasil",
+   "lat": -0.13,
+   "lon": -67.09,
+   "i18n": {
+    "es": {
+     "titulo": "Los casos de malaria en Brasil bajan a su nivel más bajo en 47 años",
+     "resumo": "El país registró unos 118.000 casos en 2025, un 15% menos que el año anterior, y 2026 podría cerrar por debajo de 100.000. Entre los indígenas, la caída fue del 34% desde 2023. La meta es eliminar la enfermedad para 2035.",
+     "regiao": "Amazonía",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Malaria cases in Brazil fall to a 47-year low",
+     "resumo": "Brazil recorded about 118,000 cases in 2025, 15% fewer than the year before, and 2026 may end below 100,000. Among Indigenous people, cases have fallen 34% since 2023. The goal is to eliminate the disease by 2035.",
+     "regiao": "Amazon",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao/projeto-apoiadores-e-os-desafios-para-eliminar-a-malaria.jpg/@@images/e666969e-8288-49b4-b0d2-f01b6d31a101.jpeg",
+   "credito": "Foto: Zeca Miranda/MS"
+  },
+  {
+   "id": "fundacao-casa-medalhas-biologia",
+   "titulo": "Adolescentes da Fundação Casa ganham 22 medalhas em olimpíada de biologia",
+   "resumo": "Um projeto de estudantes da USP preparou 362 jovens em medida socioeducativa para a Olimpíada Brasileira de Biologia Sintética. Eles conquistaram 5 ouros, 13 pratas e 4 bronzes, e dois medalhistas vão ganhar bolsas para treinar com a equipe da USP.",
+   "categoria": "sociedade",
+   "regiao": "Diadema (SP)",
+   "data": "2026-12-16",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/diversidade/adolescentes-da-fundacao-casa-conquistam-medalhas-em-olimpiada-de-biologia-sintetica/",
+   "pais": "Brasil",
+   "lat": -23.69,
+   "lon": -46.62,
+   "i18n": {
+    "es": {
+     "titulo": "Adolescentes de centros socioeducativos ganan 22 medallas en una olimpiada de biología",
+     "resumo": "Un proyecto de estudiantes de la USP preparó a 362 jóvenes en medidas socioeducativas para la Olimpiada Brasileña de Biología Sintética. Obtuvieron 5 oros, 13 platas y 4 bronces, y dos medallistas recibirán becas para formarse con el equipo de la USP.",
+     "regiao": "Diadema (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Teens in juvenile detention win 22 medals in a biology olympiad",
+     "resumo": "A University of São Paulo student project trained 362 young people serving socio-educational measures for Brazil's Synthetic Biology Olympiad. They won 5 golds, 13 silvers and 4 bronzes, and two medallists will get scholarships to train with the USP team.",
+     "regiao": "Diadema (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_fundacaocasa.jpg",
+   "credito": "Foto: Fundação Casa"
+  },
+  {
+   "id": "lupulo-clima-tropical-usp",
+   "titulo": "Lúpulo cultivado na USP mostra que a planta pode crescer no clima tropical",
+   "resumo": "O Brasil importa cerca de 99% do lúpulo que usa. No campus de Ribeirão Preto, pesquisadores cultivaram duas variedades que se desenvolveram bem e produziram flores com 55 substâncias nos óleos essenciais, um passo para a produção nacional.",
+   "categoria": "ciencia",
+   "regiao": "Ribeirão Preto (SP)",
+   "data": "2026-12-17",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/campus-ribeirao-preto/lupulo-cultivado-na-usp-revela-potencial-de-producao-em-clima-tropical/",
+   "pais": "Brasil",
+   "lat": -21.16,
+   "lon": -47.86,
+   "i18n": {
+    "es": {
+     "titulo": "El lúpulo cultivado en la USP muestra que la planta puede crecer en clima tropical",
+     "resumo": "Brasil importa cerca del 99% del lúpulo que usa. En el campus de Ribeirão Preto, investigadores cultivaron dos variedades que se desarrollaron bien y produjeron flores con 55 sustancias en sus aceites esenciales, un paso hacia la producción nacional.",
+     "regiao": "Ribeirão Preto (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Hops grown at USP show the plant can thrive in a tropical climate",
+     "resumo": "Brazil imports about 99% of its hops. At the Ribeirão Preto campus, researchers grew two varieties that developed well and produced cones with 55 compounds in their essential oils, a step towards domestic production.",
+     "regiao": "Ribeirão Preto (SP)",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/11/20261124_destacada.jpg",
+   "credito": "Foto: wirestock/Magnific"
+  },
+  {
+   "id": "cancer-mama-sem-cirurgia-ensaio",
+   "titulo": "Mulheres com câncer de mama inicial podem evitar cirurgia, aponta ensaio",
+   "resumo": "Num ensaio liderado no Japão com 327 pacientes com câncer de mama HER2 positivo, cerca de 60% não tinham mais tumor detectável após o tratamento e dispensaram a cirurgia. Três anos depois, 99% estavam vivas e sem metástases; os resultados ainda são preliminares.",
+   "categoria": "saude",
+   "regiao": "Gunma",
+   "data": "2026-12-16",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/16/algunas-mujeres-con-cancer-de-mama-en-fase-inicial-podrian-evitar-la-cirugia-segun-un-ensayo-clinico/",
+   "pais": "Japão",
+   "destaque": true,
+   "lat": 36.39,
+   "lon": 139.06,
+   "i18n": {
+    "es": {
+     "titulo": "Mujeres con cáncer de mama inicial podrían evitar la cirugía, según un ensayo",
+     "resumo": "En un ensayo liderado en Japón con 327 pacientes con cáncer de mama HER2 positivo, cerca del 60% ya no tenía tumor detectable tras el tratamiento y evitó la cirugía. Tres años después, el 99% seguía viva y sin metástasis; los resultados aún son preliminares.",
+     "regiao": "Gunma",
+     "pais": "Japón"
+    },
+    "en": {
+     "titulo": "Some women with early breast cancer may be able to skip surgery, trial finds",
+     "resumo": "In a Japan-led trial of 327 patients with HER2-positive breast cancer, about 60% had no detectable tumour after treatment and skipped surgery. Three years on, 99% were alive and free of metastasis; the results are still preliminary.",
+     "regiao": "Gunma",
+     "pais": "Japan"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/ULR37JIAO5EVTFQC2ZFMUMPKDY.jpg?auth=ccc4e62fa9a2deedfe5c98c3368056c9f32d6238a05bf1f1b8ebac644f99bf10&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa: Infobae"
+  },
+  {
+   "id": "indonesia-justica-turfeiras",
+   "titulo": "Moradores da Indonésia vencem ação histórica contra incêndios em turfeiras",
+   "resumo": "A Suprema Corte da Indonésia mandou três fornecedoras de celulose protegerem e restaurarem turfeiras em Sumatra do Sul e as responsabilizou pelos danos da fumaça. A ação foi movida por 11 moradores e pelo Greenpeace, e a decisão permite o monitoramento por ONGs.",
+   "categoria": "meio-ambiente",
+   "regiao": "Sumatra do Sul",
+   "data": "2026-12-18",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+   "pais": "Indonésia",
+   "lat": -3.0,
+   "lon": 104.75,
+   "i18n": {
+    "es": {
+     "titulo": "Vecinos de Indonesia ganan un caso histórico contra los incendios de turberas",
+     "resumo": "La Corte Suprema de Indonesia ordenó a tres proveedoras de celulosa proteger y restaurar turberas en Sumatra Meridional y las responsabilizó por los daños del humo. El caso lo presentaron 11 vecinos y Greenpeace, y el fallo permite el monitoreo por ONG.",
+     "regiao": "Sumatra Meridional",
+     "pais": "Indonesia"
+    },
+    "en": {
+     "titulo": "Indonesian residents win landmark ruling over haze-causing peat fires",
+     "resumo": "Indonesia's Supreme Court ordered three pulpwood suppliers to protect and restore peatlands in South Sumatra and held them liable for haze damage. The case was brought by 11 residents and Greenpeace, and the ruling allows NGO monitoring.",
+     "regiao": "South Sumatra",
+     "pais": "Indonesia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2024/09/09115238/GP0SU2675_Medium-res-1200px.jpg",
+   "credito": "Foto: Abriansyah Liberto/Greenpeace"
+  },
+  {
+   "id": "ambulancia-moto-karachi-animais",
+   "titulo": "Ambulância de moto de um homem só já salvou mais de 500 animais no Paquistão",
+   "resumo": "Desde 2019, Syed Faisal atende chamados 24 horas por dia em Karachi com sua moto-ambulância, resgatando cães de rua, aves, cobras e mangustos feridos. O tratamento é pago com doações reunidas pela comunidade.",
+   "categoria": "animais",
+   "regiao": "Karachi",
+   "data": "2026-12-16",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+   "pais": "Paquistão",
+   "lat": 24.86,
+   "lon": 67.01,
+   "i18n": {
+    "es": {
+     "titulo": "Una ambulancia en moto de un solo hombre ya salvó a más de 500 animales en Pakistán",
+     "resumo": "Desde 2019, Syed Faisal atiende llamadas las 24 horas en Karachi con su moto-ambulancia, rescatando perros callejeros, aves, serpientes y mangostas heridos. El tratamiento se paga con donaciones reunidas por la comunidad.",
+     "regiao": "Karachi",
+     "pais": "Pakistán"
+    },
+    "en": {
+     "titulo": "One-man motorcycle ambulance has saved more than 500 animals in Pakistan",
+     "resumo": "Since 2019, Syed Faisal has answered calls around the clock in Karachi on his motorcycle ambulance, rescuing injured stray dogs, birds, snakes and mongooses. Treatment is paid for with donations pooled by the community.",
+     "regiao": "Karachi",
+     "pais": "Pakistan"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11162830/Syed-Faisal-holds-a-rescued-dog-in-Karachi.-Photo-courtesy-of-Syed-Faisal-_-One-Man-Ambulance-1200x800.jpeg",
+   "credito": "Foto: Syed Faisal/One Man Ambulance"
+  },
+  {
+   "id": "oms-big-catch-up-vacinas",
+   "titulo": "Mutirão global de vacinação aplica 159 milhões de doses atrasadas",
+   "resumo": "A campanha Big Catch-Up, lançada pela OMS e parceiros em 2023 para recuperar a vacinação infantil perdida na pandemia, aplicou cerca de 159 milhões de doses de reforço atrasadas em 36 países, de um total de 236 milhões de doses.",
+   "categoria": "saude",
+   "regiao": "36 países",
+   "data": "2026-12-17",
+   "fonte": "OMS",
+   "url": "https://www.who.int/publications/i/item/9789240127050",
+   "pais": "Mundo",
+   "i18n": {
+    "es": {
+     "titulo": "Una campaña mundial de vacunación aplica 159 millones de dosis atrasadas",
+     "resumo": "La campaña Big Catch-Up, lanzada por la OMS y sus socios en 2023 para recuperar la vacunación infantil perdida en la pandemia, aplicó unos 159 millones de dosis atrasadas en 36 países, de un total de 236 millones de dosis.",
+     "regiao": "36 países",
+     "pais": "Mundo"
+    },
+    "en": {
+     "titulo": "Global catch-up drive delivers 159 million missed vaccine doses",
+     "resumo": "The Big Catch-Up, launched by WHO and partners in 2023 to recover childhood vaccinations lost during the pandemic, delivered an estimated 159 million catch-up doses in 36 countries, out of 236 million doses in total.",
+     "regiao": "36 countries",
+     "pais": "World"
+    }
+   },
+   "img": "https://iris.who.int/server/api/core/bitstreams/52a043ad-f971-405c-894e-685a9a46cfa1/content",
+   "credito": "Imagem: OMS"
+  },
+  {
+   "id": "bacteria-artica-luz-carbono",
+   "titulo": "Nova bactéria do Ártico combina estratégias de plantas e animais",
+   "resumo": "Pesquisadores da Universidade Concordia descreveram a Porticoccus arcticus, bactéria do Mar de Beaufort que usa luz solar e transforma acetona e CO2 em matéria para crescer. Em algumas amostras, ela chegou a 9% das bactérias detectadas.",
+   "categoria": "ciencia",
+   "regiao": "Mar de Beaufort",
+   "data": "2026-12-17",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "pais": "Canadá",
+   "lat": 72.0,
+   "lon": -140.0,
+   "i18n": {
+    "es": {
+     "titulo": "Una nueva bacteria del Ártico combina estrategias de plantas y animales",
+     "resumo": "Investigadores de la Universidad Concordia describieron Porticoccus arcticus, una bacteria del mar de Beaufort que aprovecha la luz solar y transforma acetona y CO2 en materia para crecer. En algunas muestras llegó al 9% de las bacterias detectadas.",
+     "regiao": "Mar de Beaufort",
+     "pais": "Canadá"
+    },
+    "en": {
+     "titulo": "New Arctic bacterium mixes plant and animal strategies",
+     "resumo": "Concordia University researchers described Porticoccus arcticus, a Beaufort Sea bacterium that harvests sunlight and turns acetone and CO2 into biomass. In some samples it made up 9% of the bacteria detected.",
+     "regiao": "Beaufort Sea",
+     "pais": "Canada"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/plant-animal-ocean-microbe.webp",
+   "credito": "Ilustração gerada por IA: ScienceDaily"
+  },
+  {
+   "id": "borneo-aves-regeneracao-natural",
+   "titulo": "Em Bornéu, aves voltam mais quando a floresta se regenera sozinha",
+   "resumo": "Um estudo com 20 anos de registros de 171 espécies de aves em Sabah mostrou que trechos de floresta explorada deixados para se regenerar naturalmente recuperaram quase os níveis da mata primária, um sinal de esperança para florestas degradadas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Sabah, Bornéu",
+   "data": "2026-12-17",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+   "pais": "Malásia",
+   "lat": 5.0,
+   "lon": 117.8,
+   "i18n": {
+    "es": {
+     "titulo": "En Borneo, las aves vuelven más cuando el bosque se regenera solo",
+     "resumo": "Un estudio con 20 años de registros de 171 especies de aves en Sabah mostró que zonas de bosque talado que se dejaron regenerar naturalmente recuperaron casi los niveles del bosque primario, una señal de esperanza para los bosques degradados.",
+     "regiao": "Sabah, Borneo",
+     "pais": "Malasia"
+    },
+    "en": {
+     "titulo": "In Borneo, birds bounce back when logged forest regrows on its own",
+     "resumo": "A study using 20 years of records for 171 bird species in Sabah found that logged forest left to regenerate naturally recovered to near primary-forest bird levels, a hopeful sign for degraded forests.",
+     "regiao": "Sabah, Borneo",
+     "pais": "Malaysia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-1200x800.jpg",
+   "credito": "Foto: Daniel Field"
+  },
   {
    "id": "ia-fiocruz-antecipa-surtos",
    "titulo": "Inteligência artificial da Fiocruz antecipa surtos antes que virem crise",
@@ -11,7 +301,6 @@
    "fonte": "CNN Brasil",
    "url": "https://www.cnnbrasil.com.br/saude/ia-da-fiocruz-antecipa-surtos-e-pode-virar-exemplo-para-outros-paises/",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -22.88,
    "lon": -43.24,
    "i18n": {
@@ -30,122 +319,6 @@
    },
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/diagnostico_covid_19_fiocruz_01.jpg?w=1200&h=630&crop=1",
    "credito": "Foto: Itamar Crispim/Fiocruz"
-  },
-  {
-   "id": "biopsia-liquida-antecipa-cancer",
-   "titulo": "Exame de sangue detecta avanço do câncer meses antes dos exames de imagem",
-   "resumo": "No Hospital Sírio-Libanês, uma biópsia líquida identificou resistência ao tratamento em pacientes com câncer de pulmão metastático cerca de cinco meses antes da tomografia, e até nove meses antes no câncer de mama. O estudo teve 48 pacientes, e os autores pedem pesquisas maiores.",
-   "categoria": "saude",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-16",
-   "fonte": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/biopsia-liquida-preve-avanco-do-cancer-meses-antes-dos-exames-de-imagem/59837",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.65,
-   "i18n": {
-    "es": {
-     "titulo": "Un análisis de sangre detecta el avance del cáncer meses antes que las imágenes",
-     "resumo": "En el Hospital Sírio-Libanês, una biopsia líquida identificó resistencia al tratamiento en pacientes con cáncer de pulmón metastásico unos cinco meses antes que la tomografía, y hasta nueve meses antes en el cáncer de mama. El estudio incluyó 48 pacientes, y los autores piden investigaciones más grandes.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Blood test spots cancer progression months before scans",
-     "resumo": "At São Paulo's Sírio-Libanês Hospital, a liquid biopsy flagged treatment resistance in metastatic lung cancer about five months before imaging, and up to nine months earlier in breast cancer. The study involved 48 patients, and the authors call for larger trials.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agencia.fapesp.br/files/post/59837.jpg",
-   "credito": "Imagem ilustrativa: Shutterstock"
-  },
-  {
-   "id": "fiocruz-teste-leishmaniose",
-   "titulo": "Fiocruz cria teste de pele que detecta leishmaniose mesmo sem sintomas",
-   "resumo": "Um pesquisador da Fiocruz Bahia, em parceria com a FDA americana, aprimorou um teste cutâneo que identifica a resposta imune à leishmaniose em pessoas sem sintomas. Em testes de campo na Bahia, ele reconheceu pacientes em tratamento e curados, sem reagir em voluntários não expostos.",
-   "categoria": "ciencia",
-   "regiao": "Presidente Tancredo Neves (BA)",
-   "data": "2026-12-15",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7555003-fiocruz-cria-teste-para-detectar-leishmaniose-sem-sintomas.html",
-   "pais": "Brasil",
-   "lat": -13.53,
-   "lon": -39.43,
-   "i18n": {
-    "es": {
-     "titulo": "Fiocruz crea una prueba cutánea que detecta la leishmaniasis incluso sin síntomas",
-     "resumo": "Un investigador de Fiocruz Bahía, junto con la FDA estadounidense, perfeccionó una prueba cutánea que identifica la respuesta inmune a la leishmaniasis en personas sin síntomas. En pruebas de campo en Bahía reconoció a pacientes en tratamiento y curados, sin reaccionar en voluntarios no expuestos.",
-     "regiao": "Presidente Tancredo Neves (BA)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fiocruz develops skin test that detects leishmaniasis even without symptoms",
-     "resumo": "A Fiocruz Bahia researcher, working with the US FDA, improved a skin test that picks up the immune response to leishmaniasis in people without symptoms. In field tests in Bahia it identified patients in treatment and those cured, with no reaction in unexposed volunteers.",
-     "regiao": "Presidente Tancredo Neves (BA)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/15/675x450/1_fiocruz-completa-122-anos-ffraz-abr-190522-31-68441853.webp",
-   "credito": "Foto: Fernando Frazão/Agência Brasil"
-  },
-  {
-   "id": "filhote-capivara-resgatado-paranoa",
-   "titulo": "Filhote de capivara ferido é resgatado às margens do Lago Paranoá",
-   "resumo": "Alunos de uma academia perto do Lago Paranoá, em Brasília, viram um filhote de capivara machucado que tinha ficado para trás e chamaram a polícia ambiental. O animal foi levado ao Hospital de Fauna Silvestre para tratar a pata.",
-   "categoria": "animais",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-16",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555637-video-filhote-de-capivara-e-resgatado-nas-margens-do-lago-paranoa.html",
-   "pais": "Brasil",
-   "lat": -15.8,
-   "lon": -47.83,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan a una cría de capibara herida a orillas del lago Paranoá",
-     "resumo": "Alumnos de un gimnasio cerca del lago Paranoá, en Brasilia, vieron a una cría de capibara herida que se había quedado atrás y llamaron a la policía ambiental. El animal fue llevado al hospital de fauna silvestre para tratar su pata.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Injured capybara pup is rescued on the shores of Lake Paranoá",
-     "resumo": "Gym-goers near Lake Paranoá in Brasília spotted an injured capybara pup left behind by its group and called the environmental police. The animal was taken to the wildlife hospital to treat its paw.",
-     "regiao": "Brasília (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_inshot-20261216-171826795-68449175.jpg",
-   "credito": "Foto: Divulgação/PMDF"
-  },
-  {
-   "id": "tamandua-bandeira-resgatado-lago-oeste",
-   "titulo": "Tamanduá-bandeira preso em chácara é resgatado no DF",
-   "resumo": "O Batalhão de Polícia Militar Ambiental resgatou um tamanduá-bandeira que tinha ficado preso numa propriedade rural do Lago Oeste, no Distrito Federal. O animal foi levado ao Zoológico de Brasília para avaliação veterinária.",
-   "categoria": "animais",
-   "regiao": "Lago Oeste (DF)",
-   "data": "2026-12-16",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555648-policia-ambiental-captura-tamandua-bandeira-em-chacara-do-lago-oeste.html",
-   "pais": "Brasil",
-   "lat": -15.58,
-   "lon": -48.0,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan a un oso hormiguero gigante atrapado en una finca de Brasilia",
-     "resumo": "La policía ambiental rescató a un oso hormiguero gigante que había quedado atrapado en una propiedad rural de Lago Oeste, en el Distrito Federal. El animal fue llevado al Zoológico de Brasilia para una evaluación veterinaria.",
-     "regiao": "Lago Oeste (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Giant anteater trapped on a farm is rescued near Brasília",
-     "resumo": "Environmental police rescued a giant anteater trapped on a rural property in Lago Oeste, in Brazil's Federal District. The animal was taken to Brasília Zoo for a veterinary check.",
-     "regiao": "Lago Oeste (DF)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_blurred-frame--23--68449349.jpg",
-   "credito": "Foto: Divulgação/PMDF"
   },
   {
    "id": "professores-mg-ouro-olimpiada-matematica",
@@ -177,237 +350,33 @@
    "credito": "Foto: reprodução/redes sociais"
   },
   {
-   "id": "medicina-ufc-sobral-nota-maxima",
-   "titulo": "Medicina da UFC em Sobral é a única do Ceará com nota máxima no Enamed",
-   "resumo": "O curso de medicina da Universidade Federal do Ceará em Sobral tirou conceito 5 no exame nacional. No país, a fatia de cursos de medicina com resultado satisfatório subiu de 70% para 83% em um ano.",
-   "categoria": "sociedade",
-   "regiao": "Sobral (CE)",
+   "id": "filhote-capivara-resgatado-paranoa",
+   "titulo": "Filhote de capivara ferido é resgatado às margens do Lago Paranoá",
+   "resumo": "Alunos de uma academia perto do Lago Paranoá, em Brasília, viram um filhote de capivara machucado que tinha ficado para trás e chamaram a polícia ambiental. O animal foi levado ao Hospital de Fauna Silvestre para tratar a pata.",
+   "categoria": "animais",
+   "regiao": "Brasília (DF)",
    "data": "2026-12-16",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/16/enamed-curso-de-medicina-da-ufc-em-sobral-e-o-unico-com-conceito-maximo-no-ceara.html",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555637-video-filhote-de-capivara-e-resgatado-nas-margens-do-lago-paranoa.html",
    "pais": "Brasil",
-   "lat": -3.69,
-   "lon": -40.35,
+   "lat": -15.8,
+   "lon": -47.83,
    "i18n": {
     "es": {
-     "titulo": "Medicina de la UFC en Sobral es la única de Ceará con nota máxima en el Enamed",
-     "resumo": "La carrera de medicina de la Universidad Federal de Ceará en Sobral obtuvo la calificación 5 en el examen nacional. En el país, la proporción de carreras de medicina con resultado satisfactorio subió del 70% al 83% en un año.",
-     "regiao": "Sobral (CE)",
+     "titulo": "Rescatan a una cría de capibara herida a orillas del lago Paranoá",
+     "resumo": "Alumnos de un gimnasio cerca del lago Paranoá, en Brasilia, vieron a una cría de capibara herida que se había quedado atrás y llamaron a la policía ambiental. El animal fue llevado al hospital de fauna silvestre para tratar su pata.",
+     "regiao": "Brasilia (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Sobral medical school is the only one in Ceará with a top national grade",
-     "resumo": "The Federal University of Ceará's medical course in Sobral earned the top grade of 5 in Brazil's national medical exam. Nationwide, the share of medical courses with satisfactory results rose from 70% to 83% in a year.",
-     "regiao": "Sobral (CE)",
+     "titulo": "Injured capybara pup is rescued on the shores of Lake Paranoá",
+     "resumo": "Gym-goers near Lake Paranoá in Brasília spotted an injured capybara pup left behind by its group and called the environmental police. The animal was taken to the wildlife hospital to treat its paw.",
+     "regiao": "Brasília (DF)",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/15/856x642/1_ufc_campus_sobral___divulgacao-43343797.jpg",
-   "credito": "Foto: Divulgação/UFC"
-  },
-  {
-   "id": "lewisuchus-precursor-dinossauros",
-   "titulo": "Argentinos acham o esqueleto mais completo de um 'avô' dos dinossauros",
-   "resumo": "Cientistas argentinos descreveram na Nature Ecology and Evolution o exemplar mais completo do Lewisuchus admixtus, precursor dos dinossauros com 236 milhões de anos, encontrado em La Rioja. É o primeiro esqueleto completo do grupo, com o primeiro crânio e mãos inteiras conhecidos.",
-   "categoria": "ciencia",
-   "regiao": "La Rioja",
-   "data": "2026-12-16",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/sociedad/una-bomba-para-la-paleontologia-cientificos-argentinos-hallan-el-ejemplar-mas-completo-del-abuelo-de-nid16122026/",
-   "pais": "Argentina",
-   "destaque": true,
-   "lat": -29.78,
-   "lon": -67.83,
-   "i18n": {
-    "es": {
-     "titulo": "Científicos argentinos hallan el esqueleto más completo de un 'abuelo' de los dinosaurios",
-     "resumo": "Científicos argentinos describieron en Nature Ecology and Evolution el ejemplar más completo de Lewisuchus admixtus, precursor de los dinosaurios de 236 millones de años, hallado en La Rioja. Es el primer esqueleto completo del grupo, con el primer cráneo y manos enteras conocidos.",
-     "regiao": "La Rioja",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Argentine scientists find the most complete skeleton of a dinosaur 'grandparent'",
-     "resumo": "Argentine scientists described in Nature Ecology and Evolution the most complete specimen of Lewisuchus admixtus, a 236-million-year-old dinosaur precursor found in La Rioja. It is the first complete skeleton of its group, with the first known skull and complete hands.",
-     "regiao": "La Rioja",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/describieron-el-ejemplar-mas-completo-de-N7WAEESFH5EJJOMM25QKO3XEVI.JPG?auth=00efc078827e0dfa7ef64b099b2a2d973d0236d0e0d5bff8d9bb336b0855c79f&width=1200&height=675&quality=85&smart=false&focal=1022%2C424",
-   "credito": "Foto: Gentileza/La Nación"
-  },
-  {
-   "id": "primeira-telecirurgia-argentina",
-   "titulo": "Cirurgião em Buenos Aires opera paciente em Córdoba à distância",
-   "resumo": "A Argentina fez sua primeira telecirurgia robótica urológica: de Buenos Aires, o cirurgião Vipul Patel removeu a próstata de um paciente com câncer internado num sanatório de Córdoba. O procedimento foi apresentado a cerca de 1.200 especialistas num congresso mundial.",
-   "categoria": "tecnologia",
-   "regiao": "Córdoba",
-   "data": "2026-12-16",
-   "fonte": "La Nación (Argentina)",
-   "url": "https://www.lanacion.com.ar/sociedad/opero-desde-buenos-aires-a-un-paciente-en-cordoba-asi-fue-la-primera-telecirugia-robotica-urologica-nid15122026/",
-   "pais": "Argentina",
-   "lat": -31.42,
-   "lon": -64.18,
-   "i18n": {
-    "es": {
-     "titulo": "Un cirujano en Buenos Aires opera a distancia a un paciente en Córdoba",
-     "resumo": "Argentina realizó su primera telecirugía robótica urológica: desde Buenos Aires, el cirujano Vipul Patel extirpó la próstata de un paciente con cáncer internado en un sanatorio de Córdoba. El procedimiento se presentó a unos 1.200 especialistas en un congreso mundial.",
-     "regiao": "Córdoba",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Surgeon in Buenos Aires operates on a patient in Córdoba remotely",
-     "resumo": "Argentina has performed its first robotic urological telesurgery: from Buenos Aires, surgeon Vipul Patel removed the prostate of a cancer patient at a hospital in Córdoba. The procedure was shown to about 1,200 specialists at a world congress.",
-     "regiao": "Córdoba",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/sociedad-43o-congreso-mundial-de-endourologia-y-JC2DR53NNBBTHPHKXBAOMFQ6VU.jpg?auth=f424fa71e5584880808b32bba792548c4f21110b00b10673cb3066c54a1d2ff4&width=1200&height=675&quality=85&smart=true",
-   "credito": "Foto: Ricardo Pristupluk/La Nación"
-  },
-  {
-   "id": "nova-especie-musaranho-colorado",
-   "titulo": "Nova espécie de musaranho é o 1º mamífero terrestre descoberto nos EUA em quase 90 anos",
-   "resumo": "Pesquisadores da Universidade do Colorado descreveram o Sorex miipuvuchi, um musaranho que vive a mais de 2.300 metros nas montanhas San Juan. O nome vem da palavra ute para 'pequenino'.",
-   "categoria": "animais",
-   "regiao": "Colorado",
-   "data": "2026-12-15",
-   "fonte": "New Atlas",
-   "url": "https://newatlas.com/biology/first-us-land-mammal/",
-   "pais": "Estados Unidos",
-   "lat": 37.8,
-   "lon": -107.6,
-   "i18n": {
-    "es": {
-     "titulo": "Una nueva especie de musaraña es el 1.er mamífero terrestre descubierto en EE. UU. en casi 90 años",
-     "resumo": "Investigadores de la Universidad de Colorado describieron Sorex miipuvuchi, una musaraña que vive a más de 2.300 metros en las montañas San Juan. Su nombre viene de la palabra ute para 'pequeñito'.",
-     "regiao": "Colorado",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "New shrew is the first new US land mammal in nearly 90 years",
-     "resumo": "University of Colorado researchers described Sorex miipuvuchi, a shrew living above 2,300 metres in the San Juan Mountains. Its name comes from the Ute word for 'tiny'.",
-     "regiao": "Colorado",
-     "pais": "USA"
-    }
-   },
-   "img": "https://assets.newatlas.com/dims4/default/fb5ee38/2147483647/strip/true/crop/3730x1958+0+420/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F40%2F896baebf44e98c0e64f237a4fd34%2Flocally-endangered-bicolored-shrew-crocidura-depositphotos-195807298-xl.jpg&na.image_optimisation=0",
-   "credito": "Foto ilustrativa: Depositphotos"
-  },
-  {
-   "id": "hong-kong-viveiros-camarao-inteligentes",
-   "titulo": "Hong Kong transforma viveiros de camarão em áreas úmidas inteligentes contra enchentes",
-   "resumo": "Na reserva de Mai Po, viveiros tradicionais ganharam comportas e sensores inteligentes. Durante um supertufão em 2025, os tanques esvaziados absorveram a água da maré, ajudando a proteger mais de 5 mil casas próximas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Mai Po",
-   "data": "2026-12-16",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-   "pais": "Hong Kong",
-   "lat": 22.48,
-   "lon": 114.04,
-   "i18n": {
-    "es": {
-     "titulo": "Hong Kong convierte estanques de camarón en humedales inteligentes contra las inundaciones",
-     "resumo": "En la reserva de Mai Po, estanques tradicionales recibieron compuertas y sensores inteligentes. Durante un supertifón en 2025, los estanques vaciados absorbieron la marejada, ayudando a proteger más de 5.000 casas cercanas.",
-     "regiao": "Mai Po",
-     "pais": "Hong Kong"
-    },
-    "en": {
-     "titulo": "Hong Kong turns shrimp ponds into smart wetlands to curb flooding",
-     "resumo": "At the Mai Po reserve, traditional ponds have been fitted with smart sluice gates and sensors. During a 2025 super typhoon, the drained ponds absorbed storm surge water, helping protect more than 5,000 nearby homes.",
-     "regiao": "Mai Po",
-     "pais": "Hong Kong"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-1200x800.jpg",
-   "credito": "Foto: Caleb Choi/WWF-Hong Kong"
-  },
-  {
-   "id": "ferramentas-pedra-146-mil-anos-china",
-   "titulo": "Ferramentas de pedra de 146 mil anos mostram inovação de humanos antigos na China",
-   "resumo": "Cientistas do Field Museum e da Universidade de Shandong dataram em cerca de 146 mil anos ferramentas do sítio de Lingjing, 20 mil anos mais antigas do que se pensava. O resultado contesta a ideia de que os humanos do leste da Ásia eram tecnologicamente atrasados.",
-   "categoria": "ciencia",
-   "regiao": "Lingjing",
-   "data": "2026-12-16",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-   "pais": "China",
-   "lat": 34.07,
-   "lon": 113.7,
-   "i18n": {
-    "es": {
-     "titulo": "Herramientas de piedra de 146.000 años muestran la innovación de humanos antiguos en China",
-     "resumo": "Científicos del Field Museum y la Universidad de Shandong dataron en unos 146.000 años herramientas del sitio de Lingjing, 20.000 años más antiguas de lo que se creía. El resultado cuestiona la idea de que los humanos de Asia oriental estaban atrasados tecnológicamente.",
-     "regiao": "Lingjing",
-     "pais": "China"
-    },
-    "en": {
-     "titulo": "146,000-year-old stone tools show early human innovation in China",
-     "resumo": "Scientists from the Field Museum and Shandong University dated tools from the Lingjing site to about 146,000 years ago, 20,000 years older than thought. The result challenges the idea that early East Asian humans lagged behind technologically.",
-     "regiao": "Lingjing",
-     "pais": "China"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
-   "credito": "Foto: Zhanyang Li"
-  },
-  {
-   "id": "etiopia-menos-conflito-elefantes",
-   "titulo": "Torres e lanternas reduzem conflitos entre pessoas e elefantes na Etiópia",
-   "resumo": "No parque nacional de Chebera-Churchura, torres de vigia, lanternas e buzinas de alerta ajudaram a evitar encontros perigosos: não há mortes de pessoas desde 2023, as perdas de plantações caíram 40% e menos elefantes são mortos.",
-   "categoria": "animais",
-   "regiao": "Chebera-Churchura",
-   "data": "2026-12-16",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
-   "pais": "Etiópia",
-   "lat": 7.05,
-   "lon": 36.75,
-   "i18n": {
-    "es": {
-     "titulo": "Torres y linternas reducen los conflictos entre personas y elefantes en Etiopía",
-     "resumo": "En el parque nacional de Chebera-Churchura, torres de vigilancia, linternas y bocinas de alerta ayudaron a evitar encuentros peligrosos: no hay muertes de personas desde 2023, las pérdidas de cultivos cayeron un 40% y se matan menos elefantes.",
-     "regiao": "Chebera-Churchura",
-     "pais": "Etiopía"
-    },
-    "en": {
-     "titulo": "Watchtowers and flashlights ease human-elephant conflict in Ethiopia",
-     "resumo": "In Chebera-Churchura National Park, watchtowers, flashlights and warning horns have helped prevent dangerous encounters: no human deaths since 2023, crop losses down 40% and fewer elephants killed.",
-     "regiao": "Chebera-Churchura",
-     "pais": "Ethiopia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-1200x800.jpg",
-   "credito": "Foto: Berihun Tadele"
-  },
-  {
-   "id": "barco-de-lixo-marinho-hobart-sydney",
-   "titulo": "Australiano navega 1.000 km num barco feito de lixo do mar",
-   "resumo": "Samuel McLennan construiu o barco 'Heart' com boias, canos e cordas recolhidos do oceano e navegou de Hobart a Sydney. No caminho, organizou 250 mutirões de limpeza em 140 paradas e conversou com mais de 45 escolas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Hobart–Sydney",
-   "data": "2026-12-17",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032",
-   "pais": "Austrália",
-   "lat": -33.86,
-   "lon": 151.21,
-   "i18n": {
-    "es": {
-     "titulo": "Un australiano navega 1.000 km en un barco hecho con basura del mar",
-     "resumo": "Samuel McLennan construyó el barco 'Heart' con boyas, tubos y cuerdas recogidos del océano y navegó de Hobart a Sídney. En el camino organizó 250 limpiezas costeras en 140 paradas y habló con más de 45 escuelas.",
-     "regiao": "Hobart–Sídney",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Australian sails 1,000 km in a boat made of ocean rubbish",
-     "resumo": "Samuel McLennan built the boat 'Heart' from buoys, pipes and ropes pulled from the sea and sailed it from Hobart to Sydney. Along the way he ran 250 coastal clean-ups at 140 stops and visited more than 45 schools.",
-     "regiao": "Hobart–Sydney",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/0fa957103eb450cd4bbd299dec7ddb84?impolicy=wcms_watermark_news&cropH=1009&cropW=1794&xPos=198&yPos=356&width=862&height=485&imformat=generic",
-   "credito": "Foto: ABC News/Declan Bowring"
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_inshot-20261216-171826795-68449175.jpg",
+   "credito": "Foto: Divulgação/PMDF"
   }
  ]
 }
