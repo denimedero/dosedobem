@@ -1,382 +1,353 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "noticias": [
   {
-   "id": "vacina-vsr-gestantes-um-ano",
-   "titulo": "Vacina de gestantes contra o VSR reduz em 44% os casos graves em bebês",
-   "resumo": "No primeiro ano da vacinação de grávidas contra o vírus sincicial respiratório no SUS, mais de 2,1 milhões de doses foram aplicadas. Os casos graves da doença em bebês com menos de 6 meses caíram 44,2% e as mortes, 38,6%, segundo o Ministério da Saúde.",
+   "id": "implante-toxoplasmose-ocular-premio",
+   "titulo": "Implante menor que um grão de arroz contra toxoplasmose ocular vence prêmio nacional",
+   "resumo": "Criado por pesquisadores da USP, UFMG e Funed, o implante biodegradável libera antibiótico dentro do olho por 3 a 6 meses e pode substituir semanas de remédios por via oral. A invenção venceu a etapa nacional do Prêmio Finep de Inovação 2026. Num primeiro teste com 5 pacientes, três melhoraram e dois ficaram estáveis.",
    "categoria": "saude",
-   "regiao": "Nacional",
-   "data": "2026-12-17",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr",
-   "pais": "Brasil",
-   "destaque": true,
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "La vacuna para embarazadas contra el VRS reduce un 44% los casos graves en bebés",
-     "resumo": "En el primer año de vacunación de embarazadas contra el virus respiratorio sincitial en el sistema público de salud de Brasil se aplicaron más de 2,1 millones de dosis. Los casos graves en bebés menores de 6 meses cayeron un 44,2% y las muertes un 38,6%, según el Ministerio de Salud.",
-     "regiao": "Nacional",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Maternal RSV vaccine cuts severe cases in babies by 44% in Brazil",
-     "resumo": "In the first year of vaccinating pregnant women against respiratory syncytial virus in Brazil's public health system, more than 2.1 million doses were given. Severe cases in babies under 6 months fell 44.2% and deaths 38.6%, according to the Health Ministry.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr/vaciancao-de-gravidas.jpg/@@images/6d8531ee-8f0f-43c4-94a2-990fa576605f.jpeg",
-   "credito": "Foto: Matheus Damascena/MS"
-  },
-  {
-   "id": "malaria-menor-nivel-47-anos",
-   "titulo": "Casos de malária no Brasil caem ao menor nível em 47 anos",
-   "resumo": "O país registrou cerca de 118 mil casos em 2025, 15% menos que no ano anterior, e 2026 pode fechar abaixo de 100 mil. Entre indígenas, a queda foi de 34% desde 2023. A meta é eliminar a doença até 2035.",
-   "categoria": "saude",
-   "regiao": "Amazônia",
-   "data": "2026-12-17",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao",
-   "pais": "Brasil",
-   "lat": -0.13,
-   "lon": -67.09,
-   "i18n": {
-    "es": {
-     "titulo": "Los casos de malaria en Brasil bajan a su nivel más bajo en 47 años",
-     "resumo": "El país registró unos 118.000 casos en 2025, un 15% menos que el año anterior, y 2026 podría cerrar por debajo de 100.000. Entre los indígenas, la caída fue del 34% desde 2023. La meta es eliminar la enfermedad para 2035.",
-     "regiao": "Amazonía",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Malaria cases in Brazil fall to a 47-year low",
-     "resumo": "Brazil recorded about 118,000 cases in 2025, 15% fewer than the year before, and 2026 may end below 100,000. Among Indigenous people, cases have fallen 34% since 2023. The goal is to eliminate the disease by 2035.",
-     "regiao": "Amazon",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao/projeto-apoiadores-e-os-desafios-para-eliminar-a-malaria.jpg/@@images/e666969e-8288-49b4-b0d2-f01b6d31a101.jpeg",
-   "credito": "Foto: Zeca Miranda/MS"
-  },
-  {
-   "id": "fundacao-casa-medalhas-biologia",
-   "titulo": "Adolescentes da Fundação Casa ganham 22 medalhas em olimpíada de biologia",
-   "resumo": "Um projeto de estudantes da USP preparou 362 jovens em medida socioeducativa para a Olimpíada Brasileira de Biologia Sintética. Eles conquistaram 5 ouros, 13 pratas e 4 bronzes, e dois medalhistas vão ganhar bolsas para treinar com a equipe da USP.",
-   "categoria": "sociedade",
-   "regiao": "Diadema (SP)",
-   "data": "2026-12-16",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/diversidade/adolescentes-da-fundacao-casa-conquistam-medalhas-em-olimpiada-de-biologia-sintetica/",
-   "pais": "Brasil",
-   "lat": -23.69,
-   "lon": -46.62,
-   "i18n": {
-    "es": {
-     "titulo": "Adolescentes de centros socioeducativos ganan 22 medallas en una olimpiada de biología",
-     "resumo": "Un proyecto de estudiantes de la USP preparó a 362 jóvenes en medidas socioeducativas para la Olimpiada Brasileña de Biología Sintética. Obtuvieron 5 oros, 13 platas y 4 bronces, y dos medallistas recibirán becas para formarse con el equipo de la USP.",
-     "regiao": "Diadema (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Teens in juvenile detention win 22 medals in a biology olympiad",
-     "resumo": "A University of São Paulo student project trained 362 young people serving socio-educational measures for Brazil's Synthetic Biology Olympiad. They won 5 golds, 13 silvers and 4 bronzes, and two medallists will get scholarships to train with the USP team.",
-     "regiao": "Diadema (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_fundacaocasa.jpg",
-   "credito": "Foto: Fundação Casa"
-  },
-  {
-   "id": "lupulo-clima-tropical-usp",
-   "titulo": "Lúpulo cultivado na USP mostra que a planta pode crescer no clima tropical",
-   "resumo": "O Brasil importa cerca de 99% do lúpulo que usa. No campus de Ribeirão Preto, pesquisadores cultivaram duas variedades que se desenvolveram bem e produziram flores com 55 substâncias nos óleos essenciais, um passo para a produção nacional.",
-   "categoria": "ciencia",
    "regiao": "Ribeirão Preto (SP)",
-   "data": "2026-12-17",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/campus-ribeirao-preto/lupulo-cultivado-na-usp-revela-potencial-de-producao-em-clima-tropical/",
-   "pais": "Brasil",
-   "lat": -21.16,
-   "lon": -47.86,
-   "i18n": {
-    "es": {
-     "titulo": "El lúpulo cultivado en la USP muestra que la planta puede crecer en clima tropical",
-     "resumo": "Brasil importa cerca del 99% del lúpulo que usa. En el campus de Ribeirão Preto, investigadores cultivaron dos variedades que se desarrollaron bien y produjeron flores con 55 sustancias en sus aceites esenciales, un paso hacia la producción nacional.",
-     "regiao": "Ribeirão Preto (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Hops grown at USP show the plant can thrive in a tropical climate",
-     "resumo": "Brazil imports about 99% of its hops. At the Ribeirão Preto campus, researchers grew two varieties that developed well and produced cones with 55 compounds in their essential oils, a step towards domestic production.",
-     "regiao": "Ribeirão Preto (SP)",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/11/20261124_destacada.jpg",
-   "credito": "Foto: wirestock/Magnific"
-  },
-  {
-   "id": "cancer-mama-sem-cirurgia-ensaio",
-   "titulo": "Mulheres com câncer de mama inicial podem evitar cirurgia, aponta ensaio",
-   "resumo": "Num ensaio liderado no Japão com 327 pacientes com câncer de mama HER2 positivo, cerca de 60% não tinham mais tumor detectável após o tratamento e dispensaram a cirurgia. Três anos depois, 99% estavam vivas e sem metástases; os resultados ainda são preliminares.",
-   "categoria": "saude",
-   "regiao": "Gunma",
-   "data": "2026-12-16",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/16/algunas-mujeres-con-cancer-de-mama-en-fase-inicial-podrian-evitar-la-cirugia-segun-un-ensayo-clinico/",
-   "pais": "Japão",
-   "destaque": true,
-   "lat": 36.39,
-   "lon": 139.06,
-   "i18n": {
-    "es": {
-     "titulo": "Mujeres con cáncer de mama inicial podrían evitar la cirugía, según un ensayo",
-     "resumo": "En un ensayo liderado en Japón con 327 pacientes con cáncer de mama HER2 positivo, cerca del 60% ya no tenía tumor detectable tras el tratamiento y evitó la cirugía. Tres años después, el 99% seguía viva y sin metástasis; los resultados aún son preliminares.",
-     "regiao": "Gunma",
-     "pais": "Japón"
-    },
-    "en": {
-     "titulo": "Some women with early breast cancer may be able to skip surgery, trial finds",
-     "resumo": "In a Japan-led trial of 327 patients with HER2-positive breast cancer, about 60% had no detectable tumour after treatment and skipped surgery. Three years on, 99% were alive and free of metastasis; the results are still preliminary.",
-     "regiao": "Gunma",
-     "pais": "Japan"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/ULR37JIAO5EVTFQC2ZFMUMPKDY.jpg?auth=ccc4e62fa9a2deedfe5c98c3368056c9f32d6238a05bf1f1b8ebac644f99bf10&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa: Infobae"
-  },
-  {
-   "id": "indonesia-justica-turfeiras",
-   "titulo": "Moradores da Indonésia vencem ação histórica contra incêndios em turfeiras",
-   "resumo": "A Suprema Corte da Indonésia mandou três fornecedoras de celulose protegerem e restaurarem turfeiras em Sumatra do Sul e as responsabilizou pelos danos da fumaça. A ação foi movida por 11 moradores e pelo Greenpeace, e a decisão permite o monitoramento por ONGs.",
-   "categoria": "meio-ambiente",
-   "regiao": "Sumatra do Sul",
    "data": "2026-12-18",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-   "pais": "Indonésia",
-   "lat": -3.0,
-   "lon": 104.75,
-   "i18n": {
-    "es": {
-     "titulo": "Vecinos de Indonesia ganan un caso histórico contra los incendios de turberas",
-     "resumo": "La Corte Suprema de Indonesia ordenó a tres proveedoras de celulosa proteger y restaurar turberas en Sumatra Meridional y las responsabilizó por los daños del humo. El caso lo presentaron 11 vecinos y Greenpeace, y el fallo permite el monitoreo por ONG.",
-     "regiao": "Sumatra Meridional",
-     "pais": "Indonesia"
-    },
-    "en": {
-     "titulo": "Indonesian residents win landmark ruling over haze-causing peat fires",
-     "resumo": "Indonesia's Supreme Court ordered three pulpwood suppliers to protect and restore peatlands in South Sumatra and held them liable for haze damage. The case was brought by 11 residents and Greenpeace, and the ruling allows NGO monitoring.",
-     "regiao": "South Sumatra",
-     "pais": "Indonesia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2024/09/09115238/GP0SU2675_Medium-res-1200px.jpg",
-   "credito": "Foto: Abriansyah Liberto/Greenpeace"
-  },
-  {
-   "id": "ambulancia-moto-karachi-animais",
-   "titulo": "Ambulância de moto de um homem só já salvou mais de 500 animais no Paquistão",
-   "resumo": "Desde 2019, Syed Faisal atende chamados 24 horas por dia em Karachi com sua moto-ambulância, resgatando cães de rua, aves, cobras e mangustos feridos. O tratamento é pago com doações reunidas pela comunidade.",
-   "categoria": "animais",
-   "regiao": "Karachi",
-   "data": "2026-12-16",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
-   "pais": "Paquistão",
-   "lat": 24.86,
-   "lon": 67.01,
-   "i18n": {
-    "es": {
-     "titulo": "Una ambulancia en moto de un solo hombre ya salvó a más de 500 animales en Pakistán",
-     "resumo": "Desde 2019, Syed Faisal atiende llamadas las 24 horas en Karachi con su moto-ambulancia, rescatando perros callejeros, aves, serpientes y mangostas heridos. El tratamiento se paga con donaciones reunidas por la comunidad.",
-     "regiao": "Karachi",
-     "pais": "Pakistán"
-    },
-    "en": {
-     "titulo": "One-man motorcycle ambulance has saved more than 500 animals in Pakistan",
-     "resumo": "Since 2019, Syed Faisal has answered calls around the clock in Karachi on his motorcycle ambulance, rescuing injured stray dogs, birds, snakes and mongooses. Treatment is paid for with donations pooled by the community.",
-     "regiao": "Karachi",
-     "pais": "Pakistan"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11162830/Syed-Faisal-holds-a-rescued-dog-in-Karachi.-Photo-courtesy-of-Syed-Faisal-_-One-Man-Ambulance-1200x800.jpeg",
-   "credito": "Foto: Syed Faisal/One Man Ambulance"
-  },
-  {
-   "id": "oms-big-catch-up-vacinas",
-   "titulo": "Mutirão global de vacinação aplica 159 milhões de doses atrasadas",
-   "resumo": "A campanha Big Catch-Up, lançada pela OMS e parceiros em 2023 para recuperar a vacinação infantil perdida na pandemia, aplicou cerca de 159 milhões de doses de reforço atrasadas em 36 países, de um total de 236 milhões de doses.",
-   "categoria": "saude",
-   "regiao": "36 países",
-   "data": "2026-12-17",
-   "fonte": "OMS",
-   "url": "https://www.who.int/publications/i/item/9789240127050",
-   "pais": "Mundo",
-   "i18n": {
-    "es": {
-     "titulo": "Una campaña mundial de vacunación aplica 159 millones de dosis atrasadas",
-     "resumo": "La campaña Big Catch-Up, lanzada por la OMS y sus socios en 2023 para recuperar la vacunación infantil perdida en la pandemia, aplicó unos 159 millones de dosis atrasadas en 36 países, de un total de 236 millones de dosis.",
-     "regiao": "36 países",
-     "pais": "Mundo"
-    },
-    "en": {
-     "titulo": "Global catch-up drive delivers 159 million missed vaccine doses",
-     "resumo": "The Big Catch-Up, launched by WHO and partners in 2023 to recover childhood vaccinations lost during the pandemic, delivered an estimated 159 million catch-up doses in 36 countries, out of 236 million doses in total.",
-     "regiao": "36 countries",
-     "pais": "World"
-    }
-   },
-   "img": "https://iris.who.int/server/api/core/bitstreams/52a043ad-f971-405c-894e-685a9a46cfa1/content",
-   "credito": "Imagem: OMS"
-  },
-  {
-   "id": "bacteria-artica-luz-carbono",
-   "titulo": "Nova bactéria do Ártico combina estratégias de plantas e animais",
-   "resumo": "Pesquisadores da Universidade Concordia descreveram a Porticoccus arcticus, bactéria do Mar de Beaufort que usa luz solar e transforma acetona e CO2 em matéria para crescer. Em algumas amostras, ela chegou a 9% das bactérias detectadas.",
-   "categoria": "ciencia",
-   "regiao": "Mar de Beaufort",
-   "data": "2026-12-17",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "pais": "Canadá",
-   "lat": 72.0,
-   "lon": -140.0,
-   "i18n": {
-    "es": {
-     "titulo": "Una nueva bacteria del Ártico combina estrategias de plantas y animales",
-     "resumo": "Investigadores de la Universidad Concordia describieron Porticoccus arcticus, una bacteria del mar de Beaufort que aprovecha la luz solar y transforma acetona y CO2 en materia para crecer. En algunas muestras llegó al 9% de las bacterias detectadas.",
-     "regiao": "Mar de Beaufort",
-     "pais": "Canadá"
-    },
-    "en": {
-     "titulo": "New Arctic bacterium mixes plant and animal strategies",
-     "resumo": "Concordia University researchers described Porticoccus arcticus, a Beaufort Sea bacterium that harvests sunlight and turns acetone and CO2 into biomass. In some samples it made up 9% of the bacteria detected.",
-     "regiao": "Beaufort Sea",
-     "pais": "Canada"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/plant-animal-ocean-microbe.webp",
-   "credito": "Ilustração gerada por IA: ScienceDaily"
-  },
-  {
-   "id": "borneo-aves-regeneracao-natural",
-   "titulo": "Em Bornéu, aves voltam mais quando a floresta se regenera sozinha",
-   "resumo": "Um estudo com 20 anos de registros de 171 espécies de aves em Sabah mostrou que trechos de floresta explorada deixados para se regenerar naturalmente recuperaram quase os níveis da mata primária, um sinal de esperança para florestas degradadas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Sabah, Bornéu",
-   "data": "2026-12-17",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
-   "pais": "Malásia",
-   "lat": 5.0,
-   "lon": 117.8,
-   "i18n": {
-    "es": {
-     "titulo": "En Borneo, las aves vuelven más cuando el bosque se regenera solo",
-     "resumo": "Un estudio con 20 años de registros de 171 especies de aves en Sabah mostró que zonas de bosque talado que se dejaron regenerar naturalmente recuperaron casi los niveles del bosque primario, una señal de esperanza para los bosques degradados.",
-     "regiao": "Sabah, Borneo",
-     "pais": "Malasia"
-    },
-    "en": {
-     "titulo": "In Borneo, birds bounce back when logged forest regrows on its own",
-     "resumo": "A study using 20 years of records for 171 bird species in Sabah found that logged forest left to regenerate naturally recovered to near primary-forest bird levels, a hopeful sign for degraded forests.",
-     "regiao": "Sabah, Borneo",
-     "pais": "Malaysia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-1200x800.jpg",
-   "credito": "Foto: Daniel Field"
-  },
-  {
-   "id": "ia-fiocruz-antecipa-surtos",
-   "titulo": "Inteligência artificial da Fiocruz antecipa surtos antes que virem crise",
-   "resumo": "O sistema de alerta ÆSOP, criado pela Fiocruz com a UFRJ, já detectou 86 ocorrências antes que se tornassem crises de saúde pública, e cerca de 90% das previsões de surtos respiratórios se confirmaram. A ferramenta deve cobrir 75% dos municípios brasileiros até o fim de 2026.",
-   "categoria": "saude",
-   "regiao": "Rio de Janeiro (RJ)",
-   "data": "2026-12-16",
-   "fonte": "CNN Brasil",
-   "url": "https://www.cnnbrasil.com.br/saude/ia-da-fiocruz-antecipa-surtos-e-pode-virar-exemplo-para-outros-paises/",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
    "pais": "Brasil",
-   "lat": -22.88,
-   "lon": -43.24,
+   "destaque": true,
+   "lat": -21.17,
+   "lon": -47.81,
    "i18n": {
     "es": {
-     "titulo": "Una inteligencia artificial de Fiocruz anticipa brotes antes de que se vuelvan crisis",
-     "resumo": "El sistema de alerta ÆSOP, creado por Fiocruz con la UFRJ, ya detectó 86 eventos antes de que se convirtieran en crisis de salud pública, y cerca del 90% de sus previsiones de brotes respiratorios se confirmaron. Debe cubrir el 75% de los municipios brasileños a fines de 2026.",
-     "regiao": "Río de Janeiro (RJ)",
+     "titulo": "Implante más pequeño que un grano de arroz contra la toxoplasmosis ocular gana premio nacional",
+     "resumo": "Creado por investigadores de la USP, la UFMG y Funed, el implante biodegradable libera antibiótico dentro del ojo durante 3 a 6 meses y puede sustituir semanas de pastillas. Ganó la etapa nacional del Premio Finep de Innovación 2026. En una primera prueba con 5 pacientes, tres mejoraron y dos se mantuvieron estables.",
+     "regiao": "Ribeirão Preto (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Fiocruz AI spots outbreaks before they become crises",
-     "resumo": "The ÆSOP early-warning system, built by Fiocruz and the Federal University of Rio de Janeiro, has flagged 86 events before they became public health crises, and about 90% of its respiratory outbreak forecasts were confirmed. It is set to cover 75% of Brazilian municipalities by the end of 2026.",
-     "regiao": "Rio de Janeiro (RJ)",
+     "titulo": "Rice-grain-sized implant for eye toxoplasmosis wins national innovation prize",
+     "resumo": "Developed by researchers at USP, UFMG and Funed, the biodegradable implant releases an antibiotic inside the eye for 3 to 6 months and could replace weeks of oral drugs. It won the national stage of Brazil's 2026 Finep Innovation Award. In a first test with 5 patients, three improved and two remained stable.",
+     "regiao": "Ribeirão Preto, SP",
      "pais": "Brazil"
     }
    },
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/diagnostico_covid_19_fiocruz_01.jpg?w=1200&h=630&crop=1",
-   "credito": "Foto: Itamar Crispim/Fiocruz"
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261219_00_premio_finep_inovacao.jpg",
+   "credito": "Brenda Paixão/Ascom MCTI"
   },
   {
-   "id": "professores-mg-ouro-olimpiada-matematica",
-   "titulo": "Três professores de Minas ganham ouro em olimpíada nacional de matemática",
-   "resumo": "Entre 4.570 educadores, três professores mineiros conquistaram medalha de ouro na Olimpíada de Professores de Matemática da Educação Básica. Na escola de um deles, a nota de matemática no Saeb subiu cerca de 19%. O prêmio inclui uma viagem a Xangai.",
-   "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-16",
+   "id": "primeiro-pinguim-nordeste-joao-pessoa",
+   "titulo": "Nasce em João Pessoa o primeiro pinguim do Nordeste",
+   "resumo": "Um filhote de pinguim-de-magalhães saiu do ovo no dia 16 num aquário da capital paraibana, com a área de incubação mantida a cerca de 16 °C. Os exames não mostraram problemas e o filhote, que nasceu quase sem penas, passa bem.",
+   "categoria": "animais",
+   "regiao": "João Pessoa (PB)",
+   "data": "2026-12-18",
    "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2026/12/7555729-professores-de-mg-conquistam-ouro-em-olimpiada-nacional-de-matematica.html",
+   "url": "https://www.em.com.br/nacional/2026/12/7556656-nasce-primeiro-pinguim-no-nordeste.html",
    "pais": "Brasil",
-   "lat": -19.92,
-   "lon": -43.94,
+   "lat": -7.12,
+   "lon": -34.86,
    "i18n": {
     "es": {
-     "titulo": "Tres docentes de Minas Gerais ganan oro en una olimpiada nacional de matemáticas",
-     "resumo": "Entre 4.570 educadores, tres profesores de Minas Gerais obtuvieron medalla de oro en la Olimpiada de Profesores de Matemáticas de Educación Básica. En la escuela de uno de ellos, la nota de matemáticas en la evaluación nacional subió cerca de un 19%. El premio incluye un viaje a Shanghái.",
-     "regiao": "Belo Horizonte (MG)",
+     "titulo": "Nace en João Pessoa el primer pingüino del Nordeste de Brasil",
+     "resumo": "Una cría de pingüino de Magallanes salió del huevo el día 16 en un acuario de la capital de Paraíba, con la zona de incubación a unos 16 °C. Los exámenes no mostraron problemas y la cría, que nació casi sin plumas, está bien.",
+     "regiao": "João Pessoa (PB)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Three Minas Gerais teachers win gold in a national maths olympiad",
-     "resumo": "Out of 4,570 educators, three teachers from Minas Gerais won gold in Brazil's Mathematics Olympiad for basic-education teachers. At one of their schools, national maths test scores rose about 19%. The prize includes a trip to Shanghai.",
-     "regiao": "Belo Horizonte (MG)",
+     "titulo": "First penguin born in Brazil's Northeast hatches in João Pessoa",
+     "resumo": "A Magellanic penguin chick hatched on 16 December at an aquarium in the capital of Paraíba, where the incubation area is kept at about 16 °C. Check-ups found no problems and the nearly featherless chick is doing well.",
+     "regiao": "João Pessoa, PB",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/16/1000x1000/1_professores-sao-premiados-na-olimpiada-de-professores-de-matematica-68450931.jpeg",
-   "credito": "Foto: reprodução/redes sociais"
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/18/7556656-cb71f9a40f7a46abac18ef002ef296b1-68461237.jpg?20261218110706?20261218110706",
+   "credito": "TV Cabo Branco / reprodução"
   },
   {
-   "id": "filhote-capivara-resgatado-paranoa",
-   "titulo": "Filhote de capivara ferido é resgatado às margens do Lago Paranoá",
-   "resumo": "Alunos de uma academia perto do Lago Paranoá, em Brasília, viram um filhote de capivara machucado que tinha ficado para trás e chamaram a polícia ambiental. O animal foi levado ao Hospital de Fauna Silvestre para tratar a pata.",
-   "categoria": "animais",
+   "id": "enem-mix-redacao-ceara",
+   "titulo": "Concurso de redação premia 23 alunos da rede pública do Ceará",
+   "resumo": "Cerca de 62 mil estudantes escreveram sobre inteligência artificial na educação. A vencedora estadual, Ana Luiza, de 18 anos, de uma escola de Tauá, tirou nota máxima e quer cursar medicina. Os premiados ganharam celulares, notebooks e livros.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-18",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/18/concurso-enem-mix-de-redacao-premia-estudantes-da-rede-publica.html",
+   "pais": "Brasil",
+   "lat": -3.73,
+   "lon": -38.53,
+   "i18n": {
+    "es": {
+     "titulo": "Concurso de redacción premia a 23 alumnos de escuelas públicas de Ceará",
+     "resumo": "Unos 62 mil estudiantes escribieron sobre inteligencia artificial en la educación. La ganadora estatal, Ana Luiza, de 18 años, de una escuela de Tauá, obtuvo la nota máxima y quiere estudiar medicina. Los premiados recibieron celulares, portátiles y libros.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Essay contest rewards 23 public-school students in Ceará",
+     "resumo": "About 62,000 students wrote about artificial intelligence in education. The state winner, 18-year-old Ana Luiza from a school in Tauá, got a perfect score and hopes to study medicine. Winners received phones, laptops and books.",
+     "regiao": "Fortaleza, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1__concurso_redacao_enem__36-43369486.jpg",
+   "credito": "Samuel Setubal"
+  },
+  {
+   "id": "espacos-calma-autismo-fortaleza",
+   "titulo": "Fortaleza ganha salas de acolhimento sensorial para pessoas autistas",
+   "resumo": "Dois shoppings da cidade abriram espaços gratuitos e sem agendamento para pessoas autistas e neurodivergentes em crise sensorial, com capacidade para até quatro pessoas. A iniciativa faz parte do plano Fortaleza Inclusiva, em parceria com a prefeitura.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-18",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/18/shoppings-de-fortaleza-inauguram-espacos-de-acolhimento-sensorial.html",
+   "pais": "Brasil",
+   "lat": -3.75,
+   "lon": -38.49,
+   "i18n": {
+    "es": {
+     "titulo": "Fortaleza estrena salas de calma sensorial para personas autistas",
+     "resumo": "Dos centros comerciales de la ciudad abrieron espacios gratuitos y sin reserva para personas autistas y neurodivergentes en crisis sensorial, con capacidad para hasta cuatro personas. Forma parte del plan Fortaleza Inclusiva, con la alcaldía.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Fortaleza opens sensory calm rooms for autistic people",
+     "resumo": "Two shopping centres in the city opened free, walk-in spaces for autistic and neurodivergent people in sensory overload, holding up to four people at a time. They are part of the city's Inclusive Fortaleza plan.",
+     "regiao": "Fortaleza, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1_whatsapp_image_2026_12_17_at_17_42_11-43364654.jpeg",
+   "credito": "Divulgação/RioMar Fortaleza"
+  },
+  {
+   "id": "lbv-natal-2-mil-familias-df",
+   "titulo": "Ação de Natal leva 36 toneladas de alimentos a 2 mil famílias no DF",
+   "resumo": "A Caravana Solidária de Natal da LBV distribui cestas de 18 kg a famílias do Distrito Federal e do Entorno, com ajuda de CRAS e ONGs locais. Só no dia do evento, cerca de 700 cestas foram entregues; as entregas seguem até 23 de dezembro.",
+   "categoria": "sociedade",
    "regiao": "Brasília (DF)",
-   "data": "2026-12-16",
+   "data": "2026-12-18",
    "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555637-video-filhote-de-capivara-e-resgatado-nas-margens-do-lago-paranoa.html",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555991-acao-de-natal-da-lbv-leva-alimentos-a-2-mil-familias-do-df-e-entorno.html",
    "pais": "Brasil",
    "lat": -15.8,
-   "lon": -47.83,
+   "lon": -47.89,
    "i18n": {
     "es": {
-     "titulo": "Rescatan a una cría de capibara herida a orillas del lago Paranoá",
-     "resumo": "Alumnos de un gimnasio cerca del lago Paranoá, en Brasilia, vieron a una cría de capibara herida que se había quedado atrás y llamaron a la policía ambiental. El animal fue llevado al hospital de fauna silvestre para tratar su pata.",
+     "titulo": "Acción navideña lleva 36 toneladas de alimentos a 2 mil familias en Brasilia",
+     "resumo": "La Caravana Solidaria de Navidad de la LBV reparte canastas de 18 kg a familias del Distrito Federal y alrededores, con ayuda de centros sociales y ONG. Solo el día del evento se entregaron unas 700; el reparto sigue hasta el 23 de diciembre.",
      "regiao": "Brasilia (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Injured capybara pup is rescued on the shores of Lake Paranoá",
-     "resumo": "Gym-goers near Lake Paranoá in Brasília spotted an injured capybara pup left behind by its group and called the environmental police. The animal was taken to the wildlife hospital to treat its paw.",
-     "regiao": "Brasília (DF)",
+     "titulo": "Christmas drive brings 36 tonnes of food to 2,000 families around Brasília",
+     "resumo": "The LBV charity's Christmas caravan is handing out 18 kg food baskets to families in the Federal District and nearby towns, with help from social centres and NGOs. About 700 baskets went out on the first day; deliveries continue until 23 December.",
+     "regiao": "Brasília, DF",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/16/675x450/1_inshot-20261216-171826795-68449175.jpg",
-   "credito": "Foto: Divulgação/PMDF"
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/17/675x450/1_dsc-5695-68453978.jpg",
+   "credito": "Carlos Vieira"
+  },
+  {
+   "id": "wifi-brasil-2845-municipios",
+   "titulo": "Internet gratuita via satélite já chega a 2.845 municípios",
+   "resumo": "O programa Wi-Fi Brasil soma cerca de 23,8 mil pontos de conexão em comunidades remotas de todos os estados. Numa aldeia de Mato Grosso, a conexão ajudou a atender uma emergência de saúde enquanto o paciente esperava remoção.",
+   "categoria": "tecnologia",
+   "regiao": "Todo o país",
+   "data": "2026-12-17",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas",
+   "pais": "Brasil",
+   "lat": -12.6,
+   "lon": -55.7,
+   "i18n": {
+    "es": {
+     "titulo": "Internet satelital gratuita ya llega a 2.845 municipios de Brasil",
+     "resumo": "El programa Wi-Fi Brasil suma unos 23,8 mil puntos de conexión en comunidades remotas de todos los estados. En una aldea indígena de Mato Grosso, la conexión ayudó a atender una emergencia de salud mientras el paciente esperaba traslado.",
+     "regiao": "Todo el país",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Free satellite internet now reaches 2,845 Brazilian towns",
+     "resumo": "Brazil's Wi-Fi Brasil programme has about 23,800 connection points in remote communities across every state. In an Indigenous village in Mato Grosso, the link helped handle a health emergency while the patient waited for transport.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas/@@download/image/wifi.jpeg",
+   "credito": "Layo Stambassi/MCom"
+  },
+  {
+   "id": "lenacapavir-aprovado-argentina",
+   "titulo": "Argentina aprova injeção semestral que previne o HIV",
+   "resumo": "A agência reguladora argentina registrou o lenacapavir, aplicado duas vezes por ano em pessoas sem HIV, que será produzido por um laboratório nacional. Nos estudos de fase 3, a proteção relatada chegou perto de 100% em mulheres jovens. Não é vacina nem cura, mas amplia as opções de prevenção.",
+   "categoria": "saude",
+   "regiao": "Argentina",
+   "data": "2026-12-17",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/ciencia/2026/12/17/nuevo-hito-en-la-prevencion-del-vih-anmat-autorizo-una-terapia-inyectable-para-personas-que-no-tienen-el-virus-y-ante-una-posible-exposicion/",
+   "pais": "Argentina",
+   "destaque": true,
+   "lat": -34.6,
+   "lon": -58.38,
+   "i18n": {
+    "es": {
+     "titulo": "Argentina aprueba una inyección semestral que previene el VIH",
+     "resumo": "La ANMAT registró el lenacapavir, que se aplica dos veces al año a personas sin VIH y será producido por un laboratorio nacional. En los estudios de fase 3, la protección informada fue cercana al 100% en mujeres jóvenes. No es vacuna ni cura, pero amplía las opciones de prevención.",
+     "regiao": "Argentina",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Argentina approves twice-yearly HIV prevention jab",
+     "resumo": "Argentina's regulator registered lenacapavir, given twice a year to people without HIV, to be made by a local laboratory. In phase 3 trials, reported protection was close to 100% in young women. It is neither a vaccine nor a cure, but it widens prevention options.",
+     "regiao": "Argentina",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/FA7FFU4C2VCCTHSAMRLJT5QNLA.png?auth=31e05ecf7c5633d2a3262f7d47a477cb4b73eaf3558625841743906f209fbaf6&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa (Unsplash)"
+  },
+  {
+   "id": "reforestarg-meio-milhao-arvores-patagonia",
+   "titulo": "Voluntários já plantaram mais de meio milhão de árvores nativas na Patagônia",
+   "resumo": "O projeto ReforestArg, criado em 2016 por um jovem ambientalista, reuniu mais de 750 voluntários para replantar encostas queimadas perto de Cholila com espécies como lenga, coihue e cipreste. Já são 536.693 árvores, e a equipe acompanha a sobrevivência das mudas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Patagônia",
+   "data": "2026-12-18",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/salud/el-ambientalista-que-ya-planto-mas-de-medio-millon-de-arboles-en-la-patagonia-nid18122026/",
+   "pais": "Argentina",
+   "lat": -42.5,
+   "lon": -71.45,
+   "i18n": {
+    "es": {
+     "titulo": "Voluntarios ya plantaron más de medio millón de árboles nativos en la Patagonia",
+     "resumo": "ReforestArg, creado en 2016 por un joven ambientalista, reunió a más de 750 voluntarios para replantar laderas quemadas cerca de Cholila con lenga, coihue y ciprés. Ya suman 536.693 árboles y el equipo controla la supervivencia de los plantines.",
+     "regiao": "Patagonia",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Volunteers have planted over half a million native trees in Patagonia",
+     "resumo": "ReforestArg, started in 2016 by a young environmentalist, has brought together more than 750 volunteers to replant burned slopes near Cholila with native lenga, coihue and cypress. The count stands at 536,693 trees, and the team tracks seedling survival.",
+     "regiao": "Patagonia",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/desde-su-creacion-reforestarg-ya-movilizo-a-mas-3ETSGJJV5ZFZRGEBDYFF57SZOM.jpg?auth=d71dc3c790d7be209f5ba0c63e54f8f791a4bdcc9870671c8dabecc49f49fd1e&width=1200&height=800&quality=70&smart=true",
+   "credito": "Gentileza ReforestArg"
+  },
+  {
+   "id": "cadela-gabby-adotada-adelaide",
+   "titulo": "Cadela resgatada desnutrida ganha um lar com bombeiro na Austrália",
+   "resumo": "Gabby pesava cerca de 6 kg a menos do que deveria quando foi resgatada com outros dez cães em Adelaide. Um bombeiro a conheceu no abrigo da RSPCA e a adotou; hoje ela melhora a cada dia e adora passear.",
+   "categoria": "animais",
+   "regiao": "Adelaide",
+   "data": "2026-12-19",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818",
+   "pais": "Austrália",
+   "lat": -34.93,
+   "lon": 138.6,
+   "i18n": {
+    "es": {
+     "titulo": "Perrita rescatada desnutrida encuentra hogar con un bombero en Australia",
+     "resumo": "Gabby pesaba unos 6 kg menos de lo debido cuando fue rescatada junto a otros diez perros en Adelaida. Un bombero la conoció en el refugio de la RSPCA y la adoptó; hoy mejora cada día y le encanta pasear.",
+     "regiao": "Adelaida",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Rescued underweight dog finds a home with an Adelaide firefighter",
+     "resumo": "Gabby was about 6 kg underweight when she was rescued with ten other dogs in Adelaide. A firefighter met her at the RSPCA shelter and adopted her; she is improving every day and loves her walks.",
+     "regiao": "Adelaide",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/5ebfd64571ec3aaca94052b11f079349?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Briana Fiore"
+  },
+  {
+   "id": "webb-primeiras-estrelas-hebe",
+   "titulo": "Webb encontra sinais das primeiras estrelas do Universo",
+   "resumo": "O telescópio James Webb reuniu indícios de que a galáxia Hebe, vista como era quando o Universo tinha cerca de 440 milhões de anos, abriga estrelas da primeira geração, que podem ter em média mais de 100 vezes a massa do Sol. Os resultados saíram em três artigos científicos.",
+   "categoria": "ciencia",
+   "regiao": "Espaço",
+   "data": "2026-12-18",
+   "fonte": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "pais": "Europa",
+   "i18n": {
+    "es": {
+     "titulo": "Webb halla señales de las primeras estrellas del Universo",
+     "resumo": "El telescopio James Webb reunió indicios de que la galaxia Hebe, vista cuando el Universo tenía unos 440 millones de años, alberga estrellas de la primera generación, que podrían superar en promedio las 100 masas solares. Los resultados se publicaron en tres artículos.",
+     "regiao": "Espacio",
+     "pais": "Europa"
+    },
+    "en": {
+     "titulo": "Webb finds signs of the Universe's very first stars",
+     "resumo": "The James Webb telescope has gathered evidence that the galaxy Hebe, seen when the Universe was about 440 million years old, hosts first-generation stars that may average more than 100 times the Sun's mass. The results appear in three scientific papers.",
+     "regiao": "Space",
+     "pais": "Europe"
+    }
+   },
+   "img": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__social_share/weic2623a.94be9160.jpg",
+   "credito": "NASA/ESA/CSA JWST"
+  },
+  {
+   "id": "lewisuchus-ancestral-dinossauros-la-rioja",
+   "titulo": "Cientistas argentinos acham o fóssil mais completo de um 'avô' dos dinossauros",
+   "resumo": "Pesquisadores do CONICET e da Fundação Azara descreveram o exemplar mais completo já encontrado de Lewisuchus admixtus, parente próximo dos dinossauros que viveu há cerca de 236 milhões de anos. O achado ajuda a entender como surgiram os dinossauros.",
+   "categoria": "ciencia",
+   "regiao": "La Rioja",
+   "data": "2026-12-16",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/16/como-era-el-abuelo-de-los-dinosaurios-cientificos-argentinos-hallaron-el-ejemplar-mas-completo-de-hace-236-millones-de-anos/",
+   "pais": "Argentina",
+   "lat": -29.41,
+   "lon": -66.86,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos argentinos hallan el fósil más completo de un 'abuelo' de los dinosaurios",
+     "resumo": "Investigadores del CONICET y la Fundación Azara describieron el ejemplar más completo hallado de Lewisuchus admixtus, pariente cercano de los dinosaurios que vivió hace unos 236 millones de años. El hallazgo ayuda a entender su origen.",
+     "regiao": "La Rioja",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Argentine scientists find most complete fossil of a dinosaur 'grandparent'",
+     "resumo": "Researchers from CONICET and the Azara Foundation described the most complete specimen yet of Lewisuchus admixtus, a close relative of dinosaurs that lived about 236 million years ago. The find helps explain how dinosaurs arose.",
+     "regiao": "La Rioja",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/6PDEA6JFENHBJHZS2HIHYFISKQ.jpeg?auth=2fdafc6efb003310ed8de1ea71770dfeb35cf8ea29c8d272f900b091a065fe79&smart=true&width=1200&height=630&quality=85",
+   "credito": "Gentileza Fundación Azara"
+  },
+  {
+   "id": "nova-especie-musaranho-colorado",
+   "titulo": "Nova espécie de mamífero é descrita nos EUA pela primeira vez em mais de 80 anos",
+   "resumo": "Pesquisadores da Universidade do Colorado identificaram o musaranho Sorex miipuvuchi, com menos de 8 cm. É o primeiro mamífero terrestre novo coletado na natureza no país em mais de oito décadas; só nove exemplares são conhecidos.",
+   "categoria": "animais",
+   "regiao": "Colorado",
+   "data": "2026-12-16",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/16/descubren-una-nueva-especie-de-mamifero-terrestre-en-estados-unidos-tras-mas-de-80-anos-mide-menos-de-ocho-centimetros/",
+   "pais": "Estados Unidos",
+   "lat": 39.0,
+   "lon": -105.5,
+   "i18n": {
+    "es": {
+     "titulo": "Describen la primera especie nueva de mamífero en EE.UU. en más de 80 años",
+     "resumo": "Investigadores de la Universidad de Colorado identificaron la musaraña Sorex miipuvuchi, de menos de 8 cm. Es el primer mamífero terrestre nuevo recolectado en la naturaleza en el país en más de ocho décadas; solo se conocen nueve ejemplares.",
+     "regiao": "Colorado",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "New US mammal species described for the first time in over 80 years",
+     "resumo": "University of Colorado researchers identified the shrew Sorex miipuvuchi, under 8 cm long. It is the first new wild-collected land mammal in the country in more than eight decades; only nine specimens are known.",
+     "regiao": "Colorado",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/Y2LDYCBYGJAPVDZXRBCCYDYDJE.png?auth=c7b311427e4060ff4777edc8fe23795b39694680c46abde26dd9b285494eadf1&smart=true&width=1200&height=630&quality=85",
+   "credito": "CU Boulder"
   }
  ]
 }
