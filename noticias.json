@@ -1,353 +1,355 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "noticias": [
   {
-   "id": "implante-toxoplasmose-ocular-premio",
-   "titulo": "Implante menor que um grão de arroz contra toxoplasmose ocular vence prêmio nacional",
-   "resumo": "Criado por pesquisadores da USP, UFMG e Funed, o implante biodegradável libera antibiótico dentro do olho por 3 a 6 meses e pode substituir semanas de remédios por via oral. A invenção venceu a etapa nacional do Prêmio Finep de Inovação 2026. Num primeiro teste com 5 pacientes, três melhoraram e dois ficaram estáveis.",
-   "categoria": "saude",
-   "regiao": "Ribeirão Preto (SP)",
-   "data": "2026-12-18",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
+   "id": "jovem-piaui-alimentos-espaco",
+   "titulo": "Jovem de 17 anos do Piauí cria empresa para cultivar alimentos no espaço",
+   "resumo": "Yandra Liz fundou a L.I.F.E., que já tem um protótipo de estufa hidropônica cultivando alface e planeja um teste na Estação Espacial Internacional. A startup recebeu até R$ 200 mil de uma fundação e entrou no catálogo da indústria espacial da Agência Espacial Brasileira.",
+   "categoria": "tecnologia",
+   "regiao": "Oeiras (PI)",
+   "data": "2026-12-19",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/ciencia/jovem-de-17-anos-do-piaui-cria-empresa-para-cultivar-alimentos-no-espaco",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -21.17,
-   "lon": -47.81,
+   "lat": -7.02,
+   "lon": -42.13,
    "i18n": {
     "es": {
-     "titulo": "Implante más pequeño que un grano de arroz contra la toxoplasmosis ocular gana premio nacional",
-     "resumo": "Creado por investigadores de la USP, la UFMG y Funed, el implante biodegradable libera antibiótico dentro del ojo durante 3 a 6 meses y puede sustituir semanas de pastillas. Ganó la etapa nacional del Premio Finep de Innovación 2026. En una primera prueba con 5 pacientes, tres mejoraron y dos se mantuvieron estables.",
-     "regiao": "Ribeirão Preto (SP)",
+     "titulo": "Joven de 17 años de Piauí crea una empresa para cultivar alimentos en el espacio",
+     "resumo": "Yandra Liz fundó L.I.F.E., que ya tiene un prototipo de invernadero hidropónico con lechugas y planea una prueba en la Estación Espacial Internacional. Recibió hasta 200 mil reales de una fundación y entró en el catálogo de la industria espacial de la Agencia Espacial Brasileña.",
+     "regiao": "Oeiras (PI)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Rice-grain-sized implant for eye toxoplasmosis wins national innovation prize",
-     "resumo": "Developed by researchers at USP, UFMG and Funed, the biodegradable implant releases an antibiotic inside the eye for 3 to 6 months and could replace weeks of oral drugs. It won the national stage of Brazil's 2026 Finep Innovation Award. In a first test with 5 patients, three improved and two remained stable.",
-     "regiao": "Ribeirão Preto, SP",
+     "titulo": "17-year-old from Piauí starts a company to grow food in space",
+     "resumo": "Yandra Liz founded L.I.F.E., which already has a hydroponic greenhouse prototype growing lettuce and plans a test on the International Space Station. The startup received up to R$200,000 from a foundation and joined the Brazilian Space Agency's space industry catalogue.",
+     "regiao": "Oeiras, Piauí",
      "pais": "Brazil"
     }
    },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261219_00_premio_finep_inovacao.jpg",
-   "credito": "Brenda Paixão/Ascom MCTI"
+   "img": "https://i.metroimg.com/eQsJq6TuCLNmfYMATmnyiev7TdkkDobKUErPfClorIo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/jovem-empresa-espaco.jpeg",
+   "credito": "Arquivo pessoal"
   },
   {
-   "id": "primeiro-pinguim-nordeste-joao-pessoa",
-   "titulo": "Nasce em João Pessoa o primeiro pinguim do Nordeste",
-   "resumo": "Um filhote de pinguim-de-magalhães saiu do ovo no dia 16 num aquário da capital paraibana, com a área de incubação mantida a cerca de 16 °C. Os exames não mostraram problemas e o filhote, que nasceu quase sem penas, passa bem.",
-   "categoria": "animais",
-   "regiao": "João Pessoa (PB)",
-   "data": "2026-12-18",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/nacional/2026/12/7556656-nasce-primeiro-pinguim-no-nordeste.html",
+   "id": "menino-torniquete-salva-pai-gladstone",
+   "titulo": "Menino de 11 anos improvisa torniquete e salva a vida do pai",
+   "resumo": "Brandon encontrou o pai sangrando na oficina depois que uma esmerilhadeira cortou uma artéria do braço. Ele fez um torniquete com um pano, ligou para a emergência e segurou a pressão por 18 minutos até a ambulância chegar. O pai se recuperou e voltou ao trabalho; Brandon ganhou um certificado de bravura e quer ser paramédico.",
+   "categoria": "sociedade",
+   "regiao": "Gladstone (Queensland)",
+   "data": "2026-12-20",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -23.84,
+   "lon": 151.25,
+   "i18n": {
+    "es": {
+     "titulo": "Un niño de 11 años improvisa un torniquete y salva la vida de su padre",
+     "resumo": "Brandon encontró a su padre sangrando en el taller después de que una amoladora le cortara una arteria del brazo. Hizo un torniquete con un trapo, llamó a emergencias y lo sostuvo 18 minutos hasta que llegó la ambulancia. El padre se recuperó y volvió a trabajar; Brandon recibió un certificado de valentía y quiere ser paramédico.",
+     "regiao": "Gladstone (Queensland)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "11-year-old makes a tourniquet and saves his dad's life",
+     "resumo": "Brandon found his father bleeding in the workshop after an angle grinder cut an artery in his arm. He tied a tourniquet from a rag, called emergency services and held it for 18 minutes until paramedics arrived. His dad has recovered and is back at work; Brandon got a bravery certificate and wants to be a paramedic.",
+     "regiao": "Gladstone, Queensland",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/a97079ee09ce7661f06a60c63c0e1cee?impolicy=wcms_watermark_news&cropH=2102&cropW=3737&xPos=298&yPos=675&width=862&height=485&imformat=generic",
+   "credito": "Supplied: QAS"
+  },
+  {
+   "id": "irmaos-acre-terapia-genica",
+   "titulo": "Campanha solidária leva irmãos do Acre com doença ultrarrara a estudo de terapia gênica",
+   "resumo": "Pedro, de 13 anos, e Tiago, de 8, têm um tipo ultrarraro de distrofia muscular. Em três meses, a mãe arrecadou milhões de reais com ajuda de empresas e artistas do Acre, e os meninos entraram num estudo clínico de terapia gênica nos EUA. A próxima fase está prevista para março.",
+   "categoria": "saude",
+   "regiao": "Rio Branco (AC)",
+   "data": "2026-12-19",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/meu-sonho-e-ve-los-correndo-mae-arrecada-milhoes-em-apenas-3-meses-para-tratamento-dos-filhos-com-doenca-ultrarrara,398339fdf5728f694b39a43cfa128ea07wgu54rw.html",
    "pais": "Brasil",
-   "lat": -7.12,
-   "lon": -34.86,
+   "lat": -9.97,
+   "lon": -67.81,
    "i18n": {
     "es": {
-     "titulo": "Nace en João Pessoa el primer pingüino del Nordeste de Brasil",
-     "resumo": "Una cría de pingüino de Magallanes salió del huevo el día 16 en un acuario de la capital de Paraíba, con la zona de incubación a unos 16 °C. Los exámenes no mostraron problemas y la cría, que nació casi sin plumas, está bien.",
-     "regiao": "João Pessoa (PB)",
+     "titulo": "Campaña solidaria lleva a dos hermanos de Acre con una enfermedad ultrarrara a un estudio de terapia génica",
+     "resumo": "Pedro, de 13 años, y Tiago, de 8, tienen un tipo ultrarraro de distrofia muscular. En tres meses su madre recaudó millones de reales con ayuda de empresas y artistas de Acre, y los niños entraron en un estudio clínico de terapia génica en EE.UU. La próxima fase está prevista para marzo.",
+     "regiao": "Rio Branco (AC)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "First penguin born in Brazil's Northeast hatches in João Pessoa",
-     "resumo": "A Magellanic penguin chick hatched on 16 December at an aquarium in the capital of Paraíba, where the incubation area is kept at about 16 °C. Check-ups found no problems and the nearly featherless chick is doing well.",
-     "regiao": "João Pessoa, PB",
+     "titulo": "Fundraiser gets Brazilian brothers with ultra-rare disease into gene therapy trial",
+     "resumo": "Pedro, 13, and Tiago, 8, have an ultra-rare form of muscular dystrophy. In three months their mother raised millions of reais with help from businesses and artists in Acre, and the boys joined a gene therapy clinical study in the US. The next phase is planned for March.",
+     "regiao": "Rio Branco, Acre",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/18/7556656-cb71f9a40f7a46abac18ef002ef296b1-68461237.jpg?20261218110706?20261218110706",
-   "credito": "TV Cabo Branco / reprodução"
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/a-(11)-qxg07j33bvw7.png",
+   "credito": "Reprodução/Instagram/partografando"
   },
   {
-   "id": "enem-mix-redacao-ceara",
-   "titulo": "Concurso de redação premia 23 alunos da rede pública do Ceará",
-   "resumo": "Cerca de 62 mil estudantes escreveram sobre inteligência artificial na educação. A vencedora estadual, Ana Luiza, de 18 anos, de uma escola de Tauá, tirou nota máxima e quer cursar medicina. Os premiados ganharam celulares, notebooks e livros.",
+   "id": "casal-encontrado-el-chalten",
+   "titulo": "Casal desaparecido em trilha na Patagônia é encontrado com vida",
+   "resumo": "Dois turistas de Buenos Aires que faziam a travessia Vuelta al Huemul, no Parque Nacional Los Glaciares, foram achados bem por uma equipe de 26 socorristas com drones. Eles tinham mudado o roteiro sem avisar e foram levados para uma avaliação.",
+   "categoria": "sociedade",
+   "regiao": "El Chaltén (Patagônia)",
+   "data": "2026-12-18",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/el-chalten-sin-rastros-de-una-pareja-de-turistas-de-buenos-aires-desaparecidos-en-la-vuelta-al-nid18122026/",
+   "pais": "Argentina",
+   "lat": -49.33,
+   "lon": -72.89,
+   "i18n": {
+    "es": {
+     "titulo": "Encuentran con vida a la pareja desaparecida en un sendero de la Patagonia",
+     "resumo": "Dos turistas de Buenos Aires que hacían la Vuelta al Huemul, en el Parque Nacional Los Glaciares, fueron hallados bien por un equipo de 26 rescatistas con drones. Habían cambiado el recorrido sin avisar y fueron llevados a un control.",
+     "regiao": "El Chaltén (Patagonia)",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Couple missing on Patagonia trek found alive",
+     "resumo": "Two tourists from Buenos Aires hiking the Huemul circuit in Los Glaciares National Park were found safe by a team of 26 rescuers using drones. They had changed their route without telling anyone and were escorted for a check-up.",
+     "regiao": "El Chaltén, Patagonia",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/la-pareja-realizaba-la-vuelta-al-huemul-un-2YSCFJMGQFGR7ODIJTIJ6P5KMI.jpg?auth=64324cb2ba73ba9298853da65a21614eddc793cc60c5929ab17a29b854284975&width=1200&height=800&quality=70&smart=true",
+   "credito": "La Nación"
+  },
+  {
+   "id": "fortaleza-zera-fila-acolhimento-criancas",
+   "titulo": "Fortaleza zera fila de crianças hospitalizadas à espera de acolhimento",
+   "resumo": "Com a reforma da Vila do Cuidado, duas casas de acolhimento passaram a oferecer 30 vagas para crianças de 0 a 6 anos. Segundo a prefeitura, isso acaba com a fila de crianças que esperavam no hospital por um lugar; outras duas casas devem ser reformadas em 2027.",
    "categoria": "sociedade",
    "regiao": "Fortaleza (CE)",
-   "data": "2026-12-18",
+   "data": "2026-12-19",
    "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/18/concurso-enem-mix-de-redacao-premia-estudantes-da-rede-publica.html",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/19/fortaleza-zera-fila-de-acolhimento-institucional-para-criancas-hospitalizadas.html",
    "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.53,
+   "lat": -3.77,
+   "lon": -38.55,
    "i18n": {
     "es": {
-     "titulo": "Concurso de redacción premia a 23 alumnos de escuelas públicas de Ceará",
-     "resumo": "Unos 62 mil estudiantes escribieron sobre inteligencia artificial en la educación. La ganadora estatal, Ana Luiza, de 18 años, de una escuela de Tauá, obtuvo la nota máxima y quiere estudiar medicina. Los premiados recibieron celulares, portátiles y libros.",
+     "titulo": "Fortaleza elimina la lista de niños hospitalizados que esperaban un hogar de acogida",
+     "resumo": "Con la reforma de la Vila do Cuidado, dos hogares de acogida ofrecen 30 plazas para niños de 0 a 6 años. Según la alcaldía, así se acaba la espera de niños que aguardaban en el hospital; otros dos hogares serán renovados en 2027.",
      "regiao": "Fortaleza (CE)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Essay contest rewards 23 public-school students in Ceará",
-     "resumo": "About 62,000 students wrote about artificial intelligence in education. The state winner, 18-year-old Ana Luiza from a school in Tauá, got a perfect score and hopes to study medicine. Winners received phones, laptops and books.",
+     "titulo": "Fortaleza clears waiting list of hospitalised children needing foster shelter",
+     "resumo": "After the renovation of the Vila do Cuidado, two shelter homes now offer 30 places for children aged 0 to 6. The city says this ends the queue of children waiting in hospital for a place; two more homes are due to be renovated in 2027.",
      "regiao": "Fortaleza, CE",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1__concurso_redacao_enem__36-43369486.jpg",
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/19/856x642/1_entrega_vila_do_cuidado_10-43376819.jpg",
+   "credito": "Fernanda Barros"
+  },
+  {
+   "id": "almoco-natal-gratuito-gold-coast",
+   "titulo": "Almoço de Natal gratuito criado por mãe e filho deve receber 2 mil pessoas",
+   "resumo": "Susie e o filho Cam começaram em 2008 um almoço de Natal para cerca de 200 pessoas sozinhas ou em dificuldade. Neste ano esperam 2 mil convidados, com quase 200 voluntários, transporte, barbeiros, pintura facial e chuveiros e lavanderia móveis, sem perguntas sobre a situação de ninguém.",
+   "categoria": "sociedade",
+   "regiao": "Gold Coast",
+   "data": "2026-12-20",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
+   "pais": "Austrália",
+   "lat": -28.02,
+   "lon": 153.4,
+   "i18n": {
+    "es": {
+     "titulo": "Almuerzo navideño gratuito creado por madre e hijo espera a 2 mil personas",
+     "resumo": "Susie y su hijo Cam comenzaron en 2008 un almuerzo de Navidad para unas 200 personas solas o con dificultades. Este año esperan 2 mil invitados, con casi 200 voluntarios, transporte, barberos, pintacaras y duchas y lavandería móviles, sin preguntar por la situación de nadie.",
+     "regiao": "Gold Coast",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Mother and son's free Christmas lunch expects 2,000 guests",
+     "resumo": "Susie and her son Cam started a Christmas Day lunch in 2008 for about 200 lonely or struggling people. This year they expect 2,000 guests and nearly 200 volunteers, with transport, barbers, face painting and mobile showers and laundry, no questions asked.",
+     "regiao": "Gold Coast",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/ae850ed044067cf971a6059a84f8db29?impolicy=wcms_watermark_news&cropH=426&cropW=758&xPos=178&yPos=227&width=862&height=485&imformat=generic",
+   "credito": "Supplied: Susie Longman"
+  },
+  {
+   "id": "refloresta-fortaleza-28-mil-arvores",
+   "titulo": "Fortaleza lança programa para plantar 28 mil árvores",
+   "resumo": "O Refloresta Fortaleza reúne 11 ações para plantar 28.800 árvores pela cidade, começando por uma minifloresta no Pirambu. Há R$ 4 milhões para manutenção inicial e um crédito do BNDES para recuperar três lagoas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-18",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/18/prefeitura-de-fortaleza-lanca-programa-para-plantar-28-mil-arvores.html",
+   "pais": "Brasil",
+   "lat": -3.7,
+   "lon": -38.57,
+   "i18n": {
+    "es": {
+     "titulo": "Fortaleza lanza un programa para plantar 28 mil árboles",
+     "resumo": "Refloresta Fortaleza reúne 11 acciones para plantar 28.800 árboles en la ciudad, empezando por un minibosque en Pirambu. Hay 4 millones de reales para el mantenimiento inicial y un crédito del BNDES para recuperar tres lagunas.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Fortaleza launches plan to plant 28,000 trees",
+     "resumo": "Refloresta Fortaleza brings together 11 actions to plant 28,800 trees across the city, starting with a pocket forest in Pirambu. R$4 million is set aside for initial upkeep, plus a development-bank loan to restore three lagoons.",
+     "regiao": "Fortaleza, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1__refloresta_fortaleza__26-43368626.jpg",
    "credito": "Samuel Setubal"
   },
   {
-   "id": "espacos-calma-autismo-fortaleza",
-   "titulo": "Fortaleza ganha salas de acolhimento sensorial para pessoas autistas",
-   "resumo": "Dois shoppings da cidade abriram espaços gratuitos e sem agendamento para pessoas autistas e neurodivergentes em crise sensorial, com capacidade para até quatro pessoas. A iniciativa faz parte do plano Fortaleza Inclusiva, em parceria com a prefeitura.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
+   "id": "bomba-perfusao-figado-hospital-austral",
+   "titulo": "Hospital argentino usa máquina que mantém fígado 'vivo' para salvar órgãos de transplante",
+   "resumo": "O Hospital Austral incorporou a primeira bomba de perfusão hepática do país, que mantém o fígado doado oxigenado e funcionando fora do corpo por horas. Assim a equipe pode avaliar e recuperar órgãos que hoje seriam descartados, o que pode ampliar o número de transplantes.",
+   "categoria": "saude",
+   "regiao": "Buenos Aires",
    "data": "2026-12-18",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/18/shoppings-de-fortaleza-inauguram-espacos-de-acolhimento-sensorial.html",
-   "pais": "Brasil",
-   "lat": -3.75,
-   "lon": -38.49,
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/18/la-nueva-tecnologia-que-busca-recuperar-higados-que-hoy-se-descartan-y-ampliar-los-trasplantes-en-argentina/",
+   "pais": "Argentina",
+   "lat": -34.45,
+   "lon": -58.86,
    "i18n": {
     "es": {
-     "titulo": "Fortaleza estrena salas de calma sensorial para personas autistas",
-     "resumo": "Dos centros comerciales de la ciudad abrieron espacios gratuitos y sin reserva para personas autistas y neurodivergentes en crisis sensorial, con capacidad para hasta cuatro personas. Forma parte del plan Fortaleza Inclusiva, con la alcaldía.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
+     "titulo": "Hospital argentino usa una máquina que mantiene 'vivo' el hígado para salvar órganos",
+     "resumo": "El Hospital Austral incorporó la primera bomba de perfusión hepática del país, que mantiene el hígado donado oxigenado y funcionando fuera del cuerpo durante horas. Así el equipo puede evaluar y recuperar órganos que hoy se descartan, lo que podría ampliar los trasplantes.",
+     "regiao": "Buenos Aires",
+     "pais": "Argentina"
     },
     "en": {
-     "titulo": "Fortaleza opens sensory calm rooms for autistic people",
-     "resumo": "Two shopping centres in the city opened free, walk-in spaces for autistic and neurodivergent people in sensory overload, holding up to four people at a time. They are part of the city's Inclusive Fortaleza plan.",
-     "regiao": "Fortaleza, CE",
-     "pais": "Brazil"
+     "titulo": "Argentine hospital uses machine that keeps donor livers 'alive'",
+     "resumo": "Hospital Austral has brought in the country's first liver perfusion pump, which keeps a donated liver oxygenated and working outside the body for hours. Surgeons can assess and recover organs that are now discarded, which could increase the number of transplants.",
+     "regiao": "Buenos Aires",
+     "pais": "Argentina"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1_whatsapp_image_2026_12_17_at_17_42_11-43364654.jpeg",
-   "credito": "Divulgação/RioMar Fortaleza"
+   "img": "https://www.infobae.com/resizer/v2/V5SLZR5F2BAFPAMWZ7MHNEJ4K4.jpeg?auth=5c6f94b978099ed0c7cf45ffd60ad8a5994c8380583fa313d0fe3da597c09bbf&smart=true&width=350&height=233&quality=85",
+   "credito": "Hospital Austral"
   },
   {
-   "id": "lbv-natal-2-mil-familias-df",
-   "titulo": "Ação de Natal leva 36 toneladas de alimentos a 2 mil famílias no DF",
-   "resumo": "A Caravana Solidária de Natal da LBV distribui cestas de 18 kg a famílias do Distrito Federal e do Entorno, com ajuda de CRAS e ONGs locais. Só no dia do evento, cerca de 700 cestas foram entregues; as entregas seguem até 23 de dezembro.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
+   "id": "biossensor-mpox-ultrassensivel",
+   "titulo": "Biossensor brasileiro detecta sinais da mpox com sensibilidade 100 vezes maior",
+   "resumo": "Pesquisadores do Brasil e da Espanha criaram um chip com 45 eletrodos que identifica quantidades mínimas de uma proteína ligada ao vírus da mpox. Testado em soro humano, ele não confunde com dengue e zika; ainda precisa ser validado com amostras de pacientes.",
+   "categoria": "ciencia",
+   "regiao": "São Carlos (SP)",
    "data": "2026-12-18",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555991-acao-de-natal-da-lbv-leva-alimentos-a-2-mil-familias-do-df-e-entorno.html",
+   "fonte": "Jornal da USP",
+   "url": "https://jornal.usp.br/ciencias/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
    "pais": "Brasil",
-   "lat": -15.8,
+   "lat": -22.01,
    "lon": -47.89,
    "i18n": {
     "es": {
-     "titulo": "Acción navideña lleva 36 toneladas de alimentos a 2 mil familias en Brasilia",
-     "resumo": "La Caravana Solidaria de Navidad de la LBV reparte canastas de 18 kg a familias del Distrito Federal y alrededores, con ayuda de centros sociales y ONG. Solo el día del evento se entregaron unas 700; el reparto sigue hasta el 23 de diciembre.",
-     "regiao": "Brasilia (DF)",
+     "titulo": "Biosensor brasileño detecta señales de mpox con una sensibilidad 100 veces mayor",
+     "resumo": "Investigadores de Brasil y España crearon un chip con 45 electrodos que identifica cantidades mínimas de una proteína ligada al virus de la mpox. Probado en suero humano, no lo confunde con dengue ni zika; aún debe validarse con muestras de pacientes.",
+     "regiao": "São Carlos (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Christmas drive brings 36 tonnes of food to 2,000 families around Brasília",
-     "resumo": "The LBV charity's Christmas caravan is handing out 18 kg food baskets to families in the Federal District and nearby towns, with help from social centres and NGOs. About 700 baskets went out on the first day; deliveries continue until 23 December.",
-     "regiao": "Brasília, DF",
+     "titulo": "Brazilian biosensor detects mpox marker 100 times more sensitively",
+     "resumo": "Researchers in Brazil and Spain built a 45-electrode chip that picks up tiny amounts of a protein linked to the mpox virus. Tested in human serum, it does not confuse it with dengue or Zika; it still needs validation with patient samples.",
+     "regiao": "São Carlos, SP",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/17/675x450/1_dsc-5695-68453978.jpg",
-   "credito": "Carlos Vieira"
+   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261218_sensor.jpg",
+   "credito": "Divulgação/CNPEM"
   },
   {
-   "id": "wifi-brasil-2845-municipios",
-   "titulo": "Internet gratuita via satélite já chega a 2.845 municípios",
-   "resumo": "O programa Wi-Fi Brasil soma cerca de 23,8 mil pontos de conexão em comunidades remotas de todos os estados. Numa aldeia de Mato Grosso, a conexão ajudou a atender uma emergência de saúde enquanto o paciente esperava remoção.",
-   "categoria": "tecnologia",
-   "regiao": "Todo o país",
+   "id": "musical-gaudi-beneficente-barcelona",
+   "titulo": "Musical sobre a infância de Gaudí doa renda de sessão a hospital infantil",
+   "resumo": "O novo musical catalão mostra Gaudí criança, quando uma doença nas articulações o mantinha em casa. Toda a bilheteria da sessão de 19 de dezembro vai para o atendimento pediátrico do Hospital Sant Joan de Déu, em Barcelona.",
+   "categoria": "sociedade",
+   "regiao": "Barcelona",
+   "data": "2026-12-18",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/18/awakening-of-a-genius-new-spanish-musical-portrays-gaudis-young-life-for-charity",
+   "pais": "Espanha",
+   "lat": 41.39,
+   "lon": 2.17,
+   "i18n": {
+    "es": {
+     "titulo": "Musical sobre la infancia de Gaudí dona la recaudación de una función a un hospital infantil",
+     "resumo": "El nuevo musical catalán muestra a Gaudí niño, cuando una enfermedad articular lo mantenía en casa. Toda la taquilla de la función del 19 de diciembre va a la atención pediátrica del Hospital Sant Joan de Déu de Barcelona.",
+     "regiao": "Barcelona",
+     "pais": "España"
+    },
+    "en": {
+     "titulo": "Musical about Gaudí's childhood gives a night's takings to a children's hospital",
+     "resumo": "The new Catalan musical shows young Gaudí, kept at home by a joint illness. All proceeds from the 19 December show go to paediatric care at Barcelona's Sant Joan de Déu Hospital.",
+     "regiao": "Barcelona",
+     "pais": "Spain"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/02/85/34/1200x675_cmsv2_ff1aed95-c5ac-524f-aab2-cb0d893fa89f-10028534.jpg",
+   "credito": "David Ruano"
+  },
+  {
+   "id": "ufmg-90-por-cento-nota-maxima-enade",
+   "titulo": "UFMG tem 9 de 10 bacharelados com nota máxima no Enade",
+   "resumo": "Nove dos dez cursos de bacharelado presenciais avaliados da universidade federal mineira alcançaram o conceito 5, o mais alto do exame nacional. É um avanço em relação às edições de 2022 e 2018.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
    "data": "2026-12-17",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas",
+   "fonte": "UFMG",
+   "url": "https://www.ufmg.br/comunicacao/noticias/institucional/ufmg-tem-90-dos-seus-bacharelados-com-nota-maxima-no-enade-2025/",
    "pais": "Brasil",
-   "lat": -12.6,
-   "lon": -55.7,
+   "lat": -19.87,
+   "lon": -43.96,
    "i18n": {
     "es": {
-     "titulo": "Internet satelital gratuita ya llega a 2.845 municipios de Brasil",
-     "resumo": "El programa Wi-Fi Brasil suma unos 23,8 mil puntos de conexión en comunidades remotas de todos los estados. En una aldea indígena de Mato Grosso, la conexión ayudó a atender una emergencia de salud mientras el paciente esperaba traslado.",
-     "regiao": "Todo el país",
+     "titulo": "La UFMG logra la nota máxima en 9 de 10 licenciaturas en el Enade",
+     "resumo": "Nueve de las diez carreras presenciales evaluadas de la universidad federal de Minas Gerais alcanzaron el concepto 5, el más alto del examen nacional. Es una mejora respecto a 2022 y 2018.",
+     "regiao": "Belo Horizonte (MG)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Free satellite internet now reaches 2,845 Brazilian towns",
-     "resumo": "Brazil's Wi-Fi Brasil programme has about 23,800 connection points in remote communities across every state. In an Indigenous village in Mato Grosso, the link helped handle a health emergency while the patient waited for transport.",
-     "regiao": "Nationwide",
+     "titulo": "Federal University of Minas Gerais gets top grade in 9 of 10 degrees",
+     "resumo": "Nine of the ten in-person bachelor's courses assessed at UFMG reached grade 5, the highest in Brazil's national exam, an improvement on the 2022 and 2018 results.",
+     "regiao": "Belo Horizonte, MG",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas/@@download/image/wifi.jpeg",
-   "credito": "Layo Stambassi/MCom"
+   "img": "https://www.ufmg.br//app/uploads/2025/11/campus-ICA-Julia-Oliveira.jpg",
+   "credito": "Júlia Oliveira | ICA/UFMG"
   },
   {
-   "id": "lenacapavir-aprovado-argentina",
-   "titulo": "Argentina aprova injeção semestral que previne o HIV",
-   "resumo": "A agência reguladora argentina registrou o lenacapavir, aplicado duas vezes por ano em pessoas sem HIV, que será produzido por um laboratório nacional. Nos estudos de fase 3, a proteção relatada chegou perto de 100% em mulheres jovens. Não é vacina nem cura, mas amplia as opções de prevenção.",
-   "categoria": "saude",
-   "regiao": "Argentina",
+   "id": "genoma-vermes-priapulideos-animais-antigos",
+   "titulo": "Genoma de vermes marinhos revela como eram os primeiros animais",
+   "resumo": "Cientistas da Queen Mary University de Londres montaram, cromossomo a cromossomo, os genomas de dois vermes priapulídeos. Eles guardam marcas de uma duplicação genômica antiga e preservam a organização dos genes de animais de cerca de 540 milhões de anos atrás. O estudo saiu na Nature.",
+   "categoria": "ciencia",
+   "regiao": "Londres",
    "data": "2026-12-17",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/ciencia/2026/12/17/nuevo-hito-en-la-prevencion-del-vih-anmat-autorizo-una-terapia-inyectable-para-personas-que-no-tienen-el-virus-y-ante-una-posible-exposicion/",
-   "pais": "Argentina",
-   "destaque": true,
-   "lat": -34.6,
-   "lon": -58.38,
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "pais": "Reino Unido",
+   "lat": 51.52,
+   "lon": -0.04,
    "i18n": {
     "es": {
-     "titulo": "Argentina aprueba una inyección semestral que previene el VIH",
-     "resumo": "La ANMAT registró el lenacapavir, que se aplica dos veces al año a personas sin VIH y será producido por un laboratorio nacional. En los estudios de fase 3, la protección informada fue cercana al 100% en mujeres jóvenes. No es vacuna ni cura, pero amplía las opciones de prevención.",
-     "regiao": "Argentina",
-     "pais": "Argentina"
+     "titulo": "El genoma de gusanos marinos revela cómo eran los primeros animales",
+     "resumo": "Científicos de la Queen Mary University de Londres ensamblaron, cromosoma a cromosoma, los genomas de dos gusanos priapúlidos. Conservan huellas de una antigua duplicación genómica y la organización génica de animales de hace unos 540 millones de años. El estudio salió en Nature.",
+     "regiao": "Londres",
+     "pais": "Reino Unido"
     },
     "en": {
-     "titulo": "Argentina approves twice-yearly HIV prevention jab",
-     "resumo": "Argentina's regulator registered lenacapavir, given twice a year to people without HIV, to be made by a local laboratory. In phase 3 trials, reported protection was close to 100% in young women. It is neither a vaccine nor a cure, but it widens prevention options.",
-     "regiao": "Argentina",
-     "pais": "Argentina"
+     "titulo": "Marine worm genomes reveal what the first animals were like",
+     "resumo": "Queen Mary University of London scientists assembled chromosome-level genomes of two priapulid worms. They carry traces of an ancient whole-genome duplication and preserve gene organisation from animals of about 540 million years ago. The study is in Nature.",
+     "regiao": "London",
+     "pais": "UK"
     }
    },
-   "img": "https://www.infobae.com/resizer/v2/FA7FFU4C2VCCTHSAMRLJT5QNLA.png?auth=31e05ecf7c5633d2a3262f7d47a477cb4b73eaf3558625841743906f209fbaf6&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa (Unsplash)"
-  },
-  {
-   "id": "reforestarg-meio-milhao-arvores-patagonia",
-   "titulo": "Voluntários já plantaram mais de meio milhão de árvores nativas na Patagônia",
-   "resumo": "O projeto ReforestArg, criado em 2016 por um jovem ambientalista, reuniu mais de 750 voluntários para replantar encostas queimadas perto de Cholila com espécies como lenga, coihue e cipreste. Já são 536.693 árvores, e a equipe acompanha a sobrevivência das mudas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Patagônia",
-   "data": "2026-12-18",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/salud/el-ambientalista-que-ya-planto-mas-de-medio-millon-de-arboles-en-la-patagonia-nid18122026/",
-   "pais": "Argentina",
-   "lat": -42.5,
-   "lon": -71.45,
-   "i18n": {
-    "es": {
-     "titulo": "Voluntarios ya plantaron más de medio millón de árboles nativos en la Patagonia",
-     "resumo": "ReforestArg, creado en 2016 por un joven ambientalista, reunió a más de 750 voluntarios para replantar laderas quemadas cerca de Cholila con lenga, coihue y ciprés. Ya suman 536.693 árboles y el equipo controla la supervivencia de los plantines.",
-     "regiao": "Patagonia",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Volunteers have planted over half a million native trees in Patagonia",
-     "resumo": "ReforestArg, started in 2016 by a young environmentalist, has brought together more than 750 volunteers to replant burned slopes near Cholila with native lenga, coihue and cypress. The count stands at 536,693 trees, and the team tracks seedling survival.",
-     "regiao": "Patagonia",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/desde-su-creacion-reforestarg-ya-movilizo-a-mas-3ETSGJJV5ZFZRGEBDYFF57SZOM.jpg?auth=d71dc3c790d7be209f5ba0c63e54f8f791a4bdcc9870671c8dabecc49f49fd1e&width=1200&height=800&quality=70&smart=true",
-   "credito": "Gentileza ReforestArg"
-  },
-  {
-   "id": "cadela-gabby-adotada-adelaide",
-   "titulo": "Cadela resgatada desnutrida ganha um lar com bombeiro na Austrália",
-   "resumo": "Gabby pesava cerca de 6 kg a menos do que deveria quando foi resgatada com outros dez cães em Adelaide. Um bombeiro a conheceu no abrigo da RSPCA e a adotou; hoje ela melhora a cada dia e adora passear.",
-   "categoria": "animais",
-   "regiao": "Adelaide",
-   "data": "2026-12-19",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818",
-   "pais": "Austrália",
-   "lat": -34.93,
-   "lon": 138.6,
-   "i18n": {
-    "es": {
-     "titulo": "Perrita rescatada desnutrida encuentra hogar con un bombero en Australia",
-     "resumo": "Gabby pesaba unos 6 kg menos de lo debido cuando fue rescatada junto a otros diez perros en Adelaida. Un bombero la conoció en el refugio de la RSPCA y la adoptó; hoy mejora cada día y le encanta pasear.",
-     "regiao": "Adelaida",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Rescued underweight dog finds a home with an Adelaide firefighter",
-     "resumo": "Gabby was about 6 kg underweight when she was rescued with ten other dogs in Adelaide. A firefighter met her at the RSPCA shelter and adopted her; she is improving every day and loves her walks.",
-     "regiao": "Adelaide",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/5ebfd64571ec3aaca94052b11f079349?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Briana Fiore"
-  },
-  {
-   "id": "webb-primeiras-estrelas-hebe",
-   "titulo": "Webb encontra sinais das primeiras estrelas do Universo",
-   "resumo": "O telescópio James Webb reuniu indícios de que a galáxia Hebe, vista como era quando o Universo tinha cerca de 440 milhões de anos, abriga estrelas da primeira geração, que podem ter em média mais de 100 vezes a massa do Sol. Os resultados saíram em três artigos científicos.",
-   "categoria": "ciencia",
-   "regiao": "Espaço",
-   "data": "2026-12-18",
-   "fonte": "ESA",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-   "pais": "Europa",
-   "i18n": {
-    "es": {
-     "titulo": "Webb halla señales de las primeras estrellas del Universo",
-     "resumo": "El telescopio James Webb reunió indicios de que la galaxia Hebe, vista cuando el Universo tenía unos 440 millones de años, alberga estrellas de la primera generación, que podrían superar en promedio las 100 masas solares. Los resultados se publicaron en tres artículos.",
-     "regiao": "Espacio",
-     "pais": "Europa"
-    },
-    "en": {
-     "titulo": "Webb finds signs of the Universe's very first stars",
-     "resumo": "The James Webb telescope has gathered evidence that the galaxy Hebe, seen when the Universe was about 440 million years old, hosts first-generation stars that may average more than 100 times the Sun's mass. The results appear in three scientific papers.",
-     "regiao": "Space",
-     "pais": "Europe"
-    }
-   },
-   "img": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__social_share/weic2623a.94be9160.jpg",
-   "credito": "NASA/ESA/CSA JWST"
-  },
-  {
-   "id": "lewisuchus-ancestral-dinossauros-la-rioja",
-   "titulo": "Cientistas argentinos acham o fóssil mais completo de um 'avô' dos dinossauros",
-   "resumo": "Pesquisadores do CONICET e da Fundação Azara descreveram o exemplar mais completo já encontrado de Lewisuchus admixtus, parente próximo dos dinossauros que viveu há cerca de 236 milhões de anos. O achado ajuda a entender como surgiram os dinossauros.",
-   "categoria": "ciencia",
-   "regiao": "La Rioja",
-   "data": "2026-12-16",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/12/16/como-era-el-abuelo-de-los-dinosaurios-cientificos-argentinos-hallaron-el-ejemplar-mas-completo-de-hace-236-millones-de-anos/",
-   "pais": "Argentina",
-   "lat": -29.41,
-   "lon": -66.86,
-   "i18n": {
-    "es": {
-     "titulo": "Científicos argentinos hallan el fósil más completo de un 'abuelo' de los dinosaurios",
-     "resumo": "Investigadores del CONICET y la Fundación Azara describieron el ejemplar más completo hallado de Lewisuchus admixtus, pariente cercano de los dinosaurios que vivió hace unos 236 millones de años. El hallazgo ayuda a entender su origen.",
-     "regiao": "La Rioja",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Argentine scientists find most complete fossil of a dinosaur 'grandparent'",
-     "resumo": "Researchers from CONICET and the Azara Foundation described the most complete specimen yet of Lewisuchus admixtus, a close relative of dinosaurs that lived about 236 million years ago. The find helps explain how dinosaurs arose.",
-     "regiao": "La Rioja",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/6PDEA6JFENHBJHZS2HIHYFISKQ.jpeg?auth=2fdafc6efb003310ed8de1ea71770dfeb35cf8ea29c8d272f900b091a065fe79&smart=true&width=1200&height=630&quality=85",
-   "credito": "Gentileza Fundación Azara"
-  },
-  {
-   "id": "nova-especie-musaranho-colorado",
-   "titulo": "Nova espécie de mamífero é descrita nos EUA pela primeira vez em mais de 80 anos",
-   "resumo": "Pesquisadores da Universidade do Colorado identificaram o musaranho Sorex miipuvuchi, com menos de 8 cm. É o primeiro mamífero terrestre novo coletado na natureza no país em mais de oito décadas; só nove exemplares são conhecidos.",
-   "categoria": "animais",
-   "regiao": "Colorado",
-   "data": "2026-12-16",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/12/16/descubren-una-nueva-especie-de-mamifero-terrestre-en-estados-unidos-tras-mas-de-80-anos-mide-menos-de-ocho-centimetros/",
-   "pais": "Estados Unidos",
-   "lat": 39.0,
-   "lon": -105.5,
-   "i18n": {
-    "es": {
-     "titulo": "Describen la primera especie nueva de mamífero en EE.UU. en más de 80 años",
-     "resumo": "Investigadores de la Universidad de Colorado identificaron la musaraña Sorex miipuvuchi, de menos de 8 cm. Es el primer mamífero terrestre nuevo recolectado en la naturaleza en el país en más de ocho décadas; solo se conocen nueve ejemplares.",
-     "regiao": "Colorado",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "New US mammal species described for the first time in over 80 years",
-     "resumo": "University of Colorado researchers identified the shrew Sorex miipuvuchi, under 8 cm long. It is the first new wild-collected land mammal in the country in more than eight decades; only nine specimens are known.",
-     "regiao": "Colorado",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/Y2LDYCBYGJAPVDZXRBCCYDYDJE.png?auth=c7b311427e4060ff4777edc8fe23795b39694680c46abde26dd9b285494eadf1&smart=true&width=1200&height=630&quality=85",
-   "credito": "CU Boulder"
+   "img": "https://www.sciencedaily.com/images/1920/priapulid-worm-priapulus-caudatus.webp",
+   "credito": "Bruno Vellutini"
   }
  ]
 }
