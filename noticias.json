@@ -1,6 +1,240 @@
 {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "noticias": [
+  {
+   "id": "estudante-10-anos-df-medalhas-olimpiada",
+   "titulo": "Estudante de 10 anos de Brasília ganha quatro medalhas em olimpíada internacional",
+   "resumo": "Bento conquistou três pratas e um bronze numa olimpíada de ciência, tecnologia e matemática no Uzbequistão, que reuniu mais de 500 alunos de 31 países. Em julho, ele já tinha levado bronze numa final de matemática em Nova York.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-19",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/distrito-federal/estudante-de-10-anos-do-df-ganha-quatro-medalhas-em-olimpiada-internacional",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.79,
+   "lon": -47.88,
+   "i18n": {
+    "es": {
+     "titulo": "Estudiante de 10 años de Brasilia gana cuatro medallas en una olimpiada internacional",
+     "resumo": "Bento ganó tres platas y un bronce en una olimpiada de ciencia, tecnología y matemáticas en Uzbekistán, con más de 500 alumnos de 31 países. En julio ya había obtenido bronce en una final de matemáticas en Nueva York.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "10-year-old from Brasília wins four medals at international olympiad",
+     "resumo": "Bento won three silvers and a bronze at a science, technology and maths olympiad in Uzbekistan with over 500 students from 31 countries. In July he had already taken bronze at a maths final in New York.",
+     "regiao": "Brasília, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/hab2OK683cntjOsq1kjtC2V6TUKXIN86dqQAfJ3Sa1k/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/bento-medalhas.jpg",
+   "credito": "Arquivo pessoal"
+  },
+  {
+   "id": "nadador-rio-darling-mnd-parkinson",
+   "titulo": "Agricultor de 64 anos nada 1.650 km de rio e arrecada US$ 240 mil contra doenças neurológicas",
+   "resumo": "Scott Gladman nadou o rio Darling de ponta a ponta em 111 dias seguidos, mais de 15 km por dia, sob calor de até 40 °C. A campanha, inspirada em dois amigos com Parkinson e doença do neurônio motor, passou de 240 mil dólares australianos, quase cinco vezes a meta. Centenas de pessoas o receberam na chegada.",
+   "categoria": "saude",
+   "regiao": "Wentworth (Nova Gales do Sul)",
+   "data": "2026-12-21",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -34.11,
+   "lon": 141.92,
+   "i18n": {
+    "es": {
+     "titulo": "Agricultor de 64 años nada 1.650 km de río y recauda 240 mil dólares contra enfermedades neurológicas",
+     "resumo": "Scott Gladman nadó el río Darling de punta a punta en 111 días seguidos, más de 15 km al día, con calor de hasta 40 °C. La campaña, inspirada en dos amigos con Parkinson y enfermedad de la neurona motora, superó los 240 mil dólares australianos, casi cinco veces la meta. Cientos de personas lo recibieron.",
+     "regiao": "Wentworth (Nueva Gales del Sur)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "64-year-old farmer swims 1,650 km river, raising $240,000 for MND and Parkinson's",
+     "resumo": "Scott Gladman swam the full length of the Darling River in 111 straight days, over 15 km a day, in heat up to 40°C. Inspired by two friends with Parkinson's and MND, the campaign passed A$240,000, nearly five times its goal. Hundreds greeted him at the finish.",
+     "regiao": "Wentworth, NSW",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/d35b003972fe1b0b837ebff253aeaf31?impolicy=wcms_watermark_news&cropH=2592&cropW=4608&xPos=0&yPos=240&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Bill Ormonde"
+  },
+  {
+   "id": "ubajara-birdfest-136-especies",
+   "titulo": "Festival de observação registra 136 espécies de aves em parque nacional do Ceará",
+   "resumo": "O primeiro Ubajara BirdFest catalogou 136 espécies, oito delas nunca antes registradas no município. Os participantes ainda avistaram o periquito-cara-suja, ave ameaçada que foi reintroduzida na região por um projeto de conservação.",
+   "categoria": "meio-ambiente",
+   "regiao": "Ubajara (CE)",
+   "data": "2026-12-20",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/ubajara/2026/12/20/primeira-edicao-do-ubajara-birdfest-tem-oito-registros-ineditos-de-aves-no-parque-nacional.html",
+   "pais": "Brasil",
+   "lat": -3.84,
+   "lon": -40.9,
+   "i18n": {
+    "es": {
+     "titulo": "Festival de observación registra 136 especies de aves en un parque nacional de Ceará",
+     "resumo": "El primer Ubajara BirdFest catalogó 136 especies, ocho de ellas nunca registradas antes en el municipio. Los participantes además vieron el periquito cara sucia, ave amenazada reintroducida en la región por un proyecto de conservación.",
+     "regiao": "Ubajara (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Birdwatching festival logs 136 species in a Ceará national park",
+     "resumo": "The first Ubajara BirdFest recorded 136 species, eight never before logged in the municipality. Participants also spotted the grey-breasted parakeet, an endangered bird reintroduced to the area by a conservation project.",
+     "regiao": "Ubajara, Ceará",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/20/856x642/1_primeira_edicao_do_ubajara_birdfest___4_-43380209.jpg",
+   "credito": "Fábio Nunes/Divulgação"
+  },
+  {
+   "id": "loja-brinquedos-gratis-bomaderry",
+   "titulo": "Loja de brinquedos gratuita deixa pais escolherem presentes de Natal com dignidade",
+   "resumo": "Uma ONG transformou um salão comunitário numa loja temporária onde pais em dificuldade escolhem, como num comércio, quatro presentes por filho. Cerca de 200 pessoas passaram por lá; os brinquedos foram doados por empresas e grupos locais.",
+   "categoria": "sociedade",
+   "regiao": "Bomaderry (Nova Gales do Sul)",
+   "data": "2026-12-21",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
+   "pais": "Austrália",
+   "lat": -34.85,
+   "lon": 150.61,
+   "i18n": {
+    "es": {
+     "titulo": "Juguetería gratuita deja a los padres elegir regalos de Navidad con dignidad",
+     "resumo": "Una ONG convirtió un salón comunitario en una tienda temporal donde padres con dificultades eligen, como en un comercio, cuatro regalos por hijo. Unas 200 personas pasaron por allí; los juguetes fueron donados por empresas y grupos locales.",
+     "regiao": "Bomaderry (Nueva Gales del Sur)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Free pop-up toy shop lets parents pick Christmas gifts with dignity",
+     "resumo": "A charity turned a community hall into a pop-up store where struggling parents choose four presents per child, just like shopping. About 200 people came through; the toys were donated by local businesses and groups.",
+     "regiao": "Bomaderry, NSW",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/1aea13d358f9757f25ec342226753b8a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485&imformat=generic",
+   "credito": "ABC Illawarra: Charles Rushforth"
+  },
+  {
+   "id": "natal-solidario-povo-da-rua-fortaleza",
+   "titulo": "Natal solidário em Fortaleza celebra a arte de pessoas em situação de rua",
+   "resumo": "A segunda edição do Natal Solidário do Povo da Rua reuniu jantar e apresentações artísticas de pessoas que vivem ou já viveram nas ruas, no Dragão do Mar. O evento foi organizado pelos próprios movimentos da população de rua, com apoio de projetos sociais.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-20",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/20/natal-solidario-do-povo-da-rua-celebra-as-expressoes-artisticas.html",
+   "pais": "Brasil",
+   "lat": -3.72,
+   "lon": -38.52,
+   "i18n": {
+    "es": {
+     "titulo": "Navidad solidaria en Fortaleza celebra el arte de personas en situación de calle",
+     "resumo": "La segunda Navidad Solidaria del Pueblo de la Calle reunió cena y presentaciones artísticas de personas que viven o vivieron en la calle, en el centro cultural Dragão do Mar. La organizaron los propios movimientos de la población sin hogar, con apoyo de proyectos sociales.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Fortaleza Christmas event celebrates the art of people living on the streets",
+     "resumo": "The second Street People's Solidarity Christmas brought a dinner and performances by people who live or once lived on the streets, at the Dragão do Mar cultural centre. It was organised by homeless people's own movements with support from social projects.",
+     "regiao": "Fortaleza, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/20/856x642/1__natal_solidario_povo_da_rua__17_43379131-43379351.jpg",
+   "credito": "Samuel Setubal/O Povo"
+  },
+  {
+   "id": "antas-voltam-natureza-jujuy",
+   "titulo": "Casal de antas se prepara para voltar à natureza no norte da Argentina",
+   "resumo": "Bartolo e Killa, que foi resgatada filhote, foram levados a uma reserva nas yungas de Jujuy, onde passarão um período de adaptação com coleiras GPS antes da soltura. O projeto une governo, fundações e zoológico para reforçar uma espécie vulnerável.",
+   "categoria": "animais",
+   "regiao": "Jujuy",
+   "data": "2026-12-20",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/cada-animal-cuenta-el-proyecto-clave-para-una-especie-que-la-caza-furtiva-y-la-deforestacion-nid20122026/",
+   "pais": "Argentina",
+   "lat": -24.19,
+   "lon": -65.3,
+   "i18n": {
+    "es": {
+     "titulo": "Una pareja de tapires se prepara para volver a la naturaleza en Jujuy",
+     "resumo": "Bartolo y Killa, rescatada de cría, fueron trasladados a una reserva en las yungas de Jujuy, donde pasarán un período de adaptación con collares GPS antes de la liberación. El proyecto une al gobierno, fundaciones y un zoológico para reforzar una especie vulnerable.",
+     "regiao": "Jujuy",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Tapir pair prepares to return to the wild in northern Argentina",
+     "resumo": "Bartolo and Killa, who was rescued as a calf, were moved to a reserve in Jujuy's cloud forests, where they will adapt in a pen wearing GPS collars before release. The project brings together government, foundations and a zoo to bolster a vulnerable species.",
+     "regiao": "Jujuy",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/collares-especiales-con-gps-y-radiotelemetria-vhf-4FVF7AZJSVDFLA5JJMJT7XV6KQ.jpg?auth=09b4acbcaefa63a614fbb2a5bf177d3d11da8b9067c1b8a7e7f0951c7bc85530&width=1200&height=800&quality=70&smart=true",
+   "credito": "Fundación Franz Weber / Florencia Petra"
+  },
+  {
+   "id": "tempo-integral-8-8-milhoes-alunos",
+   "titulo": "Escola em tempo integral já atende 8,8 milhões de alunos da rede pública",
+   "resumo": "Segundo o Censo Escolar, o número de estudantes da rede pública em tempo integral cresceu quase 40%. Pela primeira vez, o Brasil superou a meta do Plano Nacional de Educação de ter 25% dos alunos nesse regime.",
+   "categoria": "sociedade",
+   "regiao": "Todo o país",
+   "data": "2026-12-18",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
+   "pais": "Brasil",
+   "lat": -14.2,
+   "lon": -51.9,
+   "i18n": {
+    "es": {
+     "titulo": "La escuela de jornada completa ya llega a 8,8 millones de alumnos públicos en Brasil",
+     "resumo": "Según el Censo Escolar, el número de estudiantes públicos en jornada completa creció casi un 40%. Por primera vez, Brasil superó la meta del Plan Nacional de Educación de tener al 25% de los alumnos en ese régimen.",
+     "regiao": "Todo el país",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Full-day school now reaches 8.8 million Brazilian public-school pupils",
+     "resumo": "According to the School Census, the number of public-school students in full-day education grew almost 40%. For the first time Brazil passed the national education plan target of 25% of pupils in full-day school.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40/@@download/image/integral.jpeg",
+   "credito": "MEC"
+  },
+  {
+   "id": "espelho-viganella-volta-sol",
+   "titulo": "Espelho gigante volta a levar sol a vila italiana que fica 83 dias na sombra",
+   "resumo": "Viganella, nos Alpes, perde o sol direto de novembro a fevereiro. Um espelho de 40 m² instalado na montanha, parado desde 2023 por uma pane, foi consertado e voltou a iluminar a praça por cerca de seis horas por dia.",
+   "categoria": "tecnologia",
+   "regiao": "Viganella (Piemonte)",
+   "data": "2026-12-18",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/tendencias/2026/12/18/el-pueblo-de-italia-que-no-tiene-sol-durante-tres-meses-la-curiosa-estrategia-con-un-espejo-para-iluminar-su-plaza-seis-horas-al-dia/",
+   "pais": "Itália",
+   "lat": 46.05,
+   "lon": 8.19,
+   "i18n": {
+    "es": {
+     "titulo": "Un espejo gigante vuelve a llevar sol a un pueblo italiano que pasa 83 días a la sombra",
+     "resumo": "Viganella, en los Alpes, pierde el sol directo de noviembre a febrero. Un espejo de 40 m² en la montaña, parado desde 2023 por una avería, fue reparado y vuelve a iluminar la plaza unas seis horas al día.",
+     "regiao": "Viganella (Piamonte)",
+     "pais": "Italia"
+    },
+    "en": {
+     "titulo": "Giant mirror brings sunlight back to Italian village in shadow for 83 days",
+     "resumo": "Viganella, in the Alps, gets no direct sun from November to February. A 40 m² mountain mirror, broken since 2023, has been repaired and again lights the square for about six hours a day.",
+     "regiao": "Viganella, Piedmont",
+     "pais": "Italy"
+    }
+   },
+   "img": "https://www.infobae.com/resizer/v2/RBEEZSF5RZH67K2L6GPKDDU52Y.jpg?auth=bc95e8de0406ee44fea6c4582a070c835feeffac3cccbf26ccda9ed7ff0d103b&smart=true&width=1200&height=630&quality=85",
+   "credito": "Infobae"
+  },
   {
    "id": "jovem-piaui-alimentos-espaco",
    "titulo": "Jovem de 17 anos do Piauí cria empresa para cultivar alimentos no espaço",
@@ -11,7 +245,6 @@
    "fonte": "Metrópoles",
    "url": "https://www.metropoles.com/ciencia/jovem-de-17-anos-do-piaui-cria-empresa-para-cultivar-alimentos-no-espaco",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -7.02,
    "lon": -42.13,
    "i18n": {
@@ -32,34 +265,33 @@
    "credito": "Arquivo pessoal"
   },
   {
-   "id": "menino-torniquete-salva-pai-gladstone",
-   "titulo": "Menino de 11 anos improvisa torniquete e salva a vida do pai",
-   "resumo": "Brandon encontrou o pai sangrando na oficina depois que uma esmerilhadeira cortou uma artéria do braço. Ele fez um torniquete com um pano, ligou para a emergência e segurou a pressão por 18 minutos até a ambulância chegar. O pai se recuperou e voltou ao trabalho; Brandon ganhou um certificado de bravura e quer ser paramédico.",
-   "categoria": "sociedade",
-   "regiao": "Gladstone (Queensland)",
-   "data": "2026-12-20",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
-   "pais": "Austrália",
-   "destaque": true,
-   "lat": -23.84,
-   "lon": 151.25,
+   "id": "frango-okinawa-embriao-esperma-congelado",
+   "titulo": "Cientistas obtêm embrião de ave ameaçada do Japão com esperma congelado",
+   "resumo": "Pela primeira vez, pesquisadores conseguiram um embrião viável do frango-d'água-de-okinawa por inseminação artificial com esperma congelado. O embrião não chegou a eclodir, mas o método abre caminho para um banco genético da espécie, que caiu para cerca de 820 aves e hoje soma uns 1.500.",
+   "categoria": "animais",
+   "regiao": "Okinawa",
+   "data": "2026-12-19",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/19/por-primera-vez-lograron-un-embrion-viable-de-una-de-las-aves-silvestres-mas-amenazadas-de-japon-usando-esperma-congelado/",
+   "pais": "Japão",
+   "lat": 26.7,
+   "lon": 128.2,
    "i18n": {
     "es": {
-     "titulo": "Un niño de 11 años improvisa un torniquete y salva la vida de su padre",
-     "resumo": "Brandon encontró a su padre sangrando en el taller después de que una amoladora le cortara una arteria del brazo. Hizo un torniquete con un trapo, llamó a emergencias y lo sostuvo 18 minutos hasta que llegó la ambulancia. El padre se recuperó y volvió a trabajar; Brandon recibió un certificado de valentía y quiere ser paramédico.",
-     "regiao": "Gladstone (Queensland)",
-     "pais": "Australia"
+     "titulo": "Científicos logran un embrión de un ave amenazada de Japón con esperma congelado",
+     "resumo": "Por primera vez, investigadores obtuvieron un embrión viable del rascón de Okinawa mediante inseminación artificial con esperma congelado. No llegó a eclosionar, pero el método abre el camino a un banco genético de la especie, que cayó a unas 820 aves y hoy suma unas 1.500.",
+     "regiao": "Okinawa",
+     "pais": "Japón"
     },
     "en": {
-     "titulo": "11-year-old makes a tourniquet and saves his dad's life",
-     "resumo": "Brandon found his father bleeding in the workshop after an angle grinder cut an artery in his arm. He tied a tourniquet from a rag, called emergency services and held it for 18 minutes until paramedics arrived. His dad has recovered and is back at work; Brandon got a bravery certificate and wants to be a paramedic.",
-     "regiao": "Gladstone, Queensland",
-     "pais": "Australia"
+     "titulo": "Scientists get endangered Japanese bird embryo from frozen sperm",
+     "resumo": "For the first time, researchers produced a viable Okinawa rail embryo by artificial insemination with frozen sperm. It did not hatch, but the method paves the way for a gene bank for the species, which fell to about 820 birds and now numbers around 1,500.",
+     "regiao": "Okinawa",
+     "pais": "Japan"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/a97079ee09ce7661f06a60c63c0e1cee?impolicy=wcms_watermark_news&cropH=2102&cropW=3737&xPos=298&yPos=675&width=862&height=485&imformat=generic",
-   "credito": "Supplied: QAS"
+   "img": "https://www.infobae.com/resizer/v2/AYPM7P5BARGCXFGWF42UDODMDQ.jpeg?auth=d63129b685c6bd20b3be4d3498a0f3b1bbe07c4809e9f9329ec8b0e0ef0b2cb7&smart=true&width=1200&height=630&quality=85",
+   "credito": "Imagem ilustrativa (Infobae)"
   },
   {
    "id": "irmaos-acre-terapia-genica",
@@ -91,265 +323,31 @@
    "credito": "Reprodução/Instagram/partografando"
   },
   {
-   "id": "casal-encontrado-el-chalten",
-   "titulo": "Casal desaparecido em trilha na Patagônia é encontrado com vida",
-   "resumo": "Dois turistas de Buenos Aires que faziam a travessia Vuelta al Huemul, no Parque Nacional Los Glaciares, foram achados bem por uma equipe de 26 socorristas com drones. Eles tinham mudado o roteiro sem avisar e foram levados para uma avaliação.",
-   "categoria": "sociedade",
-   "regiao": "El Chaltén (Patagônia)",
-   "data": "2026-12-18",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/el-chalten-sin-rastros-de-una-pareja-de-turistas-de-buenos-aires-desaparecidos-en-la-vuelta-al-nid18122026/",
-   "pais": "Argentina",
-   "lat": -49.33,
-   "lon": -72.89,
-   "i18n": {
-    "es": {
-     "titulo": "Encuentran con vida a la pareja desaparecida en un sendero de la Patagonia",
-     "resumo": "Dos turistas de Buenos Aires que hacían la Vuelta al Huemul, en el Parque Nacional Los Glaciares, fueron hallados bien por un equipo de 26 rescatistas con drones. Habían cambiado el recorrido sin avisar y fueron llevados a un control.",
-     "regiao": "El Chaltén (Patagonia)",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Couple missing on Patagonia trek found alive",
-     "resumo": "Two tourists from Buenos Aires hiking the Huemul circuit in Los Glaciares National Park were found safe by a team of 26 rescuers using drones. They had changed their route without telling anyone and were escorted for a check-up.",
-     "regiao": "El Chaltén, Patagonia",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/la-pareja-realizaba-la-vuelta-al-huemul-un-2YSCFJMGQFGR7ODIJTIJ6P5KMI.jpg?auth=64324cb2ba73ba9298853da65a21614eddc793cc60c5929ab17a29b854284975&width=1200&height=800&quality=70&smart=true",
-   "credito": "La Nación"
-  },
-  {
-   "id": "fortaleza-zera-fila-acolhimento-criancas",
-   "titulo": "Fortaleza zera fila de crianças hospitalizadas à espera de acolhimento",
-   "resumo": "Com a reforma da Vila do Cuidado, duas casas de acolhimento passaram a oferecer 30 vagas para crianças de 0 a 6 anos. Segundo a prefeitura, isso acaba com a fila de crianças que esperavam no hospital por um lugar; outras duas casas devem ser reformadas em 2027.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-19",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/19/fortaleza-zera-fila-de-acolhimento-institucional-para-criancas-hospitalizadas.html",
-   "pais": "Brasil",
-   "lat": -3.77,
-   "lon": -38.55,
-   "i18n": {
-    "es": {
-     "titulo": "Fortaleza elimina la lista de niños hospitalizados que esperaban un hogar de acogida",
-     "resumo": "Con la reforma de la Vila do Cuidado, dos hogares de acogida ofrecen 30 plazas para niños de 0 a 6 años. Según la alcaldía, así se acaba la espera de niños que aguardaban en el hospital; otros dos hogares serán renovados en 2027.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fortaleza clears waiting list of hospitalised children needing foster shelter",
-     "resumo": "After the renovation of the Vila do Cuidado, two shelter homes now offer 30 places for children aged 0 to 6. The city says this ends the queue of children waiting in hospital for a place; two more homes are due to be renovated in 2027.",
-     "regiao": "Fortaleza, CE",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/19/856x642/1_entrega_vila_do_cuidado_10-43376819.jpg",
-   "credito": "Fernanda Barros"
-  },
-  {
-   "id": "almoco-natal-gratuito-gold-coast",
-   "titulo": "Almoço de Natal gratuito criado por mãe e filho deve receber 2 mil pessoas",
-   "resumo": "Susie e o filho Cam começaram em 2008 um almoço de Natal para cerca de 200 pessoas sozinhas ou em dificuldade. Neste ano esperam 2 mil convidados, com quase 200 voluntários, transporte, barbeiros, pintura facial e chuveiros e lavanderia móveis, sem perguntas sobre a situação de ninguém.",
-   "categoria": "sociedade",
-   "regiao": "Gold Coast",
-   "data": "2026-12-20",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
-   "pais": "Austrália",
-   "lat": -28.02,
-   "lon": 153.4,
-   "i18n": {
-    "es": {
-     "titulo": "Almuerzo navideño gratuito creado por madre e hijo espera a 2 mil personas",
-     "resumo": "Susie y su hijo Cam comenzaron en 2008 un almuerzo de Navidad para unas 200 personas solas o con dificultades. Este año esperan 2 mil invitados, con casi 200 voluntarios, transporte, barberos, pintacaras y duchas y lavandería móviles, sin preguntar por la situación de nadie.",
-     "regiao": "Gold Coast",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Mother and son's free Christmas lunch expects 2,000 guests",
-     "resumo": "Susie and her son Cam started a Christmas Day lunch in 2008 for about 200 lonely or struggling people. This year they expect 2,000 guests and nearly 200 volunteers, with transport, barbers, face painting and mobile showers and laundry, no questions asked.",
-     "regiao": "Gold Coast",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/ae850ed044067cf971a6059a84f8db29?impolicy=wcms_watermark_news&cropH=426&cropW=758&xPos=178&yPos=227&width=862&height=485&imformat=generic",
-   "credito": "Supplied: Susie Longman"
-  },
-  {
-   "id": "refloresta-fortaleza-28-mil-arvores",
-   "titulo": "Fortaleza lança programa para plantar 28 mil árvores",
-   "resumo": "O Refloresta Fortaleza reúne 11 ações para plantar 28.800 árvores pela cidade, começando por uma minifloresta no Pirambu. Há R$ 4 milhões para manutenção inicial e um crédito do BNDES para recuperar três lagoas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-18",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/18/prefeitura-de-fortaleza-lanca-programa-para-plantar-28-mil-arvores.html",
-   "pais": "Brasil",
-   "lat": -3.7,
-   "lon": -38.57,
-   "i18n": {
-    "es": {
-     "titulo": "Fortaleza lanza un programa para plantar 28 mil árboles",
-     "resumo": "Refloresta Fortaleza reúne 11 acciones para plantar 28.800 árboles en la ciudad, empezando por un minibosque en Pirambu. Hay 4 millones de reales para el mantenimiento inicial y un crédito del BNDES para recuperar tres lagunas.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fortaleza launches plan to plant 28,000 trees",
-     "resumo": "Refloresta Fortaleza brings together 11 actions to plant 28,800 trees across the city, starting with a pocket forest in Pirambu. R$4 million is set aside for initial upkeep, plus a development-bank loan to restore three lagoons.",
-     "regiao": "Fortaleza, CE",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/18/856x642/1__refloresta_fortaleza__26-43368626.jpg",
-   "credito": "Samuel Setubal"
-  },
-  {
-   "id": "bomba-perfusao-figado-hospital-austral",
-   "titulo": "Hospital argentino usa máquina que mantém fígado 'vivo' para salvar órgãos de transplante",
-   "resumo": "O Hospital Austral incorporou a primeira bomba de perfusão hepática do país, que mantém o fígado doado oxigenado e funcionando fora do corpo por horas. Assim a equipe pode avaliar e recuperar órgãos que hoje seriam descartados, o que pode ampliar o número de transplantes.",
-   "categoria": "saude",
-   "regiao": "Buenos Aires",
+   "id": "sonda-slim-manto-lua",
+   "titulo": "Sonda japonesa na Lua encontra pistas de como o interior lunar se reorganizou",
+   "resumo": "Rochas ricas em olivina observadas pelo módulo SLIM, da agência espacial japonesa, apoiam a ideia de que o manto da Lua se revirou no início de sua história. O estudo saiu na Science Advances e ajuda a entender a origem do nosso satélite.",
+   "categoria": "ciencia",
+   "regiao": "Lua",
    "data": "2026-12-18",
    "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/18/la-nueva-tecnologia-que-busca-recuperar-higados-que-hoy-se-descartan-y-ampliar-los-trasplantes-en-argentina/",
-   "pais": "Argentina",
-   "lat": -34.45,
-   "lon": -58.86,
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/18/una-sonda-japonesa-en-la-luna-hizo-un-descubrimiento-inedito-sobre-su-nucleo-y-origen/",
+   "pais": "Japão",
    "i18n": {
     "es": {
-     "titulo": "Hospital argentino usa una máquina que mantiene 'vivo' el hígado para salvar órganos",
-     "resumo": "El Hospital Austral incorporó la primera bomba de perfusión hepática del país, que mantiene el hígado donado oxigenado y funcionando fuera del cuerpo durante horas. Así el equipo puede evaluar y recuperar órganos que hoy se descartan, lo que podría ampliar los trasplantes.",
-     "regiao": "Buenos Aires",
-     "pais": "Argentina"
+     "titulo": "Sonda japonesa en la Luna halla pistas de cómo se reorganizó su interior",
+     "resumo": "Rocas ricas en olivino observadas por el módulo SLIM de la agencia espacial japonesa respaldan la idea de que el manto lunar se dio vuelta al inicio de su historia. El estudio salió en Science Advances y ayuda a entender el origen de la Luna.",
+     "regiao": "Luna",
+     "pais": "Japón"
     },
     "en": {
-     "titulo": "Argentine hospital uses machine that keeps donor livers 'alive'",
-     "resumo": "Hospital Austral has brought in the country's first liver perfusion pump, which keeps a donated liver oxygenated and working outside the body for hours. Surgeons can assess and recover organs that are now discarded, which could increase the number of transplants.",
-     "regiao": "Buenos Aires",
-     "pais": "Argentina"
+     "titulo": "Japanese Moon lander finds clues to how the lunar interior overturned",
+     "resumo": "Olivine-rich rocks observed by JAXA's SLIM lander support the idea that the Moon's mantle overturned early in its history. The study, in Science Advances, helps explain how the Moon formed.",
+     "regiao": "Moon",
+     "pais": "Japan"
     }
    },
-   "img": "https://www.infobae.com/resizer/v2/V5SLZR5F2BAFPAMWZ7MHNEJ4K4.jpeg?auth=5c6f94b978099ed0c7cf45ffd60ad8a5994c8380583fa313d0fe3da597c09bbf&smart=true&width=350&height=233&quality=85",
-   "credito": "Hospital Austral"
-  },
-  {
-   "id": "biossensor-mpox-ultrassensivel",
-   "titulo": "Biossensor brasileiro detecta sinais da mpox com sensibilidade 100 vezes maior",
-   "resumo": "Pesquisadores do Brasil e da Espanha criaram um chip com 45 eletrodos que identifica quantidades mínimas de uma proteína ligada ao vírus da mpox. Testado em soro humano, ele não confunde com dengue e zika; ainda precisa ser validado com amostras de pacientes.",
-   "categoria": "ciencia",
-   "regiao": "São Carlos (SP)",
-   "data": "2026-12-18",
-   "fonte": "Jornal da USP",
-   "url": "https://jornal.usp.br/ciencias/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
-   "pais": "Brasil",
-   "lat": -22.01,
-   "lon": -47.89,
-   "i18n": {
-    "es": {
-     "titulo": "Biosensor brasileño detecta señales de mpox con una sensibilidad 100 veces mayor",
-     "resumo": "Investigadores de Brasil y España crearon un chip con 45 electrodos que identifica cantidades mínimas de una proteína ligada al virus de la mpox. Probado en suero humano, no lo confunde con dengue ni zika; aún debe validarse con muestras de pacientes.",
-     "regiao": "São Carlos (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazilian biosensor detects mpox marker 100 times more sensitively",
-     "resumo": "Researchers in Brazil and Spain built a 45-electrode chip that picks up tiny amounts of a protein linked to the mpox virus. Tested in human serum, it does not confuse it with dengue or Zika; it still needs validation with patient samples.",
-     "regiao": "São Carlos, SP",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://jornal.usp.br/wp-content/uploads/2026/12/20261218_sensor.jpg",
-   "credito": "Divulgação/CNPEM"
-  },
-  {
-   "id": "musical-gaudi-beneficente-barcelona",
-   "titulo": "Musical sobre a infância de Gaudí doa renda de sessão a hospital infantil",
-   "resumo": "O novo musical catalão mostra Gaudí criança, quando uma doença nas articulações o mantinha em casa. Toda a bilheteria da sessão de 19 de dezembro vai para o atendimento pediátrico do Hospital Sant Joan de Déu, em Barcelona.",
-   "categoria": "sociedade",
-   "regiao": "Barcelona",
-   "data": "2026-12-18",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/18/awakening-of-a-genius-new-spanish-musical-portrays-gaudis-young-life-for-charity",
-   "pais": "Espanha",
-   "lat": 41.39,
-   "lon": 2.17,
-   "i18n": {
-    "es": {
-     "titulo": "Musical sobre la infancia de Gaudí dona la recaudación de una función a un hospital infantil",
-     "resumo": "El nuevo musical catalán muestra a Gaudí niño, cuando una enfermedad articular lo mantenía en casa. Toda la taquilla de la función del 19 de diciembre va a la atención pediátrica del Hospital Sant Joan de Déu de Barcelona.",
-     "regiao": "Barcelona",
-     "pais": "España"
-    },
-    "en": {
-     "titulo": "Musical about Gaudí's childhood gives a night's takings to a children's hospital",
-     "resumo": "The new Catalan musical shows young Gaudí, kept at home by a joint illness. All proceeds from the 19 December show go to paediatric care at Barcelona's Sant Joan de Déu Hospital.",
-     "regiao": "Barcelona",
-     "pais": "Spain"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/02/85/34/1200x675_cmsv2_ff1aed95-c5ac-524f-aab2-cb0d893fa89f-10028534.jpg",
-   "credito": "David Ruano"
-  },
-  {
-   "id": "ufmg-90-por-cento-nota-maxima-enade",
-   "titulo": "UFMG tem 9 de 10 bacharelados com nota máxima no Enade",
-   "resumo": "Nove dos dez cursos de bacharelado presenciais avaliados da universidade federal mineira alcançaram o conceito 5, o mais alto do exame nacional. É um avanço em relação às edições de 2022 e 2018.",
-   "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-17",
-   "fonte": "UFMG",
-   "url": "https://www.ufmg.br/comunicacao/noticias/institucional/ufmg-tem-90-dos-seus-bacharelados-com-nota-maxima-no-enade-2025/",
-   "pais": "Brasil",
-   "lat": -19.87,
-   "lon": -43.96,
-   "i18n": {
-    "es": {
-     "titulo": "La UFMG logra la nota máxima en 9 de 10 licenciaturas en el Enade",
-     "resumo": "Nueve de las diez carreras presenciales evaluadas de la universidad federal de Minas Gerais alcanzaron el concepto 5, el más alto del examen nacional. Es una mejora respecto a 2022 y 2018.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Federal University of Minas Gerais gets top grade in 9 of 10 degrees",
-     "resumo": "Nine of the ten in-person bachelor's courses assessed at UFMG reached grade 5, the highest in Brazil's national exam, an improvement on the 2022 and 2018 results.",
-     "regiao": "Belo Horizonte, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.ufmg.br//app/uploads/2025/11/campus-ICA-Julia-Oliveira.jpg",
-   "credito": "Júlia Oliveira | ICA/UFMG"
-  },
-  {
-   "id": "genoma-vermes-priapulideos-animais-antigos",
-   "titulo": "Genoma de vermes marinhos revela como eram os primeiros animais",
-   "resumo": "Cientistas da Queen Mary University de Londres montaram, cromossomo a cromossomo, os genomas de dois vermes priapulídeos. Eles guardam marcas de uma duplicação genômica antiga e preservam a organização dos genes de animais de cerca de 540 milhões de anos atrás. O estudo saiu na Nature.",
-   "categoria": "ciencia",
-   "regiao": "Londres",
-   "data": "2026-12-17",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "pais": "Reino Unido",
-   "lat": 51.52,
-   "lon": -0.04,
-   "i18n": {
-    "es": {
-     "titulo": "El genoma de gusanos marinos revela cómo eran los primeros animales",
-     "resumo": "Científicos de la Queen Mary University de Londres ensamblaron, cromosoma a cromosoma, los genomas de dos gusanos priapúlidos. Conservan huellas de una antigua duplicación genómica y la organización génica de animales de hace unos 540 millones de años. El estudio salió en Nature.",
-     "regiao": "Londres",
-     "pais": "Reino Unido"
-    },
-    "en": {
-     "titulo": "Marine worm genomes reveal what the first animals were like",
-     "resumo": "Queen Mary University of London scientists assembled chromosome-level genomes of two priapulid worms. They carry traces of an ancient whole-genome duplication and preserve gene organisation from animals of about 540 million years ago. The study is in Nature.",
-     "regiao": "London",
-     "pais": "UK"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/priapulid-worm-priapulus-caudatus.webp",
-   "credito": "Bruno Vellutini"
+   "img": "https://www.infobae.com/resizer/v2/VQERZZVGCZATFLZ3H4CV2LUVZ4.jpg?auth=00b4d26f40a3e5eec6d314aa900e1c4f1b010eee8c11fdfc44961cb171d0e29d&smart=true&width=1200&height=630&quality=85",
+   "credito": "JAXA"
   }
  ]
 }
