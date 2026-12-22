@@ -1,35 +1,210 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "noticias": [
   {
-   "id": "estudante-10-anos-df-medalhas-olimpiada",
-   "titulo": "Estudante de 10 anos de Brasília ganha quatro medalhas em olimpíada internacional",
-   "resumo": "Bento conquistou três pratas e um bronze numa olimpíada de ciência, tecnologia e matemática no Uzbequistão, que reuniu mais de 500 alunos de 31 países. Em julho, ele já tinha levado bronze numa final de matemática em Nova York.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-19",
+   "id": "lobo-guara-ruda-volta-natureza",
+   "titulo": "Lobo-guará que perdeu uma pata volta à natureza após quase dois anos de tratamento",
+   "resumo": "Rudá foi resgatado em Minas Gerais com 21 chumbinhos no corpo, depois de também ser atropelado. No hospital veterinário da UFU, teve uma pata amputada e perdeu um rim, mas se recuperou e foi solto com coleira de monitoramento na região da Serra do Facão, em Goiás.",
+   "categoria": "animais",
+   "regiao": "Catalão (GO)",
+   "data": "2026-12-21",
    "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/distrito-federal/estudante-de-10-anos-do-df-ganha-quatro-medalhas-em-olimpiada-internacional",
+   "url": "https://www.metropoles.com/minas-gerais/lobo-guara-baleado-e-atropelado-em-mg-supera-amputacao-e-volta-a-natureza",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -15.79,
-   "lon": -47.88,
+   "lat": -18.17,
+   "lon": -47.94,
    "i18n": {
     "es": {
-     "titulo": "Estudiante de 10 años de Brasilia gana cuatro medallas en una olimpiada internacional",
-     "resumo": "Bento ganó tres platas y un bronce en una olimpiada de ciencia, tecnología y matemáticas en Uzbekistán, con más de 500 alumnos de 31 países. En julio ya había obtenido bronce en una final de matemáticas en Nueva York.",
-     "regiao": "Brasilia (DF)",
+     "titulo": "Lobo de crin que perdió una pata vuelve a la naturaleza tras casi dos años de tratamiento",
+     "resumo": "Rudá fue rescatado en Minas Gerais con 21 perdigones en el cuerpo, tras ser también atropellado. En el hospital veterinario de la UFU le amputaron una pata y perdió un riñón, pero se recuperó y fue liberado con collar de monitoreo en la Serra do Facão, en Goiás.",
+     "regiao": "Catalão (GO)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "10-year-old from Brasília wins four medals at international olympiad",
-     "resumo": "Bento won three silvers and a bronze at a science, technology and maths olympiad in Uzbekistan with over 500 students from 31 countries. In July he had already taken bronze at a maths final in New York.",
-     "regiao": "Brasília, DF",
+     "titulo": "Three-legged maned wolf returns to the wild after nearly two years of care",
+     "resumo": "Rudá was rescued in Minas Gerais with 21 air-rifle pellets in his body after also being hit by a car. At the UFU veterinary hospital he lost a hind leg and a kidney, but he recovered and was released with a tracking collar near the Serra do Facão in Goiás.",
+     "regiao": "Catalão, Goiás",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/hab2OK683cntjOsq1kjtC2V6TUKXIN86dqQAfJ3Sa1k/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/bento-medalhas.jpg",
-   "credito": "Arquivo pessoal"
+   "img": "https://i.metroimg.com/CI_MTXidBRIa030R8Rx0hz8NoMCO1v6fqmyetK4e8oA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/guara-10.jpg",
+   "credito": "UFU/Reprodução"
+  },
+  {
+   "id": "cavalos-marinhos-ameacados-porto-sydney",
+   "titulo": "Cavalos-marinhos ameaçados reaparecem em pradaria restaurada em Sydney",
+   "resumo": "Menos de um ano depois do plantio de 800 mudas de capim-marinho sob poitas ecológicas, pesquisadores encontraram dois cavalos-marinhos-de-white, uma fêmea e um macho grávido. A espécie, ameaçada, perdeu até 95% da população em partes da costa leste australiana.",
+   "categoria": "animais",
+   "regiao": "Sydney",
+   "data": "2026-12-22",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -33.83,
+   "lon": 151.25,
+   "i18n": {
+    "es": {
+     "titulo": "Caballitos de mar amenazados reaparecen en una pradera marina restaurada en Sídney",
+     "resumo": "Menos de un año después de plantar 800 brotes de pasto marino bajo amarres ecológicos, los investigadores hallaron dos caballitos de mar de White, una hembra y un macho preñado. La especie, amenazada, perdió hasta el 95% de su población en partes de la costa este australiana.",
+     "regiao": "Sídney",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Endangered seahorses turn up in restored Sydney seagrass",
+     "resumo": "Less than a year after 800 seagrass shoots were planted under eco-friendly moorings, researchers found two White's seahorses, a female and a pregnant male. The endangered species has declined by up to 95% in parts of Australia's east coast.",
+     "regiao": "Sydney",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/d9de6a0eac05bb1ba8c38f19e0d01931?impolicy=wcms_watermark_news&cropH=1595&cropW=2835&xPos=0&yPos=1572&width=862&height=485&imformat=generic",
+   "credito": "Sydney Institute of Marine Science"
+  },
+  {
+   "id": "srag-bebes-cai-vacina-vsr",
+   "titulo": "Casos graves de doença respiratória em bebês caem pela metade após vacina para gestantes",
+   "resumo": "Um ano depois da chegada ao SUS da vacina contra o vírus sincicial respiratório para grávidas, as notificações de síndrome respiratória aguda grave em bebês de até 6 meses caíram 52,5% no primeiro semestre. Um estudo estima cerca de 6,8 mil casos graves evitados.",
+   "categoria": "saude",
+   "regiao": "Todo o país",
+   "data": "2026-12-21",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/bem-viver/2026/12/7557831-um-ano-apos-vacina-chegar-ao-sus-casos-de-srag-caem-525-entre-bebes.html",
+   "pais": "Brasil",
+   "lat": -15.5,
+   "lon": -48.5,
+   "i18n": {
+    "es": {
+     "titulo": "Los casos graves de enfermedad respiratoria en bebés caen a la mitad tras la vacuna para embarazadas",
+     "resumo": "Un año después de que llegara al sistema público la vacuna contra el virus respiratorio sincitial para embarazadas, las notificaciones de síndrome respiratorio agudo grave en bebés de hasta 6 meses cayeron un 52,5% en el primer semestre. Se estiman 6,8 mil casos graves evitados.",
+     "regiao": "Todo el país",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Severe respiratory illness in babies halves after vaccine for pregnant women",
+     "resumo": "A year after Brazil's public health system began offering the RSV vaccine to pregnant women, severe acute respiratory illness reports in babies under 6 months fell 52.5% in the first half of the year. A study estimates about 6,800 severe cases avoided.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/21/1000x1000/1_vacina-68478739.jpg",
+   "credito": "Foto ilustrativa (magnific)"
+  },
+  {
+   "id": "suplemento-levedura-abelhas-colonias",
+   "titulo": "Suplemento feito por levedura ajuda colônias de abelhas a sobreviver",
+   "resumo": "Pesquisadores de Oxford criaram leveduras que produzem esteróis essenciais que faltam na ração das abelhas. Num teste de campo nos EUA, 85% das colmeias alimentadas com o suplemento estavam vivas no fim do inverno, contra cerca de 71% com ração comum.",
+   "categoria": "ciencia",
+   "regiao": "Oxford",
+   "data": "2026-12-21",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "pais": "Reino Unido",
+   "lat": 51.75,
+   "lon": -1.25,
+   "i18n": {
+    "es": {
+     "titulo": "Un suplemento hecho con levadura ayuda a las colonias de abejas a sobrevivir",
+     "resumo": "Investigadores de Oxford crearon levaduras que producen esteroles esenciales que faltan en el alimento de las abejas. En una prueba de campo en EE.UU., el 85% de las colmenas con el suplemento seguía viva al final del invierno, frente a cerca del 71% con alimento común.",
+     "regiao": "Oxford",
+     "pais": "Reino Unido"
+    },
+    "en": {
+     "titulo": "Yeast-made supplement helps honeybee colonies survive",
+     "resumo": "Oxford researchers engineered yeast to produce essential sterols missing from bee feed. In a US field trial, 85% of hives given the supplement were alive at winter's end, versus about 71% on conventional feed.",
+     "regiao": "Oxford",
+     "pais": "UK"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+   "credito": "Caroline Wood"
+  },
+  {
+   "id": "s-solidario-assentamento-dez-de-junho",
+   "titulo": "Voluntários levam Natal a famílias de assentamento no DF",
+   "resumo": "O projeto S Solidário, criado na pandemia por funcionários do Sebrae e que já chegou a 11 estados, entregou doações e promoveu momentos de acolhimento para famílias do assentamento Dez de Junho, no Recanto das Emas.",
+   "categoria": "sociedade",
+   "regiao": "Recanto das Emas (DF)",
+   "data": "2026-12-21",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557851-acao-de-natal-leva-solidariedade-a-familias-do-assentamento-dez-de-junho.html",
+   "pais": "Brasil",
+   "lat": -15.91,
+   "lon": -48.06,
+   "i18n": {
+    "es": {
+     "titulo": "Voluntarios llevan la Navidad a familias de un asentamiento en Brasilia",
+     "resumo": "El proyecto S Solidário, creado en la pandemia por empleados del Sebrae y presente ya en 11 estados, entregó donaciones y organizó momentos de acogida para familias del asentamiento Dez de Junho, en Recanto das Emas.",
+     "regiao": "Recanto das Emas (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Volunteers bring Christmas to families in a Brasília-area settlement",
+     "resumo": "The S Solidário project, started during the pandemic by Sebrae staff and since active in 11 states, delivered donations and held welcome activities for families at the Dez de Junho settlement in Recanto das Emas.",
+     "regiao": "Recanto das Emas, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/21/675x450/1_whatsapp-image-2026-12-21-at-12-56-02-68478468.jpeg",
+   "credito": "Divulgação/S Solidário"
+  },
+  {
+   "id": "filhote-caixa-papelao-resgatado",
+   "titulo": "Filhote achado quase sem vida numa caixa de papelão se recupera",
+   "resumo": "Uma mulher encontrou o cãozinho esquelético e gelado dentro de uma caixa. A equipe de resgate o aqueceu durante a noite com toalhas, cobertor térmico e ar quente; três dias depois ele já caminhava e hoje se recupera rápido num lar temporário.",
+   "categoria": "animais",
+   "regiao": "St. Louis",
+   "data": "2026-12-20",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/lifestyle/lo-encontraron-dentro-de-una-caja-de-carton-cuando-le-quedaban-apenas-unos-instantes-de-vida-era-un-nid20122026/",
+   "pais": "Estados Unidos",
+   "lat": 38.63,
+   "lon": -90.2,
+   "i18n": {
+    "es": {
+     "titulo": "Cachorro hallado casi sin vida en una caja de cartón se recupera",
+     "resumo": "Una mujer encontró al perrito esquelético y helado dentro de una caja. El equipo de rescate lo calentó durante la noche con toallas, manta térmica y aire caliente; tres días después ya caminaba y hoy se recupera rápido en un hogar de tránsito.",
+     "regiao": "San Luis",
+     "pais": "Estados Unidos"
+    },
+    "en": {
+     "titulo": "Puppy found near death in a cardboard box is recovering",
+     "resumo": "A woman found the skeletal, freezing puppy inside a box. Rescuers warmed him through the night with towels, a thermal blanket and warm air; three days later he was walking and he is now recovering quickly in foster care.",
+     "regiao": "St. Louis",
+     "pais": "USA"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/-ZUJIO6T4DFGSNLNEXJ5L2WK27M.jpg?auth=fce5bde2acde1e764465525e7b5509e0ce864153d9df6702027c4d62e69d298b&width=1200&height=675&quality=85&smart=false&focal=256%2C208",
+   "credito": "FB Stray Rescue of St. Louis"
+  },
+  {
+   "id": "transposicao-sao-francisco-estudo-fgv",
+   "titulo": "Água da transposição do São Francisco reduz perdas na seca, aponta estudo da FGV",
+   "resumo": "Comparando 397 municípios do Ceará, Paraíba, Pernambuco e Rio Grande do Norte, pesquisadores da FGV viram que os que receberam a água antes tiveram cerca de 16% mais produção agrícola nas secas, mais empregos no campo, menos abandono escolar e menos internações de crianças por desidratação.",
+   "categoria": "sociedade",
+   "regiao": "Semiárido nordestino",
+   "data": "2026-12-20",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/pisf-reduz-perdas-agricolas-mortalidade-infantil-e-abandono-escolar-na-seca",
+   "pais": "Brasil",
+   "lat": -7.5,
+   "lon": -38.0,
+   "i18n": {
+    "es": {
+     "titulo": "El agua del trasvase del río São Francisco reduce las pérdidas por sequía, según la FGV",
+     "resumo": "Al comparar 397 municipios de Ceará, Paraíba, Pernambuco y Rio Grande do Norte, investigadores de la FGV vieron que los que recibieron el agua antes tuvieron cerca de un 16% más de producción agrícola en sequías, más empleo rural, menos abandono escolar y menos internaciones infantiles por deshidratación.",
+     "regiao": "Semiárido del Nordeste",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "São Francisco water transfer cuts drought losses, FGV study finds",
+     "resumo": "Comparing 397 towns in four north-eastern states, FGV researchers found those that got the transferred water earlier had about 16% more farm output during droughts, more rural jobs, fewer school dropouts and fewer child hospitalisations for dehydration.",
+     "regiao": "Northeast semi-arid region",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/pisf-reduz-perdas-agricolas-mortalidade-infantil-e-abandono-escolar-na-seca/@@download/image/5d8bbf69-6445-4952-a6d2-6778e94edff7.jpeg",
+   "credito": "Sergio Dutti/MIDR"
   },
   {
    "id": "nadador-rio-darling-mnd-parkinson",
@@ -41,7 +216,6 @@
    "fonte": "ABC News (Austrália)",
    "url": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
    "pais": "Austrália",
-   "destaque": true,
    "lat": -34.11,
    "lon": 141.92,
    "i18n": {
@@ -62,91 +236,33 @@
    "credito": "ABC News: Bill Ormonde"
   },
   {
-   "id": "ubajara-birdfest-136-especies",
-   "titulo": "Festival de observação registra 136 espécies de aves em parque nacional do Ceará",
-   "resumo": "O primeiro Ubajara BirdFest catalogou 136 espécies, oito delas nunca antes registradas no município. Os participantes ainda avistaram o periquito-cara-suja, ave ameaçada que foi reintroduzida na região por um projeto de conservação.",
-   "categoria": "meio-ambiente",
-   "regiao": "Ubajara (CE)",
+   "id": "bebe-arthur-deixa-uti-florianopolis",
+   "titulo": "Bebê que aspirou milho de pipoca deixa a UTI em Florianópolis",
+   "resumo": "Arthur, de 1 ano, foi levado do Acre para Santa Catarina, onde uma broncoscopia retirou o grão do pulmão. Depois de dias intubado, ele saiu da UTI do Hospital Infantil Joana de Gusmão estável e sem restrição alimentar.",
+   "categoria": "saude",
+   "regiao": "Florianópolis (SC)",
    "data": "2026-12-20",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/ubajara/2026/12/20/primeira-edicao-do-ubajara-birdfest-tem-oito-registros-ineditos-de-aves-no-parque-nacional.html",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557554-bebe-que-broncoaspirou-caroco-de-pipoca-recebe-alta-da-uti-em-florianopolis.html",
    "pais": "Brasil",
-   "lat": -3.84,
-   "lon": -40.9,
+   "lat": -27.59,
+   "lon": -48.55,
    "i18n": {
     "es": {
-     "titulo": "Festival de observación registra 136 especies de aves en un parque nacional de Ceará",
-     "resumo": "El primer Ubajara BirdFest catalogó 136 especies, ocho de ellas nunca registradas antes en el municipio. Los participantes además vieron el periquito cara sucia, ave amenazada reintroducida en la región por un proyecto de conservación.",
-     "regiao": "Ubajara (CE)",
+     "titulo": "Bebé que aspiró un grano de palomitas sale de la UCI en Florianópolis",
+     "resumo": "Arthur, de 1 año, fue trasladado de Acre a Santa Catarina, donde una broncoscopia le retiró el grano del pulmón. Tras días intubado, salió de la UCI del Hospital Infantil Joana de Gusmão estable y sin restricción alimentaria.",
+     "regiao": "Florianópolis (SC)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Birdwatching festival logs 136 species in a Ceará national park",
-     "resumo": "The first Ubajara BirdFest recorded 136 species, eight never before logged in the municipality. Participants also spotted the grey-breasted parakeet, an endangered bird reintroduced to the area by a conservation project.",
-     "regiao": "Ubajara, Ceará",
+     "titulo": "Toddler who inhaled a popcorn kernel leaves intensive care",
+     "resumo": "One-year-old Arthur was flown from Acre to Santa Catarina, where a bronchoscopy removed the kernel from his lung. After days on a ventilator he left the children's hospital ICU stable and with no food restrictions.",
+     "regiao": "Florianópolis, SC",
      "pais": "Brazil"
     }
    },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/20/856x642/1_primeira_edicao_do_ubajara_birdfest___4_-43380209.jpg",
-   "credito": "Fábio Nunes/Divulgação"
-  },
-  {
-   "id": "loja-brinquedos-gratis-bomaderry",
-   "titulo": "Loja de brinquedos gratuita deixa pais escolherem presentes de Natal com dignidade",
-   "resumo": "Uma ONG transformou um salão comunitário numa loja temporária onde pais em dificuldade escolhem, como num comércio, quatro presentes por filho. Cerca de 200 pessoas passaram por lá; os brinquedos foram doados por empresas e grupos locais.",
-   "categoria": "sociedade",
-   "regiao": "Bomaderry (Nova Gales do Sul)",
-   "data": "2026-12-21",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
-   "pais": "Austrália",
-   "lat": -34.85,
-   "lon": 150.61,
-   "i18n": {
-    "es": {
-     "titulo": "Juguetería gratuita deja a los padres elegir regalos de Navidad con dignidad",
-     "resumo": "Una ONG convirtió un salón comunitario en una tienda temporal donde padres con dificultades eligen, como en un comercio, cuatro regalos por hijo. Unas 200 personas pasaron por allí; los juguetes fueron donados por empresas y grupos locales.",
-     "regiao": "Bomaderry (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Free pop-up toy shop lets parents pick Christmas gifts with dignity",
-     "resumo": "A charity turned a community hall into a pop-up store where struggling parents choose four presents per child, just like shopping. About 200 people came through; the toys were donated by local businesses and groups.",
-     "regiao": "Bomaderry, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/1aea13d358f9757f25ec342226753b8a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485&imformat=generic",
-   "credito": "ABC Illawarra: Charles Rushforth"
-  },
-  {
-   "id": "natal-solidario-povo-da-rua-fortaleza",
-   "titulo": "Natal solidário em Fortaleza celebra a arte de pessoas em situação de rua",
-   "resumo": "A segunda edição do Natal Solidário do Povo da Rua reuniu jantar e apresentações artísticas de pessoas que vivem ou já viveram nas ruas, no Dragão do Mar. O evento foi organizado pelos próprios movimentos da população de rua, com apoio de projetos sociais.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-20",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/20/natal-solidario-do-povo-da-rua-celebra-as-expressoes-artisticas.html",
-   "pais": "Brasil",
-   "lat": -3.72,
-   "lon": -38.52,
-   "i18n": {
-    "es": {
-     "titulo": "Navidad solidaria en Fortaleza celebra el arte de personas en situación de calle",
-     "resumo": "La segunda Navidad Solidaria del Pueblo de la Calle reunió cena y presentaciones artísticas de personas que viven o vivieron en la calle, en el centro cultural Dragão do Mar. La organizaron los propios movimientos de la población sin hogar, con apoyo de proyectos sociales.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fortaleza Christmas event celebrates the art of people living on the streets",
-     "resumo": "The second Street People's Solidarity Christmas brought a dinner and performances by people who live or once lived on the streets, at the Dragão do Mar cultural centre. It was organised by homeless people's own movements with support from social projects.",
-     "regiao": "Fortaleza, CE",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/20/856x642/1__natal_solidario_povo_da_rua__17_43379131-43379351.jpg",
-   "credito": "Samuel Setubal/O Povo"
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/20/675x450/1_whatsapp-image-2026-12-20-at-11-16-17-68472948.jpeg",
+   "credito": "Reprodução/Redes sociais"
   },
   {
    "id": "antas-voltam-natureza-jujuy",
@@ -178,176 +294,62 @@
    "credito": "Fundación Franz Weber / Florencia Petra"
   },
   {
-   "id": "tempo-integral-8-8-milhoes-alunos",
-   "titulo": "Escola em tempo integral já atende 8,8 milhões de alunos da rede pública",
-   "resumo": "Segundo o Censo Escolar, o número de estudantes da rede pública em tempo integral cresceu quase 40%. Pela primeira vez, o Brasil superou a meta do Plano Nacional de Educação de ter 25% dos alunos nesse regime.",
+   "id": "estudante-10-anos-df-medalhas-olimpiada",
+   "titulo": "Estudante de 10 anos de Brasília ganha quatro medalhas em olimpíada internacional",
+   "resumo": "Bento conquistou três pratas e um bronze numa olimpíada de ciência, tecnologia e matemática no Uzbequistão, que reuniu mais de 500 alunos de 31 países. Em julho, ele já tinha levado bronze numa final de matemática em Nova York.",
    "categoria": "sociedade",
-   "regiao": "Todo o país",
-   "data": "2026-12-18",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
-   "pais": "Brasil",
-   "lat": -14.2,
-   "lon": -51.9,
-   "i18n": {
-    "es": {
-     "titulo": "La escuela de jornada completa ya llega a 8,8 millones de alumnos públicos en Brasil",
-     "resumo": "Según el Censo Escolar, el número de estudiantes públicos en jornada completa creció casi un 40%. Por primera vez, Brasil superó la meta del Plan Nacional de Educación de tener al 25% de los alumnos en ese régimen.",
-     "regiao": "Todo el país",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Full-day school now reaches 8.8 million Brazilian public-school pupils",
-     "resumo": "According to the School Census, the number of public-school students in full-day education grew almost 40%. For the first time Brazil passed the national education plan target of 25% of pupils in full-day school.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40/@@download/image/integral.jpeg",
-   "credito": "MEC"
-  },
-  {
-   "id": "espelho-viganella-volta-sol",
-   "titulo": "Espelho gigante volta a levar sol a vila italiana que fica 83 dias na sombra",
-   "resumo": "Viganella, nos Alpes, perde o sol direto de novembro a fevereiro. Um espelho de 40 m² instalado na montanha, parado desde 2023 por uma pane, foi consertado e voltou a iluminar a praça por cerca de seis horas por dia.",
-   "categoria": "tecnologia",
-   "regiao": "Viganella (Piemonte)",
-   "data": "2026-12-18",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/tendencias/2026/12/18/el-pueblo-de-italia-que-no-tiene-sol-durante-tres-meses-la-curiosa-estrategia-con-un-espejo-para-iluminar-su-plaza-seis-horas-al-dia/",
-   "pais": "Itália",
-   "lat": 46.05,
-   "lon": 8.19,
-   "i18n": {
-    "es": {
-     "titulo": "Un espejo gigante vuelve a llevar sol a un pueblo italiano que pasa 83 días a la sombra",
-     "resumo": "Viganella, en los Alpes, pierde el sol directo de noviembre a febrero. Un espejo de 40 m² en la montaña, parado desde 2023 por una avería, fue reparado y vuelve a iluminar la plaza unas seis horas al día.",
-     "regiao": "Viganella (Piamonte)",
-     "pais": "Italia"
-    },
-    "en": {
-     "titulo": "Giant mirror brings sunlight back to Italian village in shadow for 83 days",
-     "resumo": "Viganella, in the Alps, gets no direct sun from November to February. A 40 m² mountain mirror, broken since 2023, has been repaired and again lights the square for about six hours a day.",
-     "regiao": "Viganella, Piedmont",
-     "pais": "Italy"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/RBEEZSF5RZH67K2L6GPKDDU52Y.jpg?auth=bc95e8de0406ee44fea6c4582a070c835feeffac3cccbf26ccda9ed7ff0d103b&smart=true&width=1200&height=630&quality=85",
-   "credito": "Infobae"
-  },
-  {
-   "id": "jovem-piaui-alimentos-espaco",
-   "titulo": "Jovem de 17 anos do Piauí cria empresa para cultivar alimentos no espaço",
-   "resumo": "Yandra Liz fundou a L.I.F.E., que já tem um protótipo de estufa hidropônica cultivando alface e planeja um teste na Estação Espacial Internacional. A startup recebeu até R$ 200 mil de uma fundação e entrou no catálogo da indústria espacial da Agência Espacial Brasileira.",
-   "categoria": "tecnologia",
-   "regiao": "Oeiras (PI)",
+   "regiao": "Brasília (DF)",
    "data": "2026-12-19",
    "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/ciencia/jovem-de-17-anos-do-piaui-cria-empresa-para-cultivar-alimentos-no-espaco",
+   "url": "https://www.metropoles.com/distrito-federal/estudante-de-10-anos-do-df-ganha-quatro-medalhas-em-olimpiada-internacional",
    "pais": "Brasil",
-   "lat": -7.02,
-   "lon": -42.13,
+   "lat": -15.79,
+   "lon": -47.88,
    "i18n": {
     "es": {
-     "titulo": "Joven de 17 años de Piauí crea una empresa para cultivar alimentos en el espacio",
-     "resumo": "Yandra Liz fundó L.I.F.E., que ya tiene un prototipo de invernadero hidropónico con lechugas y planea una prueba en la Estación Espacial Internacional. Recibió hasta 200 mil reales de una fundación y entró en el catálogo de la industria espacial de la Agencia Espacial Brasileña.",
-     "regiao": "Oeiras (PI)",
+     "titulo": "Estudiante de 10 años de Brasilia gana cuatro medallas en una olimpiada internacional",
+     "resumo": "Bento ganó tres platas y un bronce en una olimpiada de ciencia, tecnología y matemáticas en Uzbekistán, con más de 500 alumnos de 31 países. En julio ya había obtenido bronce en una final de matemáticas en Nueva York.",
+     "regiao": "Brasilia (DF)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "17-year-old from Piauí starts a company to grow food in space",
-     "resumo": "Yandra Liz founded L.I.F.E., which already has a hydroponic greenhouse prototype growing lettuce and plans a test on the International Space Station. The startup received up to R$200,000 from a foundation and joined the Brazilian Space Agency's space industry catalogue.",
-     "regiao": "Oeiras, Piauí",
+     "titulo": "10-year-old from Brasília wins four medals at international olympiad",
+     "resumo": "Bento won three silvers and a bronze at a science, technology and maths olympiad in Uzbekistan with over 500 students from 31 countries. In July he had already taken bronze at a maths final in New York.",
+     "regiao": "Brasília, DF",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/eQsJq6TuCLNmfYMATmnyiev7TdkkDobKUErPfClorIo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/jovem-empresa-espaco.jpeg",
+   "img": "https://i.metroimg.com/hab2OK683cntjOsq1kjtC2V6TUKXIN86dqQAfJ3Sa1k/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/bento-medalhas.jpg",
    "credito": "Arquivo pessoal"
   },
   {
-   "id": "frango-okinawa-embriao-esperma-congelado",
-   "titulo": "Cientistas obtêm embrião de ave ameaçada do Japão com esperma congelado",
-   "resumo": "Pela primeira vez, pesquisadores conseguiram um embrião viável do frango-d'água-de-okinawa por inseminação artificial com esperma congelado. O embrião não chegou a eclodir, mas o método abre caminho para um banco genético da espécie, que caiu para cerca de 820 aves e hoje soma uns 1.500.",
-   "categoria": "animais",
-   "regiao": "Okinawa",
-   "data": "2026-12-19",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/12/19/por-primera-vez-lograron-un-embrion-viable-de-una-de-las-aves-silvestres-mas-amenazadas-de-japon-usando-esperma-congelado/",
-   "pais": "Japão",
-   "lat": 26.7,
-   "lon": 128.2,
+   "id": "loja-brinquedos-gratis-bomaderry",
+   "titulo": "Loja de brinquedos gratuita deixa pais escolherem presentes de Natal com dignidade",
+   "resumo": "Uma ONG transformou um salão comunitário numa loja temporária onde pais em dificuldade escolhem, como num comércio, quatro presentes por filho. Cerca de 200 pessoas passaram por lá; os brinquedos foram doados por empresas e grupos locais.",
+   "categoria": "sociedade",
+   "regiao": "Bomaderry (Nova Gales do Sul)",
+   "data": "2026-12-21",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
+   "pais": "Austrália",
+   "lat": -34.85,
+   "lon": 150.61,
    "i18n": {
     "es": {
-     "titulo": "Científicos logran un embrión de un ave amenazada de Japón con esperma congelado",
-     "resumo": "Por primera vez, investigadores obtuvieron un embrión viable del rascón de Okinawa mediante inseminación artificial con esperma congelado. No llegó a eclosionar, pero el método abre el camino a un banco genético de la especie, que cayó a unas 820 aves y hoy suma unas 1.500.",
-     "regiao": "Okinawa",
-     "pais": "Japón"
+     "titulo": "Juguetería gratuita deja a los padres elegir regalos de Navidad con dignidad",
+     "resumo": "Una ONG convirtió un salón comunitario en una tienda temporal donde padres con dificultades eligen, como en un comercio, cuatro regalos por hijo. Unas 200 personas pasaron por allí; los juguetes fueron donados por empresas y grupos locales.",
+     "regiao": "Bomaderry (Nueva Gales del Sur)",
+     "pais": "Australia"
     },
     "en": {
-     "titulo": "Scientists get endangered Japanese bird embryo from frozen sperm",
-     "resumo": "For the first time, researchers produced a viable Okinawa rail embryo by artificial insemination with frozen sperm. It did not hatch, but the method paves the way for a gene bank for the species, which fell to about 820 birds and now numbers around 1,500.",
-     "regiao": "Okinawa",
-     "pais": "Japan"
+     "titulo": "Free pop-up toy shop lets parents pick Christmas gifts with dignity",
+     "resumo": "A charity turned a community hall into a pop-up store where struggling parents choose four presents per child, just like shopping. About 200 people came through; the toys were donated by local businesses and groups.",
+     "regiao": "Bomaderry, NSW",
+     "pais": "Australia"
     }
    },
-   "img": "https://www.infobae.com/resizer/v2/AYPM7P5BARGCXFGWF42UDODMDQ.jpeg?auth=d63129b685c6bd20b3be4d3498a0f3b1bbe07c4809e9f9329ec8b0e0ef0b2cb7&smart=true&width=1200&height=630&quality=85",
-   "credito": "Imagem ilustrativa (Infobae)"
-  },
-  {
-   "id": "irmaos-acre-terapia-genica",
-   "titulo": "Campanha solidária leva irmãos do Acre com doença ultrarrara a estudo de terapia gênica",
-   "resumo": "Pedro, de 13 anos, e Tiago, de 8, têm um tipo ultrarraro de distrofia muscular. Em três meses, a mãe arrecadou milhões de reais com ajuda de empresas e artistas do Acre, e os meninos entraram num estudo clínico de terapia gênica nos EUA. A próxima fase está prevista para março.",
-   "categoria": "saude",
-   "regiao": "Rio Branco (AC)",
-   "data": "2026-12-19",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/meu-sonho-e-ve-los-correndo-mae-arrecada-milhoes-em-apenas-3-meses-para-tratamento-dos-filhos-com-doenca-ultrarrara,398339fdf5728f694b39a43cfa128ea07wgu54rw.html",
-   "pais": "Brasil",
-   "lat": -9.97,
-   "lon": -67.81,
-   "i18n": {
-    "es": {
-     "titulo": "Campaña solidaria lleva a dos hermanos de Acre con una enfermedad ultrarrara a un estudio de terapia génica",
-     "resumo": "Pedro, de 13 años, y Tiago, de 8, tienen un tipo ultrarraro de distrofia muscular. En tres meses su madre recaudó millones de reales con ayuda de empresas y artistas de Acre, y los niños entraron en un estudio clínico de terapia génica en EE.UU. La próxima fase está prevista para marzo.",
-     "regiao": "Rio Branco (AC)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fundraiser gets Brazilian brothers with ultra-rare disease into gene therapy trial",
-     "resumo": "Pedro, 13, and Tiago, 8, have an ultra-rare form of muscular dystrophy. In three months their mother raised millions of reais with help from businesses and artists in Acre, and the boys joined a gene therapy clinical study in the US. The next phase is planned for March.",
-     "regiao": "Rio Branco, Acre",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/a-(11)-qxg07j33bvw7.png",
-   "credito": "Reprodução/Instagram/partografando"
-  },
-  {
-   "id": "sonda-slim-manto-lua",
-   "titulo": "Sonda japonesa na Lua encontra pistas de como o interior lunar se reorganizou",
-   "resumo": "Rochas ricas em olivina observadas pelo módulo SLIM, da agência espacial japonesa, apoiam a ideia de que o manto da Lua se revirou no início de sua história. O estudo saiu na Science Advances e ajuda a entender a origem do nosso satélite.",
-   "categoria": "ciencia",
-   "regiao": "Lua",
-   "data": "2026-12-18",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/12/18/una-sonda-japonesa-en-la-luna-hizo-un-descubrimiento-inedito-sobre-su-nucleo-y-origen/",
-   "pais": "Japão",
-   "i18n": {
-    "es": {
-     "titulo": "Sonda japonesa en la Luna halla pistas de cómo se reorganizó su interior",
-     "resumo": "Rocas ricas en olivino observadas por el módulo SLIM de la agencia espacial japonesa respaldan la idea de que el manto lunar se dio vuelta al inicio de su historia. El estudio salió en Science Advances y ayuda a entender el origen de la Luna.",
-     "regiao": "Luna",
-     "pais": "Japón"
-    },
-    "en": {
-     "titulo": "Japanese Moon lander finds clues to how the lunar interior overturned",
-     "resumo": "Olivine-rich rocks observed by JAXA's SLIM lander support the idea that the Moon's mantle overturned early in its history. The study, in Science Advances, helps explain how the Moon formed.",
-     "regiao": "Moon",
-     "pais": "Japan"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/VQERZZVGCZATFLZ3H4CV2LUVZ4.jpg?auth=00b4d26f40a3e5eec6d314aa900e1c4f1b010eee8c11fdfc44961cb171d0e29d&smart=true&width=1200&height=630&quality=85",
-   "credito": "JAXA"
+   "img": "https://live-production.wcms.abc-cdn.net.au/1aea13d358f9757f25ec342226753b8a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485&imformat=generic",
+   "credito": "ABC Illawarra: Charles Rushforth"
   }
  ]
 }
