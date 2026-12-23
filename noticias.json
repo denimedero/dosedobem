@@ -1,6 +1,240 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "noticias": [
+  {
+   "id": "transporte-aereo-orgaos-acordo-10-anos",
+   "titulo": "Transporte aéreo gratuito de órgãos para transplante é garantido por mais 10 anos",
+   "resumo": "Um novo acordo amplia de 4 para 10 anos o transporte gratuito de órgãos e tecidos em voos pelo país e, pela primeira vez, inclui componentes sanguíneos raros. São mais de 4 mil voos por ano, e o Brasil fez 31.741 transplantes em 2025, o maior número da série histórica.",
+   "categoria": "saude",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-21",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.79,
+   "lon": -47.86,
+   "i18n": {
+    "es": {
+     "titulo": "Brasil garantiza por 10 años más el transporte aéreo gratuito de órganos para trasplante",
+     "resumo": "Un nuevo acuerdo amplía de 4 a 10 años el transporte gratuito de órganos y tejidos en vuelos por el país e incluye por primera vez componentes sanguíneos raros. Son más de 4 mil vuelos al año, y Brasil hizo 31.741 trasplantes en 2025, récord de la serie.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Free air transport of transplant organs secured for 10 more years in Brazil",
+     "resumo": "A new agreement extends free flights for organs and tissues from 4 to 10 years and, for the first time, covers rare blood components. More than 4,000 flights a year carry organs, and Brazil performed a record 31,741 transplants in 2025.",
+     "regiao": "Brasília, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais/portos-e-aeroportos.jpg/@@images/c8bb7688-2eb6-457c-93da-48b6874615d4.jpeg",
+   "credito": "João Risi/MS"
+  },
+  {
+   "id": "papa-moscas-galapagos-recupera",
+   "titulo": "Passarinho de Galápagos quase extinto triplica população e bate recorde de filhotes",
+   "resumo": "O papa-moscas-vermelho de Santa Cruz chegou a cerca de 30 aves em 2016 e hoje são quase 100. A temporada de 2026 teve 57 filhotes, a melhor já registrada, graças à restauração da floresta nativa e a um material de ninho tratado que protege os filhotes de uma mosca parasita.",
+   "categoria": "animais",
+   "regiao": "Ilha Santa Cruz (Galápagos)",
+   "data": "2026-12-21",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+   "pais": "Equador",
+   "destaque": true,
+   "lat": -0.69,
+   "lon": -90.33,
+   "i18n": {
+    "es": {
+     "titulo": "Pajarito de Galápagos casi extinto triplica su población y bate récord de crías",
+     "resumo": "El brujo de Santa Cruz llegó a unas 30 aves en 2016 y hoy son casi 100. La temporada 2026 tuvo 57 polluelos, la mejor registrada, gracias a la restauración del bosque nativo y a un material de nido tratado que protege a las crías de una mosca parásita.",
+     "regiao": "Isla Santa Cruz (Galápagos)",
+     "pais": "Ecuador"
+    },
+    "en": {
+     "titulo": "Near-extinct Galápagos flycatcher triples in number with record chick season",
+     "resumo": "The little vermilion flycatcher on Santa Cruz fell to about 30 birds in 2016 and now numbers nearly 100. The 2026 season produced 57 fledglings, the best on record, thanks to native forest restoration and treated nesting material that protects chicks from a parasitic fly.",
+     "regiao": "Santa Cruz Island, Galápagos",
+     "pais": "Ecuador"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-1200x800.jpg",
+   "credito": "Mara Speece/Charles Darwin Foundation"
+  },
+  {
+   "id": "cep-para-todos-favelas",
+   "titulo": "Todas as 12.348 favelas do país passam a ter CEP",
+   "resumo": "O programa CEP para Todos deu código postal a todas as favelas e comunidades urbanas e agora cria CEPs por rua: já são 1.559 em 45 comunidades. Na Maré, no Rio, mais de mil ruas foram oficializadas, o que facilita entregas, cadastros e acesso a serviços.",
+   "categoria": "sociedade",
+   "regiao": "Todo o país",
+   "data": "2026-12-22",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/chegada-do-cep-as-favelas-marca-o-natal-de-milhoes-de-brasileiros",
+   "pais": "Brasil",
+   "lat": -22.86,
+   "lon": -43.24,
+   "i18n": {
+    "es": {
+     "titulo": "Las 12.348 favelas de Brasil ya tienen código postal",
+     "resumo": "El programa CEP para Todos asignó código postal a todas las favelas y comunidades urbanas y ahora crea códigos por calle: ya son 1.559 en 45 comunidades. En Maré, en Río, más de mil calles fueron oficializadas, lo que facilita entregas, registros y acceso a servicios.",
+     "regiao": "Todo el país",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "All 12,348 of Brazil's favelas now have postcodes",
+     "resumo": "The CEP for All programme gave postcodes to every favela and urban community and is now creating street-level codes: 1,559 so far in 45 communities. In Rio's Maré, over a thousand streets were made official, making deliveries, registrations and services easier.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/chegada-do-cep-as-favelas-marca-o-natal-de-milhoes-de-brasileiros/@@download/image/51f08c7d-291d-4f7d-b72e-38afebd81e72.jpeg",
+   "credito": "Leandro Vaz"
+  },
+  {
+   "id": "cacadores-tubarao-viram-guardioes-alor",
+   "titulo": "Ex-caçadores de tubarão viram guardiões do mar na Indonésia",
+   "resumo": "Na ilha de Alor, um projeto ajudou pescadores de tubarão-raposa a trocar a caça pela pesca de atum e a criação de aves. A captura da espécie caiu muito em cinco anos, parte da área marinha virou zona protegida para o tubarão e a iniciativa chegou a outras ilhas.",
+   "categoria": "meio-ambiente",
+   "regiao": "Ilha de Alor",
+   "data": "2026-12-23",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "pais": "Indonésia",
+   "lat": -8.25,
+   "lon": 124.75,
+   "i18n": {
+    "es": {
+     "titulo": "Excazadores de tiburones se convierten en guardianes del mar en Indonesia",
+     "resumo": "En la isla de Alor, un proyecto ayudó a pescadores de tiburón zorro a cambiar la caza por la pesca de atún y la cría de aves. La captura cayó mucho en cinco años, parte del área marina se volvió zona protegida para el tiburón y la iniciativa llegó a otras islas.",
+     "regiao": "Isla de Alor",
+     "pais": "Indonesia"
+    },
+    "en": {
+     "titulo": "Former shark hunters become ocean guardians in Indonesia",
+     "resumo": "On Alor island, a project helped thresher shark hunters switch to tuna fishing and poultry farming. Catches fell sharply over five years, part of the marine area became protected thresher habitat and the effort has spread to other islands.",
+     "regiao": "Alor Island",
+     "pais": "Indonesia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-1200x800.jpg",
+   "credito": "Luca Vaime"
+  },
+  {
+   "id": "dois-mil-brinquedos-ceilandia",
+   "titulo": "Corrida de Natal arrecada mais de 2 mil brinquedos para crianças do DF",
+   "resumo": "Os brinquedos doados pelos corredores foram entregues a uma associação comunitária de Ceilândia, onde as próprias crianças escolheram seus presentes. A entidade também distribuiu cestas básicas; no ano anterior, tinham sido 400 brinquedos.",
+   "categoria": "sociedade",
+   "regiao": "Ceilândia (DF)",
+   "data": "2026-12-22",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/distrito-federal/metropoles-endurance-arrecada-mais-de-2-mil-brinquedos-para-criancas-do-df",
+   "pais": "Brasil",
+   "lat": -15.82,
+   "lon": -48.11,
+   "i18n": {
+    "es": {
+     "titulo": "Carrera de Navidad recauda más de 2 mil juguetes para niños de Brasilia",
+     "resumo": "Los juguetes donados por los corredores se entregaron a una asociación comunitaria de Ceilândia, donde los propios niños eligieron sus regalos. La entidad también repartió canastas de alimentos; el año anterior habían sido 400 juguetes.",
+     "regiao": "Ceilândia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Christmas run collects over 2,000 toys for children near Brasília",
+     "resumo": "Toys donated by runners went to a community association in Ceilândia, where the children picked their own presents. The group also handed out food baskets; the year before, 400 toys were collected.",
+     "regiao": "Ceilândia, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/YnsHP2pmfO9EeRx04tdUr1hMLv1HgtSli0jRQSNnwTc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/entrega-dois-mil-brinquedos-arrecadados-pelo-metropoles-endurance-corrida-de-natal-associacao-casa-de-apoio-a-comunidade-de-ceilandia-acac-9-scaled.jpg",
+   "credito": "Hugo Barreto/Metrópoles"
+  },
+  {
+   "id": "transplante-figado-reencontro-cirurgiao",
+   "titulo": "Bebê salvo por vaquinha e transplante na Austrália reencontra o cirurgião 36 anos depois",
+   "resumo": "Em 1990, uma campanha na Austrália pagou a viagem de Janika, um bebê húngaro de 5 kg sem ducto biliar, para receber um transplante de fígado em Brisbane. Hoje, aos 38 anos, ele vive sem remédios, se formou na universidade e dança salsa, e reencontrou o médico que o operou.",
+   "categoria": "saude",
+   "regiao": "Brisbane",
+   "data": "2026-12-23",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+   "pais": "Austrália",
+   "lat": -27.5,
+   "lon": 153.03,
+   "i18n": {
+    "es": {
+     "titulo": "Bebé salvado por una colecta y un trasplante en Australia reencuentra a su cirujano 36 años después",
+     "resumo": "En 1990, una campaña en Australia pagó el viaje de Janika, un bebé húngaro de 5 kg sin conducto biliar, para un trasplante de hígado en Brisbane. Hoy, a los 38 años, vive sin medicamentos, se graduó y baila salsa, y reencontró al médico que lo operó.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Baby saved by Australian appeal and liver transplant meets his surgeon 36 years on",
+     "resumo": "In 1990 an Australian community appeal flew Janika, a 5 kg Hungarian baby born without a bile duct, to Brisbane for a liver transplant. Now 38, he takes no medication, has a degree and dances salsa, and has reunited with the surgeon who operated on him.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/81a86367edfc29a6da31769ca063543e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Glen Armstrong"
+  },
+  {
+   "id": "ubs-indigena-grajau-guajajara",
+   "titulo": "Nova unidade de saúde atende 42 aldeias Guajajara no Maranhão",
+   "resumo": "A Unidade Básica de Saúde Indígena Ypu, na Terra Indígena Bacurizinho, vai atender mais de 1.400 pessoas de 42 aldeias, com uma equipe de 21 profissionais.",
+   "categoria": "saude",
+   "regiao": "Grajaú (MA)",
+   "data": "2026-12-21",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-unidade-de-saude-indigena-em-grajau-no-maranhao",
+   "pais": "Brasil",
+   "lat": -5.82,
+   "lon": -46.14,
+   "i18n": {
+    "es": {
+     "titulo": "Nueva unidad de salud atiende a 42 aldeas guajajara en Maranhão",
+     "resumo": "La Unidad Básica de Salud Indígena Ypu, en la Tierra Indígena Bacurizinho, atenderá a más de 1.400 personas de 42 aldeas, con un equipo de 21 profesionales.",
+     "regiao": "Grajaú (MA)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "New health clinic serves 42 Guajajara villages in Maranhão",
+     "resumo": "The Ypu Indigenous Health Unit, in the Bacurizinho Indigenous Territory, will serve more than 1,400 people from 42 villages with a team of 21 health workers.",
+     "regiao": "Grajaú, Maranhão",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-unidade-de-saude-indigena-em-grajau-no-maranhao/unidade-de-saude-indigena-no-maranhao-capa.jpeg/@@images/8b43a1f6-5ce9-4656-b1fb-4a85b78b0d29.jpeg",
+   "credito": "Fábio Miranda/MS"
+  },
+  {
+   "id": "olimpiadas-maasai-substituem-caca-leoes",
+   "titulo": "Jovens maasai trocam a caça ao leão por olimpíadas esportivas no Quênia",
+   "resumo": "Mais de 140 jovens guerreiros disputaram salto, lançamento de dardo e corridas na sétima edição das Olimpíadas Maasai, criadas com os anciãos para substituir o antigo ritual de matar um leão. Os vencedores ganharam medalhas, dinheiro e um touro reprodutor.",
+   "categoria": "animais",
+   "regiao": "Kimana (Amboseli)",
+   "data": "2026-12-22",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "pais": "Quênia",
+   "lat": -2.8,
+   "lon": 37.53,
+   "i18n": {
+    "es": {
+     "titulo": "Jóvenes masái cambian la caza del león por olimpiadas deportivas en Kenia",
+     "resumo": "Más de 140 jóvenes guerreros compitieron en salto, jabalina y carreras en la séptima edición de las Olimpiadas Masái, creadas con los ancianos para reemplazar el antiguo rito de matar un león. Los ganadores recibieron medallas, dinero y un toro reproductor.",
+     "regiao": "Kimana (Amboseli)",
+     "pais": "Kenia"
+    },
+    "en": {
+     "titulo": "Young Maasai swap lion hunting for an Olympics of their own",
+     "resumo": "More than 140 young warriors competed in high jump, javelin and races at the seventh Maasai Olympics, created with elders to replace the old rite of killing a lion. Winners got medals, cash and a breeding bull.",
+     "regiao": "Kimana, Amboseli",
+     "pais": "Kenya"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-1200x800.png",
+   "credito": "Jeremy Goss/Big Life Foundation"
+  },
   {
    "id": "lobo-guara-ruda-volta-natureza",
    "titulo": "Lobo-guará que perdeu uma pata volta à natureza após quase dois anos de tratamento",
@@ -11,7 +245,6 @@
    "fonte": "Metrópoles",
    "url": "https://www.metropoles.com/minas-gerais/lobo-guara-baleado-e-atropelado-em-mg-supera-amputacao-e-volta-a-natureza",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -18.17,
    "lon": -47.94,
    "i18n": {
@@ -32,34 +265,33 @@
    "credito": "UFU/Reprodução"
   },
   {
-   "id": "cavalos-marinhos-ameacados-porto-sydney",
-   "titulo": "Cavalos-marinhos ameaçados reaparecem em pradaria restaurada em Sydney",
-   "resumo": "Menos de um ano depois do plantio de 800 mudas de capim-marinho sob poitas ecológicas, pesquisadores encontraram dois cavalos-marinhos-de-white, uma fêmea e um macho grávido. A espécie, ameaçada, perdeu até 95% da população em partes da costa leste australiana.",
-   "categoria": "animais",
-   "regiao": "Sydney",
-   "data": "2026-12-22",
+   "id": "adolescente-autista-bocha-renmark",
+   "titulo": "Garoto autista de 13 anos encontra seu lugar num clube de bocha na grama",
+   "resumo": "Dominic, que tem autismo, TDAH e apraxia, conheceu o esporte num programa escolar inclusivo e virou o sócio mais novo do clube de Renmark, onde joga ao lado de uma senhora de 93 anos. A mãe diz que a concentração dele melhorou, e outros adolescentes começaram a aparecer.",
+   "categoria": "sociedade",
+   "regiao": "Renmark (Austrália do Sul)",
+   "data": "2026-12-23",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
+   "url": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
    "pais": "Austrália",
-   "destaque": true,
-   "lat": -33.83,
-   "lon": 151.25,
+   "lat": -34.17,
+   "lon": 140.75,
    "i18n": {
     "es": {
-     "titulo": "Caballitos de mar amenazados reaparecen en una pradera marina restaurada en Sídney",
-     "resumo": "Menos de un año después de plantar 800 brotes de pasto marino bajo amarres ecológicos, los investigadores hallaron dos caballitos de mar de White, una hembra y un macho preñado. La especie, amenazada, perdió hasta el 95% de su población en partes de la costa este australiana.",
-     "regiao": "Sídney",
+     "titulo": "Chico autista de 13 años encuentra su lugar en un club de bochas",
+     "resumo": "Dominic, que tiene autismo, TDAH y apraxia, conoció el deporte en un programa escolar inclusivo y se convirtió en el socio más joven del club de Renmark, donde juega junto a una señora de 93 años. Su madre dice que mejoró su concentración, y otros adolescentes empezaron a ir.",
+     "regiao": "Renmark (Australia Meridional)",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Endangered seahorses turn up in restored Sydney seagrass",
-     "resumo": "Less than a year after 800 seagrass shoots were planted under eco-friendly moorings, researchers found two White's seahorses, a female and a pregnant male. The endangered species has declined by up to 95% in parts of Australia's east coast.",
-     "regiao": "Sydney",
+     "titulo": "Autistic 13-year-old finds his place at a lawn bowls club",
+     "resumo": "Dominic, who has autism, ADHD and apraxia, discovered bowls through an inclusive school program and became the youngest member of the Renmark club, where he plays alongside a 93-year-old. His mum says his focus has improved, and other teens have started coming.",
+     "regiao": "Renmark, South Australia",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/d9de6a0eac05bb1ba8c38f19e0d01931?impolicy=wcms_watermark_news&cropH=1595&cropW=2835&xPos=0&yPos=1572&width=862&height=485&imformat=generic",
-   "credito": "Sydney Institute of Marine Science"
+   "img": "https://live-production.wcms.abc-cdn.net.au/b11ffa61e9f0eb96e972747701dcb453?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=371&width=862&height=485&imformat=generic",
+   "credito": "ABC Riverland: Oliver Brown"
   },
   {
    "id": "srag-bebes-cai-vacina-vsr",
@@ -91,265 +323,62 @@
    "credito": "Foto ilustrativa (magnific)"
   },
   {
-   "id": "suplemento-levedura-abelhas-colonias",
-   "titulo": "Suplemento feito por levedura ajuda colônias de abelhas a sobreviver",
-   "resumo": "Pesquisadores de Oxford criaram leveduras que produzem esteróis essenciais que faltam na ração das abelhas. Num teste de campo nos EUA, 85% das colmeias alimentadas com o suplemento estavam vivas no fim do inverno, contra cerca de 71% com ração comum.",
-   "categoria": "ciencia",
-   "regiao": "Oxford",
+   "id": "lavagem-antibiotica-reconstrucao-mama",
+   "titulo": "Mudança simples na cirurgia reduz perda de implante após câncer de mama",
+   "resumo": "Num estudo com mais de mil mulheres em seis hospitais dinamarqueses, lavar o local do implante com antibióticos reduziu a perda da prótese de 11% para 7% e as infecções graves de 17% para 11%. O resultado saiu na revista The Lancet.",
+   "categoria": "saude",
+   "regiao": "Dinamarca",
    "data": "2026-12-21",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "pais": "Reino Unido",
-   "lat": 51.75,
-   "lon": -1.25,
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/salud/2026/12/21/un-sencillo-cambio-en-la-tecnica-quirurgica-mejora-los-resultados-de-la-reconstruccion-mamaria-tras-el-cancer/",
+   "pais": "Dinamarca",
+   "lat": 55.68,
+   "lon": 12.57,
    "i18n": {
     "es": {
-     "titulo": "Un suplemento hecho con levadura ayuda a las colonias de abejas a sobrevivir",
-     "resumo": "Investigadores de Oxford crearon levaduras que producen esteroles esenciales que faltan en el alimento de las abejas. En una prueba de campo en EE.UU., el 85% de las colmenas con el suplemento seguía viva al final del invierno, frente a cerca del 71% con alimento común.",
-     "regiao": "Oxford",
-     "pais": "Reino Unido"
+     "titulo": "Un cambio simple en la cirugía reduce la pérdida del implante tras el cáncer de mama",
+     "resumo": "En un estudio con más de mil mujeres en seis hospitales daneses, lavar la zona del implante con antibióticos redujo la pérdida de la prótesis del 11% al 7% y las infecciones graves del 17% al 11%. Se publicó en The Lancet.",
+     "regiao": "Dinamarca",
+     "pais": "Dinamarca"
     },
     "en": {
-     "titulo": "Yeast-made supplement helps honeybee colonies survive",
-     "resumo": "Oxford researchers engineered yeast to produce essential sterols missing from bee feed. In a US field trial, 85% of hives given the supplement were alive at winter's end, versus about 71% on conventional feed.",
-     "regiao": "Oxford",
-     "pais": "UK"
+     "titulo": "Simple surgical change cuts implant loss after breast cancer",
+     "resumo": "In a trial of over 1,000 women at six Danish hospitals, rinsing the implant site with antibiotics cut implant loss from 11% to 7% and serious infections from 17% to 11%. The results are in The Lancet.",
+     "regiao": "Denmark",
+     "pais": "Denmark"
     }
    },
-   "img": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
-   "credito": "Caroline Wood"
+   "img": "https://www.infobae.com/resizer/v2/VK7HSTPSQ5FDXG2Z4ACXFYJGNE.jpg?auth=f4006d66a0bd893fdd6bd4489c11b1b7f671860277b0839aecf858c1cfeffef2&smart=true&width=1200&height=630&quality=85",
+   "credito": "Foto ilustrativa (Infobae)"
   },
   {
-   "id": "s-solidario-assentamento-dez-de-junho",
-   "titulo": "Voluntários levam Natal a famílias de assentamento no DF",
-   "resumo": "O projeto S Solidário, criado na pandemia por funcionários do Sebrae e que já chegou a 11 estados, entregou doações e promoveu momentos de acolhimento para famílias do assentamento Dez de Junho, no Recanto das Emas.",
-   "categoria": "sociedade",
-   "regiao": "Recanto das Emas (DF)",
-   "data": "2026-12-21",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557851-acao-de-natal-leva-solidariedade-a-familias-do-assentamento-dez-de-junho.html",
-   "pais": "Brasil",
-   "lat": -15.91,
-   "lon": -48.06,
-   "i18n": {
-    "es": {
-     "titulo": "Voluntarios llevan la Navidad a familias de un asentamiento en Brasilia",
-     "resumo": "El proyecto S Solidário, creado en la pandemia por empleados del Sebrae y presente ya en 11 estados, entregó donaciones y organizó momentos de acogida para familias del asentamiento Dez de Junho, en Recanto das Emas.",
-     "regiao": "Recanto das Emas (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Volunteers bring Christmas to families in a Brasília-area settlement",
-     "resumo": "The S Solidário project, started during the pandemic by Sebrae staff and since active in 11 states, delivered donations and held welcome activities for families at the Dez de Junho settlement in Recanto das Emas.",
-     "regiao": "Recanto das Emas, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/21/675x450/1_whatsapp-image-2026-12-21-at-12-56-02-68478468.jpeg",
-   "credito": "Divulgação/S Solidário"
-  },
-  {
-   "id": "filhote-caixa-papelao-resgatado",
-   "titulo": "Filhote achado quase sem vida numa caixa de papelão se recupera",
-   "resumo": "Uma mulher encontrou o cãozinho esquelético e gelado dentro de uma caixa. A equipe de resgate o aqueceu durante a noite com toalhas, cobertor térmico e ar quente; três dias depois ele já caminhava e hoje se recupera rápido num lar temporário.",
+   "id": "sihek-martim-pescador-palmyra",
+   "titulo": "Martim-pescador extinto na natureza volta a viver livre numa ilha do Pacífico",
+   "resumo": "O sihek, de Guam, desapareceu da natureza em 1988 por causa de cobras invasoras. Nove aves criadas em cativeiro soltas no Atol de Palmyra, sem cobras, seguem vivas, formando a primeira população selvagem em quase 40 anos, e outras cinco chegaram em novembro.",
    "categoria": "animais",
-   "regiao": "St. Louis",
-   "data": "2026-12-20",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/lifestyle/lo-encontraron-dentro-de-una-caja-de-carton-cuando-le-quedaban-apenas-unos-instantes-de-vida-era-un-nid20122026/",
+   "regiao": "Atol de Palmyra",
+   "data": "2026-12-22",
+   "fonte": "National Geographic",
+   "url": "https://www.nationalgeographic.com/animals/article/sihek-palmyra-atoll-guam-kingfisher-release",
    "pais": "Estados Unidos",
-   "lat": 38.63,
-   "lon": -90.2,
+   "lat": 5.88,
+   "lon": -162.08,
    "i18n": {
     "es": {
-     "titulo": "Cachorro hallado casi sin vida en una caja de cartón se recupera",
-     "resumo": "Una mujer encontró al perrito esquelético y helado dentro de una caja. El equipo de rescate lo calentó durante la noche con toallas, manta térmica y aire caliente; tres días después ya caminaba y hoy se recupera rápido en un hogar de tránsito.",
-     "regiao": "San Luis",
+     "titulo": "Martín pescador extinto en la naturaleza vuelve a vivir libre en una isla del Pacífico",
+     "resumo": "El sihek de Guam desapareció de la naturaleza en 1988 por serpientes invasoras. Nueve aves criadas en cautiverio liberadas en el atolón Palmyra, sin serpientes, siguen vivas y forman la primera población silvestre en casi 40 años; otras cinco llegaron en noviembre.",
+     "regiao": "Atolón Palmyra",
      "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Puppy found near death in a cardboard box is recovering",
-     "resumo": "A woman found the skeletal, freezing puppy inside a box. Rescuers warmed him through the night with towels, a thermal blanket and warm air; three days later he was walking and he is now recovering quickly in foster care.",
-     "regiao": "St. Louis",
+     "titulo": "Kingfisher extinct in the wild lives free again on a Pacific atoll",
+     "resumo": "Guam's sihek vanished from the wild in 1988 because of invasive snakes. Nine captive-bred birds released on snake-free Palmyra Atoll are all alive, forming the first wild population in almost 40 years, and five more arrived in November.",
+     "regiao": "Palmyra Atoll",
      "pais": "USA"
     }
    },
-   "img": "https://www.lanacion.com.ar/resizer/v2/-ZUJIO6T4DFGSNLNEXJ5L2WK27M.jpg?auth=fce5bde2acde1e764465525e7b5509e0ce864153d9df6702027c4d62e69d298b&width=1200&height=675&quality=85&smart=false&focal=256%2C208",
-   "credito": "FB Stray Rescue of St. Louis"
-  },
-  {
-   "id": "transposicao-sao-francisco-estudo-fgv",
-   "titulo": "Água da transposição do São Francisco reduz perdas na seca, aponta estudo da FGV",
-   "resumo": "Comparando 397 municípios do Ceará, Paraíba, Pernambuco e Rio Grande do Norte, pesquisadores da FGV viram que os que receberam a água antes tiveram cerca de 16% mais produção agrícola nas secas, mais empregos no campo, menos abandono escolar e menos internações de crianças por desidratação.",
-   "categoria": "sociedade",
-   "regiao": "Semiárido nordestino",
-   "data": "2026-12-20",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/pisf-reduz-perdas-agricolas-mortalidade-infantil-e-abandono-escolar-na-seca",
-   "pais": "Brasil",
-   "lat": -7.5,
-   "lon": -38.0,
-   "i18n": {
-    "es": {
-     "titulo": "El agua del trasvase del río São Francisco reduce las pérdidas por sequía, según la FGV",
-     "resumo": "Al comparar 397 municipios de Ceará, Paraíba, Pernambuco y Rio Grande do Norte, investigadores de la FGV vieron que los que recibieron el agua antes tuvieron cerca de un 16% más de producción agrícola en sequías, más empleo rural, menos abandono escolar y menos internaciones infantiles por deshidratación.",
-     "regiao": "Semiárido del Nordeste",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "São Francisco water transfer cuts drought losses, FGV study finds",
-     "resumo": "Comparing 397 towns in four north-eastern states, FGV researchers found those that got the transferred water earlier had about 16% more farm output during droughts, more rural jobs, fewer school dropouts and fewer child hospitalisations for dehydration.",
-     "regiao": "Northeast semi-arid region",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/pisf-reduz-perdas-agricolas-mortalidade-infantil-e-abandono-escolar-na-seca/@@download/image/5d8bbf69-6445-4952-a6d2-6778e94edff7.jpeg",
-   "credito": "Sergio Dutti/MIDR"
-  },
-  {
-   "id": "nadador-rio-darling-mnd-parkinson",
-   "titulo": "Agricultor de 64 anos nada 1.650 km de rio e arrecada US$ 240 mil contra doenças neurológicas",
-   "resumo": "Scott Gladman nadou o rio Darling de ponta a ponta em 111 dias seguidos, mais de 15 km por dia, sob calor de até 40 °C. A campanha, inspirada em dois amigos com Parkinson e doença do neurônio motor, passou de 240 mil dólares australianos, quase cinco vezes a meta. Centenas de pessoas o receberam na chegada.",
-   "categoria": "saude",
-   "regiao": "Wentworth (Nova Gales do Sul)",
-   "data": "2026-12-21",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
-   "pais": "Austrália",
-   "lat": -34.11,
-   "lon": 141.92,
-   "i18n": {
-    "es": {
-     "titulo": "Agricultor de 64 años nada 1.650 km de río y recauda 240 mil dólares contra enfermedades neurológicas",
-     "resumo": "Scott Gladman nadó el río Darling de punta a punta en 111 días seguidos, más de 15 km al día, con calor de hasta 40 °C. La campaña, inspirada en dos amigos con Parkinson y enfermedad de la neurona motora, superó los 240 mil dólares australianos, casi cinco veces la meta. Cientos de personas lo recibieron.",
-     "regiao": "Wentworth (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "64-year-old farmer swims 1,650 km river, raising $240,000 for MND and Parkinson's",
-     "resumo": "Scott Gladman swam the full length of the Darling River in 111 straight days, over 15 km a day, in heat up to 40°C. Inspired by two friends with Parkinson's and MND, the campaign passed A$240,000, nearly five times its goal. Hundreds greeted him at the finish.",
-     "regiao": "Wentworth, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/d35b003972fe1b0b837ebff253aeaf31?impolicy=wcms_watermark_news&cropH=2592&cropW=4608&xPos=0&yPos=240&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Bill Ormonde"
-  },
-  {
-   "id": "bebe-arthur-deixa-uti-florianopolis",
-   "titulo": "Bebê que aspirou milho de pipoca deixa a UTI em Florianópolis",
-   "resumo": "Arthur, de 1 ano, foi levado do Acre para Santa Catarina, onde uma broncoscopia retirou o grão do pulmão. Depois de dias intubado, ele saiu da UTI do Hospital Infantil Joana de Gusmão estável e sem restrição alimentar.",
-   "categoria": "saude",
-   "regiao": "Florianópolis (SC)",
-   "data": "2026-12-20",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557554-bebe-que-broncoaspirou-caroco-de-pipoca-recebe-alta-da-uti-em-florianopolis.html",
-   "pais": "Brasil",
-   "lat": -27.59,
-   "lon": -48.55,
-   "i18n": {
-    "es": {
-     "titulo": "Bebé que aspiró un grano de palomitas sale de la UCI en Florianópolis",
-     "resumo": "Arthur, de 1 año, fue trasladado de Acre a Santa Catarina, donde una broncoscopia le retiró el grano del pulmón. Tras días intubado, salió de la UCI del Hospital Infantil Joana de Gusmão estable y sin restricción alimentaria.",
-     "regiao": "Florianópolis (SC)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Toddler who inhaled a popcorn kernel leaves intensive care",
-     "resumo": "One-year-old Arthur was flown from Acre to Santa Catarina, where a bronchoscopy removed the kernel from his lung. After days on a ventilator he left the children's hospital ICU stable and with no food restrictions.",
-     "regiao": "Florianópolis, SC",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/20/675x450/1_whatsapp-image-2026-12-20-at-11-16-17-68472948.jpeg",
-   "credito": "Reprodução/Redes sociais"
-  },
-  {
-   "id": "antas-voltam-natureza-jujuy",
-   "titulo": "Casal de antas se prepara para voltar à natureza no norte da Argentina",
-   "resumo": "Bartolo e Killa, que foi resgatada filhote, foram levados a uma reserva nas yungas de Jujuy, onde passarão um período de adaptação com coleiras GPS antes da soltura. O projeto une governo, fundações e zoológico para reforçar uma espécie vulnerável.",
-   "categoria": "animais",
-   "regiao": "Jujuy",
-   "data": "2026-12-20",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/cada-animal-cuenta-el-proyecto-clave-para-una-especie-que-la-caza-furtiva-y-la-deforestacion-nid20122026/",
-   "pais": "Argentina",
-   "lat": -24.19,
-   "lon": -65.3,
-   "i18n": {
-    "es": {
-     "titulo": "Una pareja de tapires se prepara para volver a la naturaleza en Jujuy",
-     "resumo": "Bartolo y Killa, rescatada de cría, fueron trasladados a una reserva en las yungas de Jujuy, donde pasarán un período de adaptación con collares GPS antes de la liberación. El proyecto une al gobierno, fundaciones y un zoológico para reforzar una especie vulnerable.",
-     "regiao": "Jujuy",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Tapir pair prepares to return to the wild in northern Argentina",
-     "resumo": "Bartolo and Killa, who was rescued as a calf, were moved to a reserve in Jujuy's cloud forests, where they will adapt in a pen wearing GPS collars before release. The project brings together government, foundations and a zoo to bolster a vulnerable species.",
-     "regiao": "Jujuy",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/collares-especiales-con-gps-y-radiotelemetria-vhf-4FVF7AZJSVDFLA5JJMJT7XV6KQ.jpg?auth=09b4acbcaefa63a614fbb2a5bf177d3d11da8b9067c1b8a7e7f0951c7bc85530&width=1200&height=800&quality=70&smart=true",
-   "credito": "Fundación Franz Weber / Florencia Petra"
-  },
-  {
-   "id": "estudante-10-anos-df-medalhas-olimpiada",
-   "titulo": "Estudante de 10 anos de Brasília ganha quatro medalhas em olimpíada internacional",
-   "resumo": "Bento conquistou três pratas e um bronze numa olimpíada de ciência, tecnologia e matemática no Uzbequistão, que reuniu mais de 500 alunos de 31 países. Em julho, ele já tinha levado bronze numa final de matemática em Nova York.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-19",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/distrito-federal/estudante-de-10-anos-do-df-ganha-quatro-medalhas-em-olimpiada-internacional",
-   "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.88,
-   "i18n": {
-    "es": {
-     "titulo": "Estudiante de 10 años de Brasilia gana cuatro medallas en una olimpiada internacional",
-     "resumo": "Bento ganó tres platas y un bronce en una olimpiada de ciencia, tecnología y matemáticas en Uzbekistán, con más de 500 alumnos de 31 países. En julio ya había obtenido bronce en una final de matemáticas en Nueva York.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "10-year-old from Brasília wins four medals at international olympiad",
-     "resumo": "Bento won three silvers and a bronze at a science, technology and maths olympiad in Uzbekistan with over 500 students from 31 countries. In July he had already taken bronze at a maths final in New York.",
-     "regiao": "Brasília, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/hab2OK683cntjOsq1kjtC2V6TUKXIN86dqQAfJ3Sa1k/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/bento-medalhas.jpg",
-   "credito": "Arquivo pessoal"
-  },
-  {
-   "id": "loja-brinquedos-gratis-bomaderry",
-   "titulo": "Loja de brinquedos gratuita deixa pais escolherem presentes de Natal com dignidade",
-   "resumo": "Uma ONG transformou um salão comunitário numa loja temporária onde pais em dificuldade escolhem, como num comércio, quatro presentes por filho. Cerca de 200 pessoas passaram por lá; os brinquedos foram doados por empresas e grupos locais.",
-   "categoria": "sociedade",
-   "regiao": "Bomaderry (Nova Gales do Sul)",
-   "data": "2026-12-21",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
-   "pais": "Austrália",
-   "lat": -34.85,
-   "lon": 150.61,
-   "i18n": {
-    "es": {
-     "titulo": "Juguetería gratuita deja a los padres elegir regalos de Navidad con dignidad",
-     "resumo": "Una ONG convirtió un salón comunitario en una tienda temporal donde padres con dificultades eligen, como en un comercio, cuatro regalos por hijo. Unas 200 personas pasaron por allí; los juguetes fueron donados por empresas y grupos locales.",
-     "regiao": "Bomaderry (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Free pop-up toy shop lets parents pick Christmas gifts with dignity",
-     "resumo": "A charity turned a community hall into a pop-up store where struggling parents choose four presents per child, just like shopping. About 200 people came through; the toys were donated by local businesses and groups.",
-     "regiao": "Bomaderry, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/1aea13d358f9757f25ec342226753b8a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485&imformat=generic",
-   "credito": "ABC Illawarra: Charles Rushforth"
+   "img": "https://i.natgeofe.com/n/8d3d2e2a-f475-4c6f-9d78-8fc553111611/MM10683_261027_0078_16x9.jpg?w=1200",
+   "credito": "Alfonso Duran"
   }
  ]
 }
