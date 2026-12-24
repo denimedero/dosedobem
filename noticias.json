@@ -1,6 +1,124 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "noticias": [
+  {
+   "id": "pembrolizumabe-preco-reduzido-sus",
+   "titulo": "Negociação baixa preço de imunoterapia contra câncer e abre caminho para o SUS",
+   "resumo": "O Ministério da Saúde fechou com o fabricante um desconto no pembrolizumabe, usado contra cânceres de pulmão, mama, colo do útero e esôfago. Se for aprovado pela Conitec, o remédio pode beneficiar até 18 mil pessoas em três anos na rede pública.",
+   "categoria": "saude",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-23",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.8,
+   "lon": -47.87,
+   "i18n": {
+    "es": {
+     "titulo": "Una negociación baja el precio de una inmunoterapia contra el cáncer para el sistema público",
+     "resumo": "El Ministerio de Salud de Brasil acordó con el fabricante un descuento en el pembrolizumab, usado contra cánceres de pulmón, mama, cuello uterino y esófago. Si lo aprueba la Conitec, podría beneficiar a hasta 18 mil personas en tres años.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Price deal could bring cancer immunotherapy to Brazil's public health system",
+     "resumo": "Brazil's Health Ministry negotiated a discount on pembrolizumab, used for lung, breast, cervical and oesophageal cancers. If approved by the health technology body Conitec, it could reach up to 18,000 patients over three years.",
+     "regiao": "Brasília, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus/@@download/image/acordo%20sus%20cancer.jpeg",
+   "credito": "João Risi/MS"
+  },
+  {
+   "id": "filhote-elefante-volta-familia-samburu",
+   "titulo": "Filhote de elefante órfão é devolvido à família e 'adotado' pelas tias",
+   "resumo": "Uma elefantinha de quatro meses apareceu sozinha num acampamento no Quênia. Pesquisadores procuraram e encontraram sua manada, que a recebeu com barridos. A mãe morreu depois, de causas naturais, e duas tias assumiram os cuidados; uma delas passou a amamentá-la.",
+   "categoria": "animais",
+   "regiao": "Samburu",
+   "data": "2026-12-23",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "pais": "Quênia",
+   "destaque": true,
+   "lat": 0.61,
+   "lon": 37.53,
+   "i18n": {
+    "es": {
+     "titulo": "Cría de elefante huérfana vuelve con su familia y es 'adoptada' por sus tías",
+     "resumo": "Una elefanta de cuatro meses apareció sola en un campamento en Kenia. Los investigadores buscaron y hallaron su manada, que la recibió con barritos. Su madre murió después por causas naturales y dos tías asumieron su cuidado; una empezó a amamantarla.",
+     "regiao": "Samburu",
+     "pais": "Kenia"
+    },
+    "en": {
+     "titulo": "Orphaned elephant calf reunited with family and 'adopted' by her aunts",
+     "resumo": "A four-month-old calf turned up alone at a camp in Kenya. Researchers tracked down her herd, which greeted her with rumbles and trumpets. Her mother later died of natural causes, and two aunts took over; one began nursing her.",
+     "regiao": "Samburu",
+     "pais": "Kenya"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/george-wittemyer-with-elephant-calf.webp",
+   "credito": "George Wittemyer/Save the Elephants"
+  },
+  {
+   "id": "clube-da-esquina-patrimonio-minas",
+   "titulo": "Clube da Esquina começa caminho para virar patrimônio cultural de Minas",
+   "resumo": "O instituto de patrimônio de Minas Gerais e a UFMG assinaram contrato para um estudo de 18 meses, com inventário participativo, que vai embasar o reconhecimento do movimento musical de Milton Nascimento e Lô Borges como patrimônio imaterial do estado.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-23",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/cultura/2026/12/7558915-clube-da-esquina-a-caminho-de-ser-patrimonio-cultural-de-minas-gerais.html",
+   "pais": "Brasil",
+   "lat": -19.92,
+   "lon": -43.94,
+   "i18n": {
+    "es": {
+     "titulo": "El Clube da Esquina inicia el camino para ser patrimonio cultural de Minas Gerais",
+     "resumo": "El instituto de patrimonio de Minas Gerais y la UFMG firmaron un contrato para un estudio de 18 meses, con inventario participativo, que respaldará el reconocimiento del movimiento musical de Milton Nascimento y Lô Borges como patrimonio inmaterial del estado.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Clube da Esquina music movement begins path to heritage status in Minas Gerais",
+     "resumo": "The state heritage institute and the Federal University of Minas Gerais signed an 18-month study, with a participatory inventory, to support recognising the music movement of Milton Nascimento and Lô Borges as intangible heritage.",
+     "regiao": "Belo Horizonte, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/23/1000x1000/1_whatsapp-image-2026-12-23-at-13-29-08-68491327.jpeg",
+   "credito": "Leonardo Neres/Secult-MG/Divulgação"
+  },
+  {
+   "id": "gana-creditos-carbono-florestas-trees",
+   "titulo": "Gana é o primeiro país africano com créditos de carbono florestal certificados",
+   "resumo": "Depois de quase 20 anos de esforço de comunidades e do governo, Gana teve certificadas emissões evitadas de cerca de 6,6 milhões de toneladas de CO2 pela proteção de florestas. Agricultores de cacau trocaram as queimadas por cultivo circular, e o dinheiro já financia poços, escolas e postos de saúde.",
+   "categoria": "meio-ambiente",
+   "regiao": "Gana",
+   "data": "2026-12-22",
+   "fonte": "PNUMA",
+   "url": "https://www.unep.org/en/news-and-stories/story/carbon-credits-can-pay-protecting-forest-they-do-who-bears-cost",
+   "pais": "Gana",
+   "lat": 6.25,
+   "lon": -0.55,
+   "i18n": {
+    "es": {
+     "titulo": "Ghana es el primer país africano con créditos de carbono forestal certificados",
+     "resumo": "Tras casi 20 años de esfuerzo de comunidades y gobierno, Ghana obtuvo la certificación de unas 6,6 millones de toneladas de CO2 evitadas al proteger bosques. Los cacaoteros dejaron las quemas por un cultivo circular, y el dinero ya financia pozos, escuelas y centros de salud.",
+     "regiao": "Ghana",
+     "pais": "Ghana"
+    },
+    "en": {
+     "titulo": "Ghana becomes first African country with certified forest carbon credits",
+     "resumo": "After nearly 20 years of community and government effort, Ghana has had about 6.6 million tonnes of avoided CO2 certified for protecting forests. Cocoa farmers swapped burning for circular farming, and the money now funds boreholes, schools and clinics.",
+     "regiao": "Ghana",
+     "pais": "Ghana"
+    }
+   },
+   "img": "https://s3.eu-west-1.amazonaws.com/cdn.unenvironment.org/unepcorporaterevamp_prod/s3fs-public/styles/social_share/public/2026-12/55503167472_69ff780468_k.jpg.jpeg?h=89c95a02&itok=foaj1I0_",
+   "credito": "UN-REDD Programme"
+  },
   {
    "id": "transporte-aereo-orgaos-acordo-10-anos",
    "titulo": "Transporte aéreo gratuito de órgãos para transplante é garantido por mais 10 anos",
@@ -11,7 +129,6 @@
    "fonte": "Ministério da Saúde",
    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -15.79,
    "lon": -47.86,
    "i18n": {
@@ -32,34 +149,31 @@
    "credito": "João Risi/MS"
   },
   {
-   "id": "papa-moscas-galapagos-recupera",
-   "titulo": "Passarinho de Galápagos quase extinto triplica população e bate recorde de filhotes",
-   "resumo": "O papa-moscas-vermelho de Santa Cruz chegou a cerca de 30 aves em 2016 e hoje são quase 100. A temporada de 2026 teve 57 filhotes, a melhor já registrada, graças à restauração da floresta nativa e a um material de ninho tratado que protege os filhotes de uma mosca parasita.",
-   "categoria": "animais",
-   "regiao": "Ilha Santa Cruz (Galápagos)",
-   "data": "2026-12-21",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-   "pais": "Equador",
-   "destaque": true,
-   "lat": -0.69,
-   "lon": -90.33,
+   "id": "curiosity-recorde-missao-marte",
+   "titulo": "Robô Curiosity bate recorde de missão mais longa na superfície de Marte",
+   "resumo": "Com 5.112 dias marcianos desde o pouso em 2012, o Curiosity, da Nasa, superou o Opportunity. Para comemorar, a equipe montou uma selfie com 57 imagens, a primeira em cerca de cinco anos.",
+   "categoria": "ciencia",
+   "regiao": "Marte",
+   "data": "2026-12-23",
+   "fonte": "Infobae",
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/23/un-robot-de-la-nasa-rompio-el-record-de-permanencia-en-marte-y-lo-celebro-con-una-imagen-inedita/",
+   "pais": "Estados Unidos",
    "i18n": {
     "es": {
-     "titulo": "Pajarito de Galápagos casi extinto triplica su población y bate récord de crías",
-     "resumo": "El brujo de Santa Cruz llegó a unas 30 aves en 2016 y hoy son casi 100. La temporada 2026 tuvo 57 polluelos, la mejor registrada, gracias a la restauración del bosque nativo y a un material de nido tratado que protege a las crías de una mosca parásita.",
-     "regiao": "Isla Santa Cruz (Galápagos)",
-     "pais": "Ecuador"
+     "titulo": "El robot Curiosity bate el récord de misión más larga en la superficie de Marte",
+     "resumo": "Con 5.112 días marcianos desde su llegada en 2012, el Curiosity de la NASA superó al Opportunity. Para celebrarlo, el equipo armó una selfie con 57 imágenes, la primera en unos cinco años.",
+     "regiao": "Marte",
+     "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Near-extinct Galápagos flycatcher triples in number with record chick season",
-     "resumo": "The little vermilion flycatcher on Santa Cruz fell to about 30 birds in 2016 and now numbers nearly 100. The 2026 season produced 57 fledglings, the best on record, thanks to native forest restoration and treated nesting material that protects chicks from a parasitic fly.",
-     "regiao": "Santa Cruz Island, Galápagos",
-     "pais": "Ecuador"
+     "titulo": "Curiosity rover sets record for longest mission on the surface of Mars",
+     "resumo": "With 5,112 Martian days since landing in 2012, NASA's Curiosity has passed Opportunity. To celebrate, the team stitched a selfie from 57 images, its first in about five years.",
+     "regiao": "Mars",
+     "pais": "USA"
     }
    },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-1200x800.jpg",
-   "credito": "Mara Speece/Charles Darwin Foundation"
+   "img": "https://www.infobae.com/resizer/v2/HD5QKXU5ONGPBCUVGI5LQM5CFI.jpg?auth=82dbb9404ce62fb7f9e9b58739933acff53b6b69bfcd88360a5997343fbca9e4&smart=true&width=1200&height=630&quality=85",
+   "credito": "NASA"
   },
   {
    "id": "cep-para-todos-favelas",
@@ -91,33 +205,33 @@
    "credito": "Leandro Vaz"
   },
   {
-   "id": "cacadores-tubarao-viram-guardioes-alor",
-   "titulo": "Ex-caçadores de tubarão viram guardiões do mar na Indonésia",
-   "resumo": "Na ilha de Alor, um projeto ajudou pescadores de tubarão-raposa a trocar a caça pela pesca de atum e a criação de aves. A captura da espécie caiu muito em cinco anos, parte da área marinha virou zona protegida para o tubarão e a iniciativa chegou a outras ilhas.",
-   "categoria": "meio-ambiente",
-   "regiao": "Ilha de Alor",
-   "data": "2026-12-23",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
-   "pais": "Indonésia",
-   "lat": -8.25,
-   "lon": 124.75,
+   "id": "moradia-social-idosos-villawood",
+   "titulo": "Prédio de moradia social dá lar permanente a 20 idosos antes do Natal",
+   "resumo": "Um conjunto de apartamentos para pessoas acima de 55 anos abriu em Villawood, no oeste de Sydney. Uma das moradoras, de 66 anos, terá um endereço fixo pela primeira vez em cinco anos, depois de passar por abrigos para mulheres.",
+   "categoria": "sociedade",
+   "regiao": "Villawood (Sydney)",
+   "data": "2026-12-24",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+   "pais": "Austrália",
+   "lat": -33.88,
+   "lon": 150.98,
    "i18n": {
     "es": {
-     "titulo": "Excazadores de tiburones se convierten en guardianes del mar en Indonesia",
-     "resumo": "En la isla de Alor, un proyecto ayudó a pescadores de tiburón zorro a cambiar la caza por la pesca de atún y la cría de aves. La captura cayó mucho en cinco años, parte del área marina se volvió zona protegida para el tiburón y la iniciativa llegó a otras islas.",
-     "regiao": "Isla de Alor",
-     "pais": "Indonesia"
+     "titulo": "Un edificio de vivienda social da hogar permanente a 20 mayores antes de Navidad",
+     "resumo": "Un conjunto de departamentos para mayores de 55 años abrió en Villawood, en el oeste de Sídney. Una residente de 66 años tendrá una dirección fija por primera vez en cinco años, tras pasar por refugios para mujeres.",
+     "regiao": "Villawood (Sídney)",
+     "pais": "Australia"
     },
     "en": {
-     "titulo": "Former shark hunters become ocean guardians in Indonesia",
-     "resumo": "On Alor island, a project helped thresher shark hunters switch to tuna fishing and poultry farming. Catches fell sharply over five years, part of the marine area became protected thresher habitat and the effort has spread to other islands.",
-     "regiao": "Alor Island",
-     "pais": "Indonesia"
+     "titulo": "Social housing block gives 20 older people a permanent home before Christmas",
+     "resumo": "A complex for people over 55 has opened in Villawood, western Sydney. One 66-year-old resident has a permanent home for the first time in five years, after stays in women's refuges.",
+     "regiao": "Villawood, Sydney",
+     "pais": "Australia"
     }
    },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-1200x800.jpg",
-   "credito": "Luca Vaime"
+   "img": "https://live-production.wcms.abc-cdn.net.au/c2441d2abf39c2567cb9323ee289bf88?impolicy=wcms_watermark_news&cropH=861&cropW=1531&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Adam Griffiths"
   },
   {
    "id": "dois-mil-brinquedos-ceilandia",
@@ -149,33 +263,33 @@
    "credito": "Hugo Barreto/Metrópoles"
   },
   {
-   "id": "transplante-figado-reencontro-cirurgiao",
-   "titulo": "Bebê salvo por vaquinha e transplante na Austrália reencontra o cirurgião 36 anos depois",
-   "resumo": "Em 1990, uma campanha na Austrália pagou a viagem de Janika, um bebê húngaro de 5 kg sem ducto biliar, para receber um transplante de fígado em Brisbane. Hoje, aos 38 anos, ele vive sem remédios, se formou na universidade e dança salsa, e reencontrou o médico que o operou.",
-   "categoria": "saude",
-   "regiao": "Brisbane",
+   "id": "taxista-papai-noel-mount-gambier",
+   "titulo": "Taxista vira Papai Noel para alegrar passageiros em tempos difíceis",
+   "resumo": "O avô Keir dirige turnos de 12 horas vestido de Papai Noel para animar quem enfrenta o custo de vida alto. A ideia fez sucesso: ele passou a ser chamado para eventos e voltou para surpreender crianças de um projeto escolar.",
+   "categoria": "sociedade",
+   "regiao": "Mount Gambier",
    "data": "2026-12-23",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+   "url": "https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690",
    "pais": "Austrália",
-   "lat": -27.5,
-   "lon": 153.03,
+   "lat": -37.83,
+   "lon": 140.78,
    "i18n": {
     "es": {
-     "titulo": "Bebé salvado por una colecta y un trasplante en Australia reencuentra a su cirujano 36 años después",
-     "resumo": "En 1990, una campaña en Australia pagó el viaje de Janika, un bebé húngaro de 5 kg sin conducto biliar, para un trasplante de hígado en Brisbane. Hoy, a los 38 años, vive sin medicamentos, se graduó y baila salsa, y reencontró al médico que lo operó.",
-     "regiao": "Brisbane",
+     "titulo": "Taxista se viste de Papá Noel para alegrar a los pasajeros en tiempos difíciles",
+     "resumo": "El abuelo Keir maneja turnos de 12 horas vestido de Papá Noel para animar a quienes sufren el alto costo de vida. La idea gustó: lo invitan a eventos y volvió a sorprender a niños de un programa escolar.",
+     "regiao": "Mount Gambier",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Baby saved by Australian appeal and liver transplant meets his surgeon 36 years on",
-     "resumo": "In 1990 an Australian community appeal flew Janika, a 5 kg Hungarian baby born without a bile duct, to Brisbane for a liver transplant. Now 38, he takes no medication, has a degree and dances salsa, and has reunited with the surgeon who operated on him.",
-     "regiao": "Brisbane",
+     "titulo": "Taxi driver plays Santa to cheer passengers through tough times",
+     "resumo": "Grandfather Keir drives 12-hour shifts in a Santa suit to lift spirits during the cost-of-living squeeze. It caught on: he now gets booked for events and went back to surprise kids at an after-school program.",
+     "regiao": "Mount Gambier",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/81a86367edfc29a6da31769ca063543e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Glen Armstrong"
+   "img": "https://live-production.wcms.abc-cdn.net.au/46c1afcaa17854ec01da225b2030bc58?impolicy=wcms_watermark_news&cropH=2498&cropW=4441&xPos=0&yPos=94&width=862&height=485&imformat=generic",
+   "credito": "ABC South East SA: Aiden McNamara"
   },
   {
    "id": "ubs-indigena-grajau-guajajara",
@@ -207,178 +321,62 @@
    "credito": "Fábio Miranda/MS"
   },
   {
-   "id": "olimpiadas-maasai-substituem-caca-leoes",
-   "titulo": "Jovens maasai trocam a caça ao leão por olimpíadas esportivas no Quênia",
-   "resumo": "Mais de 140 jovens guerreiros disputaram salto, lançamento de dardo e corridas na sétima edição das Olimpíadas Maasai, criadas com os anciãos para substituir o antigo ritual de matar um leão. Os vencedores ganharam medalhas, dinheiro e um touro reprodutor.",
-   "categoria": "animais",
-   "regiao": "Kimana (Amboseli)",
-   "data": "2026-12-22",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-   "pais": "Quênia",
-   "lat": -2.8,
-   "lon": 37.53,
-   "i18n": {
-    "es": {
-     "titulo": "Jóvenes masái cambian la caza del león por olimpiadas deportivas en Kenia",
-     "resumo": "Más de 140 jóvenes guerreros compitieron en salto, jabalina y carreras en la séptima edición de las Olimpiadas Masái, creadas con los ancianos para reemplazar el antiguo rito de matar un león. Los ganadores recibieron medallas, dinero y un toro reproductor.",
-     "regiao": "Kimana (Amboseli)",
-     "pais": "Kenia"
-    },
-    "en": {
-     "titulo": "Young Maasai swap lion hunting for an Olympics of their own",
-     "resumo": "More than 140 young warriors competed in high jump, javelin and races at the seventh Maasai Olympics, created with elders to replace the old rite of killing a lion. Winners got medals, cash and a breeding bull.",
-     "regiao": "Kimana, Amboseli",
-     "pais": "Kenya"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-1200x800.png",
-   "credito": "Jeremy Goss/Big Life Foundation"
-  },
-  {
-   "id": "lobo-guara-ruda-volta-natureza",
-   "titulo": "Lobo-guará que perdeu uma pata volta à natureza após quase dois anos de tratamento",
-   "resumo": "Rudá foi resgatado em Minas Gerais com 21 chumbinhos no corpo, depois de também ser atropelado. No hospital veterinário da UFU, teve uma pata amputada e perdeu um rim, mas se recuperou e foi solto com coleira de monitoramento na região da Serra do Facão, em Goiás.",
-   "categoria": "animais",
-   "regiao": "Catalão (GO)",
-   "data": "2026-12-21",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/minas-gerais/lobo-guara-baleado-e-atropelado-em-mg-supera-amputacao-e-volta-a-natureza",
-   "pais": "Brasil",
-   "lat": -18.17,
-   "lon": -47.94,
-   "i18n": {
-    "es": {
-     "titulo": "Lobo de crin que perdió una pata vuelve a la naturaleza tras casi dos años de tratamiento",
-     "resumo": "Rudá fue rescatado en Minas Gerais con 21 perdigones en el cuerpo, tras ser también atropellado. En el hospital veterinario de la UFU le amputaron una pata y perdió un riñón, pero se recuperó y fue liberado con collar de monitoreo en la Serra do Facão, en Goiás.",
-     "regiao": "Catalão (GO)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Three-legged maned wolf returns to the wild after nearly two years of care",
-     "resumo": "Rudá was rescued in Minas Gerais with 21 air-rifle pellets in his body after also being hit by a car. At the UFU veterinary hospital he lost a hind leg and a kidney, but he recovered and was released with a tracking collar near the Serra do Facão in Goiás.",
-     "regiao": "Catalão, Goiás",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/CI_MTXidBRIa030R8Rx0hz8NoMCO1v6fqmyetK4e8oA/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/guara-10.jpg",
-   "credito": "UFU/Reprodução"
-  },
-  {
-   "id": "adolescente-autista-bocha-renmark",
-   "titulo": "Garoto autista de 13 anos encontra seu lugar num clube de bocha na grama",
-   "resumo": "Dominic, que tem autismo, TDAH e apraxia, conheceu o esporte num programa escolar inclusivo e virou o sócio mais novo do clube de Renmark, onde joga ao lado de uma senhora de 93 anos. A mãe diz que a concentração dele melhorou, e outros adolescentes começaram a aparecer.",
+   "id": "orquestra-comunitaria-four-winds",
+   "titulo": "Orquestra aberta a todos estreia obra feita para músicos amadores e profissionais",
+   "resumo": "Na costa sul de Nova Gales do Sul, uma orquestra comunitária reúne iniciantes e profissionais de todas as habilidades em torno de uma obra encomendada a um compositor local. A peça da edição anterior já passou a ser tocada por outros grupos.",
    "categoria": "sociedade",
-   "regiao": "Renmark (Austrália do Sul)",
+   "regiao": "Bega (Nova Gales do Sul)",
    "data": "2026-12-23",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
+   "url": "https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264",
    "pais": "Austrália",
-   "lat": -34.17,
-   "lon": 140.75,
+   "lat": -36.67,
+   "lon": 149.84,
    "i18n": {
     "es": {
-     "titulo": "Chico autista de 13 años encuentra su lugar en un club de bochas",
-     "resumo": "Dominic, que tiene autismo, TDAH y apraxia, conoció el deporte en un programa escolar inclusivo y se convirtió en el socio más joven del club de Renmark, donde juega junto a una señora de 93 años. Su madre dice que mejoró su concentración, y otros adolescentes empezaron a ir.",
-     "regiao": "Renmark (Australia Meridional)",
+     "titulo": "Orquesta abierta a todos estrena una obra para músicos aficionados y profesionales",
+     "resumo": "En la costa sur de Nueva Gales del Sur, una orquesta comunitaria reúne a principiantes y profesionales de todas las capacidades en torno a una obra encargada a un compositor local. La pieza de la edición anterior ya la tocan otros grupos.",
+     "regiao": "Bega (Nueva Gales del Sur)",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Autistic 13-year-old finds his place at a lawn bowls club",
-     "resumo": "Dominic, who has autism, ADHD and apraxia, discovered bowls through an inclusive school program and became the youngest member of the Renmark club, where he plays alongside a 93-year-old. His mum says his focus has improved, and other teens have started coming.",
-     "regiao": "Renmark, South Australia",
+     "titulo": "All-abilities orchestra premieres a work for amateurs and pros alike",
+     "resumo": "On the NSW south coast, a community orchestra brings beginners and professionals of all abilities together around a piece commissioned from a local composer. The previous edition's work is now played by other ensembles.",
+     "regiao": "Bega, NSW",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/b11ffa61e9f0eb96e972747701dcb453?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=371&width=862&height=485&imformat=generic",
-   "credito": "ABC Riverland: Oliver Brown"
+   "img": "https://live-production.wcms.abc-cdn.net.au/89cd0762f128790a3bde91bc3431abf0?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC South East NSW: Vanessa Milton"
   },
   {
-   "id": "srag-bebes-cai-vacina-vsr",
-   "titulo": "Casos graves de doença respiratória em bebês caem pela metade após vacina para gestantes",
-   "resumo": "Um ano depois da chegada ao SUS da vacina contra o vírus sincicial respiratório para grávidas, as notificações de síndrome respiratória aguda grave em bebês de até 6 meses caíram 52,5% no primeiro semestre. Um estudo estima cerca de 6,8 mil casos graves evitados.",
-   "categoria": "saude",
-   "regiao": "Todo o país",
-   "data": "2026-12-21",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/bem-viver/2026/12/7557831-um-ano-apos-vacina-chegar-ao-sus-casos-de-srag-caem-525-entre-bebes.html",
-   "pais": "Brasil",
-   "lat": -15.5,
-   "lon": -48.5,
-   "i18n": {
-    "es": {
-     "titulo": "Los casos graves de enfermedad respiratoria en bebés caen a la mitad tras la vacuna para embarazadas",
-     "resumo": "Un año después de que llegara al sistema público la vacuna contra el virus respiratorio sincitial para embarazadas, las notificaciones de síndrome respiratorio agudo grave en bebés de hasta 6 meses cayeron un 52,5% en el primer semestre. Se estiman 6,8 mil casos graves evitados.",
-     "regiao": "Todo el país",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Severe respiratory illness in babies halves after vaccine for pregnant women",
-     "resumo": "A year after Brazil's public health system began offering the RSV vaccine to pregnant women, severe acute respiratory illness reports in babies under 6 months fell 52.5% in the first half of the year. A study estimates about 6,800 severe cases avoided.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/21/1000x1000/1_vacina-68478739.jpg",
-   "credito": "Foto ilustrativa (magnific)"
-  },
-  {
-   "id": "lavagem-antibiotica-reconstrucao-mama",
-   "titulo": "Mudança simples na cirurgia reduz perda de implante após câncer de mama",
-   "resumo": "Num estudo com mais de mil mulheres em seis hospitais dinamarqueses, lavar o local do implante com antibióticos reduziu a perda da prótese de 11% para 7% e as infecções graves de 17% para 11%. O resultado saiu na revista The Lancet.",
-   "categoria": "saude",
-   "regiao": "Dinamarca",
-   "data": "2026-12-21",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/salud/2026/12/21/un-sencillo-cambio-en-la-tecnica-quirurgica-mejora-los-resultados-de-la-reconstruccion-mamaria-tras-el-cancer/",
-   "pais": "Dinamarca",
-   "lat": 55.68,
-   "lon": 12.57,
-   "i18n": {
-    "es": {
-     "titulo": "Un cambio simple en la cirugía reduce la pérdida del implante tras el cáncer de mama",
-     "resumo": "En un estudio con más de mil mujeres en seis hospitales daneses, lavar la zona del implante con antibióticos redujo la pérdida de la prótesis del 11% al 7% y las infecciones graves del 17% al 11%. Se publicó en The Lancet.",
-     "regiao": "Dinamarca",
-     "pais": "Dinamarca"
-    },
-    "en": {
-     "titulo": "Simple surgical change cuts implant loss after breast cancer",
-     "resumo": "In a trial of over 1,000 women at six Danish hospitals, rinsing the implant site with antibiotics cut implant loss from 11% to 7% and serious infections from 17% to 11%. The results are in The Lancet.",
-     "regiao": "Denmark",
-     "pais": "Denmark"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/VK7HSTPSQ5FDXG2Z4ACXFYJGNE.jpg?auth=f4006d66a0bd893fdd6bd4489c11b1b7f671860277b0839aecf858c1cfeffef2&smart=true&width=1200&height=630&quality=85",
-   "credito": "Foto ilustrativa (Infobae)"
-  },
-  {
-   "id": "sihek-martim-pescador-palmyra",
-   "titulo": "Martim-pescador extinto na natureza volta a viver livre numa ilha do Pacífico",
-   "resumo": "O sihek, de Guam, desapareceu da natureza em 1988 por causa de cobras invasoras. Nove aves criadas em cativeiro soltas no Atol de Palmyra, sem cobras, seguem vivas, formando a primeira população selvagem em quase 40 anos, e outras cinco chegaram em novembro.",
+   "id": "pombas-aumentam-bangladesh-proibicao",
+   "titulo": "Pombas voltam a se multiplicar em Bangladesh após proibição de espingardas de ar",
+   "resumo": "Cinco anos depois de o país banir as armas de ar comprimido para proteger as aves, a população de pombas cresceu em pelo menos 20 distritos, segundo autoridades florestais e observadores. A caça ainda não acabou, mas a polícia tem apreendido centenas de armas.",
    "categoria": "animais",
-   "regiao": "Atol de Palmyra",
-   "data": "2026-12-22",
-   "fonte": "National Geographic",
-   "url": "https://www.nationalgeographic.com/animals/article/sihek-palmyra-atoll-guam-kingfisher-release",
-   "pais": "Estados Unidos",
-   "lat": 5.88,
-   "lon": -162.08,
+   "regiao": "Bangladesh",
+   "data": "2026-12-23",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "pais": "Bangladesh",
+   "lat": 24.5,
+   "lon": 89.5,
    "i18n": {
     "es": {
-     "titulo": "Martín pescador extinto en la naturaleza vuelve a vivir libre en una isla del Pacífico",
-     "resumo": "El sihek de Guam desapareció de la naturaleza en 1988 por serpientes invasoras. Nueve aves criadas en cautiverio liberadas en el atolón Palmyra, sin serpientes, siguen vivas y forman la primera población silvestre en casi 40 años; otras cinco llegaron en noviembre.",
-     "regiao": "Atolón Palmyra",
-     "pais": "Estados Unidos"
+     "titulo": "Las palomas vuelven a multiplicarse en Bangladés tras prohibir los rifles de aire",
+     "resumo": "Cinco años después de que el país prohibiera las armas de aire comprimido para proteger a las aves, la población de palomas creció en al menos 20 distritos, según autoridades forestales y observadores. La caza no terminó, pero la policía incautó cientos de armas.",
+     "regiao": "Bangladés",
+     "pais": "Bangladés"
     },
     "en": {
-     "titulo": "Kingfisher extinct in the wild lives free again on a Pacific atoll",
-     "resumo": "Guam's sihek vanished from the wild in 1988 because of invasive snakes. Nine captive-bred birds released on snake-free Palmyra Atoll are all alive, forming the first wild population in almost 40 years, and five more arrived in November.",
-     "regiao": "Palmyra Atoll",
-     "pais": "USA"
+     "titulo": "Doves rebound in Bangladesh after air rifle ban",
+     "resumo": "Five years after the country banned airguns to protect birds, dove numbers have grown in at least 20 districts, according to forest officials and birdwatchers. Hunting has not ended, but police have seized hundreds of guns.",
+     "regiao": "Bangladesh",
+     "pais": "Bangladesh"
     }
    },
-   "img": "https://i.natgeofe.com/n/8d3d2e2a-f475-4c6f-9d78-8fc553111611/MM10683_261027_0078_16x9.jpg?w=1200",
-   "credito": "Alfonso Duran"
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22190042/2-768x512.jpeg",
+   "credito": "Kamran Reza Chowdhury"
   }
  ]
 }
