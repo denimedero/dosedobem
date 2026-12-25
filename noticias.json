@@ -1,6 +1,124 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "noticias": [
+  {
+   "id": "papai-noel-hospital-crianca-brasilia",
+   "titulo": "Papai Noel leva brinquedos a crianças em tratamento contra o câncer em Brasília",
+   "resumo": "Um Papai Noel voluntário de 80 anos e uma equipe do Exército distribuíram presentes aos pacientes do Hospital da Criança de Brasília. Entre eles, uma menina de 3 anos em tratamento contra leucemia e um menino de 12 que está a seis meses de terminar o tratamento.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-24",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558985-papai-noel-leva-alegria-a-criancas-em-tratamento-no-hospital-da-crianca.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -15.78,
+   "lon": -47.9,
+   "i18n": {
+    "es": {
+     "titulo": "Papá Noel lleva juguetes a niños en tratamiento contra el cáncer en Brasilia",
+     "resumo": "Un Papá Noel voluntario de 80 años y un equipo del Ejército repartieron regalos a los pacientes del Hospital del Niño de Brasilia. Entre ellos, una niña de 3 años en tratamiento contra la leucemia y un chico de 12 a seis meses de terminar el tratamiento.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Santa brings toys to children in cancer treatment in Brasília",
+     "resumo": "An 80-year-old volunteer Santa and an Army team handed out presents to patients at Brasília's Children's Hospital, including a 3-year-old being treated for leukaemia and a 12-year-old six months from finishing treatment.",
+     "regiao": "Brasília, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/23/675x450/1_papai-noel-no-hcb-5-68492460.jpg",
+   "credito": "Carlos Vieira/CB/D.A Press"
+  },
+  {
+   "id": "ceia-natal-2500-sem-teto-berlim",
+   "titulo": "Ceia de Natal em Berlim recebe 2.500 pessoas em situação de rua",
+   "resumo": "Desde 1995, um cantor alemão organiza uma ceia natalina para pessoas sem-teto e vulneráveis. Neste ano, cerca de 2.500 convidados comeram ganso servido por voluntários, cortaram o cabelo com 25 cabeleireiros e levaram roupas quentes, sacos de dormir e itens de higiene, tudo pago com doações.",
+   "categoria": "sociedade",
+   "regiao": "Berlim",
+   "data": "2026-12-24",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/german-singer-serves-christmas-goose-to-2500-homeless-people-in-berlin",
+   "pais": "Alemanha",
+   "destaque": true,
+   "lat": 52.47,
+   "lon": 13.46,
+   "i18n": {
+    "es": {
+     "titulo": "Cena de Navidad en Berlín recibe a 2.500 personas sin hogar",
+     "resumo": "Desde 1995, un cantante alemán organiza una cena navideña para personas sin hogar y vulnerables. Este año, unos 2.500 invitados comieron ganso servido por voluntarios, se cortaron el pelo con 25 peluqueros y se llevaron ropa de abrigo, sacos de dormir y artículos de higiene, todo pagado con donaciones.",
+     "regiao": "Berlín",
+     "pais": "Alemania"
+    },
+    "en": {
+     "titulo": "Berlin Christmas dinner welcomes 2,500 homeless people",
+     "resumo": "Since 1995 a German singer has hosted a Christmas meal for homeless and vulnerable people. This year about 2,500 guests ate goose served by volunteers, got haircuts from 25 hairdressers and took home warm clothes, sleeping bags and hygiene items, all funded by donations.",
+     "regiao": "Berlin",
+     "pais": "Germany"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/04/51/15/1200x675_cmsv2_65adee0d-41ed-55e5-8bf8-b921d1ed08c1-10045115.jpg",
+   "credito": "Marc Vorwerk/Frank Zander Stiftung"
+  },
+  {
+   "id": "licenca-paternidade-dobra-2027",
+   "titulo": "Licença-paternidade dobra em 2027, primeira alta em quase 40 anos",
+   "resumo": "A partir de 1º de janeiro, os pais terão 10 dias de licença em vez de 5, inclusive em casos de adoção. O prazo sobe para 15 dias em 2028 e pode chegar a 20 em 2029. O Brasil ainda fica atrás de países como Espanha e Suécia.",
+   "categoria": "sociedade",
+   "regiao": "Todo o país",
+   "data": "2026-12-23",
+   "fonte": "Estado de Minas (BBC News Brasil)",
+   "url": "https://www.em.com.br/bem-viver/2026/12/7558988-licenca-paternidade-aumenta-pela-1-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.html",
+   "pais": "Brasil",
+   "lat": -14.0,
+   "lon": -50.0,
+   "i18n": {
+    "es": {
+     "titulo": "La licencia por paternidad se duplica en Brasil en 2027, primera alza en casi 40 años",
+     "resumo": "Desde el 1 de enero, los padres tendrán 10 días de licencia en lugar de 5, también en casos de adopción. Subirá a 15 días en 2028 y podría llegar a 20 en 2029. Brasil aún está lejos de países como España y Suecia.",
+     "regiao": "Todo el país",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil doubles paternity leave in 2027, first rise in almost 40 years",
+     "resumo": "From 1 January fathers get 10 days of leave instead of 5, including for adoption. It rises to 15 days in 2028 and could reach 20 in 2029. Brazil still lags countries such as Spain and Sweden.",
+     "regiao": "Nationwide",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/23/1000x1000/1_623437e0-f81f-11f1-9f7a-03bb940717d2-68492070.jpg",
+   "credito": "BBC News Brasil"
+  },
+  {
+   "id": "hortas-escolares-120-mil-criancas-argentina",
+   "titulo": "Hortas escolares criadas por engenheiro já alcançaram 120 mil crianças na Argentina",
+   "resumo": "Felipe Lobert, de 79 anos, começou em 1999 uma horta numa escola rural do Chaco. Sua fundação já apoiou mais de 800 projetos em 600 escolas, e numa pesquisa 62% das famílias disseram que os filhos passaram a comer mais frutas e verduras.",
+   "categoria": "sociedade",
+   "regiao": "Chaco",
+   "data": "2026-12-21",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/salud/felipe-lobert-ingeniero-cuando-un-chico-cosecha-lo-que-sembro-las-verduras-dejan-de-ser-un-rechazo-y-nid21122026/",
+   "pais": "Argentina",
+   "lat": -27.05,
+   "lon": -59.05,
+   "i18n": {
+    "es": {
+     "titulo": "Las huertas escolares de un ingeniero ya llegaron a 120 mil chicos en Argentina",
+     "resumo": "Felipe Lobert, de 79 años, empezó en 1999 una huerta en una escuela rural del Chaco. Su fundación ya apoyó más de 800 proyectos en 600 escuelas, y en una encuesta el 62% de las familias dijo que sus hijos comen más frutas y verduras.",
+     "regiao": "Chaco",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Engineer's school gardens have reached 120,000 children in Argentina",
+     "resumo": "Felipe Lobert, 79, planted a garden at a rural school in Chaco in 1999. His foundation has since backed over 800 projects in 600 schools, and in a survey 62% of families said their children now eat more fruit and vegetables.",
+     "regiao": "Chaco",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/la-fundacion-huerta-nino-ya-ha-alcanzado-de-WPTQGOVELRDJRG54RMVMMZVSSA.jpg?auth=091efc9abd1d13cae02068d5cf2b623387c68a4b0d88e4e9fca42968c70687b7&width=1200&height=800&quality=70&smart=true",
+   "credito": "Fundación Huerta Niño"
+  },
   {
    "id": "pembrolizumabe-preco-reduzido-sus",
    "titulo": "Negociação baixa preço de imunoterapia contra câncer e abre caminho para o SUS",
@@ -11,7 +129,6 @@
    "fonte": "Agência Gov",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -15.8,
    "lon": -47.87,
    "i18n": {
@@ -32,34 +149,31 @@
    "credito": "João Risi/MS"
   },
   {
-   "id": "filhote-elefante-volta-familia-samburu",
-   "titulo": "Filhote de elefante órfão é devolvido à família e 'adotado' pelas tias",
-   "resumo": "Uma elefantinha de quatro meses apareceu sozinha num acampamento no Quênia. Pesquisadores procuraram e encontraram sua manada, que a recebeu com barridos. A mãe morreu depois, de causas naturais, e duas tias assumiram os cuidados; uma delas passou a amamentá-la.",
-   "categoria": "animais",
-   "regiao": "Samburu",
+   "id": "onu-ajuda-humanitaria-95-milhoes",
+   "titulo": "Ajuda humanitária da ONU chega a 95 milhões de pessoas e supera meta do ano",
+   "resumo": "A ONU e parceiros atenderam 95 milhões de pessoas em 2026, acima da meta inicial de 87 milhões, mesmo com menos da metade dos recursos necessários. Fundos comuns financiaram cerca de 1.300 projetos em 43 crises.",
+   "categoria": "sociedade",
+   "regiao": "Mundo",
    "data": "2026-12-23",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-   "pais": "Quênia",
-   "destaque": true,
-   "lat": 0.61,
-   "lon": 37.53,
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/12/1855236",
+   "pais": "Mundo",
    "i18n": {
     "es": {
-     "titulo": "Cría de elefante huérfana vuelve con su familia y es 'adoptada' por sus tías",
-     "resumo": "Una elefanta de cuatro meses apareció sola en un campamento en Kenia. Los investigadores buscaron y hallaron su manada, que la recibió con barritos. Su madre murió después por causas naturales y dos tías asumieron su cuidado; una empezó a amamantarla.",
-     "regiao": "Samburu",
-     "pais": "Kenia"
+     "titulo": "La ayuda humanitaria de la ONU llega a 95 millones de personas y supera la meta",
+     "resumo": "La ONU y sus socios atendieron a 95 millones de personas en 2026, por encima de la meta inicial de 87 millones, aun con menos de la mitad de los fondos necesarios. Fondos comunes financiaron unos 1.300 proyectos en 43 crisis.",
+     "regiao": "Mundo",
+     "pais": "Mundo"
     },
     "en": {
-     "titulo": "Orphaned elephant calf reunited with family and 'adopted' by her aunts",
-     "resumo": "A four-month-old calf turned up alone at a camp in Kenya. Researchers tracked down her herd, which greeted her with rumbles and trumpets. Her mother later died of natural causes, and two aunts took over; one began nursing her.",
-     "regiao": "Samburu",
-     "pais": "Kenya"
+     "titulo": "UN humanitarian aid reaches 95 million people, beating the year's target",
+     "resumo": "The UN and partners reached 95 million people in 2026, above the initial target of 87 million, despite receiving less than half the funding needed. Pooled funds backed about 1,300 projects in 43 crises.",
+     "regiao": "Worldwide",
+     "pais": "World"
     }
    },
-   "img": "https://www.sciencedaily.com/images/1920/george-wittemyer-with-elephant-calf.webp",
-   "credito": "George Wittemyer/Save the Elephants"
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-UNOCHA-Mozambique.jpg/image770x420cropped.jpg",
+   "credito": "OCHA/VISUALZ África/Zalio Julio Elias Maradza"
   },
   {
    "id": "clube-da-esquina-patrimonio-minas",
@@ -91,6 +205,64 @@
    "credito": "Leonardo Neres/Secult-MG/Divulgação"
   },
   {
+   "id": "surfista-resgata-brasileiro-nazare",
+   "titulo": "Surfista alemão resgata brasileiro em ondas gigantes de Nazaré",
+   "resumo": "Durante uma tempestade em Portugal, o surfista Kalani Lattanzi caiu e sumiu entre as ondas. O alemão Sebastian Steudtner, guiado por sua equipe, foi até ele de jet ski e os dois atravessaram a arrebentação a cerca de 80 km/h. Todos saíram ilesos.",
+   "categoria": "sociedade",
+   "regiao": "Nazaré",
+   "data": "2026-12-24",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/nazare-storm-german-surfer-steudtners-20-minute-fight-for-survival-goes-viral",
+   "pais": "Portugal",
+   "lat": 39.6,
+   "lon": -9.07,
+   "i18n": {
+    "es": {
+     "titulo": "Surfista alemán rescata a un brasileño en las olas gigantes de Nazaré",
+     "resumo": "Durante una tormenta en Portugal, el surfista Kalani Lattanzi cayó y desapareció entre las olas. El alemán Sebastian Steudtner, guiado por su equipo, llegó hasta él en moto de agua y ambos cruzaron la rompiente a unos 80 km/h. Todos salieron ilesos.",
+     "regiao": "Nazaré",
+     "pais": "Portugal"
+    },
+    "en": {
+     "titulo": "German surfer rescues Brazilian in Nazaré's giant waves",
+     "resumo": "During a storm in Portugal, surfer Kalani Lattanzi fell and disappeared in the waves. Germany's Sebastian Steudtner, guided by his team, reached him on a jet ski and the pair crossed the break at about 80 km/h. Everyone came out unhurt.",
+     "regiao": "Nazaré",
+     "pais": "Portugal"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/04/61/23/808x709_cmsv2_8e212c14-1e81-54c3-83b2-bb3b87091459-10046123.jpg",
+   "credito": "Reprodução/Instagram Sebastian Steudtner"
+  },
+  {
+   "id": "filhote-elefante-volta-familia-samburu",
+   "titulo": "Filhote de elefante órfão é devolvido à família e 'adotado' pelas tias",
+   "resumo": "Uma elefantinha de quatro meses apareceu sozinha num acampamento no Quênia. Pesquisadores procuraram e encontraram sua manada, que a recebeu com barridos. A mãe morreu depois, de causas naturais, e duas tias assumiram os cuidados; uma delas passou a amamentá-la.",
+   "categoria": "animais",
+   "regiao": "Samburu",
+   "data": "2026-12-23",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "pais": "Quênia",
+   "lat": 0.61,
+   "lon": 37.53,
+   "i18n": {
+    "es": {
+     "titulo": "Cría de elefante huérfana vuelve con su familia y es 'adoptada' por sus tías",
+     "resumo": "Una elefanta de cuatro meses apareció sola en un campamento en Kenia. Los investigadores buscaron y hallaron su manada, que la recibió con barritos. Su madre murió después por causas naturales y dos tías asumieron su cuidado; una empezó a amamantarla.",
+     "regiao": "Samburu",
+     "pais": "Kenia"
+    },
+    "en": {
+     "titulo": "Orphaned elephant calf reunited with family and 'adopted' by her aunts",
+     "resumo": "A four-month-old calf turned up alone at a camp in Kenya. Researchers tracked down her herd, which greeted her with rumbles and trumpets. Her mother later died of natural causes, and two aunts took over; one began nursing her.",
+     "regiao": "Samburu",
+     "pais": "Kenya"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/george-wittemyer-with-elephant-calf.webp",
+   "credito": "George Wittemyer/Save the Elephants"
+  },
+  {
    "id": "gana-creditos-carbono-florestas-trees",
    "titulo": "Gana é o primeiro país africano com créditos de carbono florestal certificados",
    "resumo": "Depois de quase 20 anos de esforço de comunidades e do governo, Gana teve certificadas emissões evitadas de cerca de 6,6 milhões de toneladas de CO2 pela proteção de florestas. Agricultores de cacau trocaram as queimadas por cultivo circular, e o dinheiro já financia poços, escolas e postos de saúde.",
@@ -118,265 +290,6 @@
    },
    "img": "https://s3.eu-west-1.amazonaws.com/cdn.unenvironment.org/unepcorporaterevamp_prod/s3fs-public/styles/social_share/public/2026-12/55503167472_69ff780468_k.jpg.jpeg?h=89c95a02&itok=foaj1I0_",
    "credito": "UN-REDD Programme"
-  },
-  {
-   "id": "transporte-aereo-orgaos-acordo-10-anos",
-   "titulo": "Transporte aéreo gratuito de órgãos para transplante é garantido por mais 10 anos",
-   "resumo": "Um novo acordo amplia de 4 para 10 anos o transporte gratuito de órgãos e tecidos em voos pelo país e, pela primeira vez, inclui componentes sanguíneos raros. São mais de 4 mil voos por ano, e o Brasil fez 31.741 transplantes em 2025, o maior número da série histórica.",
-   "categoria": "saude",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-21",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais",
-   "pais": "Brasil",
-   "lat": -15.79,
-   "lon": -47.86,
-   "i18n": {
-    "es": {
-     "titulo": "Brasil garantiza por 10 años más el transporte aéreo gratuito de órganos para trasplante",
-     "resumo": "Un nuevo acuerdo amplía de 4 a 10 años el transporte gratuito de órganos y tejidos en vuelos por el país e incluye por primera vez componentes sanguíneos raros. Son más de 4 mil vuelos al año, y Brasil hizo 31.741 trasplantes en 2025, récord de la serie.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Free air transport of transplant organs secured for 10 more years in Brazil",
-     "resumo": "A new agreement extends free flights for organs and tissues from 4 to 10 years and, for the first time, covers rare blood components. More than 4,000 flights a year carry organs, and Brazil performed a record 31,741 transplants in 2025.",
-     "regiao": "Brasília, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais/portos-e-aeroportos.jpg/@@images/c8bb7688-2eb6-457c-93da-48b6874615d4.jpeg",
-   "credito": "João Risi/MS"
-  },
-  {
-   "id": "curiosity-recorde-missao-marte",
-   "titulo": "Robô Curiosity bate recorde de missão mais longa na superfície de Marte",
-   "resumo": "Com 5.112 dias marcianos desde o pouso em 2012, o Curiosity, da Nasa, superou o Opportunity. Para comemorar, a equipe montou uma selfie com 57 imagens, a primeira em cerca de cinco anos.",
-   "categoria": "ciencia",
-   "regiao": "Marte",
-   "data": "2026-12-23",
-   "fonte": "Infobae",
-   "url": "https://www.infobae.com/america/ciencia-america/2026/12/23/un-robot-de-la-nasa-rompio-el-record-de-permanencia-en-marte-y-lo-celebro-con-una-imagen-inedita/",
-   "pais": "Estados Unidos",
-   "i18n": {
-    "es": {
-     "titulo": "El robot Curiosity bate el récord de misión más larga en la superficie de Marte",
-     "resumo": "Con 5.112 días marcianos desde su llegada en 2012, el Curiosity de la NASA superó al Opportunity. Para celebrarlo, el equipo armó una selfie con 57 imágenes, la primera en unos cinco años.",
-     "regiao": "Marte",
-     "pais": "Estados Unidos"
-    },
-    "en": {
-     "titulo": "Curiosity rover sets record for longest mission on the surface of Mars",
-     "resumo": "With 5,112 Martian days since landing in 2012, NASA's Curiosity has passed Opportunity. To celebrate, the team stitched a selfie from 57 images, its first in about five years.",
-     "regiao": "Mars",
-     "pais": "USA"
-    }
-   },
-   "img": "https://www.infobae.com/resizer/v2/HD5QKXU5ONGPBCUVGI5LQM5CFI.jpg?auth=82dbb9404ce62fb7f9e9b58739933acff53b6b69bfcd88360a5997343fbca9e4&smart=true&width=1200&height=630&quality=85",
-   "credito": "NASA"
-  },
-  {
-   "id": "cep-para-todos-favelas",
-   "titulo": "Todas as 12.348 favelas do país passam a ter CEP",
-   "resumo": "O programa CEP para Todos deu código postal a todas as favelas e comunidades urbanas e agora cria CEPs por rua: já são 1.559 em 45 comunidades. Na Maré, no Rio, mais de mil ruas foram oficializadas, o que facilita entregas, cadastros e acesso a serviços.",
-   "categoria": "sociedade",
-   "regiao": "Todo o país",
-   "data": "2026-12-22",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/chegada-do-cep-as-favelas-marca-o-natal-de-milhoes-de-brasileiros",
-   "pais": "Brasil",
-   "lat": -22.86,
-   "lon": -43.24,
-   "i18n": {
-    "es": {
-     "titulo": "Las 12.348 favelas de Brasil ya tienen código postal",
-     "resumo": "El programa CEP para Todos asignó código postal a todas las favelas y comunidades urbanas y ahora crea códigos por calle: ya son 1.559 en 45 comunidades. En Maré, en Río, más de mil calles fueron oficializadas, lo que facilita entregas, registros y acceso a servicios.",
-     "regiao": "Todo el país",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "All 12,348 of Brazil's favelas now have postcodes",
-     "resumo": "The CEP for All programme gave postcodes to every favela and urban community and is now creating street-level codes: 1,559 so far in 45 communities. In Rio's Maré, over a thousand streets were made official, making deliveries, registrations and services easier.",
-     "regiao": "Nationwide",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/chegada-do-cep-as-favelas-marca-o-natal-de-milhoes-de-brasileiros/@@download/image/51f08c7d-291d-4f7d-b72e-38afebd81e72.jpeg",
-   "credito": "Leandro Vaz"
-  },
-  {
-   "id": "moradia-social-idosos-villawood",
-   "titulo": "Prédio de moradia social dá lar permanente a 20 idosos antes do Natal",
-   "resumo": "Um conjunto de apartamentos para pessoas acima de 55 anos abriu em Villawood, no oeste de Sydney. Uma das moradoras, de 66 anos, terá um endereço fixo pela primeira vez em cinco anos, depois de passar por abrigos para mulheres.",
-   "categoria": "sociedade",
-   "regiao": "Villawood (Sydney)",
-   "data": "2026-12-24",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
-   "pais": "Austrália",
-   "lat": -33.88,
-   "lon": 150.98,
-   "i18n": {
-    "es": {
-     "titulo": "Un edificio de vivienda social da hogar permanente a 20 mayores antes de Navidad",
-     "resumo": "Un conjunto de departamentos para mayores de 55 años abrió en Villawood, en el oeste de Sídney. Una residente de 66 años tendrá una dirección fija por primera vez en cinco años, tras pasar por refugios para mujeres.",
-     "regiao": "Villawood (Sídney)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Social housing block gives 20 older people a permanent home before Christmas",
-     "resumo": "A complex for people over 55 has opened in Villawood, western Sydney. One 66-year-old resident has a permanent home for the first time in five years, after stays in women's refuges.",
-     "regiao": "Villawood, Sydney",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/c2441d2abf39c2567cb9323ee289bf88?impolicy=wcms_watermark_news&cropH=861&cropW=1531&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Adam Griffiths"
-  },
-  {
-   "id": "dois-mil-brinquedos-ceilandia",
-   "titulo": "Corrida de Natal arrecada mais de 2 mil brinquedos para crianças do DF",
-   "resumo": "Os brinquedos doados pelos corredores foram entregues a uma associação comunitária de Ceilândia, onde as próprias crianças escolheram seus presentes. A entidade também distribuiu cestas básicas; no ano anterior, tinham sido 400 brinquedos.",
-   "categoria": "sociedade",
-   "regiao": "Ceilândia (DF)",
-   "data": "2026-12-22",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/distrito-federal/metropoles-endurance-arrecada-mais-de-2-mil-brinquedos-para-criancas-do-df",
-   "pais": "Brasil",
-   "lat": -15.82,
-   "lon": -48.11,
-   "i18n": {
-    "es": {
-     "titulo": "Carrera de Navidad recauda más de 2 mil juguetes para niños de Brasilia",
-     "resumo": "Los juguetes donados por los corredores se entregaron a una asociación comunitaria de Ceilândia, donde los propios niños eligieron sus regalos. La entidad también repartió canastas de alimentos; el año anterior habían sido 400 juguetes.",
-     "regiao": "Ceilândia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Christmas run collects over 2,000 toys for children near Brasília",
-     "resumo": "Toys donated by runners went to a community association in Ceilândia, where the children picked their own presents. The group also handed out food baskets; the year before, 400 toys were collected.",
-     "regiao": "Ceilândia, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/YnsHP2pmfO9EeRx04tdUr1hMLv1HgtSli0jRQSNnwTc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/entrega-dois-mil-brinquedos-arrecadados-pelo-metropoles-endurance-corrida-de-natal-associacao-casa-de-apoio-a-comunidade-de-ceilandia-acac-9-scaled.jpg",
-   "credito": "Hugo Barreto/Metrópoles"
-  },
-  {
-   "id": "taxista-papai-noel-mount-gambier",
-   "titulo": "Taxista vira Papai Noel para alegrar passageiros em tempos difíceis",
-   "resumo": "O avô Keir dirige turnos de 12 horas vestido de Papai Noel para animar quem enfrenta o custo de vida alto. A ideia fez sucesso: ele passou a ser chamado para eventos e voltou para surpreender crianças de um projeto escolar.",
-   "categoria": "sociedade",
-   "regiao": "Mount Gambier",
-   "data": "2026-12-23",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690",
-   "pais": "Austrália",
-   "lat": -37.83,
-   "lon": 140.78,
-   "i18n": {
-    "es": {
-     "titulo": "Taxista se viste de Papá Noel para alegrar a los pasajeros en tiempos difíciles",
-     "resumo": "El abuelo Keir maneja turnos de 12 horas vestido de Papá Noel para animar a quienes sufren el alto costo de vida. La idea gustó: lo invitan a eventos y volvió a sorprender a niños de un programa escolar.",
-     "regiao": "Mount Gambier",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Taxi driver plays Santa to cheer passengers through tough times",
-     "resumo": "Grandfather Keir drives 12-hour shifts in a Santa suit to lift spirits during the cost-of-living squeeze. It caught on: he now gets booked for events and went back to surprise kids at an after-school program.",
-     "regiao": "Mount Gambier",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/46c1afcaa17854ec01da225b2030bc58?impolicy=wcms_watermark_news&cropH=2498&cropW=4441&xPos=0&yPos=94&width=862&height=485&imformat=generic",
-   "credito": "ABC South East SA: Aiden McNamara"
-  },
-  {
-   "id": "ubs-indigena-grajau-guajajara",
-   "titulo": "Nova unidade de saúde atende 42 aldeias Guajajara no Maranhão",
-   "resumo": "A Unidade Básica de Saúde Indígena Ypu, na Terra Indígena Bacurizinho, vai atender mais de 1.400 pessoas de 42 aldeias, com uma equipe de 21 profissionais.",
-   "categoria": "saude",
-   "regiao": "Grajaú (MA)",
-   "data": "2026-12-21",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-unidade-de-saude-indigena-em-grajau-no-maranhao",
-   "pais": "Brasil",
-   "lat": -5.82,
-   "lon": -46.14,
-   "i18n": {
-    "es": {
-     "titulo": "Nueva unidad de salud atiende a 42 aldeas guajajara en Maranhão",
-     "resumo": "La Unidad Básica de Salud Indígena Ypu, en la Tierra Indígena Bacurizinho, atenderá a más de 1.400 personas de 42 aldeas, con un equipo de 21 profesionales.",
-     "regiao": "Grajaú (MA)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "New health clinic serves 42 Guajajara villages in Maranhão",
-     "resumo": "The Ypu Indigenous Health Unit, in the Bacurizinho Indigenous Territory, will serve more than 1,400 people from 42 villages with a team of 21 health workers.",
-     "regiao": "Grajaú, Maranhão",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-unidade-de-saude-indigena-em-grajau-no-maranhao/unidade-de-saude-indigena-no-maranhao-capa.jpeg/@@images/8b43a1f6-5ce9-4656-b1fb-4a85b78b0d29.jpeg",
-   "credito": "Fábio Miranda/MS"
-  },
-  {
-   "id": "orquestra-comunitaria-four-winds",
-   "titulo": "Orquestra aberta a todos estreia obra feita para músicos amadores e profissionais",
-   "resumo": "Na costa sul de Nova Gales do Sul, uma orquestra comunitária reúne iniciantes e profissionais de todas as habilidades em torno de uma obra encomendada a um compositor local. A peça da edição anterior já passou a ser tocada por outros grupos.",
-   "categoria": "sociedade",
-   "regiao": "Bega (Nova Gales do Sul)",
-   "data": "2026-12-23",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264",
-   "pais": "Austrália",
-   "lat": -36.67,
-   "lon": 149.84,
-   "i18n": {
-    "es": {
-     "titulo": "Orquesta abierta a todos estrena una obra para músicos aficionados y profesionales",
-     "resumo": "En la costa sur de Nueva Gales del Sur, una orquesta comunitaria reúne a principiantes y profesionales de todas las capacidades en torno a una obra encargada a un compositor local. La pieza de la edición anterior ya la tocan otros grupos.",
-     "regiao": "Bega (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "All-abilities orchestra premieres a work for amateurs and pros alike",
-     "resumo": "On the NSW south coast, a community orchestra brings beginners and professionals of all abilities together around a piece commissioned from a local composer. The previous edition's work is now played by other ensembles.",
-     "regiao": "Bega, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/89cd0762f128790a3bde91bc3431abf0?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC South East NSW: Vanessa Milton"
-  },
-  {
-   "id": "pombas-aumentam-bangladesh-proibicao",
-   "titulo": "Pombas voltam a se multiplicar em Bangladesh após proibição de espingardas de ar",
-   "resumo": "Cinco anos depois de o país banir as armas de ar comprimido para proteger as aves, a população de pombas cresceu em pelo menos 20 distritos, segundo autoridades florestais e observadores. A caça ainda não acabou, mas a polícia tem apreendido centenas de armas.",
-   "categoria": "animais",
-   "regiao": "Bangladesh",
-   "data": "2026-12-23",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-   "pais": "Bangladesh",
-   "lat": 24.5,
-   "lon": 89.5,
-   "i18n": {
-    "es": {
-     "titulo": "Las palomas vuelven a multiplicarse en Bangladés tras prohibir los rifles de aire",
-     "resumo": "Cinco años después de que el país prohibiera las armas de aire comprimido para proteger a las aves, la población de palomas creció en al menos 20 distritos, según autoridades forestales y observadores. La caza no terminó, pero la policía incautó cientos de armas.",
-     "regiao": "Bangladés",
-     "pais": "Bangladés"
-    },
-    "en": {
-     "titulo": "Doves rebound in Bangladesh after air rifle ban",
-     "resumo": "Five years after the country banned airguns to protect birds, dove numbers have grown in at least 20 districts, according to forest officials and birdwatchers. Hunting has not ended, but police have seized hundreds of guns.",
-     "regiao": "Bangladesh",
-     "pais": "Bangladesh"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22190042/2-768x512.jpeg",
-   "credito": "Kamran Reza Chowdhury"
   }
  ]
 }
