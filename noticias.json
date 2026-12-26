@@ -1,94 +1,297 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "noticias": [
   {
-   "id": "papai-noel-hospital-crianca-brasilia",
-   "titulo": "Papai Noel leva brinquedos a crianças em tratamento contra o câncer em Brasília",
-   "resumo": "Um Papai Noel voluntário de 80 anos e uma equipe do Exército distribuíram presentes aos pacientes do Hospital da Criança de Brasília. Entre eles, uma menina de 3 anos em tratamento contra leucemia e um menino de 12 que está a seis meses de terminar o tratamento.",
+   "id": "baiana-bolsa-northwestern-ingles-youtube",
+   "titulo": "Estudante de escola pública que aprendeu inglês no YouTube ganha bolsa de R$ 2,3 milhões nos EUA",
+   "resumo": "Maria Fernanda, de 17 anos, de Ibotirama, no interior da Bahia, foi aceita na Universidade Northwestern para estudar neurociência com bolsa integral. Sem dinheiro para cursos, ela aprendeu inglês sozinha com vídeos desde os 9 anos e já soma seis prêmios acadêmicos internacionais.",
    "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-24",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558985-papai-noel-leva-alegria-a-criancas-em-tratamento-no-hospital-da-crianca.html",
+   "regiao": "Ibotirama (BA)",
+   "data": "2026-12-25",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/brasil/baiana-que-aprendeu-ingles-no-youtube-ganha-bolsa-de-r-23-milhoes-nos-eua",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -15.78,
-   "lon": -47.9,
+   "lat": -12.18,
+   "lon": -43.22,
    "i18n": {
     "es": {
-     "titulo": "Papá Noel lleva juguetes a niños en tratamiento contra el cáncer en Brasilia",
-     "resumo": "Un Papá Noel voluntario de 80 años y un equipo del Ejército repartieron regalos a los pacientes del Hospital del Niño de Brasilia. Entre ellos, una niña de 3 años en tratamiento contra la leucemia y un chico de 12 a seis meses de terminar el tratamiento.",
-     "regiao": "Brasilia (DF)",
+     "titulo": "Estudiante de escuela pública que aprendió inglés en YouTube gana beca de 2,3 millones de reales en EE.UU.",
+     "resumo": "Maria Fernanda, de 17 años, de Ibotirama, en el interior de Bahía, fue aceptada en la Universidad Northwestern para estudiar neurociencia con beca completa. Sin dinero para cursos, aprendió inglés sola con videos desde los 9 años y ya suma seis premios académicos internacionales.",
+     "regiao": "Ibotirama (BA)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Santa brings toys to children in cancer treatment in Brasília",
-     "resumo": "An 80-year-old volunteer Santa and an Army team handed out presents to patients at Brasília's Children's Hospital, including a 3-year-old being treated for leukaemia and a 12-year-old six months from finishing treatment.",
-     "regiao": "Brasília, DF",
+     "titulo": "Public-school student who learned English on YouTube wins full US scholarship",
+     "resumo": "Maria Fernanda, 17, from Ibotirama in rural Bahia, was admitted to Northwestern University to study neuroscience on a full scholarship worth over R$2.3 million. Unable to afford classes, she taught herself English from videos since age 9 and has won six international academic awards.",
+     "regiao": "Ibotirama, Bahia",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/23/675x450/1_papai-noel-no-hcb-5-68492460.jpg",
-   "credito": "Carlos Vieira/CB/D.A Press"
+   "img": "https://i.metroimg.com/De12HHFixrJRb-ZuKl0H-E3K2m2_mKE0YrVrVxZeMB0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/baiana-que-aprendeu-ingles-pelo-youtube-ganha-bolsa-de-r-2-3-mi-nos-eua.jpg",
+   "credito": "Reprodução/Redes sociais"
   },
   {
-   "id": "ceia-natal-2500-sem-teto-berlim",
-   "titulo": "Ceia de Natal em Berlim recebe 2.500 pessoas em situação de rua",
-   "resumo": "Desde 1995, um cantor alemão organiza uma ceia natalina para pessoas sem-teto e vulneráveis. Neste ano, cerca de 2.500 convidados comeram ganso servido por voluntários, cortaram o cabelo com 25 cabeleireiros e levaram roupas quentes, sacos de dormir e itens de higiene, tudo pago com doações.",
-   "categoria": "sociedade",
-   "regiao": "Berlim",
-   "data": "2026-12-24",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/24/german-singer-serves-christmas-goose-to-2500-homeless-people-in-berlin",
-   "pais": "Alemanha",
+   "id": "floresta-restaurada-54-anos-stanwell-park",
+   "titulo": "Aposentado passa 54 anos arrancando ervas daninhas e faz floresta rara renascer",
+   "resumo": "Kieran Tapsell começou a limpar plantas invasoras num terreno comunitário de 4,5 hectares no litoral australiano em 1972. Sem as invasoras, 53 espécies nativas voltaram sozinhas e ele plantou outras 80 árvores. Neste ano, recebeu uma medalha pelo trabalho de conservação.",
+   "categoria": "meio-ambiente",
+   "regiao": "Stanwell Park (Nova Gales do Sul)",
+   "data": "2026-12-26",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+   "pais": "Austrália",
    "destaque": true,
-   "lat": 52.47,
-   "lon": 13.46,
+   "lat": -34.23,
+   "lon": 150.99,
    "i18n": {
     "es": {
-     "titulo": "Cena de Navidad en Berlín recibe a 2.500 personas sin hogar",
-     "resumo": "Desde 1995, un cantante alemán organiza una cena navideña para personas sin hogar y vulnerables. Este año, unos 2.500 invitados comieron ganso servido por voluntarios, se cortaron el pelo con 25 peluqueros y se llevaron ropa de abrigo, sacos de dormir y artículos de higiene, todo pagado con donaciones.",
-     "regiao": "Berlín",
-     "pais": "Alemania"
+     "titulo": "Jubilado pasa 54 años arrancando malezas y hace renacer un bosque raro",
+     "resumo": "Kieran Tapsell empezó a quitar plantas invasoras en un terreno comunitario de 4,5 hectáreas en la costa australiana en 1972. Sin ellas, 53 especies nativas volvieron solas y él plantó otros 80 árboles. Este año recibió una medalla por su labor de conservación.",
+     "regiao": "Stanwell Park (Nueva Gales del Sur)",
+     "pais": "Australia"
     },
     "en": {
-     "titulo": "Berlin Christmas dinner welcomes 2,500 homeless people",
-     "resumo": "Since 1995 a German singer has hosted a Christmas meal for homeless and vulnerable people. This year about 2,500 guests ate goose served by volunteers, got haircuts from 25 hairdressers and took home warm clothes, sleeping bags and hygiene items, all funded by donations.",
-     "regiao": "Berlin",
-     "pais": "Germany"
+     "titulo": "Retiree's 54 years of weeding brings rare rainforest back to life",
+     "resumo": "Kieran Tapsell began clearing invasive plants from 4.5 hectares of coastal community land in 1972. Once the weeds were gone, 53 native species returned on their own and he planted about 80 more trees. This year he received a medal for his conservation work.",
+     "regiao": "Stanwell Park, NSW",
+     "pais": "Australia"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/04/51/15/1200x675_cmsv2_65adee0d-41ed-55e5-8bf8-b921d1ed08c1-10045115.jpg",
-   "credito": "Marc Vorwerk/Frank Zander Stiftung"
+   "img": "https://live-production.wcms.abc-cdn.net.au/4a67d1710b21001aeb4f614685a26f2c?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485",
+   "credito": "ABC Illawarra: Sarah Moss"
   },
   {
-   "id": "licenca-paternidade-dobra-2027",
-   "titulo": "Licença-paternidade dobra em 2027, primeira alta em quase 40 anos",
-   "resumo": "A partir de 1º de janeiro, os pais terão 10 dias de licença em vez de 5, inclusive em casos de adoção. O prazo sobe para 15 dias em 2028 e pode chegar a 20 em 2029. O Brasil ainda fica atrás de países como Espanha e Suécia.",
-   "categoria": "sociedade",
-   "regiao": "Todo o país",
+   "id": "silencio-neuronios-antes-convulsao",
+   "titulo": "Pesquisadores brasileiros descobrem 'silêncio' dos neurônios antes de crises de epilepsia",
+   "resumo": "Com modelos de aprendizado de máquina, cientistas da USP, UFABC e UEPG identificaram uma pausa de 120 a 300 milissegundos na atividade dos neurônios logo antes de uma convulsão. O sinal pode virar um marcador para terapias personalizadas. O estudo saiu na Scientific Reports.",
+   "categoria": "ciencia",
+   "regiao": "São Paulo (SP)",
    "data": "2026-12-23",
-   "fonte": "Estado de Minas (BBC News Brasil)",
-   "url": "https://www.em.com.br/bem-viver/2026/12/7558988-licenca-paternidade-aumenta-pela-1-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.html",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/saude/silencio-dos-neuronios-antes-de-crises-de-convulsao-e-descoberta-por-pesquisadores-brasileiros/",
    "pais": "Brasil",
-   "lat": -14.0,
-   "lon": -50.0,
+   "lat": -23.56,
+   "lon": -46.73,
    "i18n": {
     "es": {
-     "titulo": "La licencia por paternidad se duplica en Brasil en 2027, primera alza en casi 40 años",
-     "resumo": "Desde el 1 de enero, los padres tendrán 10 días de licencia en lugar de 5, también en casos de adopción. Subirá a 15 días en 2028 y podría llegar a 20 en 2029. Brasil aún está lejos de países como España y Suecia.",
-     "regiao": "Todo el país",
+     "titulo": "Investigadores brasileños descubren un 'silencio' de las neuronas antes de las crisis epilépticas",
+     "resumo": "Con modelos de aprendizaje automático, científicos de la USP, UFABC y UEPG identificaron una pausa de 120 a 300 milisegundos en la actividad neuronal justo antes de una convulsión. La señal podría servir como marcador para terapias personalizadas. Se publicó en Scientific Reports.",
+     "regiao": "São Paulo (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil doubles paternity leave in 2027, first rise in almost 40 years",
-     "resumo": "From 1 January fathers get 10 days of leave instead of 5, including for adoption. It rises to 15 days in 2028 and could reach 20 in 2029. Brazil still lags countries such as Spain and Sweden.",
-     "regiao": "Nationwide",
+     "titulo": "Brazilian researchers find neurons go 'silent' just before epileptic seizures",
+     "resumo": "Using machine-learning models, scientists from USP, UFABC and UEPG identified a 120-300 millisecond pause in neuron activity right before a seizure. The signal could become a marker for personalised therapy. The study is in Scientific Reports.",
+     "regiao": "São Paulo",
      "pais": "Brazil"
     }
    },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/23/1000x1000/1_623437e0-f81f-11f1-9f7a-03bb940717d2-68492070.jpg",
-   "credito": "BBC News Brasil"
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/6314.jpg?w=1200&h=630&crop=1",
+   "credito": "Foto ilustrativa (kjpargeter/Freepik)"
+  },
+  {
+   "id": "orquidea-magenta-udzungwa",
+   "titulo": "Orquídea magenta nova para a ciência é descoberta em corredor reflorestado na Tanzânia",
+   "resumo": "Botânicos descreveram uma orquídea que cresce no borrifo de cachoeiras, com cerca de mil plantas. As duas áreas onde ela vive ficam num corredor onde já foram plantadas mais de 5 milhões de árvores nativas, e câmeras flagraram búfalos voltando à região pela primeira vez desde os anos 1970.",
+   "categoria": "meio-ambiente",
+   "regiao": "Montes Udzungwa",
+   "data": "2026-12-24",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "pais": "Tanzânia",
+   "lat": -8.0,
+   "lon": 36.0,
+   "i18n": {
+    "es": {
+     "titulo": "Descubren una orquídea magenta nueva para la ciencia en un corredor reforestado de Tanzania",
+     "resumo": "Botánicos describieron una orquídea que crece en el rocío de cascadas, con unas mil plantas. Sus dos valles están en un corredor donde ya se plantaron más de 5 millones de árboles nativos, y las cámaras captaron búfalos volviendo a la zona por primera vez desde los años 70.",
+     "regiao": "Montes Udzungwa",
+     "pais": "Tanzania"
+    },
+    "en": {
+     "titulo": "New magenta orchid found in a reforested Tanzanian corridor",
+     "resumo": "Botanists described an orchid growing in waterfall spray, with about 1,000 plants. Both valleys where it lives sit in a corridor where more than 5 million native trees have been planted, and camera traps caught buffalo returning for the first time since the 1970s.",
+     "regiao": "Udzungwa Mountains",
+     "pais": "Tanzania"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-1200x800.jpg",
+   "credito": "Andrea Bianchi"
+  },
+  {
+   "id": "ufmg-106-vagas-refugiados",
+   "titulo": "UFMG abre 106 vagas para refugiados e pessoas em acolhimento humanitário",
+   "resumo": "A universidade federal mineira reservou 106 vagas em cursos de graduação para refugiados e pessoas com visto de acolhimento humanitário, ampliando o acesso ao ensino superior para quem recomeça a vida no Brasil.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-22",
+   "fonte": "UFMG",
+   "url": "https://www.ufmg.br/comunicacao/noticias/formas-de-ingresso/ufmg-oferece-106-vagas-para-refugiados-e-pessoas-em-situacao-de-acolhimento-humanitario/",
+   "pais": "Brasil",
+   "lat": -19.87,
+   "lon": -43.96,
+   "i18n": {
+    "es": {
+     "titulo": "La UFMG abre 106 plazas para refugiados y personas en acogida humanitaria",
+     "resumo": "La universidad federal de Minas Gerais reservó 106 plazas de grado para refugiados y personas con visado humanitario, ampliando el acceso a la educación superior para quienes rehacen su vida en Brasil.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Federal University of Minas Gerais opens 106 places for refugees",
+     "resumo": "UFMG has set aside 106 undergraduate places for refugees and people on humanitarian visas, widening access to higher education for those rebuilding their lives in Brazil.",
+     "regiao": "Belo Horizonte, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.ufmg.br//app/uploads/2026/12/52090327132_d826dc1101_c-800x445.jpg",
+   "credito": "Elias Ramos/PMC/Flickr"
+  },
+  {
+   "id": "aranha-nova-camuflagem-terra-tailandia",
+   "titulo": "Nova espécie de aranha se camufla com uma capa de terra na Tailândia",
+   "resumo": "Cientistas descreveram a Cryptothele dorotabo, uma aranha que cobre o corpo com uma camada grossa de solo. Ela só foi reconhecida como nova depois de exames de microtomografia, e é apenas a segunda espécie do gênero registrada na Ásia continental.",
+   "categoria": "animais",
+   "regiao": "Phuket e Chiang Mai",
+   "data": "2026-12-24",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "pais": "Tailândia",
+   "lat": 7.95,
+   "lon": 98.34,
+   "i18n": {
+    "es": {
+     "titulo": "Nueva especie de araña se camufla con una capa de tierra en Tailandia",
+     "resumo": "Científicos describieron Cryptothele dorotabo, una araña que se cubre el cuerpo con una gruesa capa de suelo. Solo fue reconocida como nueva tras estudios de microtomografía, y es apenas la segunda especie del género registrada en Asia continental.",
+     "regiao": "Phuket y Chiang Mai",
+     "pais": "Tailandia"
+    },
+    "en": {
+     "titulo": "New spider species in Thailand camouflages itself in soil",
+     "resumo": "Scientists described Cryptothele dorotabo, a spider that coats its body in a thick layer of soil. It was recognised as new only after micro-CT scans, and is just the second species of its genus recorded in mainland Asia.",
+     "regiao": "Phuket and Chiang Mai",
+     "pais": "Thailand"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071826/Low-Res_67c22f7c-f534-4722-973c-0c1eb9da1729.jpg",
+   "credito": "Rivera-Quiroz et al., 2026 (CC BY 4.0)"
+  },
+  {
+   "id": "protetor-papai-noel-ceia-caes-porto-alegre",
+   "titulo": "Vestido de Papai Noel, protetor oferece ceia de Natal a cães de rua em Porto Alegre",
+   "resumo": "Na véspera de Natal, o protetor de animais Marcio Lacerda percorreu as ruas da capital gaúcha distribuindo ração e sachês aos cães abandonados, para que eles também tivessem sua ceia.",
+   "categoria": "animais",
+   "regiao": "Porto Alegre (RS)",
+   "data": "2026-12-24",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cidades/videos/vestido-de-papai-noel-protetor-de-animais-oferece-ceia-de-natal-a-caes-abandonados,63313b7c641d797b837a879e0d29c29fb7jd9y95.html",
+   "pais": "Brasil",
+   "lat": -30.03,
+   "lon": -51.23,
+   "i18n": {
+    "es": {
+     "titulo": "Vestido de Papá Noel, un protector ofrece una cena navideña a perros callejeros en Porto Alegre",
+     "resumo": "En Nochebuena, el protector de animales Marcio Lacerda recorrió las calles de Porto Alegre repartiendo alimento a los perros abandonados, para que también tuvieran su cena.",
+     "regiao": "Porto Alegre (RS)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Dressed as Santa, animal lover serves Christmas dinner to Porto Alegre's stray dogs",
+     "resumo": "On Christmas Eve, animal protector Marcio Lacerda went through the streets of Porto Alegre handing out food to abandoned dogs so they could have a Christmas meal too.",
+     "regiao": "Porto Alegre",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/24/noel-sem-txt-qxfzi9uxps1k.jpg",
+   "credito": "Reprodução/Instagram/protetormarciors"
+  },
+  {
+   "id": "arvore-nova-especie-yunnan",
+   "titulo": "Botânicos descobrem nova espécie de árvore na China e corrigem erro de 90 anos",
+   "resumo": "A Orophea wuana, da família da fruta-do-conde, foi encontrada numa floresta de ravina em Yunnan. O mesmo estudo mostrou que outra espécie, confundida há décadas, é na verdade comum na região, com mais de 3 mil plantas numa só área.",
+   "categoria": "ciencia",
+   "regiao": "Yunnan",
+   "data": "2026-12-24",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "pais": "China",
+   "lat": 24.0,
+   "lon": 99.2,
+   "i18n": {
+    "es": {
+     "titulo": "Botánicos descubren una nueva especie de árbol en China y corrigen un error de 90 años",
+     "resumo": "Orophea wuana, de la familia de la chirimoya, fue hallada en un bosque de quebrada en Yunnan. El mismo estudio mostró que otra especie, confundida durante décadas, es en realidad común en la región, con más de 3 mil plantas en un solo lugar.",
+     "regiao": "Yunnan",
+     "pais": "China"
+    },
+    "en": {
+     "titulo": "Botanists find a new tree species in China and fix a 90-year-old mix-up",
+     "resumo": "Orophea wuana, in the custard-apple family, was found in ravine rainforest in Yunnan. The same study showed another long-misidentified species is actually common in the region, with over 3,000 plants at one site.",
+     "regiao": "Yunnan",
+     "pais": "China"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24052101/O.wuana_-1200x800.jpg",
+   "credito": "Liu Cheng (CC BY-NC-ND 4.0)"
+  },
+  {
+   "id": "natal-enriquecimento-zoologico-sp",
+   "titulo": "Animais do Zoológico de São Paulo ganham 'presentes' de Natal",
+   "resumo": "Para o Natal, o zoológico preparou atividades de enriquecimento ambiental, com árvores de frutas, pinhas recheadas e comida embrulhada como presente, escolhida de acordo com a dieta de cada espécie.",
+   "categoria": "animais",
+   "regiao": "São Paulo (SP)",
+   "data": "2026-12-24",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/byte/ciencia/animais/videos/animais-ganham-presentes-de-enriquecimento-ambiental-para-celebrar-o-natal-no-zoologico-de-sp,3ee02e474cc055f20ac74cba3b0cea49zsz01a44.html",
+   "pais": "Brasil",
+   "lat": -23.65,
+   "lon": -46.62,
+   "i18n": {
+    "es": {
+     "titulo": "Los animales del Zoológico de São Paulo reciben 'regalos' de Navidad",
+     "resumo": "Para Navidad, el zoológico preparó actividades de enriquecimiento ambiental, con árboles de frutas, piñas rellenas y comida envuelta como regalo, elegida según la dieta de cada especie.",
+     "regiao": "São Paulo (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "São Paulo Zoo animals get Christmas 'presents'",
+     "resumo": "For Christmas the zoo set up enrichment activities, with fruit trees, stuffed pine cones and food wrapped like gifts, chosen to suit each species' diet.",
+     "regiao": "São Paulo",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/24/zoo-sem-txt-vbk4vlx4ahr8.jpg",
+   "credito": "Reprodução/Instagram/zoosaopaulo"
+  },
+  {
+   "id": "nsw-fim-extracao-florestas-nativas-2030",
+   "titulo": "Estado australiano vai acabar com a extração de madeira em florestas nativas até 2030",
+   "resumo": "Nova Gales do Sul vai encerrar o corte em florestas públicas nativas e levar a produção de madeira para plantações. Segundo o governo, a medida protege mais de 1,5 milhão de hectares, a maior ação de conservação da história do estado.",
+   "categoria": "meio-ambiente",
+   "regiao": "Nova Gales do Sul",
+   "data": "2026-12-25",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+   "pais": "Austrália",
+   "lat": -32.0,
+   "lon": 147.0,
+   "i18n": {
+    "es": {
+     "titulo": "Estado australiano pondrá fin a la tala en bosques nativos para 2030",
+     "resumo": "Nueva Gales del Sur terminará la tala en bosques públicos nativos y trasladará la producción de madera a plantaciones. Según el gobierno, la medida protege más de 1,5 millones de hectáreas, la mayor acción de conservación de la historia del estado.",
+     "regiao": "Nueva Gales del Sur",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Australian state to end native forest logging by 2030",
+     "resumo": "New South Wales will stop logging public native forests and shift timber production to plantations. The government says the move protects more than 1.5 million hectares, the largest conservation action in the state's history.",
+     "regiao": "New South Wales",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24165706/CumberlandForestEntry-1200x800.jpg",
+   "credito": "Ser Amantio di Nicolao/Wikimedia Commons (CC BY-SA 3.0)"
   },
   {
    "id": "hortas-escolares-120-mil-criancas-argentina",
@@ -118,178 +321,6 @@
    },
    "img": "https://www.lanacion.com.ar/resizer/v2/la-fundacion-huerta-nino-ya-ha-alcanzado-de-WPTQGOVELRDJRG54RMVMMZVSSA.jpg?auth=091efc9abd1d13cae02068d5cf2b623387c68a4b0d88e4e9fca42968c70687b7&width=1200&height=800&quality=70&smart=true",
    "credito": "Fundación Huerta Niño"
-  },
-  {
-   "id": "pembrolizumabe-preco-reduzido-sus",
-   "titulo": "Negociação baixa preço de imunoterapia contra câncer e abre caminho para o SUS",
-   "resumo": "O Ministério da Saúde fechou com o fabricante um desconto no pembrolizumabe, usado contra cânceres de pulmão, mama, colo do útero e esôfago. Se for aprovado pela Conitec, o remédio pode beneficiar até 18 mil pessoas em três anos na rede pública.",
-   "categoria": "saude",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-23",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus",
-   "pais": "Brasil",
-   "lat": -15.8,
-   "lon": -47.87,
-   "i18n": {
-    "es": {
-     "titulo": "Una negociación baja el precio de una inmunoterapia contra el cáncer para el sistema público",
-     "resumo": "El Ministerio de Salud de Brasil acordó con el fabricante un descuento en el pembrolizumab, usado contra cánceres de pulmón, mama, cuello uterino y esófago. Si lo aprueba la Conitec, podría beneficiar a hasta 18 mil personas en tres años.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Price deal could bring cancer immunotherapy to Brazil's public health system",
-     "resumo": "Brazil's Health Ministry negotiated a discount on pembrolizumab, used for lung, breast, cervical and oesophageal cancers. If approved by the health technology body Conitec, it could reach up to 18,000 patients over three years.",
-     "regiao": "Brasília, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus/@@download/image/acordo%20sus%20cancer.jpeg",
-   "credito": "João Risi/MS"
-  },
-  {
-   "id": "onu-ajuda-humanitaria-95-milhoes",
-   "titulo": "Ajuda humanitária da ONU chega a 95 milhões de pessoas e supera meta do ano",
-   "resumo": "A ONU e parceiros atenderam 95 milhões de pessoas em 2026, acima da meta inicial de 87 milhões, mesmo com menos da metade dos recursos necessários. Fundos comuns financiaram cerca de 1.300 projetos em 43 crises.",
-   "categoria": "sociedade",
-   "regiao": "Mundo",
-   "data": "2026-12-23",
-   "fonte": "ONU News",
-   "url": "https://news.un.org/pt/story/2026/12/1855236",
-   "pais": "Mundo",
-   "i18n": {
-    "es": {
-     "titulo": "La ayuda humanitaria de la ONU llega a 95 millones de personas y supera la meta",
-     "resumo": "La ONU y sus socios atendieron a 95 millones de personas en 2026, por encima de la meta inicial de 87 millones, aun con menos de la mitad de los fondos necesarios. Fondos comunes financiaron unos 1.300 proyectos en 43 crisis.",
-     "regiao": "Mundo",
-     "pais": "Mundo"
-    },
-    "en": {
-     "titulo": "UN humanitarian aid reaches 95 million people, beating the year's target",
-     "resumo": "The UN and partners reached 95 million people in 2026, above the initial target of 87 million, despite receiving less than half the funding needed. Pooled funds backed about 1,300 projects in 43 crises.",
-     "regiao": "Worldwide",
-     "pais": "World"
-    }
-   },
-   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-UNOCHA-Mozambique.jpg/image770x420cropped.jpg",
-   "credito": "OCHA/VISUALZ África/Zalio Julio Elias Maradza"
-  },
-  {
-   "id": "clube-da-esquina-patrimonio-minas",
-   "titulo": "Clube da Esquina começa caminho para virar patrimônio cultural de Minas",
-   "resumo": "O instituto de patrimônio de Minas Gerais e a UFMG assinaram contrato para um estudo de 18 meses, com inventário participativo, que vai embasar o reconhecimento do movimento musical de Milton Nascimento e Lô Borges como patrimônio imaterial do estado.",
-   "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-23",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/cultura/2026/12/7558915-clube-da-esquina-a-caminho-de-ser-patrimonio-cultural-de-minas-gerais.html",
-   "pais": "Brasil",
-   "lat": -19.92,
-   "lon": -43.94,
-   "i18n": {
-    "es": {
-     "titulo": "El Clube da Esquina inicia el camino para ser patrimonio cultural de Minas Gerais",
-     "resumo": "El instituto de patrimonio de Minas Gerais y la UFMG firmaron un contrato para un estudio de 18 meses, con inventario participativo, que respaldará el reconocimiento del movimiento musical de Milton Nascimento y Lô Borges como patrimonio inmaterial del estado.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Clube da Esquina music movement begins path to heritage status in Minas Gerais",
-     "resumo": "The state heritage institute and the Federal University of Minas Gerais signed an 18-month study, with a participatory inventory, to support recognising the music movement of Milton Nascimento and Lô Borges as intangible heritage.",
-     "regiao": "Belo Horizonte, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/23/1000x1000/1_whatsapp-image-2026-12-23-at-13-29-08-68491327.jpeg",
-   "credito": "Leonardo Neres/Secult-MG/Divulgação"
-  },
-  {
-   "id": "surfista-resgata-brasileiro-nazare",
-   "titulo": "Surfista alemão resgata brasileiro em ondas gigantes de Nazaré",
-   "resumo": "Durante uma tempestade em Portugal, o surfista Kalani Lattanzi caiu e sumiu entre as ondas. O alemão Sebastian Steudtner, guiado por sua equipe, foi até ele de jet ski e os dois atravessaram a arrebentação a cerca de 80 km/h. Todos saíram ilesos.",
-   "categoria": "sociedade",
-   "regiao": "Nazaré",
-   "data": "2026-12-24",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/24/nazare-storm-german-surfer-steudtners-20-minute-fight-for-survival-goes-viral",
-   "pais": "Portugal",
-   "lat": 39.6,
-   "lon": -9.07,
-   "i18n": {
-    "es": {
-     "titulo": "Surfista alemán rescata a un brasileño en las olas gigantes de Nazaré",
-     "resumo": "Durante una tormenta en Portugal, el surfista Kalani Lattanzi cayó y desapareció entre las olas. El alemán Sebastian Steudtner, guiado por su equipo, llegó hasta él en moto de agua y ambos cruzaron la rompiente a unos 80 km/h. Todos salieron ilesos.",
-     "regiao": "Nazaré",
-     "pais": "Portugal"
-    },
-    "en": {
-     "titulo": "German surfer rescues Brazilian in Nazaré's giant waves",
-     "resumo": "During a storm in Portugal, surfer Kalani Lattanzi fell and disappeared in the waves. Germany's Sebastian Steudtner, guided by his team, reached him on a jet ski and the pair crossed the break at about 80 km/h. Everyone came out unhurt.",
-     "regiao": "Nazaré",
-     "pais": "Portugal"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/04/61/23/808x709_cmsv2_8e212c14-1e81-54c3-83b2-bb3b87091459-10046123.jpg",
-   "credito": "Reprodução/Instagram Sebastian Steudtner"
-  },
-  {
-   "id": "filhote-elefante-volta-familia-samburu",
-   "titulo": "Filhote de elefante órfão é devolvido à família e 'adotado' pelas tias",
-   "resumo": "Uma elefantinha de quatro meses apareceu sozinha num acampamento no Quênia. Pesquisadores procuraram e encontraram sua manada, que a recebeu com barridos. A mãe morreu depois, de causas naturais, e duas tias assumiram os cuidados; uma delas passou a amamentá-la.",
-   "categoria": "animais",
-   "regiao": "Samburu",
-   "data": "2026-12-23",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-   "pais": "Quênia",
-   "lat": 0.61,
-   "lon": 37.53,
-   "i18n": {
-    "es": {
-     "titulo": "Cría de elefante huérfana vuelve con su familia y es 'adoptada' por sus tías",
-     "resumo": "Una elefanta de cuatro meses apareció sola en un campamento en Kenia. Los investigadores buscaron y hallaron su manada, que la recibió con barritos. Su madre murió después por causas naturales y dos tías asumieron su cuidado; una empezó a amamantarla.",
-     "regiao": "Samburu",
-     "pais": "Kenia"
-    },
-    "en": {
-     "titulo": "Orphaned elephant calf reunited with family and 'adopted' by her aunts",
-     "resumo": "A four-month-old calf turned up alone at a camp in Kenya. Researchers tracked down her herd, which greeted her with rumbles and trumpets. Her mother later died of natural causes, and two aunts took over; one began nursing her.",
-     "regiao": "Samburu",
-     "pais": "Kenya"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/george-wittemyer-with-elephant-calf.webp",
-   "credito": "George Wittemyer/Save the Elephants"
-  },
-  {
-   "id": "gana-creditos-carbono-florestas-trees",
-   "titulo": "Gana é o primeiro país africano com créditos de carbono florestal certificados",
-   "resumo": "Depois de quase 20 anos de esforço de comunidades e do governo, Gana teve certificadas emissões evitadas de cerca de 6,6 milhões de toneladas de CO2 pela proteção de florestas. Agricultores de cacau trocaram as queimadas por cultivo circular, e o dinheiro já financia poços, escolas e postos de saúde.",
-   "categoria": "meio-ambiente",
-   "regiao": "Gana",
-   "data": "2026-12-22",
-   "fonte": "PNUMA",
-   "url": "https://www.unep.org/en/news-and-stories/story/carbon-credits-can-pay-protecting-forest-they-do-who-bears-cost",
-   "pais": "Gana",
-   "lat": 6.25,
-   "lon": -0.55,
-   "i18n": {
-    "es": {
-     "titulo": "Ghana es el primer país africano con créditos de carbono forestal certificados",
-     "resumo": "Tras casi 20 años de esfuerzo de comunidades y gobierno, Ghana obtuvo la certificación de unas 6,6 millones de toneladas de CO2 evitadas al proteger bosques. Los cacaoteros dejaron las quemas por un cultivo circular, y el dinero ya financia pozos, escuelas y centros de salud.",
-     "regiao": "Ghana",
-     "pais": "Ghana"
-    },
-    "en": {
-     "titulo": "Ghana becomes first African country with certified forest carbon credits",
-     "resumo": "After nearly 20 years of community and government effort, Ghana has had about 6.6 million tonnes of avoided CO2 certified for protecting forests. Cocoa farmers swapped burning for circular farming, and the money now funds boreholes, schools and clinics.",
-     "regiao": "Ghana",
-     "pais": "Ghana"
-    }
-   },
-   "img": "https://s3.eu-west-1.amazonaws.com/cdn.unenvironment.org/unepcorporaterevamp_prod/s3fs-public/styles/social_share/public/2026-12/55503167472_69ff780468_k.jpg.jpeg?h=89c95a02&itok=foaj1I0_",
-   "credito": "UN-REDD Programme"
   }
  ]
 }
