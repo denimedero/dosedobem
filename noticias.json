@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "noticias": [
   {
    "id": "baiana-bolsa-northwestern-ingles-youtube",
@@ -11,7 +11,6 @@
    "fonte": "Metrópoles",
    "url": "https://www.metropoles.com/brasil/baiana-que-aprendeu-ingles-no-youtube-ganha-bolsa-de-r-23-milhoes-nos-eua",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -12.18,
    "lon": -43.22,
    "i18n": {
@@ -32,34 +31,150 @@
    "credito": "Reprodução/Redes sociais"
   },
   {
-   "id": "floresta-restaurada-54-anos-stanwell-park",
-   "titulo": "Aposentado passa 54 anos arrancando ervas daninhas e faz floresta rara renascer",
-   "resumo": "Kieran Tapsell começou a limpar plantas invasoras num terreno comunitário de 4,5 hectares no litoral australiano em 1972. Sem as invasoras, 53 espécies nativas voltaram sozinhas e ele plantou outras 80 árvores. Neste ano, recebeu uma medalha pelo trabalho de conservação.",
+   "id": "guardas-indigenas-kimberley-porcos-ferais",
+   "titulo": "Grupo de guardas indígenas mulheres protege rios do interior australiano",
+   "resumo": "Criado em novembro, o grupo de guardas Nyikina Mangala ajudou a retirar mais de 150 porcos ferais, que destroem cursos d'água e podem transmitir doenças, de uma área protegida de 531 mil hectares. Do helicóptero, uma das guardas ainda localizou um ponto de reprodução de tartarugas de água doce.",
    "categoria": "meio-ambiente",
-   "regiao": "Stanwell Park (Nova Gales do Sul)",
-   "data": "2026-12-26",
+   "regiao": "Kimberley (Austrália Ocidental)",
+   "data": "2026-12-27",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+   "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
    "pais": "Austrália",
    "destaque": true,
-   "lat": -34.23,
-   "lon": 150.99,
+   "lat": -17.9,
+   "lon": 123.9,
    "i18n": {
     "es": {
-     "titulo": "Jubilado pasa 54 años arrancando malezas y hace renacer un bosque raro",
-     "resumo": "Kieran Tapsell empezó a quitar plantas invasoras en un terreno comunitario de 4,5 hectáreas en la costa australiana en 1972. Sin ellas, 53 especies nativas volvieron solas y él plantó otros 80 árboles. Este año recibió una medalla por su labor de conservación.",
-     "regiao": "Stanwell Park (Nueva Gales del Sur)",
+     "titulo": "Un grupo de guardaparques indígenas mujeres protege ríos del interior australiano",
+     "resumo": "Creado en noviembre, el grupo Nyikina Mangala ayudó a retirar más de 150 cerdos asilvestrados, que dañan cursos de agua y pueden transmitir enfermedades, de un área protegida de 531 mil hectáreas. Desde el helicóptero, una guardaparques además localizó un sitio de cría de tortugas de agua dulce.",
+     "regiao": "Kimberley (Australia Occidental)",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Retiree's 54 years of weeding brings rare rainforest back to life",
-     "resumo": "Kieran Tapsell began clearing invasive plants from 4.5 hectares of coastal community land in 1972. Once the weeds were gone, 53 native species returned on their own and he planted about 80 more trees. This year he received a medal for his conservation work.",
-     "regiao": "Stanwell Park, NSW",
+     "titulo": "All-women Indigenous ranger team protects Kimberley waterways",
+     "resumo": "Formed in November, the Nyikina Mangala women rangers helped remove more than 150 feral pigs, which damage waterways and can spread disease, from a 531,000-hectare protected area. From the helicopter, one ranger also spotted a freshwater turtle breeding site.",
+     "regiao": "Kimberley, WA",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/4a67d1710b21001aeb4f614685a26f2c?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485",
-   "credito": "ABC Illawarra: Sarah Moss"
+   "img": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_watermark_news&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485&imformat=generic",
+   "credito": "Supplied: Kalinda (Gal) Palmer"
+  },
+  {
+   "id": "turista-perdido-parque-nacional-brasilia",
+   "titulo": "Turista perdido por mais de quatro horas é encontrado bem no Parque Nacional de Brasília",
+   "resumo": "Agentes do ICMBio em patrulha avistaram o visitante e acionaram a equipe da Polícia Militar Ambiental, que o localizou e resgatou na véspera de Natal. Ele estava cansado, mas feliz e agradecido.",
+   "categoria": "sociedade",
+   "regiao": "Brasília (DF)",
+   "data": "2026-12-25",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559668-turista-frances-e-resgatado-no-parque-nacional-apos-4h-perdido.html",
+   "pais": "Brasil",
+   "lat": -15.73,
+   "lon": -47.93,
+   "i18n": {
+    "es": {
+     "titulo": "Turista perdido más de cuatro horas es hallado bien en el Parque Nacional de Brasilia",
+     "resumo": "Agentes del ICMBio en patrulla vieron al visitante y avisaron a la Policía Militar Ambiental, que lo localizó y rescató en Nochebuena. Estaba cansado, pero feliz y agradecido.",
+     "regiao": "Brasilia (DF)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Tourist lost for over four hours found safe in Brasília National Park",
+     "resumo": "ICMBio rangers on patrol spotted the visitor and alerted the environmental police, who found and rescued him on Christmas Eve. He was tired but happy and grateful.",
+     "regiao": "Brasília, DF",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/25/675x450/1_img-20261225-wa0037--1--68501923.jpg",
+   "credito": "BPMA/Divulgação"
+  },
+  {
+   "id": "exercicio-reduz-fibrilacao-atrial",
+   "titulo": "Exercício regular reduz quase pela metade as crises de fibrilação atrial",
+   "resumo": "Num estudo norueguês com 295 pacientes, um ano de exercícios supervisionados e em casa reduziu em 45% o tempo em arritmia, em comparação com o tratamento habitual. Os participantes também ganharam condicionamento e foram menos internados. O resultado saiu no BMJ.",
+   "categoria": "saude",
+   "regiao": "Noruega",
+   "data": "2026-12-25",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "pais": "Noruega",
+   "lat": 59.91,
+   "lon": 10.75,
+   "i18n": {
+    "es": {
+     "titulo": "El ejercicio regular reduce casi a la mitad los episodios de fibrilación auricular",
+     "resumo": "En un estudio noruego con 295 pacientes, un año de ejercicio supervisado y en casa redujo un 45% el tiempo en arritmia frente al tratamiento habitual. Los participantes también ganaron forma física y fueron menos hospitalizados. Se publicó en el BMJ.",
+     "regiao": "Noruega",
+     "pais": "Noruega"
+    },
+    "en": {
+     "titulo": "Regular exercise nearly halves atrial fibrillation burden",
+     "resumo": "In a Norwegian trial of 295 patients, a year of supervised and home exercise cut time spent in arrhythmia by 45% compared with usual care. Participants also got fitter and had fewer hospital admissions. The results are in the BMJ.",
+     "regiao": "Norway",
+     "pais": "Norway"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+   "credito": "Foto ilustrativa (Shutterstock)"
+  },
+  {
+   "id": "cachorro-preso-muro-erechim",
+   "titulo": "Bombeiros furam parede para libertar cachorro preso em Erechim",
+   "resumo": "No dia de Natal, um cachorro ficou entalado entre o muro e a parede de uma casa. Os bombeiros abriram passagem com furadeira e marreta e o libertaram em cerca de 20 minutos, só com arranhões nas patas.",
+   "categoria": "animais",
+   "regiao": "Erechim (RS)",
+   "data": "2026-12-25",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/cachorro-fica-preso-entre-muro-e-parede-de-casa-e-e-resgatado-com-auxilio-de-bombeiros-no-rs-veja,b1126b5e1eb532904a417478f4ddf1430gmn0iei.html",
+   "pais": "Brasil",
+   "lat": -27.63,
+   "lon": -52.27,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos perforan una pared para liberar a un perro atrapado en Erechim",
+     "resumo": "El día de Navidad, un perro quedó atrapado entre el muro y la pared de una casa. Los bomberos abrieron paso con taladro y maza y lo liberaron en unos 20 minutos, solo con raspones en las patas.",
+     "regiao": "Erechim (RS)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Firefighters drill through wall to free trapped dog in southern Brazil",
+     "resumo": "On Christmas Day a dog got stuck between a fence and a house wall. Firefighters broke through with a drill and hammer and freed it in about 20 minutes, with only scraped paws.",
+     "regiao": "Erechim, RS",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/25/whatsapp-image-2026-12-25-at-15-27-36-rl52ihycmxk5.jpeg",
+   "credito": "Reprodução/Instagram/@cbmrs.7bbm"
+  },
+  {
+   "id": "gorila-resgatada-da-a-luz-virunga",
+   "titulo": "Gorila resgatada do tráfico dá à luz em liberdade no Congo",
+   "resumo": "Lulingu foi tirada da família com 18 meses e vendida ilegalmente. Depois de resgatada e reabilitada, foi solta num grupo de gorilas-de-grauer no Parque Nacional de Virunga, se integrou e deu à luz uma filhote, o primeiro nascimento do tipo para uma gorila reintroduzida.",
+   "categoria": "animais",
+   "regiao": "Virunga",
+   "data": "2026-12-25",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+   "pais": "RD Congo",
+   "lat": -1.0,
+   "lon": 29.5,
+   "i18n": {
+    "es": {
+     "titulo": "Gorila rescatada del tráfico da a luz en libertad en el Congo",
+     "resumo": "Lulingu fue separada de su familia a los 18 meses y vendida ilegalmente. Tras ser rescatada y rehabilitada, fue liberada en un grupo de gorilas de Grauer en el Parque Nacional Virunga, se integró y dio a luz una cría, el primer nacimiento así para una gorila reintroducida.",
+     "regiao": "Virunga",
+     "pais": "RD Congo"
+    },
+    "en": {
+     "titulo": "Gorilla rescued from trafficking gives birth in the wild in Congo",
+     "resumo": "Lulingu was taken from her family at 18 months and sold illegally. After rescue and rehabilitation she was released into a group of Grauer's gorillas in Virunga National Park, settled in and gave birth to a daughter, the first such birth to a rewilded Grauer's gorilla.",
+     "regiao": "Virunga",
+     "pais": "DR Congo"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured.jpg",
+   "credito": "Mongabay"
   },
   {
    "id": "silencio-neuronios-antes-convulsao",
@@ -91,6 +206,35 @@
    "credito": "Foto ilustrativa (kjpargeter/Freepik)"
   },
   {
+   "id": "floresta-restaurada-54-anos-stanwell-park",
+   "titulo": "Aposentado passa 54 anos arrancando ervas daninhas e faz floresta rara renascer",
+   "resumo": "Kieran Tapsell começou a limpar plantas invasoras num terreno comunitário de 4,5 hectares no litoral australiano em 1972. Sem as invasoras, 53 espécies nativas voltaram sozinhas e ele plantou outras 80 árvores. Neste ano, recebeu uma medalha pelo trabalho de conservação.",
+   "categoria": "meio-ambiente",
+   "regiao": "Stanwell Park (Nova Gales do Sul)",
+   "data": "2026-12-26",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+   "pais": "Austrália",
+   "lat": -34.23,
+   "lon": 150.99,
+   "i18n": {
+    "es": {
+     "titulo": "Jubilado pasa 54 años arrancando malezas y hace renacer un bosque raro",
+     "resumo": "Kieran Tapsell empezó a quitar plantas invasoras en un terreno comunitario de 4,5 hectáreas en la costa australiana en 1972. Sin ellas, 53 especies nativas volvieron solas y él plantó otros 80 árboles. Este año recibió una medalla por su labor de conservación.",
+     "regiao": "Stanwell Park (Nueva Gales del Sur)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Retiree's 54 years of weeding brings rare rainforest back to life",
+     "resumo": "Kieran Tapsell began clearing invasive plants from 4.5 hectares of coastal community land in 1972. Once the weeds were gone, 53 native species returned on their own and he planted about 80 more trees. This year he received a medal for his conservation work.",
+     "regiao": "Stanwell Park, NSW",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/4a67d1710b21001aeb4f614685a26f2c?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485",
+   "credito": "ABC Illawarra: Sarah Moss"
+  },
+  {
    "id": "orquidea-magenta-udzungwa",
    "titulo": "Orquídea magenta nova para a ciência é descoberta em corredor reflorestado na Tanzânia",
    "resumo": "Botânicos descreveram uma orquídea que cresce no borrifo de cachoeiras, com cerca de mil plantas. As duas áreas onde ela vive ficam num corredor onde já foram plantadas mais de 5 milhões de árvores nativas, e câmeras flagraram búfalos voltando à região pela primeira vez desde os anos 1970.",
@@ -118,209 +262,6 @@
    },
    "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-1200x800.jpg",
    "credito": "Andrea Bianchi"
-  },
-  {
-   "id": "ufmg-106-vagas-refugiados",
-   "titulo": "UFMG abre 106 vagas para refugiados e pessoas em acolhimento humanitário",
-   "resumo": "A universidade federal mineira reservou 106 vagas em cursos de graduação para refugiados e pessoas com visto de acolhimento humanitário, ampliando o acesso ao ensino superior para quem recomeça a vida no Brasil.",
-   "categoria": "sociedade",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-22",
-   "fonte": "UFMG",
-   "url": "https://www.ufmg.br/comunicacao/noticias/formas-de-ingresso/ufmg-oferece-106-vagas-para-refugiados-e-pessoas-em-situacao-de-acolhimento-humanitario/",
-   "pais": "Brasil",
-   "lat": -19.87,
-   "lon": -43.96,
-   "i18n": {
-    "es": {
-     "titulo": "La UFMG abre 106 plazas para refugiados y personas en acogida humanitaria",
-     "resumo": "La universidad federal de Minas Gerais reservó 106 plazas de grado para refugiados y personas con visado humanitario, ampliando el acceso a la educación superior para quienes rehacen su vida en Brasil.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Federal University of Minas Gerais opens 106 places for refugees",
-     "resumo": "UFMG has set aside 106 undergraduate places for refugees and people on humanitarian visas, widening access to higher education for those rebuilding their lives in Brazil.",
-     "regiao": "Belo Horizonte, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.ufmg.br//app/uploads/2026/12/52090327132_d826dc1101_c-800x445.jpg",
-   "credito": "Elias Ramos/PMC/Flickr"
-  },
-  {
-   "id": "aranha-nova-camuflagem-terra-tailandia",
-   "titulo": "Nova espécie de aranha se camufla com uma capa de terra na Tailândia",
-   "resumo": "Cientistas descreveram a Cryptothele dorotabo, uma aranha que cobre o corpo com uma camada grossa de solo. Ela só foi reconhecida como nova depois de exames de microtomografia, e é apenas a segunda espécie do gênero registrada na Ásia continental.",
-   "categoria": "animais",
-   "regiao": "Phuket e Chiang Mai",
-   "data": "2026-12-24",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
-   "pais": "Tailândia",
-   "lat": 7.95,
-   "lon": 98.34,
-   "i18n": {
-    "es": {
-     "titulo": "Nueva especie de araña se camufla con una capa de tierra en Tailandia",
-     "resumo": "Científicos describieron Cryptothele dorotabo, una araña que se cubre el cuerpo con una gruesa capa de suelo. Solo fue reconocida como nueva tras estudios de microtomografía, y es apenas la segunda especie del género registrada en Asia continental.",
-     "regiao": "Phuket y Chiang Mai",
-     "pais": "Tailandia"
-    },
-    "en": {
-     "titulo": "New spider species in Thailand camouflages itself in soil",
-     "resumo": "Scientists described Cryptothele dorotabo, a spider that coats its body in a thick layer of soil. It was recognised as new only after micro-CT scans, and is just the second species of its genus recorded in mainland Asia.",
-     "regiao": "Phuket and Chiang Mai",
-     "pais": "Thailand"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071826/Low-Res_67c22f7c-f534-4722-973c-0c1eb9da1729.jpg",
-   "credito": "Rivera-Quiroz et al., 2026 (CC BY 4.0)"
-  },
-  {
-   "id": "protetor-papai-noel-ceia-caes-porto-alegre",
-   "titulo": "Vestido de Papai Noel, protetor oferece ceia de Natal a cães de rua em Porto Alegre",
-   "resumo": "Na véspera de Natal, o protetor de animais Marcio Lacerda percorreu as ruas da capital gaúcha distribuindo ração e sachês aos cães abandonados, para que eles também tivessem sua ceia.",
-   "categoria": "animais",
-   "regiao": "Porto Alegre (RS)",
-   "data": "2026-12-24",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cidades/videos/vestido-de-papai-noel-protetor-de-animais-oferece-ceia-de-natal-a-caes-abandonados,63313b7c641d797b837a879e0d29c29fb7jd9y95.html",
-   "pais": "Brasil",
-   "lat": -30.03,
-   "lon": -51.23,
-   "i18n": {
-    "es": {
-     "titulo": "Vestido de Papá Noel, un protector ofrece una cena navideña a perros callejeros en Porto Alegre",
-     "resumo": "En Nochebuena, el protector de animales Marcio Lacerda recorrió las calles de Porto Alegre repartiendo alimento a los perros abandonados, para que también tuvieran su cena.",
-     "regiao": "Porto Alegre (RS)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Dressed as Santa, animal lover serves Christmas dinner to Porto Alegre's stray dogs",
-     "resumo": "On Christmas Eve, animal protector Marcio Lacerda went through the streets of Porto Alegre handing out food to abandoned dogs so they could have a Christmas meal too.",
-     "regiao": "Porto Alegre",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/24/noel-sem-txt-qxfzi9uxps1k.jpg",
-   "credito": "Reprodução/Instagram/protetormarciors"
-  },
-  {
-   "id": "arvore-nova-especie-yunnan",
-   "titulo": "Botânicos descobrem nova espécie de árvore na China e corrigem erro de 90 anos",
-   "resumo": "A Orophea wuana, da família da fruta-do-conde, foi encontrada numa floresta de ravina em Yunnan. O mesmo estudo mostrou que outra espécie, confundida há décadas, é na verdade comum na região, com mais de 3 mil plantas numa só área.",
-   "categoria": "ciencia",
-   "regiao": "Yunnan",
-   "data": "2026-12-24",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-   "pais": "China",
-   "lat": 24.0,
-   "lon": 99.2,
-   "i18n": {
-    "es": {
-     "titulo": "Botánicos descubren una nueva especie de árbol en China y corrigen un error de 90 años",
-     "resumo": "Orophea wuana, de la familia de la chirimoya, fue hallada en un bosque de quebrada en Yunnan. El mismo estudio mostró que otra especie, confundida durante décadas, es en realidad común en la región, con más de 3 mil plantas en un solo lugar.",
-     "regiao": "Yunnan",
-     "pais": "China"
-    },
-    "en": {
-     "titulo": "Botanists find a new tree species in China and fix a 90-year-old mix-up",
-     "resumo": "Orophea wuana, in the custard-apple family, was found in ravine rainforest in Yunnan. The same study showed another long-misidentified species is actually common in the region, with over 3,000 plants at one site.",
-     "regiao": "Yunnan",
-     "pais": "China"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24052101/O.wuana_-1200x800.jpg",
-   "credito": "Liu Cheng (CC BY-NC-ND 4.0)"
-  },
-  {
-   "id": "natal-enriquecimento-zoologico-sp",
-   "titulo": "Animais do Zoológico de São Paulo ganham 'presentes' de Natal",
-   "resumo": "Para o Natal, o zoológico preparou atividades de enriquecimento ambiental, com árvores de frutas, pinhas recheadas e comida embrulhada como presente, escolhida de acordo com a dieta de cada espécie.",
-   "categoria": "animais",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-24",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/byte/ciencia/animais/videos/animais-ganham-presentes-de-enriquecimento-ambiental-para-celebrar-o-natal-no-zoologico-de-sp,3ee02e474cc055f20ac74cba3b0cea49zsz01a44.html",
-   "pais": "Brasil",
-   "lat": -23.65,
-   "lon": -46.62,
-   "i18n": {
-    "es": {
-     "titulo": "Los animales del Zoológico de São Paulo reciben 'regalos' de Navidad",
-     "resumo": "Para Navidad, el zoológico preparó actividades de enriquecimiento ambiental, con árboles de frutas, piñas rellenas y comida envuelta como regalo, elegida según la dieta de cada especie.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "São Paulo Zoo animals get Christmas 'presents'",
-     "resumo": "For Christmas the zoo set up enrichment activities, with fruit trees, stuffed pine cones and food wrapped like gifts, chosen to suit each species' diet.",
-     "regiao": "São Paulo",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/24/zoo-sem-txt-vbk4vlx4ahr8.jpg",
-   "credito": "Reprodução/Instagram/zoosaopaulo"
-  },
-  {
-   "id": "nsw-fim-extracao-florestas-nativas-2030",
-   "titulo": "Estado australiano vai acabar com a extração de madeira em florestas nativas até 2030",
-   "resumo": "Nova Gales do Sul vai encerrar o corte em florestas públicas nativas e levar a produção de madeira para plantações. Segundo o governo, a medida protege mais de 1,5 milhão de hectares, a maior ação de conservação da história do estado.",
-   "categoria": "meio-ambiente",
-   "regiao": "Nova Gales do Sul",
-   "data": "2026-12-25",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-   "pais": "Austrália",
-   "lat": -32.0,
-   "lon": 147.0,
-   "i18n": {
-    "es": {
-     "titulo": "Estado australiano pondrá fin a la tala en bosques nativos para 2030",
-     "resumo": "Nueva Gales del Sur terminará la tala en bosques públicos nativos y trasladará la producción de madera a plantaciones. Según el gobierno, la medida protege más de 1,5 millones de hectáreas, la mayor acción de conservación de la historia del estado.",
-     "regiao": "Nueva Gales del Sur",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Australian state to end native forest logging by 2030",
-     "resumo": "New South Wales will stop logging public native forests and shift timber production to plantations. The government says the move protects more than 1.5 million hectares, the largest conservation action in the state's history.",
-     "regiao": "New South Wales",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24165706/CumberlandForestEntry-1200x800.jpg",
-   "credito": "Ser Amantio di Nicolao/Wikimedia Commons (CC BY-SA 3.0)"
-  },
-  {
-   "id": "hortas-escolares-120-mil-criancas-argentina",
-   "titulo": "Hortas escolares criadas por engenheiro já alcançaram 120 mil crianças na Argentina",
-   "resumo": "Felipe Lobert, de 79 anos, começou em 1999 uma horta numa escola rural do Chaco. Sua fundação já apoiou mais de 800 projetos em 600 escolas, e numa pesquisa 62% das famílias disseram que os filhos passaram a comer mais frutas e verduras.",
-   "categoria": "sociedade",
-   "regiao": "Chaco",
-   "data": "2026-12-21",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/salud/felipe-lobert-ingeniero-cuando-un-chico-cosecha-lo-que-sembro-las-verduras-dejan-de-ser-un-rechazo-y-nid21122026/",
-   "pais": "Argentina",
-   "lat": -27.05,
-   "lon": -59.05,
-   "i18n": {
-    "es": {
-     "titulo": "Las huertas escolares de un ingeniero ya llegaron a 120 mil chicos en Argentina",
-     "resumo": "Felipe Lobert, de 79 años, empezó en 1999 una huerta en una escuela rural del Chaco. Su fundación ya apoyó más de 800 proyectos en 600 escuelas, y en una encuesta el 62% de las familias dijo que sus hijos comen más frutas y verduras.",
-     "regiao": "Chaco",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Engineer's school gardens have reached 120,000 children in Argentina",
-     "resumo": "Felipe Lobert, 79, planted a garden at a rural school in Chaco in 1999. His foundation has since backed over 800 projects in 600 schools, and in a survey 62% of families said their children now eat more fruit and vegetables.",
-     "regiao": "Chaco",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/la-fundacion-huerta-nino-ya-ha-alcanzado-de-WPTQGOVELRDJRG54RMVMMZVSSA.jpg?auth=091efc9abd1d13cae02068d5cf2b623387c68a4b0d88e4e9fca42968c70687b7&width=1200&height=800&quality=70&smart=true",
-   "credito": "Fundación Huerta Niño"
   }
  ]
 }
