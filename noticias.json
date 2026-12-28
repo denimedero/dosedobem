@@ -1,34 +1,297 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "noticias": [
   {
-   "id": "baiana-bolsa-northwestern-ingles-youtube",
-   "titulo": "Estudante de escola pública que aprendeu inglês no YouTube ganha bolsa de R$ 2,3 milhões nos EUA",
-   "resumo": "Maria Fernanda, de 17 anos, de Ibotirama, no interior da Bahia, foi aceita na Universidade Northwestern para estudar neurociência com bolsa integral. Sem dinheiro para cursos, ela aprendeu inglês sozinha com vídeos desde os 9 anos e já soma seis prêmios acadêmicos internacionais.",
-   "categoria": "sociedade",
-   "regiao": "Ibotirama (BA)",
-   "data": "2026-12-25",
+   "id": "seriemas-voltam-natureza-sao-bento-sapucai",
+   "titulo": "Seriemas resgatadas em rodovias voltam à natureza após dois anos de cuidados",
+   "resumo": "Duas seriemas recolhidas em estradas paulistas passaram cerca de dois anos e meio em reabilitação no Parque Três Pescadores, em Aparecida. Depois de exames, avaliação de comportamento e 30 dias de adaptação, foram soltas numa reserva em São Bento do Sapucaí.",
+   "categoria": "animais",
+   "regiao": "São Bento do Sapucaí (SP)",
+   "data": "2026-12-27",
    "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/brasil/baiana-que-aprendeu-ingles-no-youtube-ganha-bolsa-de-r-23-milhoes-nos-eua",
+   "url": "https://www.metropoles.com/ciencia/recomeco-livre-seriemas-retornam-a-natureza-apos-dois-anos-de-cuidados",
    "pais": "Brasil",
-   "lat": -12.18,
-   "lon": -43.22,
+   "destaque": true,
+   "lat": -22.69,
+   "lon": -45.73,
    "i18n": {
     "es": {
-     "titulo": "Estudiante de escuela pública que aprendió inglés en YouTube gana beca de 2,3 millones de reales en EE.UU.",
-     "resumo": "Maria Fernanda, de 17 años, de Ibotirama, en el interior de Bahía, fue aceptada en la Universidad Northwestern para estudiar neurociencia con beca completa. Sin dinero para cursos, aprendió inglés sola con videos desde los 9 años y ya suma seis premios académicos internacionales.",
-     "regiao": "Ibotirama (BA)",
+     "titulo": "Seriemas rescatadas en carreteras vuelven a la naturaleza tras dos años de cuidados",
+     "resumo": "Dos seriemas recogidas en carreteras de São Paulo pasaron unos dos años y medio en rehabilitación en el Parque Três Pescadores, en Aparecida. Tras exámenes, evaluación de conducta y 30 días de adaptación, fueron liberadas en una reserva de São Bento do Sapucaí.",
+     "regiao": "São Bento do Sapucaí (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Public-school student who learned English on YouTube wins full US scholarship",
-     "resumo": "Maria Fernanda, 17, from Ibotirama in rural Bahia, was admitted to Northwestern University to study neuroscience on a full scholarship worth over R$2.3 million. Unable to afford classes, she taught herself English from videos since age 9 and has won six international academic awards.",
-     "regiao": "Ibotirama, Bahia",
+     "titulo": "Seriemas rescued from highways return to the wild after two years of care",
+     "resumo": "Two red-legged seriemas found on São Paulo highways spent about two and a half years in rehab at Parque Três Pescadores in Aparecida. After health checks, behaviour tests and 30 days of adaptation, they were released at a reserve in São Bento do Sapucaí.",
+     "regiao": "São Bento do Sapucaí, SP",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/De12HHFixrJRb-ZuKl0H-E3K2m2_mKE0YrVrVxZeMB0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/baiana-que-aprendeu-ingles-pelo-youtube-ganha-bolsa-de-r-2-3-mi-nos-eua.jpg",
-   "credito": "Reprodução/Redes sociais"
+   "img": "https://i.metroimg.com/5locMYz6nHfErXdeQ2BRcaE-aakHJPtCVOru9nCrFVg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/seriemas-aves-sao-paulo.jpeg",
+   "credito": "Reprodução/Parque Três Pescadores"
+  },
+  {
+   "id": "jalecos-com-simbolos-pacientes-adelaide",
+   "titulo": "Uniformes com símbolos ajudam pacientes que não falam a explicar o que sentem",
+   "resumo": "Um projeto da Universidade de Adelaide estampa símbolos e emojis nos uniformes de profissionais de saúde. Pacientes que não conseguem falar nem escrever apontam para sintomas, sentimentos e escolhas de cuidado. O piloto já roda em clínicas e deve chegar ao hospital infantil e da mulher da cidade.",
+   "categoria": "saude",
+   "regiao": "Adelaide",
+   "data": "2026-12-28",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+   "pais": "Austrália",
+   "destaque": true,
+   "lat": -34.93,
+   "lon": 138.6,
+   "i18n": {
+    "es": {
+     "titulo": "Uniformes con símbolos ayudan a pacientes que no hablan a explicar lo que sienten",
+     "resumo": "Un proyecto de la Universidad de Adelaida estampa símbolos y emojis en los uniformes del personal de salud. Pacientes que no pueden hablar ni escribir señalan síntomas, emociones y opciones de atención. El piloto ya funciona en clínicas y llegará al hospital de mujeres y niños de la ciudad.",
+     "regiao": "Adelaida",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Symbol-covered scrubs help non-speaking patients explain how they feel",
+     "resumo": "An Adelaide University project prints communication symbols and emojis on health workers' scrubs. Patients who cannot speak or write can point to symptoms, feelings and care choices. The pilot is running in clinics and is set to expand to the city's Women's and Children's Hospital.",
+     "regiao": "Adelaide",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/1e5e4829c448472b96badcb8c2a60c3e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=187&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Ashlin Blieschke"
+  },
+  {
+   "id": "pm-salva-bebe-engasgado-betim",
+   "titulo": "Policial desengasga bebê de 17 dias no meio da rua em Betim",
+   "resumo": "Um bebê parou de respirar e foi socorrido por um sargento da PM, que desobstruiu as vias aéreas ali mesmo. A viatura levou a criança a uma UPA, onde seu estado foi estabilizado.",
+   "categoria": "sociedade",
+   "regiao": "Betim (MG)",
+   "data": "2026-12-26",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7559916-policiais-militares-socorrem-bebe-de-17-dias-engasgado-em-betim.html",
+   "pais": "Brasil",
+   "lat": -19.97,
+   "lon": -44.2,
+   "i18n": {
+    "es": {
+     "titulo": "Un policía desatraganta a un bebé de 17 días en plena calle en Betim",
+     "resumo": "Un bebé dejó de respirar y fue auxiliado por un sargento de la Policía Militar, que le despejó las vías respiratorias en el lugar. La patrulla llevó al niño a una unidad de urgencias, donde quedó estabilizado.",
+     "regiao": "Betim (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Police officer saves choking 17-day-old baby in the street",
+     "resumo": "A baby stopped breathing and a military police sergeant cleared his airway on the spot. A patrol car took the baby to an emergency unit, where he was stabilised.",
+     "regiao": "Betim, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/26/1000x1000/1_48322d7d-dfea-4dbb-a147-672e9ec19457-68506063.jpeg",
+   "credito": "PMMG"
+  },
+  {
+   "id": "irmaos-judocas-salvam-esquiadores-avalanche",
+   "titulo": "Irmãos judocas salvam dois esquiadores soterrados por avalanche nos Alpes",
+   "resumo": "Na véspera de Natal, o judoca Dayyan Boulemtafes, de 21 anos, e o irmão Shain, de 17, viram uma avalanche atingir dois esquiadores. Com um localizador, acharam um homem sob quase dois metros de neve e liberaram sua respiração até a chegada de ajuda. Os dois esquiadores foram levados vivos ao hospital.",
+   "categoria": "sociedade",
+   "regiao": "Alpes franceses",
+   "data": "2026-12-26",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/judoka-dayyan-boulemtafes-and-his-brother-save-two-skiers-in-alps-avalanche",
+   "pais": "França",
+   "lat": 45.4,
+   "lon": 6.36,
+   "i18n": {
+    "es": {
+     "titulo": "Hermanos judocas salvan a dos esquiadores sepultados por un alud en los Alpes",
+     "resumo": "En Nochebuena, el judoca Dayyan Boulemtafes, de 21 años, y su hermano Shain, de 17, vieron un alud arrastrar a dos esquiadores. Con un detector localizaron a un hombre bajo casi dos metros de nieve y le despejaron la vía respiratoria hasta que llegó ayuda. Ambos fueron trasladados vivos al hospital.",
+     "regiao": "Alpes franceses",
+     "pais": "Francia"
+    },
+    "en": {
+     "titulo": "Judoka brothers save two skiers buried by Alps avalanche",
+     "resumo": "On Christmas Eve, judoka Dayyan Boulemtafes, 21, and his brother Shain, 17, saw an avalanche hit two skiers. Using a transceiver they found a man under almost two metres of snow and cleared his airway until help arrived. Both skiers were flown to hospital alive.",
+     "regiao": "French Alps",
+     "pais": "France"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/04/89/40/1200x675_cmsv2_e0e05dc1-3f24-5a84-9b50-742c2de0c3e4-10048940.jpg",
+   "credito": "Di Feliciantonio Emanuele/FIJ"
+  },
+  {
+   "id": "gato-preso-cerca-juazeiro",
+   "titulo": "Bombeiros cortam cerca para salvar gato de rua em Juazeiro do Norte",
+   "resumo": "Na noite de Natal, uma equipe cortou uma cerca em espiral para libertar um gato sem tutor, sem agravar seus ferimentos. Moradores levaram o animal para atendimento veterinário.",
+   "categoria": "animais",
+   "regiao": "Juazeiro do Norte (CE)",
+   "data": "2026-12-26",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/26/ce-gatos-ficam-presos-e-precisam-ser-socorridos-por-bombeiros.html",
+   "pais": "Brasil",
+   "lat": -7.21,
+   "lon": -39.31,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos cortan una cerca para salvar a un gato callejero en Juazeiro do Norte",
+     "resumo": "En la noche de Navidad, un equipo cortó una cerca en espiral para liberar a un gato sin dueño sin agravar sus heridas. Vecinos llevaron al animal al veterinario.",
+     "regiao": "Juazeiro do Norte (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Firefighters cut fence to free stray cat on Christmas night",
+     "resumo": "On Christmas night a crew in Juazeiro do Norte cut through a coiled fence to free a stray cat without worsening its injuries. Residents then took it to a vet.",
+     "regiao": "Juazeiro do Norte, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/26/856x642/1_resgate_de_gato_em_juazeiro_do_norte-43411769.jpg",
+   "credito": "Bombeiros/Reprodução de vídeo"
+  },
+  {
+   "id": "mandibula-titanio-sob-medida-turim",
+   "titulo": "Mandíbula de titânio feita sob medida devolve a jovem a capacidade de abrir a boca",
+   "resumo": "Um rapaz de 18 anos nasceu sem parte da mandíbula, com o osso restante preso à base do crânio, e mal conseguia abrir a boca. No hospital Molinette, em Turim, uma equipe separou o osso e reconstruiu a mandíbula com uma prótese de titânio desenhada a partir de imagens 3D, numa cirurgia de cerca de oito horas.",
+   "categoria": "saude",
+   "regiao": "Turim",
+   "data": "2026-12-26",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
+   "pais": "Itália",
+   "lat": 45.07,
+   "lon": 7.67,
+   "i18n": {
+    "es": {
+     "titulo": "Una mandíbula de titanio a medida devuelve a un joven la capacidad de abrir la boca",
+     "resumo": "Un chico de 18 años nació sin parte de la mandíbula, con el hueso restante fusionado a la base del cráneo, y apenas podía abrir la boca. En el hospital Molinette de Turín, un equipo separó el hueso y reconstruyó la mandíbula con una prótesis de titanio diseñada con imágenes 3D, en una cirugía de unas ocho horas.",
+     "regiao": "Turín",
+     "pais": "Italia"
+    },
+    "en": {
+     "titulo": "Custom titanium jaw lets Italian teen open his mouth",
+     "resumo": "An 18-year-old was born missing part of his jaw, with the remaining bone fused to the base of his skull, and could barely open his mouth. At Turin's Molinette hospital a team freed the bone and rebuilt the jaw with a titanium implant designed from 3D scans, in a surgery of about eight hours.",
+     "regiao": "Turin",
+     "pais": "Italy"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/04/92/06/1200x675_cmsv2_e0e77ef5-3ffb-5c80-8527-72c99ed57db4-10049206.jpg",
+   "credito": "Hospital Molinette"
+  },
+  {
+   "id": "missa-ceia-natal-povo-da-rua-fortaleza",
+   "titulo": "Ceia de Natal reúne até 150 pessoas em situação de rua em Fortaleza",
+   "resumo": "Na Casa do Povo da Rua, no Centro, a Pastoral do Povo da Rua organizou uma missa de Natal celebrada pelo arcebispo. Depois, voluntários e parceiros serviram uma ceia para cerca de 100 a 150 pessoas.",
+   "categoria": "sociedade",
+   "regiao": "Fortaleza (CE)",
+   "data": "2026-12-25",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/25/arcebispo-celebra-missa-de-natal-para-pessoas-em-situacao-de-rua.html",
+   "pais": "Brasil",
+   "lat": -3.73,
+   "lon": -38.52,
+   "i18n": {
+    "es": {
+     "titulo": "Una cena de Navidad reúne hasta 150 personas sin hogar en Fortaleza",
+     "resumo": "En la Casa do Povo da Rua, en el centro, la pastoral de personas en situación de calle organizó una misa de Navidad oficiada por el arzobispo. Luego, voluntarios y colaboradores sirvieron una cena para unas 100 a 150 personas.",
+     "regiao": "Fortaleza (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Christmas supper brings together up to 150 homeless people in Fortaleza",
+     "resumo": "At the Casa do Povo da Rua downtown, a church outreach group organised a Christmas Mass led by the archbishop. Volunteers and partners then served supper to about 100 to 150 people.",
+     "regiao": "Fortaleza, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/25/856x642/1_missa_na_praca-43410124.jpg",
+   "credito": "Fco Fontenele"
+  },
+  {
+   "id": "tigres-nepal-429",
+   "titulo": "Nepal chega a 429 tigres selvagens, alta de 20% em quatro anos",
+   "resumo": "A estimativa oficial divulgada em 2026 aponta 429 tigres no país, contra 355 quatro anos antes. O crescimento se concentra em parques nacionais mais novos. Especialistas lembram que o avanço pede atenção à convivência com comunidades pouco acostumadas aos felinos.",
+   "categoria": "animais",
+   "regiao": "Nepal",
+   "data": "2026-12-25",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+   "pais": "Nepal",
+   "lat": 27.7,
+   "lon": 85.32,
+   "i18n": {
+    "es": {
+     "titulo": "Nepal llega a 429 tigres salvajes, un 20% más en cuatro años",
+     "resumo": "La estimación oficial publicada en 2026 cifra en 429 los tigres del país, frente a 355 cuatro años antes. El aumento se concentra en parques nacionales más nuevos. Los expertos advierten que hará falta cuidar la convivencia con comunidades poco habituadas a estos felinos.",
+     "regiao": "Nepal",
+     "pais": "Nepal"
+    },
+    "en": {
+     "titulo": "Nepal's wild tiger count rises to 429",
+     "resumo": "The official estimate released in 2026 puts Nepal's wild tigers at 429, up from 355 four years earlier. Most of the growth is in newer national parks. Experts note the gains call for care with communities not used to living alongside big cats.",
+     "regiao": "Nepal",
+     "pais": "Nepal"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
+   "credito": "Kevin Shuck (CC BY-NC 4.0)"
+  },
+  {
+   "id": "cachorro-preso-grade-campo-belo",
+   "titulo": "Cachorro preso em portão é libertado e comemora com os amigos",
+   "resumo": "Em Campo Belo, um cão ficou entalado entre as grades de um portão. Os bombeiros o soltaram e ele correu direto para os outros cachorros que acompanhavam o resgate.",
+   "categoria": "animais",
+   "regiao": "Campo Belo (MG)",
+   "data": "2026-12-27",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/minas-gerais/mg-cachorro-e-libertado-de-grades-por-bombeiros-e-comemora-com-aumigos",
+   "pais": "Brasil",
+   "lat": -20.9,
+   "lon": -45.28,
+   "i18n": {
+    "es": {
+     "titulo": "Perro atrapado en un portón es liberado y lo celebra con sus amigos",
+     "resumo": "En Campo Belo, un perro quedó atascado entre los barrotes de un portón. Los bomberos lo liberaron y corrió directo hacia los otros perros que seguían el rescate.",
+     "regiao": "Campo Belo (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Dog freed from gate bars celebrates with its friends",
+     "resumo": "In Campo Belo a dog got stuck between the bars of a gate. Firefighters freed it, and it ran straight to the other dogs that had watched the rescue.",
+     "regiao": "Campo Belo, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/FuNqyfSApbZHgp5APFqhXWQDg2ARa5I_kODwM1iLllo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gerador-de-mosaico-2x-1798403729221.jpg",
+   "credito": "Corpo de Bombeiros de MG/Divulgação"
+  },
+  {
+   "id": "fiscal-pinguins-punta-tombo-ecocidio",
+   "titulo": "Promotora argentina vence caso histórico pela morte de pinguins em área protegida",
+   "resumo": "Florencia Gómez dedicou cinco anos ao caso de mais de 100 pinguins-de-magalhães mortos por uma escavadeira em Punta Tombo, em 2021. Em novembro, a Justiça de Chubut condenou o responsável e mandou confiscar a máquina. O caso ajudou a firmar o conceito de ecocídio no país.",
+   "categoria": "meio-ambiente",
+   "regiao": "Chubut",
+   "data": "2026-12-26",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/conversaciones-de-domingo/florencia-gomez-la-fiscal-argentina-que-no-se-dejo-amedrentar-y-le-dio-voz-a-los-animales-nid26122026/",
+   "pais": "Argentina",
+   "lat": -44.95,
+   "lon": -65.47,
+   "i18n": {
+    "es": {
+     "titulo": "Fiscal argentina gana un caso histórico por la muerte de pingüinos en un área protegida",
+     "resumo": "Florencia Gómez dedicó cinco años al caso de más de 100 pingüinos de Magallanes muertos por una topadora en Punta Tombo en 2021. En noviembre, la Justicia de Chubut condenó al responsable y ordenó decomisar la máquina. El caso ayudó a afianzar el concepto de ecocidio en el país.",
+     "regiao": "Chubut",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Argentine prosecutor wins landmark penguin case",
+     "resumo": "Florencia Gómez spent five years on the case of more than 100 Magellanic penguins killed by a bulldozer at Punta Tombo in 2021. In November a Chubut court convicted the operator and ordered the machine confiscated. The case helped establish ecocide as a legal concept in Argentina.",
+     "regiao": "Chubut",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/florencia-gomez-la-fiscal-que-llevo-adelante-la-HCXJEYYH7BB4ZNAL7VT5ICT3OM.JPG?auth=83fb9e3a2c1e65ebe5506108bacf8ebd7000fda6da8a5de13bd4f7e445fb19e2&width=1200&height=675&quality=85&smart=true",
+   "credito": "La Nación"
   },
   {
    "id": "guardas-indigenas-kimberley-porcos-ferais",
@@ -40,7 +303,6 @@
    "fonte": "ABC News (Austrália)",
    "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
    "pais": "Austrália",
-   "destaque": true,
    "lat": -17.9,
    "lon": 123.9,
    "i18n": {
@@ -59,35 +321,6 @@
    },
    "img": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_watermark_news&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485&imformat=generic",
    "credito": "Supplied: Kalinda (Gal) Palmer"
-  },
-  {
-   "id": "turista-perdido-parque-nacional-brasilia",
-   "titulo": "Turista perdido por mais de quatro horas é encontrado bem no Parque Nacional de Brasília",
-   "resumo": "Agentes do ICMBio em patrulha avistaram o visitante e acionaram a equipe da Polícia Militar Ambiental, que o localizou e resgatou na véspera de Natal. Ele estava cansado, mas feliz e agradecido.",
-   "categoria": "sociedade",
-   "regiao": "Brasília (DF)",
-   "data": "2026-12-25",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559668-turista-frances-e-resgatado-no-parque-nacional-apos-4h-perdido.html",
-   "pais": "Brasil",
-   "lat": -15.73,
-   "lon": -47.93,
-   "i18n": {
-    "es": {
-     "titulo": "Turista perdido más de cuatro horas es hallado bien en el Parque Nacional de Brasilia",
-     "resumo": "Agentes del ICMBio en patrulla vieron al visitante y avisaron a la Policía Militar Ambiental, que lo localizó y rescató en Nochebuena. Estaba cansado, pero feliz y agradecido.",
-     "regiao": "Brasilia (DF)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Tourist lost for over four hours found safe in Brasília National Park",
-     "resumo": "ICMBio rangers on patrol spotted the visitor and alerted the environmental police, who found and rescued him on Christmas Eve. He was tired but happy and grateful.",
-     "regiao": "Brasília, DF",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/25/675x450/1_img-20261225-wa0037--1--68501923.jpg",
-   "credito": "BPMA/Divulgação"
   },
   {
    "id": "exercicio-reduz-fibrilacao-atrial",
@@ -117,151 +350,6 @@
    },
    "img": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
    "credito": "Foto ilustrativa (Shutterstock)"
-  },
-  {
-   "id": "cachorro-preso-muro-erechim",
-   "titulo": "Bombeiros furam parede para libertar cachorro preso em Erechim",
-   "resumo": "No dia de Natal, um cachorro ficou entalado entre o muro e a parede de uma casa. Os bombeiros abriram passagem com furadeira e marreta e o libertaram em cerca de 20 minutos, só com arranhões nas patas.",
-   "categoria": "animais",
-   "regiao": "Erechim (RS)",
-   "data": "2026-12-25",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/cachorro-fica-preso-entre-muro-e-parede-de-casa-e-e-resgatado-com-auxilio-de-bombeiros-no-rs-veja,b1126b5e1eb532904a417478f4ddf1430gmn0iei.html",
-   "pais": "Brasil",
-   "lat": -27.63,
-   "lon": -52.27,
-   "i18n": {
-    "es": {
-     "titulo": "Bomberos perforan una pared para liberar a un perro atrapado en Erechim",
-     "resumo": "El día de Navidad, un perro quedó atrapado entre el muro y la pared de una casa. Los bomberos abrieron paso con taladro y maza y lo liberaron en unos 20 minutos, solo con raspones en las patas.",
-     "regiao": "Erechim (RS)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Firefighters drill through wall to free trapped dog in southern Brazil",
-     "resumo": "On Christmas Day a dog got stuck between a fence and a house wall. Firefighters broke through with a drill and hammer and freed it in about 20 minutes, with only scraped paws.",
-     "regiao": "Erechim, RS",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/25/whatsapp-image-2026-12-25-at-15-27-36-rl52ihycmxk5.jpeg",
-   "credito": "Reprodução/Instagram/@cbmrs.7bbm"
-  },
-  {
-   "id": "gorila-resgatada-da-a-luz-virunga",
-   "titulo": "Gorila resgatada do tráfico dá à luz em liberdade no Congo",
-   "resumo": "Lulingu foi tirada da família com 18 meses e vendida ilegalmente. Depois de resgatada e reabilitada, foi solta num grupo de gorilas-de-grauer no Parque Nacional de Virunga, se integrou e deu à luz uma filhote, o primeiro nascimento do tipo para uma gorila reintroduzida.",
-   "categoria": "animais",
-   "regiao": "Virunga",
-   "data": "2026-12-25",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-   "pais": "RD Congo",
-   "lat": -1.0,
-   "lon": 29.5,
-   "i18n": {
-    "es": {
-     "titulo": "Gorila rescatada del tráfico da a luz en libertad en el Congo",
-     "resumo": "Lulingu fue separada de su familia a los 18 meses y vendida ilegalmente. Tras ser rescatada y rehabilitada, fue liberada en un grupo de gorilas de Grauer en el Parque Nacional Virunga, se integró y dio a luz una cría, el primer nacimiento así para una gorila reintroducida.",
-     "regiao": "Virunga",
-     "pais": "RD Congo"
-    },
-    "en": {
-     "titulo": "Gorilla rescued from trafficking gives birth in the wild in Congo",
-     "resumo": "Lulingu was taken from her family at 18 months and sold illegally. After rescue and rehabilitation she was released into a group of Grauer's gorillas in Virunga National Park, settled in and gave birth to a daughter, the first such birth to a rewilded Grauer's gorilla.",
-     "regiao": "Virunga",
-     "pais": "DR Congo"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured.jpg",
-   "credito": "Mongabay"
-  },
-  {
-   "id": "silencio-neuronios-antes-convulsao",
-   "titulo": "Pesquisadores brasileiros descobrem 'silêncio' dos neurônios antes de crises de epilepsia",
-   "resumo": "Com modelos de aprendizado de máquina, cientistas da USP, UFABC e UEPG identificaram uma pausa de 120 a 300 milissegundos na atividade dos neurônios logo antes de uma convulsão. O sinal pode virar um marcador para terapias personalizadas. O estudo saiu na Scientific Reports.",
-   "categoria": "ciencia",
-   "regiao": "São Paulo (SP)",
-   "data": "2026-12-23",
-   "fonte": "CNN Brasil",
-   "url": "https://www.cnnbrasil.com.br/saude/silencio-dos-neuronios-antes-de-crises-de-convulsao-e-descoberta-por-pesquisadores-brasileiros/",
-   "pais": "Brasil",
-   "lat": -23.56,
-   "lon": -46.73,
-   "i18n": {
-    "es": {
-     "titulo": "Investigadores brasileños descubren un 'silencio' de las neuronas antes de las crisis epilépticas",
-     "resumo": "Con modelos de aprendizaje automático, científicos de la USP, UFABC y UEPG identificaron una pausa de 120 a 300 milisegundos en la actividad neuronal justo antes de una convulsión. La señal podría servir como marcador para terapias personalizadas. Se publicó en Scientific Reports.",
-     "regiao": "São Paulo (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazilian researchers find neurons go 'silent' just before epileptic seizures",
-     "resumo": "Using machine-learning models, scientists from USP, UFABC and UEPG identified a 120-300 millisecond pause in neuron activity right before a seizure. The signal could become a marker for personalised therapy. The study is in Scientific Reports.",
-     "regiao": "São Paulo",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/6314.jpg?w=1200&h=630&crop=1",
-   "credito": "Foto ilustrativa (kjpargeter/Freepik)"
-  },
-  {
-   "id": "floresta-restaurada-54-anos-stanwell-park",
-   "titulo": "Aposentado passa 54 anos arrancando ervas daninhas e faz floresta rara renascer",
-   "resumo": "Kieran Tapsell começou a limpar plantas invasoras num terreno comunitário de 4,5 hectares no litoral australiano em 1972. Sem as invasoras, 53 espécies nativas voltaram sozinhas e ele plantou outras 80 árvores. Neste ano, recebeu uma medalha pelo trabalho de conservação.",
-   "categoria": "meio-ambiente",
-   "regiao": "Stanwell Park (Nova Gales do Sul)",
-   "data": "2026-12-26",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
-   "pais": "Austrália",
-   "lat": -34.23,
-   "lon": 150.99,
-   "i18n": {
-    "es": {
-     "titulo": "Jubilado pasa 54 años arrancando malezas y hace renacer un bosque raro",
-     "resumo": "Kieran Tapsell empezó a quitar plantas invasoras en un terreno comunitario de 4,5 hectáreas en la costa australiana en 1972. Sin ellas, 53 especies nativas volvieron solas y él plantó otros 80 árboles. Este año recibió una medalla por su labor de conservación.",
-     "regiao": "Stanwell Park (Nueva Gales del Sur)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Retiree's 54 years of weeding brings rare rainforest back to life",
-     "resumo": "Kieran Tapsell began clearing invasive plants from 4.5 hectares of coastal community land in 1972. Once the weeds were gone, 53 native species returned on their own and he planted about 80 more trees. This year he received a medal for his conservation work.",
-     "regiao": "Stanwell Park, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/4a67d1710b21001aeb4f614685a26f2c?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485",
-   "credito": "ABC Illawarra: Sarah Moss"
-  },
-  {
-   "id": "orquidea-magenta-udzungwa",
-   "titulo": "Orquídea magenta nova para a ciência é descoberta em corredor reflorestado na Tanzânia",
-   "resumo": "Botânicos descreveram uma orquídea que cresce no borrifo de cachoeiras, com cerca de mil plantas. As duas áreas onde ela vive ficam num corredor onde já foram plantadas mais de 5 milhões de árvores nativas, e câmeras flagraram búfalos voltando à região pela primeira vez desde os anos 1970.",
-   "categoria": "meio-ambiente",
-   "regiao": "Montes Udzungwa",
-   "data": "2026-12-24",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-   "pais": "Tanzânia",
-   "lat": -8.0,
-   "lon": 36.0,
-   "i18n": {
-    "es": {
-     "titulo": "Descubren una orquídea magenta nueva para la ciencia en un corredor reforestado de Tanzania",
-     "resumo": "Botánicos describieron una orquídea que crece en el rocío de cascadas, con unas mil plantas. Sus dos valles están en un corredor donde ya se plantaron más de 5 millones de árboles nativos, y las cámaras captaron búfalos volviendo a la zona por primera vez desde los años 70.",
-     "regiao": "Montes Udzungwa",
-     "pais": "Tanzania"
-    },
-    "en": {
-     "titulo": "New magenta orchid found in a reforested Tanzanian corridor",
-     "resumo": "Botanists described an orchid growing in waterfall spray, with about 1,000 plants. Both valleys where it lives sit in a corridor where more than 5 million native trees have been planted, and camera traps caught buffalo returning for the first time since the 1970s.",
-     "regiao": "Udzungwa Mountains",
-     "pais": "Tanzania"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-1200x800.jpg",
-   "credito": "Andrea Bianchi"
   }
  ]
 }
