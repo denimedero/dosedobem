@@ -1,65 +1,237 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "noticias": [
   {
-   "id": "seriemas-voltam-natureza-sao-bento-sapucai",
-   "titulo": "Seriemas resgatadas em rodovias voltam à natureza após dois anos de cuidados",
-   "resumo": "Duas seriemas recolhidas em estradas paulistas passaram cerca de dois anos e meio em reabilitação no Parque Três Pescadores, em Aparecida. Depois de exames, avaliação de comportamento e 30 dias de adaptação, foram soltas numa reserva em São Bento do Sapucaí.",
+   "id": "zoo-bh-20-nascimentos-2026",
+   "titulo": "Zoo de BH comemora 20 nascimentos em 2026, incluindo espécies ameaçadas",
+   "resumo": "Foram 13 aves e 7 mamíferos, entre eles filhotes de mico-leão-preto e de sagui da Mata Atlântica. O zoológico também registrou o primeiro nascimento de ave em chocadeira em mais de dez anos. Os filhotes de espécies ameaçadas entram em programas nacionais de conservação coordenados pelo ICMBio.",
    "categoria": "animais",
-   "regiao": "São Bento do Sapucaí (SP)",
-   "data": "2026-12-27",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/ciencia/recomeco-livre-seriemas-retornam-a-natureza-apos-dois-anos-de-cuidados",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-28",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7560434-veja-os-20-animais-que-nasceram-no-zoo-de-bh-este-ano.html",
    "pais": "Brasil",
    "destaque": true,
-   "lat": -22.69,
-   "lon": -45.73,
+   "lat": -19.86,
+   "lon": -44.0,
    "i18n": {
     "es": {
-     "titulo": "Seriemas rescatadas en carreteras vuelven a la naturaleza tras dos años de cuidados",
-     "resumo": "Dos seriemas recogidas en carreteras de São Paulo pasaron unos dos años y medio en rehabilitación en el Parque Três Pescadores, en Aparecida. Tras exámenes, evaluación de conducta y 30 días de adaptación, fueron liberadas en una reserva de São Bento do Sapucaí.",
-     "regiao": "São Bento do Sapucaí (SP)",
+     "titulo": "El zoológico de Belo Horizonte celebra 20 nacimientos en 2026, incluidas especies amenazadas",
+     "resumo": "Fueron 13 aves y 7 mamíferos, entre ellos crías de tití león negro y de tití de la Mata Atlántica. El zoológico también registró el primer nacimiento de ave en incubadora en más de diez años. Las crías de especies amenazadas forman parte de programas nacionales de conservación del ICMBio.",
+     "regiao": "Belo Horizonte (MG)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Seriemas rescued from highways return to the wild after two years of care",
-     "resumo": "Two red-legged seriemas found on São Paulo highways spent about two and a half years in rehab at Parque Três Pescadores in Aparecida. After health checks, behaviour tests and 30 days of adaptation, they were released at a reserve in São Bento do Sapucaí.",
-     "regiao": "São Bento do Sapucaí, SP",
+     "titulo": "Belo Horizonte zoo celebrates 20 births in 2026, including endangered species",
+     "resumo": "There were 13 birds and 7 mammals, including black lion tamarin and Atlantic Forest marmoset babies. The zoo also had its first incubator hatching of its kind in over a decade. Offspring of endangered species join national conservation programmes run by ICMBio.",
+     "regiao": "Belo Horizonte, MG",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/5locMYz6nHfErXdeQ2BRcaE-aakHJPtCVOru9nCrFVg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/seriemas-aves-sao-paulo.jpeg",
-   "credito": "Reprodução/Parque Três Pescadores"
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/28/1000x1000/1_mae-e-filhotes-de-mico-leao-preto-68512466.jpg",
+   "credito": "Suziane Brugnara/PBH"
   },
   {
-   "id": "jalecos-com-simbolos-pacientes-adelaide",
-   "titulo": "Uniformes com símbolos ajudam pacientes que não falam a explicar o que sentem",
-   "resumo": "Um projeto da Universidade de Adelaide estampa símbolos e emojis nos uniformes de profissionais de saúde. Pacientes que não conseguem falar nem escrever apontam para sintomas, sentimentos e escolhas de cuidado. O piloto já roda em clínicas e deve chegar ao hospital infantil e da mulher da cidade.",
-   "categoria": "saude",
-   "regiao": "Adelaide",
-   "data": "2026-12-28",
+   "id": "escola-imersao-gumbaynggirr-coffs-harbour",
+   "titulo": "Escola indígena vai ensinar quase tudo em língua aborígene para revivê-la",
+   "resumo": "A Maam Giingana, primeira escola indígena bilíngue de Nova Gales do Sul, passará a dar quase todas as aulas em gumbaynggirr a partir da turma de 2027, com o inglês só quando necessário. A leitura e a escrita serão ensinadas na língua até o 4º ano. A escola tem 91 alunos e vai crescer até o 10º ano.",
+   "categoria": "sociedade",
+   "regiao": "Coffs Harbour",
+   "data": "2026-12-29",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+   "url": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
    "pais": "Austrália",
    "destaque": true,
-   "lat": -34.93,
-   "lon": 138.6,
+   "lat": -30.3,
+   "lon": 153.11,
    "i18n": {
     "es": {
-     "titulo": "Uniformes con símbolos ayudan a pacientes que no hablan a explicar lo que sienten",
-     "resumo": "Un proyecto de la Universidad de Adelaida estampa símbolos y emojis en los uniformes del personal de salud. Pacientes que no pueden hablar ni escribir señalan síntomas, emociones y opciones de atención. El piloto ya funciona en clínicas y llegará al hospital de mujeres y niños de la ciudad.",
-     "regiao": "Adelaida",
+     "titulo": "Una escuela indígena enseñará casi todo en lengua aborigen para revivirla",
+     "resumo": "Maam Giingana, la primera escuela indígena bilingüe de Nueva Gales del Sur, dará casi todas las clases en gumbaynggirr desde la cohorte de 2027, con inglés solo cuando haga falta. Lectura y escritura se enseñarán en esa lengua hasta 4º grado. La escuela tiene 91 alumnos y crecerá hasta 10º.",
+     "regiao": "Coffs Harbour",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Symbol-covered scrubs help non-speaking patients explain how they feel",
-     "resumo": "An Adelaide University project prints communication symbols and emojis on health workers' scrubs. Patients who cannot speak or write can point to symptoms, feelings and care choices. The pilot is running in clinics and is set to expand to the city's Women's and Children's Hospital.",
-     "regiao": "Adelaide",
+     "titulo": "Indigenous school goes full immersion to revive Gumbaynggirr language",
+     "resumo": "Maam Giingana, NSW's first Indigenous bilingual school, will teach almost every subject in Gumbaynggirr from the 2027 kindergarten intake, using English only when needed. Reading and writing will be taught in the language until Year 4. The school has 91 students and is expanding to Year 10.",
+     "regiao": "Coffs Harbour, NSW",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/1e5e4829c448472b96badcb8c2a60c3e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=187&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Ashlin Blieschke"
+   "img": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC Coffs Coast: Claire Simmonds"
+  },
+  {
+   "id": "jovens-ilhados-cachoeira-andradas",
+   "titulo": "Bombeiros montam tirolesa e resgatam seis jovens ilhados em cachoeira",
+   "resumo": "Depois da chuva, a água subiu de repente na Cachoeira da Caixa d'Água, em Andradas, e deixou seis jovens de 16 a 23 anos ilhados. Os bombeiros armaram uma tirolesa e atravessaram todos em segurança, sem ninguém ferido.",
+   "categoria": "sociedade",
+   "regiao": "Andradas (MG)",
+   "data": "2026-12-28",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7560387-jovens-sao-resgatados-apos-ficarem-ilhados-em-cachoeira-no-sul-de-minas.html",
+   "pais": "Brasil",
+   "lat": -22.07,
+   "lon": -46.57,
+   "i18n": {
+    "es": {
+     "titulo": "Bomberos montan una tirolesa y rescatan a seis jóvenes aislados en una cascada",
+     "resumo": "Tras la lluvia, el agua subió de golpe en la cascada Caixa d'Água, en Andradas, y dejó aislados a seis jóvenes de 16 a 23 años. Los bomberos montaron una tirolesa y los cruzaron a todos a salvo, sin heridos.",
+     "regiao": "Andradas (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Firefighters rig zip line to rescue six young people stranded at waterfall",
+     "resumo": "After rain, water suddenly rose at a waterfall in Andradas, stranding six people aged 16 to 23. Firefighters set up a zip line and brought all of them across safely, with no injuries.",
+     "regiao": "Andradas, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/28/1000x1000/1_whatsapp-image-2026-12-28-at-13-02-39-68512119.jpeg",
+   "credito": "CBMMG/Divulgação"
+  },
+  {
+   "id": "gorgulhos-limpam-rios-brisbane",
+   "titulo": "Brisbane cria besouros para desentupir rios tomados por aguapé, sem química",
+   "resumo": "A prefeitura mantém um centro que cria duas espécies de gorgulho que atacam o aguapé, planta invasora que já fechou os rios Brisbane e Bremer. Segundo a cidade, os insetos liberam um curso d'água em cerca de três meses, sem produtos químicos, e moradores da região podem pedir plantas com os besouros.",
+   "categoria": "meio-ambiente",
+   "regiao": "Brisbane",
+   "data": "2026-12-29",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+   "pais": "Austrália",
+   "lat": -27.47,
+   "lon": 153.03,
+   "i18n": {
+    "es": {
+     "titulo": "Brisbane cría gorgojos para destapar ríos invadidos por jacinto de agua, sin químicos",
+     "resumo": "El ayuntamiento tiene un centro que cría dos especies de gorgojo que atacan el jacinto de agua, planta invasora que ya cerró los ríos Brisbane y Bremer. Según la ciudad, los insectos liberan un curso de agua en unos tres meses, sin químicos, y los vecinos de la región pueden pedir plantas con gorgojos.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Brisbane breeds weevils to clear hyacinth-choked rivers without chemicals",
+     "resumo": "The city council runs a facility breeding two weevil species that attack water hyacinth, an invasive weed that has choked the Brisbane and Bremer rivers. The council says the insects can reopen a waterway in about three months without chemicals, and nearby residents can apply for weevil-carrying plants.",
+     "regiao": "Brisbane",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/0295d1e191681127ef83782325821017?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Joshua McIntosh"
+  },
+  {
+   "id": "qualifica-df-movel-formatura-600",
+   "titulo": "Mais de 600 pessoas se formam em cursos gratuitos de qualificação no DF",
+   "resumo": "O programa Qualifica DF Móvel certificou alunos de Taguatinga Sul, Cruzeiro, São Sebastião e Sol Nascente. Um dos formandos, técnico de enfermagem de 70 anos, fez o curso de cuidador de idosos para cuidar da esposa, acamada há cinco anos.",
+   "categoria": "sociedade",
+   "regiao": "Distrito Federal",
+   "data": "2026-12-26",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559790-qualifica-df-movel-celebra-formatura-com-historias-inspiradoras-no-df.html",
+   "pais": "Brasil",
+   "lat": -15.78,
+   "lon": -47.93,
+   "i18n": {
+    "es": {
+     "titulo": "Más de 600 personas se gradúan en cursos gratuitos de capacitación en el DF",
+     "resumo": "El programa Qualifica DF Móvel certificó a alumnos de Taguatinga Sul, Cruzeiro, São Sebastião y Sol Nascente. Uno de ellos, técnico de enfermería de 70 años, hizo el curso de cuidador de mayores para atender a su esposa, postrada desde hace cinco años.",
+     "regiao": "Distrito Federal",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "More than 600 people graduate from free job-training courses in Brasília",
+     "resumo": "The Qualifica DF Móvel programme certified students from four districts. One graduate, a 70-year-old nursing technician, took an elderly-care course to look after his wife, who has been bedridden for five years.",
+     "regiao": "Federal District",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/26/675x450/1_7559790-450d60dfbbfd4a1e92897659c0370969-68503424.jpg",
+   "credito": "Divulgação/Sedet-DF"
+  },
+  {
+   "id": "sapos-raros-cercas-ia-queensland",
+   "titulo": "Cercas e gravadores com IA ajudam sapinhos raros a se recuperar na Austrália",
+   "resumo": "Pesquisadores, povos tradicionais e uma ONG cercaram áreas de reprodução de sapos criticamente ameaçados no alto das montanhas e passaram a monitorar seus cantos com gravadores de IA. Um ano depois, o local cercado no Monte Lewis registrou cerca de dez vezes mais cantos do que áreas abertas a porcos ferais. O projeto vai chegar a mais três montanhas.",
+   "categoria": "animais",
+   "regiao": "Norte de Queensland",
+   "data": "2026-12-29",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574",
+   "pais": "Austrália",
+   "lat": -16.6,
+   "lon": 145.3,
+   "i18n": {
+    "es": {
+     "titulo": "Cercas y grabadoras con IA ayudan a ranitas raras a recuperarse en Australia",
+     "resumo": "Investigadores, pueblos originarios y una ONG cercaron zonas de cría de ranas en peligro crítico en cimas de montaña y monitorean sus cantos con grabadoras con IA. Un año después, el sitio cercado del monte Lewis registró unas diez veces más cantos que zonas abiertas a cerdos asilvestrados. El proyecto llegará a tres montañas más.",
+     "regiao": "Norte de Queensland",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Fences and AI recorders help rare mountaintop frogs bounce back",
+     "resumo": "Researchers, traditional owners and Terrain NRM fenced breeding sites of critically endangered nursery frogs and track their calls with AI audio recorders. A year on, the fenced Mount Lewis site logged about ten times more calling than sites open to feral pigs. The project is expanding to three more mountains.",
+     "regiao": "Far North Queensland",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/2f5de75852e7ff2c42d38557d24f1588?impolicy=wcms_watermark_news&cropH=2405&cropW=4275&xPos=0&yPos=593&width=862&height=485&imformat=generic",
+   "credito": "Supplied: Terrain NRM"
+  },
+  {
+   "id": "selos-doacao-medula-premio-design",
+   "titulo": "Selos que incentivam a doação de medula óssea ganham prêmio nacional de design",
+   "resumo": "A série \"Doe Medula Óssea\", primeira do país dedicada ao tema, levou ouro no Prêmio Bornancini de Design. Foram impressos 72 mil selos, vendidos pelos Correios, para chamar atenção para o cadastro de doadores.",
+   "categoria": "saude",
+   "regiao": "Brasil",
+   "data": "2026-12-28",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/selos-postais-do-ministerio-da-saude-sobre-doacao-de-medula-ossea-ganham-premio-nacional",
+   "pais": "Brasil",
+   "i18n": {
+    "es": {
+     "titulo": "Sellos que fomentan la donación de médula ósea ganan un premio nacional de diseño",
+     "resumo": "La serie \"Doe Medula Óssea\", la primera del país dedicada al tema, ganó oro en el Premio Bornancini de Diseño. Se imprimieron 72 mil sellos, vendidos por Correios, para promover el registro de donantes.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Bone marrow donation stamps win national design award",
+     "resumo": "The \"Doe Medula Óssea\" series, Brazil's first devoted to the topic, took gold at the Bornancini Design Prize. Some 72,000 stamps were printed and sold by the postal service to promote the donor registry.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/selos-postais-do-ministerio-da-saude-sobre-doacao-de-medula-ossea-ganham-premio-nacional/lancamento-de-selo-medula-ossea.jpg/@@images/2d5fc5a8-0816-4c76-a453-56d9b7fbe8b1.jpeg",
+   "credito": "Divulgação Correios"
+  },
+  {
+   "id": "carta-menina-messi-enchentes-corrientes",
+   "titulo": "Menina escreve a Messi pedindo ajuda após enchente, e família do craque responde",
+   "resumo": "Antonella, de 11 anos, publicou uma carta contando os estragos da cheia em Paso de la Patria e pedindo colchões, comida e água. Segundo os pais, a equipe de Messi entrou em contato e o jogador ligou para pedir o endereço e enviar doações.",
+   "categoria": "sociedade",
+   "regiao": "Corrientes",
+   "data": "2026-12-27",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/la-conmovedora-carta-de-una-nina-a-lionel-messi-por-las-inundaciones-en-corrientes-y-la-respuesta-nid27122026/",
+   "pais": "Argentina",
+   "lat": -27.38,
+   "lon": -58.63,
+   "i18n": {
+    "es": {
+     "titulo": "Una niña escribe a Messi pidiendo ayuda tras la inundación, y la familia del astro responde",
+     "resumo": "Antonella, de 11 años, publicó una carta sobre los daños de la crecida en Paso de la Patria y pidió colchones, comida y agua. Según sus padres, el equipo de Messi se comunicó y el jugador llamó para pedir la dirección y enviar donaciones.",
+     "regiao": "Corrientes",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Girl's flood letter to Messi gets a reply",
+     "resumo": "Eleven-year-old Antonella posted a letter describing flood damage in Paso de la Patria and asking for mattresses, food and water. Her parents say Messi's team got in touch and the player called to ask for their address to send supplies.",
+     "regiao": "Corrientes",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/la-familia-de-messi-respondio-a-la-carta-de-una-V67W227RI5H2PMSS2NXMLTXIRE.jpeg?auth=b15405a45ad8c864891b61b8117717ac010d342332a90f8242808c07161e2419&width=1200&height=800&quality=70&smart=true",
+   "credito": "La Nación"
   },
   {
    "id": "pm-salva-bebe-engasgado-betim",
@@ -91,265 +263,118 @@
    "credito": "PMMG"
   },
   {
-   "id": "irmaos-judocas-salvam-esquiadores-avalanche",
-   "titulo": "Irmãos judocas salvam dois esquiadores soterrados por avalanche nos Alpes",
-   "resumo": "Na véspera de Natal, o judoca Dayyan Boulemtafes, de 21 anos, e o irmão Shain, de 17, viram uma avalanche atingir dois esquiadores. Com um localizador, acharam um homem sob quase dois metros de neve e liberaram sua respiração até a chegada de ajuda. Os dois esquiadores foram levados vivos ao hospital.",
-   "categoria": "sociedade",
-   "regiao": "Alpes franceses",
+   "id": "ondas-radio-exoplaneta-beta-pictoris",
+   "titulo": "Astrônomos captam pela primeira vez ondas de rádio das auroras de um exoplaneta",
+   "resumo": "Com o radiotelescópio MeerKAT, na África do Sul, cientistas detectaram sinais das auroras de Beta Pictoris b, gigante gasoso a 64 anos-luz. Os dados permitiram medir diretamente o campo magnético de um planeta fora do Sistema Solar, algo inédito.",
+   "categoria": "ciencia",
+   "regiao": "MeerKAT",
    "data": "2026-12-26",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/26/judoka-dayyan-boulemtafes-and-his-brother-save-two-skiers-in-alps-avalanche",
-   "pais": "França",
-   "lat": 45.4,
-   "lon": 6.36,
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/ciencia/pela-primeira-vez-astronomos-captam-ondas-de-radio-vindas-de-exoplaneta",
+   "pais": "África do Sul",
+   "lat": -30.71,
+   "lon": 21.44,
    "i18n": {
     "es": {
-     "titulo": "Hermanos judocas salvan a dos esquiadores sepultados por un alud en los Alpes",
-     "resumo": "En Nochebuena, el judoca Dayyan Boulemtafes, de 21 años, y su hermano Shain, de 17, vieron un alud arrastrar a dos esquiadores. Con un detector localizaron a un hombre bajo casi dos metros de nieve y le despejaron la vía respiratoria hasta que llegó ayuda. Ambos fueron trasladados vivos al hospital.",
-     "regiao": "Alpes franceses",
-     "pais": "Francia"
+     "titulo": "Astrónomos captan por primera vez ondas de radio de las auroras de un exoplaneta",
+     "resumo": "Con el radiotelescopio MeerKAT, en Sudáfrica, científicos detectaron señales de las auroras de Beta Pictoris b, un gigante gaseoso a 64 años luz. Los datos permitieron medir directamente el campo magnético de un planeta fuera del Sistema Solar, algo inédito.",
+     "regiao": "MeerKAT",
+     "pais": "Sudáfrica"
     },
     "en": {
-     "titulo": "Judoka brothers save two skiers buried by Alps avalanche",
-     "resumo": "On Christmas Eve, judoka Dayyan Boulemtafes, 21, and his brother Shain, 17, saw an avalanche hit two skiers. Using a transceiver they found a man under almost two metres of snow and cleared his airway until help arrived. Both skiers were flown to hospital alive.",
-     "regiao": "French Alps",
-     "pais": "France"
+     "titulo": "Astronomers pick up radio waves from an exoplanet's auroras for the first time",
+     "resumo": "Using South Africa's MeerKAT telescope, scientists detected signals from the auroras of Beta Pictoris b, a gas giant 64 light-years away. The data gave the first direct measurement of a planet's magnetic field beyond the Solar System.",
+     "regiao": "MeerKAT",
+     "pais": "South Africa"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/04/89/40/1200x675_cmsv2_e0e05dc1-3f24-5a84-9b50-742c2de0c3e4-10048940.jpg",
-   "credito": "Di Feliciantonio Emanuele/FIJ"
+   "img": "https://i.metroimg.com/xBBm670hNJVWaS-rltMVuPf3Aq6lsiS1snguO6Cu9nw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/12/15130530/Pi7_Tool_exoplaneta-tylos.jpg",
+   "credito": "Ilustração: B. Gougeon/UdeM"
   },
   {
-   "id": "gato-preso-cerca-juazeiro",
-   "titulo": "Bombeiros cortam cerca para salvar gato de rua em Juazeiro do Norte",
-   "resumo": "Na noite de Natal, uma equipe cortou uma cerca em espiral para libertar um gato sem tutor, sem agravar seus ferimentos. Moradores levaram o animal para atendimento veterinário.",
-   "categoria": "animais",
-   "regiao": "Juazeiro do Norte (CE)",
-   "data": "2026-12-26",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/2026/12/26/ce-gatos-ficam-presos-e-precisam-ser-socorridos-por-bombeiros.html",
+   "id": "ia-manguezais-petroleo-bertioga",
+   "titulo": "IA da Unicamp detecta estresse em manguezais contaminados por petróleo",
+   "resumo": "Pesquisadores combinaram imagens hiperespectrais e aprendizado profundo para medir a saúde de 330 hectares de mangue no Canal de Bertioga, da folha ao satélite. O método identifica sinais precoces de estresse e ajuda a mapear a contaminação deixada por um vazamento de 1983.",
+   "categoria": "meio-ambiente",
+   "regiao": "Bertioga (SP)",
+   "data": "2026-12-28",
+   "fonte": "Terra (The Conversation)",
+   "url": "https://www.terra.com.br/noticias/da-folha-aos-satelites-ia-e-treinada-para-analisar-manguezais-com-contaminacao-por-petroleo,f02d3921a4e2759dabd8f6b9e8efaa19xv1zb50q.html",
    "pais": "Brasil",
-   "lat": -7.21,
-   "lon": -39.31,
+   "lat": -23.85,
+   "lon": -46.14,
    "i18n": {
     "es": {
-     "titulo": "Bomberos cortan una cerca para salvar a un gato callejero en Juazeiro do Norte",
-     "resumo": "En la noche de Navidad, un equipo cortó una cerca en espiral para liberar a un gato sin dueño sin agravar sus heridas. Vecinos llevaron al animal al veterinario.",
-     "regiao": "Juazeiro do Norte (CE)",
+     "titulo": "Una IA de Unicamp detecta estrés en manglares contaminados por petróleo",
+     "resumo": "Investigadores combinaron imágenes hiperespectrales y aprendizaje profundo para medir la salud de 330 hectáreas de manglar en el canal de Bertioga, de la hoja al satélite. El método detecta señales tempranas de estrés y ayuda a mapear la contaminación de un derrame de 1983.",
+     "regiao": "Bertioga (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Firefighters cut fence to free stray cat on Christmas night",
-     "resumo": "On Christmas night a crew in Juazeiro do Norte cut through a coiled fence to free a stray cat without worsening its injuries. Residents then took it to a vet.",
-     "regiao": "Juazeiro do Norte, CE",
+     "titulo": "AI tool spots stress in oil-polluted Brazilian mangroves",
+     "resumo": "Unicamp researchers combined hyperspectral imaging and deep learning to assess 330 hectares of mangrove in the Bertioga Channel, from leaf samples to satellites. The method flags early signs of stress and helps map contamination left by a 1983 oil spill.",
+     "regiao": "Bertioga, SP",
      "pais": "Brazil"
     }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/26/856x642/1_resgate_de_gato_em_juazeiro_do_norte-43411769.jpg",
-   "credito": "Bombeiros/Reprodução de vídeo"
+   }
   },
   {
-   "id": "mandibula-titanio-sob-medida-turim",
-   "titulo": "Mandíbula de titânio feita sob medida devolve a jovem a capacidade de abrir a boca",
-   "resumo": "Um rapaz de 18 anos nasceu sem parte da mandíbula, com o osso restante preso à base do crânio, e mal conseguia abrir a boca. No hospital Molinette, em Turim, uma equipe separou o osso e reconstruiu a mandíbula com uma prótese de titânio desenhada a partir de imagens 3D, numa cirurgia de cerca de oito horas.",
+   "id": "jalecos-com-simbolos-pacientes-adelaide",
+   "titulo": "Uniformes com símbolos ajudam pacientes que não falam a explicar o que sentem",
+   "resumo": "Um projeto da Universidade de Adelaide estampa símbolos e emojis nos uniformes de profissionais de saúde. Pacientes que não conseguem falar nem escrever apontam para sintomas, sentimentos e escolhas de cuidado. O piloto já roda em clínicas e deve chegar ao hospital infantil e da mulher da cidade.",
    "categoria": "saude",
-   "regiao": "Turim",
-   "data": "2026-12-26",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
-   "pais": "Itália",
-   "lat": 45.07,
-   "lon": 7.67,
+   "regiao": "Adelaide",
+   "data": "2026-12-28",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+   "pais": "Austrália",
+   "lat": -34.93,
+   "lon": 138.6,
    "i18n": {
     "es": {
-     "titulo": "Una mandíbula de titanio a medida devuelve a un joven la capacidad de abrir la boca",
-     "resumo": "Un chico de 18 años nació sin parte de la mandíbula, con el hueso restante fusionado a la base del cráneo, y apenas podía abrir la boca. En el hospital Molinette de Turín, un equipo separó el hueso y reconstruyó la mandíbula con una prótesis de titanio diseñada con imágenes 3D, en una cirugía de unas ocho horas.",
-     "regiao": "Turín",
-     "pais": "Italia"
+     "titulo": "Uniformes con símbolos ayudan a pacientes que no hablan a explicar lo que sienten",
+     "resumo": "Un proyecto de la Universidad de Adelaida estampa símbolos y emojis en los uniformes del personal de salud. Pacientes que no pueden hablar ni escribir señalan síntomas, emociones y opciones de atención. El piloto ya funciona en clínicas y llegará al hospital de mujeres y niños de la ciudad.",
+     "regiao": "Adelaida",
+     "pais": "Australia"
     },
     "en": {
-     "titulo": "Custom titanium jaw lets Italian teen open his mouth",
-     "resumo": "An 18-year-old was born missing part of his jaw, with the remaining bone fused to the base of his skull, and could barely open his mouth. At Turin's Molinette hospital a team freed the bone and rebuilt the jaw with a titanium implant designed from 3D scans, in a surgery of about eight hours.",
-     "regiao": "Turin",
-     "pais": "Italy"
+     "titulo": "Symbol-covered scrubs help non-speaking patients explain how they feel",
+     "resumo": "An Adelaide University project prints communication symbols and emojis on health workers' scrubs. Patients who cannot speak or write can point to symptoms, feelings and care choices. The pilot is running in clinics and is set to expand to the city's Women's and Children's Hospital.",
+     "regiao": "Adelaide",
+     "pais": "Australia"
     }
    },
-   "img": "https://images.euronews.com/articles/stories/10/04/92/06/1200x675_cmsv2_e0e77ef5-3ffb-5c80-8527-72c99ed57db4-10049206.jpg",
-   "credito": "Hospital Molinette"
+   "img": "https://live-production.wcms.abc-cdn.net.au/1e5e4829c448472b96badcb8c2a60c3e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=187&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Ashlin Blieschke"
   },
   {
-   "id": "missa-ceia-natal-povo-da-rua-fortaleza",
-   "titulo": "Ceia de Natal reúne até 150 pessoas em situação de rua em Fortaleza",
-   "resumo": "Na Casa do Povo da Rua, no Centro, a Pastoral do Povo da Rua organizou uma missa de Natal celebrada pelo arcebispo. Depois, voluntários e parceiros serviram uma ceia para cerca de 100 a 150 pessoas.",
-   "categoria": "sociedade",
-   "regiao": "Fortaleza (CE)",
-   "data": "2026-12-25",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/25/arcebispo-celebra-missa-de-natal-para-pessoas-em-situacao-de-rua.html",
-   "pais": "Brasil",
-   "lat": -3.73,
-   "lon": -38.52,
-   "i18n": {
-    "es": {
-     "titulo": "Una cena de Navidad reúne hasta 150 personas sin hogar en Fortaleza",
-     "resumo": "En la Casa do Povo da Rua, en el centro, la pastoral de personas en situación de calle organizó una misa de Navidad oficiada por el arzobispo. Luego, voluntarios y colaboradores sirvieron una cena para unas 100 a 150 personas.",
-     "regiao": "Fortaleza (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Christmas supper brings together up to 150 homeless people in Fortaleza",
-     "resumo": "At the Casa do Povo da Rua downtown, a church outreach group organised a Christmas Mass led by the archbishop. Volunteers and partners then served supper to about 100 to 150 people.",
-     "regiao": "Fortaleza, CE",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/25/856x642/1_missa_na_praca-43410124.jpg",
-   "credito": "Fco Fontenele"
-  },
-  {
-   "id": "tigres-nepal-429",
-   "titulo": "Nepal chega a 429 tigres selvagens, alta de 20% em quatro anos",
-   "resumo": "A estimativa oficial divulgada em 2026 aponta 429 tigres no país, contra 355 quatro anos antes. O crescimento se concentra em parques nacionais mais novos. Especialistas lembram que o avanço pede atenção à convivência com comunidades pouco acostumadas aos felinos.",
+   "id": "seriemas-voltam-natureza-sao-bento-sapucai",
+   "titulo": "Seriemas resgatadas em rodovias voltam à natureza após dois anos de cuidados",
+   "resumo": "Duas seriemas recolhidas em estradas paulistas passaram cerca de dois anos e meio em reabilitação no Parque Três Pescadores, em Aparecida. Depois de exames, avaliação de comportamento e 30 dias de adaptação, foram soltas numa reserva em São Bento do Sapucaí.",
    "categoria": "animais",
-   "regiao": "Nepal",
-   "data": "2026-12-25",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
-   "pais": "Nepal",
-   "lat": 27.7,
-   "lon": 85.32,
-   "i18n": {
-    "es": {
-     "titulo": "Nepal llega a 429 tigres salvajes, un 20% más en cuatro años",
-     "resumo": "La estimación oficial publicada en 2026 cifra en 429 los tigres del país, frente a 355 cuatro años antes. El aumento se concentra en parques nacionales más nuevos. Los expertos advierten que hará falta cuidar la convivencia con comunidades poco habituadas a estos felinos.",
-     "regiao": "Nepal",
-     "pais": "Nepal"
-    },
-    "en": {
-     "titulo": "Nepal's wild tiger count rises to 429",
-     "resumo": "The official estimate released in 2026 puts Nepal's wild tigers at 429, up from 355 four years earlier. Most of the growth is in newer national parks. Experts note the gains call for care with communities not used to living alongside big cats.",
-     "regiao": "Nepal",
-     "pais": "Nepal"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-1200x800.jpg",
-   "credito": "Kevin Shuck (CC BY-NC 4.0)"
-  },
-  {
-   "id": "cachorro-preso-grade-campo-belo",
-   "titulo": "Cachorro preso em portão é libertado e comemora com os amigos",
-   "resumo": "Em Campo Belo, um cão ficou entalado entre as grades de um portão. Os bombeiros o soltaram e ele correu direto para os outros cachorros que acompanhavam o resgate.",
-   "categoria": "animais",
-   "regiao": "Campo Belo (MG)",
+   "regiao": "São Bento do Sapucaí (SP)",
    "data": "2026-12-27",
    "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/minas-gerais/mg-cachorro-e-libertado-de-grades-por-bombeiros-e-comemora-com-aumigos",
+   "url": "https://www.metropoles.com/ciencia/recomeco-livre-seriemas-retornam-a-natureza-apos-dois-anos-de-cuidados",
    "pais": "Brasil",
-   "lat": -20.9,
-   "lon": -45.28,
+   "lat": -22.69,
+   "lon": -45.73,
    "i18n": {
     "es": {
-     "titulo": "Perro atrapado en un portón es liberado y lo celebra con sus amigos",
-     "resumo": "En Campo Belo, un perro quedó atascado entre los barrotes de un portón. Los bomberos lo liberaron y corrió directo hacia los otros perros que seguían el rescate.",
-     "regiao": "Campo Belo (MG)",
+     "titulo": "Seriemas rescatadas en carreteras vuelven a la naturaleza tras dos años de cuidados",
+     "resumo": "Dos seriemas recogidas en carreteras de São Paulo pasaron unos dos años y medio en rehabilitación en el Parque Três Pescadores, en Aparecida. Tras exámenes, evaluación de conducta y 30 días de adaptación, fueron liberadas en una reserva de São Bento do Sapucaí.",
+     "regiao": "São Bento do Sapucaí (SP)",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Dog freed from gate bars celebrates with its friends",
-     "resumo": "In Campo Belo a dog got stuck between the bars of a gate. Firefighters freed it, and it ran straight to the other dogs that had watched the rescue.",
-     "regiao": "Campo Belo, MG",
+     "titulo": "Seriemas rescued from highways return to the wild after two years of care",
+     "resumo": "Two red-legged seriemas found on São Paulo highways spent about two and a half years in rehab at Parque Três Pescadores in Aparecida. After health checks, behaviour tests and 30 days of adaptation, they were released at a reserve in São Bento do Sapucaí.",
+     "regiao": "São Bento do Sapucaí, SP",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/FuNqyfSApbZHgp5APFqhXWQDg2ARa5I_kODwM1iLllo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gerador-de-mosaico-2x-1798403729221.jpg",
-   "credito": "Corpo de Bombeiros de MG/Divulgação"
-  },
-  {
-   "id": "fiscal-pinguins-punta-tombo-ecocidio",
-   "titulo": "Promotora argentina vence caso histórico pela morte de pinguins em área protegida",
-   "resumo": "Florencia Gómez dedicou cinco anos ao caso de mais de 100 pinguins-de-magalhães mortos por uma escavadeira em Punta Tombo, em 2021. Em novembro, a Justiça de Chubut condenou o responsável e mandou confiscar a máquina. O caso ajudou a firmar o conceito de ecocídio no país.",
-   "categoria": "meio-ambiente",
-   "regiao": "Chubut",
-   "data": "2026-12-26",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/conversaciones-de-domingo/florencia-gomez-la-fiscal-argentina-que-no-se-dejo-amedrentar-y-le-dio-voz-a-los-animales-nid26122026/",
-   "pais": "Argentina",
-   "lat": -44.95,
-   "lon": -65.47,
-   "i18n": {
-    "es": {
-     "titulo": "Fiscal argentina gana un caso histórico por la muerte de pingüinos en un área protegida",
-     "resumo": "Florencia Gómez dedicó cinco años al caso de más de 100 pingüinos de Magallanes muertos por una topadora en Punta Tombo en 2021. En noviembre, la Justicia de Chubut condenó al responsable y ordenó decomisar la máquina. El caso ayudó a afianzar el concepto de ecocidio en el país.",
-     "regiao": "Chubut",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Argentine prosecutor wins landmark penguin case",
-     "resumo": "Florencia Gómez spent five years on the case of more than 100 Magellanic penguins killed by a bulldozer at Punta Tombo in 2021. In November a Chubut court convicted the operator and ordered the machine confiscated. The case helped establish ecocide as a legal concept in Argentina.",
-     "regiao": "Chubut",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/florencia-gomez-la-fiscal-que-llevo-adelante-la-HCXJEYYH7BB4ZNAL7VT5ICT3OM.JPG?auth=83fb9e3a2c1e65ebe5506108bacf8ebd7000fda6da8a5de13bd4f7e445fb19e2&width=1200&height=675&quality=85&smart=true",
-   "credito": "La Nación"
-  },
-  {
-   "id": "guardas-indigenas-kimberley-porcos-ferais",
-   "titulo": "Grupo de guardas indígenas mulheres protege rios do interior australiano",
-   "resumo": "Criado em novembro, o grupo de guardas Nyikina Mangala ajudou a retirar mais de 150 porcos ferais, que destroem cursos d'água e podem transmitir doenças, de uma área protegida de 531 mil hectares. Do helicóptero, uma das guardas ainda localizou um ponto de reprodução de tartarugas de água doce.",
-   "categoria": "meio-ambiente",
-   "regiao": "Kimberley (Austrália Ocidental)",
-   "data": "2026-12-27",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
-   "pais": "Austrália",
-   "lat": -17.9,
-   "lon": 123.9,
-   "i18n": {
-    "es": {
-     "titulo": "Un grupo de guardaparques indígenas mujeres protege ríos del interior australiano",
-     "resumo": "Creado en noviembre, el grupo Nyikina Mangala ayudó a retirar más de 150 cerdos asilvestrados, que dañan cursos de agua y pueden transmitir enfermedades, de un área protegida de 531 mil hectáreas. Desde el helicóptero, una guardaparques además localizó un sitio de cría de tortugas de agua dulce.",
-     "regiao": "Kimberley (Australia Occidental)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "All-women Indigenous ranger team protects Kimberley waterways",
-     "resumo": "Formed in November, the Nyikina Mangala women rangers helped remove more than 150 feral pigs, which damage waterways and can spread disease, from a 531,000-hectare protected area. From the helicopter, one ranger also spotted a freshwater turtle breeding site.",
-     "regiao": "Kimberley, WA",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_watermark_news&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485&imformat=generic",
-   "credito": "Supplied: Kalinda (Gal) Palmer"
-  },
-  {
-   "id": "exercicio-reduz-fibrilacao-atrial",
-   "titulo": "Exercício regular reduz quase pela metade as crises de fibrilação atrial",
-   "resumo": "Num estudo norueguês com 295 pacientes, um ano de exercícios supervisionados e em casa reduziu em 45% o tempo em arritmia, em comparação com o tratamento habitual. Os participantes também ganharam condicionamento e foram menos internados. O resultado saiu no BMJ.",
-   "categoria": "saude",
-   "regiao": "Noruega",
-   "data": "2026-12-25",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
-   "pais": "Noruega",
-   "lat": 59.91,
-   "lon": 10.75,
-   "i18n": {
-    "es": {
-     "titulo": "El ejercicio regular reduce casi a la mitad los episodios de fibrilación auricular",
-     "resumo": "En un estudio noruego con 295 pacientes, un año de ejercicio supervisado y en casa redujo un 45% el tiempo en arritmia frente al tratamiento habitual. Los participantes también ganaron forma física y fueron menos hospitalizados. Se publicó en el BMJ.",
-     "regiao": "Noruega",
-     "pais": "Noruega"
-    },
-    "en": {
-     "titulo": "Regular exercise nearly halves atrial fibrillation burden",
-     "resumo": "In a Norwegian trial of 295 patients, a year of supervised and home exercise cut time spent in arrhythmia by 45% compared with usual care. Participants also got fitter and had fewer hospital admissions. The results are in the BMJ.",
-     "regiao": "Norway",
-     "pais": "Norway"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
-   "credito": "Foto ilustrativa (Shutterstock)"
+   "img": "https://i.metroimg.com/5locMYz6nHfErXdeQ2BRcaE-aakHJPtCVOru9nCrFVg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/seriemas-aves-sao-paulo.jpeg",
+   "credito": "Reprodução/Parque Três Pescadores"
   }
  ]
 }
