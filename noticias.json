@@ -1,6 +1,180 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "noticias": [
+  {
+   "id": "filhote-macaco-ursinho-lagoa-formosa",
+   "titulo": "Filhote de macaco órfão é resgatado abraçado a um ursinho de pelúcia",
+   "resumo": "Numa fazenda em Lagoa Formosa, um morador acolheu o filhote que perdeu a mãe, colocou-o numa caixa e deu a ele um ursinho para aquecê-lo. Os bombeiros levaram os dois, já que o macaquinho não largava o brinquedo, para um centro de reabilitação de animais silvestres em Patos de Minas.",
+   "categoria": "animais",
+   "regiao": "Lagoa Formosa (MG)",
+   "data": "2026-12-29",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7561131-bombeiros-resgatam-filhote-de-macaco-apos-morte-da-mae-em-minas.html",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -18.78,
+   "lon": -46.41,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan a una cría de mono huérfana abrazada a un osito de peluche",
+     "resumo": "En una finca de Lagoa Formosa, un vecino acogió a la cría que perdió a su madre, la puso en una caja y le dio un osito para abrigarla. Los bomberos llevaron a ambos, ya que el monito no soltaba el juguete, a un centro de rehabilitación de fauna en Patos de Minas.",
+     "regiao": "Lagoa Formosa (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Orphaned baby monkey rescued hugging a teddy bear",
+     "resumo": "On a farm in Lagoa Formosa, a resident took in the baby that had lost its mother, put it in a box and gave it a teddy bear for warmth. Firefighters took both, since the little monkey would not let go of the toy, to a wildlife rehab centre in Patos de Minas.",
+     "regiao": "Lagoa Formosa, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/jpg/2026/12/29/1000x1000/1_fotojet--20--68521901.jpg",
+   "credito": "CBMMG"
+  },
+  {
+   "id": "dugongos-koh-libong-comunidade",
+   "titulo": "Pescadores ajudam dugongos a triplicar população numa ilha tailandesa",
+   "resumo": "Em Koh Libong, no mar de Andamão, moradores e pescadores retomaram regras de pesca amigas dos dugongos, com zonas de velocidade reduzida e limites, e testaram o replantio de ervas marinhas. Levantamentos aéreos mostram a população saltando de cerca de 10 animais em 2025 para cerca de 33 no início de 2026, com vários filhotes.",
+   "categoria": "animais",
+   "regiao": "Koh Libong",
+   "data": "2026-12-29",
+   "fonte": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "pais": "Tailândia",
+   "destaque": true,
+   "lat": 7.25,
+   "lon": 99.4,
+   "i18n": {
+    "es": {
+     "titulo": "Pescadores ayudan a los dugongos a triplicar su población en una isla tailandesa",
+     "resumo": "En Koh Libong, en el mar de Andamán, vecinos y pescadores recuperaron reglas de pesca amigables con los dugongos, con zonas de baja velocidad y límites, y probaron replantar pastos marinos. Los censos aéreos muestran que la población pasó de unos 10 animales en 2025 a unos 33 a inicios de 2026, con varias crías.",
+     "regiao": "Koh Libong",
+     "pais": "Tailandia"
+    },
+    "en": {
+     "titulo": "Fishers help dugongs triple in number around a Thai island",
+     "resumo": "On Koh Libong in the Andaman Sea, residents and fishers revived dugong-friendly fishing rules, with go-slow zones and limits, and trialled seagrass replanting. Aerial surveys show the population rising from about 10 animals in 2025 to an estimated 33 in early 2026, including several calves.",
+     "regiao": "Koh Libong",
+     "pais": "Thailand"
+    }
+   },
+   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16.jpg",
+   "credito": "Cortesia de Azman Shah"
+  },
+  {
+   "id": "abandono-ensino-medio-cai-61",
+   "titulo": "Abandono escolar no ensino médio público cai 61% em três anos",
+   "resumo": "Segundo o Censo Escolar, a taxa de abandono caiu de 6,4% em 2022 para 2,5% em 2025. A reprovação recuou 62% e a distorção idade-série, 28%. O MEC atribui parte do avanço ao programa Pé-de-Meia.",
+   "categoria": "sociedade",
+   "regiao": "Brasil",
+   "data": "2026-12-29",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos",
+   "pais": "Brasil",
+   "i18n": {
+    "es": {
+     "titulo": "El abandono escolar en la secundaria pública de Brasil cae un 61% en tres años",
+     "resumo": "Según el Censo Escolar, la tasa de abandono bajó del 6,4% en 2022 al 2,5% en 2025. La repetición cayó un 62% y el desfase edad-curso, un 28%. El Ministerio de Educación lo atribuye en parte al programa de becas Pé-de-Meia.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's public high-school dropout rate falls 61% in three years",
+     "resumo": "According to the School Census, the dropout rate fell from 6.4% in 2022 to 2.5% in 2025. Grade failure fell 62% and age-grade gaps 28%. The education ministry credits in part the Pé-de-Meia student grant.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos/@@download/image/presenca%20na%20escola.jpeg",
+   "credito": "Ângelo Miguel/MEC"
+  },
+  {
+   "id": "drones-ia-arte-rupestre-murujuga",
+   "titulo": "Drones com IA revelam mais de 2.500 gravuras rupestres aborígenes inéditas",
+   "resumo": "A corporação aborígene de Murujuga usa drones com inteligência artificial para mapear arte rupestre em locais difíceis de alcançar a pé. Em cinco dias de testes, a ferramenta encontrou mais de 2.500 gravuras nunca documentadas, e os anciãos aprovaram sua precisão.",
+   "categoria": "tecnologia",
+   "regiao": "Murujuga (Austrália Ocidental)",
+   "data": "2026-12-30",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940",
+   "pais": "Austrália",
+   "lat": -20.6,
+   "lon": 116.8,
+   "i18n": {
+    "es": {
+     "titulo": "Drones con IA revelan más de 2.500 grabados rupestres aborígenes inéditos",
+     "resumo": "La corporación aborigen de Murujuga usa drones con inteligencia artificial para mapear arte rupestre en lugares difíciles de alcanzar a pie. En cinco días de pruebas, la herramienta halló más de 2.500 grabados nunca documentados, y los ancianos aprobaron su precisión.",
+     "regiao": "Murujuga (Australia Occidental)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "AI drones uncover more than 2,500 undocumented Aboriginal rock engravings",
+     "resumo": "Murujuga Aboriginal Corporation is using AI-equipped drones to survey rock art that is hard to reach on foot. In five days of trials the tool found more than 2,500 previously undocumented engravings, and elders were impressed with its accuracy.",
+     "regiao": "Murujuga, WA",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/814c23956f71e80a6c547392b20d54de?impolicy=wcms_watermark_news&cropH=2250&cropW=4000&xPos=0&yPos=290&width=862&height=485&imformat=generic",
+   "credito": "ABC Pilbara: Kelsey Reid"
+  },
+  {
+   "id": "aves-feridas-resgatadas-passo-fundo",
+   "titulo": "Coruja e bacurau feridos são resgatados e levados para reabilitação no RS",
+   "resumo": "O batalhão ambiental da Brigada Militar socorreu uma coruja-buraqueira encontrada numa estrada de Passo Fundo e um bacurau com suspeita de asa quebrada em Cruz Alta. As duas aves foram para o hospital veterinário da Universidade de Passo Fundo.",
+   "categoria": "animais",
+   "regiao": "Passo Fundo (RS)",
+   "data": "2026-12-29",
+   "fonte": "Terra",
+   "url": "https://www.terra.com.br/noticias/brasil/operacao-ambiental-brigada-militar-salva-coruja-e-bacurau-feridos-no-norte-do-rs,0863f486beb07ede197c3b52d674083euipgcege.html",
+   "pais": "Brasil",
+   "lat": -28.26,
+   "lon": -52.41,
+   "i18n": {
+    "es": {
+     "titulo": "Rescatan a un búho y un chotacabras heridos en el sur de Brasil",
+     "resumo": "El batallón ambiental de la Brigada Militar auxilió a una lechucita vizcachera hallada en una ruta de Passo Fundo y a un chotacabras con posible ala rota en Cruz Alta. Ambas aves fueron al hospital veterinario de la Universidad de Passo Fundo.",
+     "regiao": "Passo Fundo (RS)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Injured owl and nightjar rescued for rehab in southern Brazil",
+     "resumo": "Environmental police rescued a burrowing owl found on a road in Passo Fundo and a nightjar with a suspected broken wing in Cruz Alta. Both birds went to the University of Passo Fundo veterinary hospital.",
+     "regiao": "Passo Fundo, RS",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1328196405-whatsapp-image-2026-12-29-at-082826-768x1024.jpeg",
+   "credito": "Divulgação/Porto Alegre 24 horas"
+  },
+  {
+   "id": "fosseis-denisovanos-caverna-bianfu",
+   "titulo": "Caverna na China revela cinco fósseis de denisovanos, incluindo osso inédito do braço",
+   "resumo": "Pesquisadores analisaram mais de 60 mil fragmentos de osso da caverna Bianfu e identificaram cinco fósseis desse parente extinto dos humanos, entre eles o primeiro rádio de denisovano já confirmado. O local passa a ser a maior fonte desses fósseis fora da Sibéria. O estudo saiu na Nature.",
+   "categoria": "ciencia",
+   "regiao": "Yunnan",
+   "data": "2026-12-28",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "pais": "China",
+   "lat": 25.0,
+   "lon": 102.7,
+   "i18n": {
+    "es": {
+     "titulo": "Una cueva en China revela cinco fósiles de denisovanos, incluido un hueso inédito del brazo",
+     "resumo": "Investigadores analizaron más de 60 mil fragmentos óseos de la cueva Bianfu e identificaron cinco fósiles de este pariente extinto de los humanos, entre ellos el primer radio denisovano confirmado. El sitio se convierte en la mayor fuente de estos fósiles fuera de Siberia. El estudio salió en Nature.",
+     "regiao": "Yunnan",
+     "pais": "China"
+    },
+    "en": {
+     "titulo": "Chinese cave yields five Denisovan fossils, including first known forearm bone",
+     "resumo": "Researchers screened more than 60,000 bone fragments from Bianfu Cave and identified five fossils of this extinct human relative, including the first confirmed Denisovan radius. The site is now the richest known source of Denisovan fossils outside Siberia. The study is in Nature.",
+     "regiao": "Yunnan",
+     "pais": "China"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/primeval-caveman-holding-torch-fire-in-cave.webp",
+   "credito": "Ilustração (Shutterstock)"
+  },
   {
    "id": "zoo-bh-20-nascimentos-2026",
    "titulo": "Zoo de BH comemora 20 nascimentos em 2026, incluindo espécies ameaçadas",
@@ -11,7 +185,6 @@
    "fonte": "Estado de Minas",
    "url": "https://www.em.com.br/gerais/2026/12/7560434-veja-os-20-animais-que-nasceram-no-zoo-de-bh-este-ano.html",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -19.86,
    "lon": -44.0,
    "i18n": {
@@ -32,6 +205,118 @@
    "credito": "Suziane Brugnara/PBH"
   },
   {
+   "id": "yolanda-94-anos-loja-bolivar",
+   "titulo": "Aos 94 anos, costureira segue à frente da loja que abriu há 65 anos",
+   "resumo": "Yolanda Sacco começou a costurar aos 14 e abriu uma loja de roupas em Bolívar, na Argentina, em 1961. Viúva aos 47, com um filho adolescente, manteve o negócio e ainda o supervisiona. Também presidiu a câmara de comércio local e fez trabalho voluntário.",
+   "categoria": "sociedade",
+   "regiao": "Bolívar (Buenos Aires)",
+   "data": "2026-12-29",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/lifestyle/tiene-94-empezo-a-coser-a-los-14-y-hoy-sigue-en-su-negocio-que-65-anos-despues-es-un-simbolo-de-nid29122026/",
+   "pais": "Argentina",
+   "lat": -36.23,
+   "lon": -61.11,
+   "i18n": {
+    "es": {
+     "titulo": "A los 94 años, una costurera sigue al frente de la tienda que abrió hace 65 años",
+     "resumo": "Yolanda Sacco empezó a coser a los 14 y abrió una tienda de ropa en Bolívar en 1961. Viuda a los 47, con un hijo adolescente, mantuvo el negocio y todavía lo supervisa. También presidió la cámara de comercio local e hizo voluntariado.",
+     "regiao": "Bolívar (Buenos Aires)",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "At 94, seamstress still runs the shop she opened 65 years ago",
+     "resumo": "Yolanda Sacco began sewing at 14 and opened a clothing shop in Bolívar, Argentina, in 1961. Widowed at 47 with a teenage son, she kept the business going and still oversees it. She also led the local chamber of commerce and volunteered.",
+     "regiao": "Bolívar, Buenos Aires",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/yolanda-y-quique-de-OQA2RRFAK5GAFL74K4THMPZ3DY.jpg",
+   "credito": "Gentileza Yolanda"
+  },
+  {
+   "id": "desemprego-5-menor-da-serie",
+   "titulo": "Desemprego cai para 5% e atinge o menor nível desde 2012",
+   "resumo": "Segundo o IBGE, a taxa de desocupação no trimestre até novembro foi a mais baixa da série histórica. O número de pessoas trabalhando chegou ao recorde de 103,8 milhões, e a renda média real também bateu recorde.",
+   "categoria": "sociedade",
+   "regiao": "Brasil",
+   "data": "2026-12-29",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica",
+   "pais": "Brasil",
+   "i18n": {
+    "es": {
+     "titulo": "El desempleo en Brasil baja al 5% y marca el nivel más bajo desde 2012",
+     "resumo": "Según el IBGE, la tasa de desocupación del trimestre hasta noviembre fue la más baja de la serie. La cantidad de personas ocupadas llegó al récord de 103,8 millones, y el ingreso medio real también marcó récord.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's unemployment falls to 5%, lowest since 2012",
+     "resumo": "According to IBGE, joblessness in the quarter to November was the lowest on record. The number of people in work hit a record 103.8 million, and average real income also reached a record.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica/@@download/image/desemprego%20cai.jpg",
+   "credito": "Bruno Peres/Agência Brasil"
+  },
+  {
+   "id": "artista-retratos-em-colchonetes-geraldton",
+   "titulo": "Artista transforma velhos sacos de dormir do interior em retratos premiados",
+   "resumo": "William Upchurch pinta retratos em giz pastel sobre os rolos de dormir gastos usados no outback australiano, ideia que nasceu numa fazenda em Kimberley. Suas obras já ganharam prêmios regionais e nacionais, e ele foi escolhido artista do mês pela Regional Arts WA.",
+   "categoria": "sociedade",
+   "regiao": "Geraldton",
+   "data": "2026-12-29",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396",
+   "pais": "Austrália",
+   "lat": -28.77,
+   "lon": 114.61,
+   "i18n": {
+    "es": {
+     "titulo": "Un artista convierte viejas bolsas de dormir del interior en retratos premiados",
+     "resumo": "William Upchurch pinta retratos al pastel sobre los gastados rollos de dormir del outback australiano, idea que nació en una estancia de Kimberley. Sus obras ganaron premios regionales y nacionales, y fue elegido artista del mes por Regional Arts WA.",
+     "regiao": "Geraldton",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Artist turns worn outback swags into award-winning portraits",
+     "resumo": "William Upchurch paints chalk-pastel portraits on old outback swags, an idea born on a Kimberley station. His works have won regional and national recognition, and he was named Regional Arts WA's artist of the month.",
+     "regiao": "Geraldton, WA",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/ebe3402190f9e967e5cb6ebeb02eb5b0?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Chris Lewis"
+  },
+  {
+   "id": "escolas-publicas-80-conectadas",
+   "titulo": "80% das escolas públicas já têm internet adequada para as aulas",
+   "resumo": "São cerca de 110 mil escolas e 27 milhões de alunos, contra 45% das escolas em 2023. No Norte, a fatia saltou de 23,6% para 75,6%, e as escolas rurais já superam levemente as urbanas.",
+   "categoria": "tecnologia",
+   "regiao": "Brasil",
+   "data": "2026-12-29",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+   "pais": "Brasil",
+   "i18n": {
+    "es": {
+     "titulo": "El 80% de las escuelas públicas de Brasil ya tiene internet adecuado para las clases",
+     "resumo": "Son unas 110 mil escuelas y 27 millones de alumnos, frente al 45% de las escuelas en 2023. En el Norte, la proporción pasó del 23,6% al 75,6%, y las escuelas rurales ya superan levemente a las urbanas.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "80% of Brazil's public schools now have internet fit for teaching",
+     "resumo": "That is about 110,000 schools and 27 million students, up from 45% of schools in 2023. In the North the share jumped from 23.6% to 75.6%, and rural schools now slightly outpace urban ones.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada/@@download/image/Escolas%20Conectadas.jpeg",
+   "credito": "Divulgação/MEC"
+  },
+  {
    "id": "escola-imersao-gumbaynggirr-coffs-harbour",
    "titulo": "Escola indígena vai ensinar quase tudo em língua aborígene para revivê-la",
    "resumo": "A Maam Giingana, primeira escola indígena bilíngue de Nova Gales do Sul, passará a dar quase todas as aulas em gumbaynggirr a partir da turma de 2027, com o inglês só quando necessário. A leitura e a escrita serão ensinadas na língua até o 4º ano. A escola tem 91 alunos e vai crescer até o 10º ano.",
@@ -41,7 +326,6 @@
    "fonte": "ABC News (Austrália)",
    "url": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
    "pais": "Austrália",
-   "destaque": true,
    "lat": -30.3,
    "lon": 153.11,
    "i18n": {
@@ -60,321 +344,6 @@
    },
    "img": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
    "credito": "ABC Coffs Coast: Claire Simmonds"
-  },
-  {
-   "id": "jovens-ilhados-cachoeira-andradas",
-   "titulo": "Bombeiros montam tirolesa e resgatam seis jovens ilhados em cachoeira",
-   "resumo": "Depois da chuva, a água subiu de repente na Cachoeira da Caixa d'Água, em Andradas, e deixou seis jovens de 16 a 23 anos ilhados. Os bombeiros armaram uma tirolesa e atravessaram todos em segurança, sem ninguém ferido.",
-   "categoria": "sociedade",
-   "regiao": "Andradas (MG)",
-   "data": "2026-12-28",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2026/12/7560387-jovens-sao-resgatados-apos-ficarem-ilhados-em-cachoeira-no-sul-de-minas.html",
-   "pais": "Brasil",
-   "lat": -22.07,
-   "lon": -46.57,
-   "i18n": {
-    "es": {
-     "titulo": "Bomberos montan una tirolesa y rescatan a seis jóvenes aislados en una cascada",
-     "resumo": "Tras la lluvia, el agua subió de golpe en la cascada Caixa d'Água, en Andradas, y dejó aislados a seis jóvenes de 16 a 23 años. Los bomberos montaron una tirolesa y los cruzaron a todos a salvo, sin heridos.",
-     "regiao": "Andradas (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Firefighters rig zip line to rescue six young people stranded at waterfall",
-     "resumo": "After rain, water suddenly rose at a waterfall in Andradas, stranding six people aged 16 to 23. Firefighters set up a zip line and brought all of them across safely, with no injuries.",
-     "regiao": "Andradas, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/28/1000x1000/1_whatsapp-image-2026-12-28-at-13-02-39-68512119.jpeg",
-   "credito": "CBMMG/Divulgação"
-  },
-  {
-   "id": "gorgulhos-limpam-rios-brisbane",
-   "titulo": "Brisbane cria besouros para desentupir rios tomados por aguapé, sem química",
-   "resumo": "A prefeitura mantém um centro que cria duas espécies de gorgulho que atacam o aguapé, planta invasora que já fechou os rios Brisbane e Bremer. Segundo a cidade, os insetos liberam um curso d'água em cerca de três meses, sem produtos químicos, e moradores da região podem pedir plantas com os besouros.",
-   "categoria": "meio-ambiente",
-   "regiao": "Brisbane",
-   "data": "2026-12-29",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
-   "pais": "Austrália",
-   "lat": -27.47,
-   "lon": 153.03,
-   "i18n": {
-    "es": {
-     "titulo": "Brisbane cría gorgojos para destapar ríos invadidos por jacinto de agua, sin químicos",
-     "resumo": "El ayuntamiento tiene un centro que cría dos especies de gorgojo que atacan el jacinto de agua, planta invasora que ya cerró los ríos Brisbane y Bremer. Según la ciudad, los insectos liberan un curso de agua en unos tres meses, sin químicos, y los vecinos de la región pueden pedir plantas con gorgojos.",
-     "regiao": "Brisbane",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Brisbane breeds weevils to clear hyacinth-choked rivers without chemicals",
-     "resumo": "The city council runs a facility breeding two weevil species that attack water hyacinth, an invasive weed that has choked the Brisbane and Bremer rivers. The council says the insects can reopen a waterway in about three months without chemicals, and nearby residents can apply for weevil-carrying plants.",
-     "regiao": "Brisbane",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/0295d1e191681127ef83782325821017?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Joshua McIntosh"
-  },
-  {
-   "id": "qualifica-df-movel-formatura-600",
-   "titulo": "Mais de 600 pessoas se formam em cursos gratuitos de qualificação no DF",
-   "resumo": "O programa Qualifica DF Móvel certificou alunos de Taguatinga Sul, Cruzeiro, São Sebastião e Sol Nascente. Um dos formandos, técnico de enfermagem de 70 anos, fez o curso de cuidador de idosos para cuidar da esposa, acamada há cinco anos.",
-   "categoria": "sociedade",
-   "regiao": "Distrito Federal",
-   "data": "2026-12-26",
-   "fonte": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559790-qualifica-df-movel-celebra-formatura-com-historias-inspiradoras-no-df.html",
-   "pais": "Brasil",
-   "lat": -15.78,
-   "lon": -47.93,
-   "i18n": {
-    "es": {
-     "titulo": "Más de 600 personas se gradúan en cursos gratuitos de capacitación en el DF",
-     "resumo": "El programa Qualifica DF Móvel certificó a alumnos de Taguatinga Sul, Cruzeiro, São Sebastião y Sol Nascente. Uno de ellos, técnico de enfermería de 70 años, hizo el curso de cuidador de mayores para atender a su esposa, postrada desde hace cinco años.",
-     "regiao": "Distrito Federal",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "More than 600 people graduate from free job-training courses in Brasília",
-     "resumo": "The Qualifica DF Móvel programme certified students from four districts. One graduate, a 70-year-old nursing technician, took an elderly-care course to look after his wife, who has been bedridden for five years.",
-     "regiao": "Federal District",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/26/675x450/1_7559790-450d60dfbbfd4a1e92897659c0370969-68503424.jpg",
-   "credito": "Divulgação/Sedet-DF"
-  },
-  {
-   "id": "sapos-raros-cercas-ia-queensland",
-   "titulo": "Cercas e gravadores com IA ajudam sapinhos raros a se recuperar na Austrália",
-   "resumo": "Pesquisadores, povos tradicionais e uma ONG cercaram áreas de reprodução de sapos criticamente ameaçados no alto das montanhas e passaram a monitorar seus cantos com gravadores de IA. Um ano depois, o local cercado no Monte Lewis registrou cerca de dez vezes mais cantos do que áreas abertas a porcos ferais. O projeto vai chegar a mais três montanhas.",
-   "categoria": "animais",
-   "regiao": "Norte de Queensland",
-   "data": "2026-12-29",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574",
-   "pais": "Austrália",
-   "lat": -16.6,
-   "lon": 145.3,
-   "i18n": {
-    "es": {
-     "titulo": "Cercas y grabadoras con IA ayudan a ranitas raras a recuperarse en Australia",
-     "resumo": "Investigadores, pueblos originarios y una ONG cercaron zonas de cría de ranas en peligro crítico en cimas de montaña y monitorean sus cantos con grabadoras con IA. Un año después, el sitio cercado del monte Lewis registró unas diez veces más cantos que zonas abiertas a cerdos asilvestrados. El proyecto llegará a tres montañas más.",
-     "regiao": "Norte de Queensland",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Fences and AI recorders help rare mountaintop frogs bounce back",
-     "resumo": "Researchers, traditional owners and Terrain NRM fenced breeding sites of critically endangered nursery frogs and track their calls with AI audio recorders. A year on, the fenced Mount Lewis site logged about ten times more calling than sites open to feral pigs. The project is expanding to three more mountains.",
-     "regiao": "Far North Queensland",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/2f5de75852e7ff2c42d38557d24f1588?impolicy=wcms_watermark_news&cropH=2405&cropW=4275&xPos=0&yPos=593&width=862&height=485&imformat=generic",
-   "credito": "Supplied: Terrain NRM"
-  },
-  {
-   "id": "selos-doacao-medula-premio-design",
-   "titulo": "Selos que incentivam a doação de medula óssea ganham prêmio nacional de design",
-   "resumo": "A série \"Doe Medula Óssea\", primeira do país dedicada ao tema, levou ouro no Prêmio Bornancini de Design. Foram impressos 72 mil selos, vendidos pelos Correios, para chamar atenção para o cadastro de doadores.",
-   "categoria": "saude",
-   "regiao": "Brasil",
-   "data": "2026-12-28",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/selos-postais-do-ministerio-da-saude-sobre-doacao-de-medula-ossea-ganham-premio-nacional",
-   "pais": "Brasil",
-   "i18n": {
-    "es": {
-     "titulo": "Sellos que fomentan la donación de médula ósea ganan un premio nacional de diseño",
-     "resumo": "La serie \"Doe Medula Óssea\", la primera del país dedicada al tema, ganó oro en el Premio Bornancini de Diseño. Se imprimieron 72 mil sellos, vendidos por Correios, para promover el registro de donantes.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Bone marrow donation stamps win national design award",
-     "resumo": "The \"Doe Medula Óssea\" series, Brazil's first devoted to the topic, took gold at the Bornancini Design Prize. Some 72,000 stamps were printed and sold by the postal service to promote the donor registry.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/selos-postais-do-ministerio-da-saude-sobre-doacao-de-medula-ossea-ganham-premio-nacional/lancamento-de-selo-medula-ossea.jpg/@@images/2d5fc5a8-0816-4c76-a453-56d9b7fbe8b1.jpeg",
-   "credito": "Divulgação Correios"
-  },
-  {
-   "id": "carta-menina-messi-enchentes-corrientes",
-   "titulo": "Menina escreve a Messi pedindo ajuda após enchente, e família do craque responde",
-   "resumo": "Antonella, de 11 anos, publicou uma carta contando os estragos da cheia em Paso de la Patria e pedindo colchões, comida e água. Segundo os pais, a equipe de Messi entrou em contato e o jogador ligou para pedir o endereço e enviar doações.",
-   "categoria": "sociedade",
-   "regiao": "Corrientes",
-   "data": "2026-12-27",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/la-conmovedora-carta-de-una-nina-a-lionel-messi-por-las-inundaciones-en-corrientes-y-la-respuesta-nid27122026/",
-   "pais": "Argentina",
-   "lat": -27.38,
-   "lon": -58.63,
-   "i18n": {
-    "es": {
-     "titulo": "Una niña escribe a Messi pidiendo ayuda tras la inundación, y la familia del astro responde",
-     "resumo": "Antonella, de 11 años, publicó una carta sobre los daños de la crecida en Paso de la Patria y pidió colchones, comida y agua. Según sus padres, el equipo de Messi se comunicó y el jugador llamó para pedir la dirección y enviar donaciones.",
-     "regiao": "Corrientes",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Girl's flood letter to Messi gets a reply",
-     "resumo": "Eleven-year-old Antonella posted a letter describing flood damage in Paso de la Patria and asking for mattresses, food and water. Her parents say Messi's team got in touch and the player called to ask for their address to send supplies.",
-     "regiao": "Corrientes",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/la-familia-de-messi-respondio-a-la-carta-de-una-V67W227RI5H2PMSS2NXMLTXIRE.jpeg?auth=b15405a45ad8c864891b61b8117717ac010d342332a90f8242808c07161e2419&width=1200&height=800&quality=70&smart=true",
-   "credito": "La Nación"
-  },
-  {
-   "id": "pm-salva-bebe-engasgado-betim",
-   "titulo": "Policial desengasga bebê de 17 dias no meio da rua em Betim",
-   "resumo": "Um bebê parou de respirar e foi socorrido por um sargento da PM, que desobstruiu as vias aéreas ali mesmo. A viatura levou a criança a uma UPA, onde seu estado foi estabilizado.",
-   "categoria": "sociedade",
-   "regiao": "Betim (MG)",
-   "data": "2026-12-26",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2026/12/7559916-policiais-militares-socorrem-bebe-de-17-dias-engasgado-em-betim.html",
-   "pais": "Brasil",
-   "lat": -19.97,
-   "lon": -44.2,
-   "i18n": {
-    "es": {
-     "titulo": "Un policía desatraganta a un bebé de 17 días en plena calle en Betim",
-     "resumo": "Un bebé dejó de respirar y fue auxiliado por un sargento de la Policía Militar, que le despejó las vías respiratorias en el lugar. La patrulla llevó al niño a una unidad de urgencias, donde quedó estabilizado.",
-     "regiao": "Betim (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Police officer saves choking 17-day-old baby in the street",
-     "resumo": "A baby stopped breathing and a military police sergeant cleared his airway on the spot. A patrol car took the baby to an emergency unit, where he was stabilised.",
-     "regiao": "Betim, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/26/1000x1000/1_48322d7d-dfea-4dbb-a147-672e9ec19457-68506063.jpeg",
-   "credito": "PMMG"
-  },
-  {
-   "id": "ondas-radio-exoplaneta-beta-pictoris",
-   "titulo": "Astrônomos captam pela primeira vez ondas de rádio das auroras de um exoplaneta",
-   "resumo": "Com o radiotelescópio MeerKAT, na África do Sul, cientistas detectaram sinais das auroras de Beta Pictoris b, gigante gasoso a 64 anos-luz. Os dados permitiram medir diretamente o campo magnético de um planeta fora do Sistema Solar, algo inédito.",
-   "categoria": "ciencia",
-   "regiao": "MeerKAT",
-   "data": "2026-12-26",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/ciencia/pela-primeira-vez-astronomos-captam-ondas-de-radio-vindas-de-exoplaneta",
-   "pais": "África do Sul",
-   "lat": -30.71,
-   "lon": 21.44,
-   "i18n": {
-    "es": {
-     "titulo": "Astrónomos captan por primera vez ondas de radio de las auroras de un exoplaneta",
-     "resumo": "Con el radiotelescopio MeerKAT, en Sudáfrica, científicos detectaron señales de las auroras de Beta Pictoris b, un gigante gaseoso a 64 años luz. Los datos permitieron medir directamente el campo magnético de un planeta fuera del Sistema Solar, algo inédito.",
-     "regiao": "MeerKAT",
-     "pais": "Sudáfrica"
-    },
-    "en": {
-     "titulo": "Astronomers pick up radio waves from an exoplanet's auroras for the first time",
-     "resumo": "Using South Africa's MeerKAT telescope, scientists detected signals from the auroras of Beta Pictoris b, a gas giant 64 light-years away. The data gave the first direct measurement of a planet's magnetic field beyond the Solar System.",
-     "regiao": "MeerKAT",
-     "pais": "South Africa"
-    }
-   },
-   "img": "https://i.metroimg.com/xBBm670hNJVWaS-rltMVuPf3Aq6lsiS1snguO6Cu9nw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/12/15130530/Pi7_Tool_exoplaneta-tylos.jpg",
-   "credito": "Ilustração: B. Gougeon/UdeM"
-  },
-  {
-   "id": "ia-manguezais-petroleo-bertioga",
-   "titulo": "IA da Unicamp detecta estresse em manguezais contaminados por petróleo",
-   "resumo": "Pesquisadores combinaram imagens hiperespectrais e aprendizado profundo para medir a saúde de 330 hectares de mangue no Canal de Bertioga, da folha ao satélite. O método identifica sinais precoces de estresse e ajuda a mapear a contaminação deixada por um vazamento de 1983.",
-   "categoria": "meio-ambiente",
-   "regiao": "Bertioga (SP)",
-   "data": "2026-12-28",
-   "fonte": "Terra (The Conversation)",
-   "url": "https://www.terra.com.br/noticias/da-folha-aos-satelites-ia-e-treinada-para-analisar-manguezais-com-contaminacao-por-petroleo,f02d3921a4e2759dabd8f6b9e8efaa19xv1zb50q.html",
-   "pais": "Brasil",
-   "lat": -23.85,
-   "lon": -46.14,
-   "i18n": {
-    "es": {
-     "titulo": "Una IA de Unicamp detecta estrés en manglares contaminados por petróleo",
-     "resumo": "Investigadores combinaron imágenes hiperespectrales y aprendizaje profundo para medir la salud de 330 hectáreas de manglar en el canal de Bertioga, de la hoja al satélite. El método detecta señales tempranas de estrés y ayuda a mapear la contaminación de un derrame de 1983.",
-     "regiao": "Bertioga (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "AI tool spots stress in oil-polluted Brazilian mangroves",
-     "resumo": "Unicamp researchers combined hyperspectral imaging and deep learning to assess 330 hectares of mangrove in the Bertioga Channel, from leaf samples to satellites. The method flags early signs of stress and helps map contamination left by a 1983 oil spill.",
-     "regiao": "Bertioga, SP",
-     "pais": "Brazil"
-    }
-   }
-  },
-  {
-   "id": "jalecos-com-simbolos-pacientes-adelaide",
-   "titulo": "Uniformes com símbolos ajudam pacientes que não falam a explicar o que sentem",
-   "resumo": "Um projeto da Universidade de Adelaide estampa símbolos e emojis nos uniformes de profissionais de saúde. Pacientes que não conseguem falar nem escrever apontam para sintomas, sentimentos e escolhas de cuidado. O piloto já roda em clínicas e deve chegar ao hospital infantil e da mulher da cidade.",
-   "categoria": "saude",
-   "regiao": "Adelaide",
-   "data": "2026-12-28",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
-   "pais": "Austrália",
-   "lat": -34.93,
-   "lon": 138.6,
-   "i18n": {
-    "es": {
-     "titulo": "Uniformes con símbolos ayudan a pacientes que no hablan a explicar lo que sienten",
-     "resumo": "Un proyecto de la Universidad de Adelaida estampa símbolos y emojis en los uniformes del personal de salud. Pacientes que no pueden hablar ni escribir señalan síntomas, emociones y opciones de atención. El piloto ya funciona en clínicas y llegará al hospital de mujeres y niños de la ciudad.",
-     "regiao": "Adelaida",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Symbol-covered scrubs help non-speaking patients explain how they feel",
-     "resumo": "An Adelaide University project prints communication symbols and emojis on health workers' scrubs. Patients who cannot speak or write can point to symptoms, feelings and care choices. The pilot is running in clinics and is set to expand to the city's Women's and Children's Hospital.",
-     "regiao": "Adelaide",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/1e5e4829c448472b96badcb8c2a60c3e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=187&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Ashlin Blieschke"
-  },
-  {
-   "id": "seriemas-voltam-natureza-sao-bento-sapucai",
-   "titulo": "Seriemas resgatadas em rodovias voltam à natureza após dois anos de cuidados",
-   "resumo": "Duas seriemas recolhidas em estradas paulistas passaram cerca de dois anos e meio em reabilitação no Parque Três Pescadores, em Aparecida. Depois de exames, avaliação de comportamento e 30 dias de adaptação, foram soltas numa reserva em São Bento do Sapucaí.",
-   "categoria": "animais",
-   "regiao": "São Bento do Sapucaí (SP)",
-   "data": "2026-12-27",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/ciencia/recomeco-livre-seriemas-retornam-a-natureza-apos-dois-anos-de-cuidados",
-   "pais": "Brasil",
-   "lat": -22.69,
-   "lon": -45.73,
-   "i18n": {
-    "es": {
-     "titulo": "Seriemas rescatadas en carreteras vuelven a la naturaleza tras dos años de cuidados",
-     "resumo": "Dos seriemas recogidas en carreteras de São Paulo pasaron unos dos años y medio en rehabilitación en el Parque Três Pescadores, en Aparecida. Tras exámenes, evaluación de conducta y 30 días de adaptación, fueron liberadas en una reserva de São Bento do Sapucaí.",
-     "regiao": "São Bento do Sapucaí (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Seriemas rescued from highways return to the wild after two years of care",
-     "resumo": "Two red-legged seriemas found on São Paulo highways spent about two and a half years in rehab at Parque Três Pescadores in Aparecida. After health checks, behaviour tests and 30 days of adaptation, they were released at a reserve in São Bento do Sapucaí.",
-     "regiao": "São Bento do Sapucaí, SP",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/5locMYz6nHfErXdeQ2BRcaE-aakHJPtCVOru9nCrFVg/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/seriemas-aves-sao-paulo.jpeg",
-   "credito": "Reprodução/Parque Três Pescadores"
   }
  ]
 }
