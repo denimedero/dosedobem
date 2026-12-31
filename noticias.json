@@ -1,6 +1,182 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "noticias": [
+  {
+   "id": "gemeas-siamesas-separadas-ribeirao-preto",
+   "titulo": "Gêmeas siamesas unidas pelo fígado são separadas e voltam para casa no Maranhão",
+   "resumo": "As irmãs, nascidas em Balsas, foram operadas no Hospital das Clínicas de Ribeirão Preto por cerca de 30 profissionais, numa cirurgia de cinco horas. Já tiveram alta e voltam para casa no dia 2 de janeiro.",
+   "categoria": "saude",
+   "regiao": "Ribeirão Preto (SP)",
+   "data": "2026-12-30",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/sao-paulo/gemeas-siamesas-unidas-pelo-abdomen-passam-por-cirurgia-de-separacao-em-sp",
+   "pais": "Brasil",
+   "destaque": true,
+   "lat": -21.18,
+   "lon": -47.81,
+   "i18n": {
+    "es": {
+     "titulo": "Siamesas unidas por el hígado son separadas y vuelven a casa en Maranhão",
+     "resumo": "Las hermanas, nacidas en Balsas, fueron operadas en el Hospital das Clínicas de Ribeirão Preto por unos 30 profesionales, en una cirugía de cinco horas. Ya recibieron el alta y vuelven a casa el 2 de enero.",
+     "regiao": "Ribeirão Preto (SP)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Conjoined twins sharing a liver separated and heading home",
+     "resumo": "The sisters, born in Balsas, Maranhão, were operated on at Ribeirão Preto's university hospital by about 30 professionals in a five-hour surgery. They have been discharged and go home on 2 January.",
+     "regiao": "Ribeirão Preto, SP",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/0ccYDVy0Xa9LpsdsL_xAYbmCUGOiTG86ujxkn86h1Hw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-30-at-17-02-44-1.jpeg",
+   "credito": "Divulgação"
+  },
+  {
+   "id": "cidades-europeias-adaptacao-clima-2026",
+   "titulo": "Cidades europeias ganham parques, árvores e resfriamento com água de rio",
+   "resumo": "Barcelona está transformando 22 hectares da orla de Sant Martí com mais de 2.700 árvores, e o fundo do mar restaurado já abriga mais de 100 espécies. Em Paris, uma rede que usa a água do Sena refresca cerca de 850 prédios gastando 35% menos energia que o ar-condicionado. Guimarães e Atenas abriram novos parques.",
+   "categoria": "meio-ambiente",
+   "regiao": "Europa",
+   "data": "2026-12-31",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in",
+   "pais": "Europa",
+   "destaque": true,
+   "lat": 41.4,
+   "lon": 2.2,
+   "i18n": {
+    "es": {
+     "titulo": "Ciudades europeas ganan parques, árboles y refrigeración con agua de río",
+     "resumo": "Barcelona transforma 22 hectáreas del frente marítimo de Sant Martí con más de 2.700 árboles, y el fondo marino restaurado ya alberga más de 100 especies. En París, una red que usa agua del Sena enfría unos 850 edificios con un 35% menos de electricidad que el aire acondicionado. Guimarães y Atenas abrieron nuevos parques.",
+     "regiao": "Europa",
+     "pais": "Europa"
+    },
+    "en": {
+     "titulo": "European cities add parks, trees and river-powered cooling",
+     "resumo": "Barcelona is transforming 22 hectares of its Sant Martí seafront with more than 2,700 trees, and a restored seabed now hosts over 100 species. In Paris, a network using Seine water cools about 850 buildings with 35% less electricity than air conditioning. Guimarães and Athens opened new parks.",
+     "regiao": "Europe",
+     "pais": "Europe"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/03/88/51/1200x675_cmsv2_c5ad17b3-6cb7-5635-a69f-af5d9b597aff-10038851.jpg",
+   "credito": "Logan Armstrong via Unsplash"
+  },
+  {
+   "id": "aluno-escola-publica-tururu-ufc",
+   "titulo": "Aluno de escola pública do interior do Ceará passa em 1º lugar em Matemática na UFC",
+   "resumo": "Ruan, de 18 anos, de Tururu, conquistou uma vaga olímpica na Universidade Federal do Ceará graças às medalhas na Olimpíada de Matemática das escolas públicas: bronze em 2023 e 2024 e prata em 2025. Família e escola comemoraram.",
+   "categoria": "sociedade",
+   "regiao": "Tururu (CE)",
+   "data": "2026-12-29",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/ceara/tururu/2026/12/29/aluno-de-escola-publica-do-tururu-e-aprovado-em-vaga-olimpica-da-ufc.html",
+   "pais": "Brasil",
+   "lat": -3.58,
+   "lon": -39.43,
+   "i18n": {
+    "es": {
+     "titulo": "Alumno de escuela pública del interior de Ceará entra primero en Matemática en la UFC",
+     "resumo": "Ruan, de 18 años, de Tururu, obtuvo una plaza olímpica en la Universidad Federal de Ceará gracias a sus medallas en la Olimpiada de Matemática de escuelas públicas: bronce en 2023 y 2024 y plata en 2025. Familia y escuela lo celebraron.",
+     "regiao": "Tururu (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Public-school student from rural Ceará tops maths entry at federal university",
+     "resumo": "Ruan, 18, from Tururu, won an olympiad place at the Federal University of Ceará thanks to his public-school maths olympiad medals: bronze in 2023 and 2024 and silver in 2025. His family and school celebrated.",
+     "regiao": "Tururu, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/29/856x642/1_ruan_kaillon__aprovado_em_matematica_ufc-43424162.jpg",
+   "credito": "Arquivo pessoal"
+  },
+  {
+   "id": "morador-salva-turista-mar-esperance",
+   "titulo": "Morador nada até turista em apuros e o salva no mar australiano",
+   "resumo": "Em Salmon Beach, Esperance, Addam Edwards viu um turista estrangeiro lutando contra ondas fortes, nadou até ele e o trouxe de volta com a boia salva-vidas da praia. O turista se recuperou totalmente.",
+   "categoria": "sociedade",
+   "regiao": "Esperance",
+   "data": "2026-12-30",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224",
+   "pais": "Austrália",
+   "lat": -33.86,
+   "lon": 121.89,
+   "i18n": {
+    "es": {
+     "titulo": "Un vecino nada hasta un turista en apuros y lo salva en el mar australiano",
+     "resumo": "En Salmon Beach, Esperance, Addam Edwards vio a un turista extranjero luchando contra olas fuertes, nadó hasta él y lo trajo de vuelta con el salvavidas de la playa. El turista se recuperó por completo.",
+     "regiao": "Esperance",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Local swims out to save struggling tourist at Esperance beach",
+     "resumo": "At Salmon Beach in Esperance, Addam Edwards saw an overseas tourist battling heavy surf, swam out and brought him in using the beach's life ring. The tourist has fully recovered.",
+     "regiao": "Esperance, WA",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/6c8e746395484ce2503906c01d12978c?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News"
+  },
+  {
+   "id": "motoboy-leva-idosa-perdida-para-casa-bh",
+   "titulo": "Motoboy encontra idosa perdida sob viaduto e a leva de volta para casa",
+   "resumo": "Em Belo Horizonte, um entregador achou uma senhora perdida embaixo de um viaduto do Anel Rodoviário, descobriu o endereço e a levou para casa de moto, com capacete emprestado por outro motociclista. O vídeo passou de 9 milhões de visualizações.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2026-12-30",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7561577-video-motoboy-ajuda-idosa-perdida-em-viaduto-no-anel-a-voltar-para-casa.html",
+   "pais": "Brasil",
+   "lat": -19.92,
+   "lon": -43.94,
+   "i18n": {
+    "es": {
+     "titulo": "Un repartidor encuentra a una anciana perdida bajo un viaducto y la lleva a casa",
+     "resumo": "En Belo Horizonte, un repartidor en moto halló a una señora perdida bajo un viaducto, averiguó su dirección y la llevó a casa con un casco prestado por otro motociclista. El video superó los 9 millones de visualizaciones.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Courier finds lost elderly woman under overpass and rides her home",
+     "resumo": "In Belo Horizonte, a motorcycle courier found an elderly woman lost under an overpass, worked out her address and took her home on a helmet borrowed from another rider. The video passed 9 million views.",
+     "regiao": "Belo Horizonte, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://midias.em.com.br/_midias/png/2026/12/30/1000x1000/1_video-motoboy-ajuda-idosa-perdida-em-viaduto-no-anel-a-voltar-para-casa-68527703.png",
+   "credito": "Reprodução/redes sociais"
+  },
+  {
+   "id": "flamingos-voltam-lagos-uzbequistao",
+   "titulo": "Bando de mais de 120 flamingos surpreende nos lagos do oeste do Uzbequistão",
+   "resumo": "Um pesquisador do parque nacional de Khorezm contou mais de 120 flamingos em lagos do distrito de Khiva. Há cerca de 15 anos, ele tinha visto só um na região. As áreas úmidas, como o lago Dengizkul, protegido pela Convenção de Ramsar, viraram refúgio para as aves.",
+   "categoria": "animais",
+   "regiao": "Khorezm",
+   "data": "2026-12-30",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan",
+   "pais": "Uzbequistão",
+   "lat": 41.38,
+   "lon": 60.36,
+   "i18n": {
+    "es": {
+     "titulo": "Una bandada de más de 120 flamencos sorprende en lagos del oeste de Uzbekistán",
+     "resumo": "Un investigador del parque nacional de Jorezm contó más de 120 flamencos en lagos del distrito de Jiva. Hace unos 15 años, había visto solo uno en la región. Los humedales, como el lago Dengizkul, protegido por la Convención de Ramsar, se volvieron refugio para las aves.",
+     "regiao": "Khorezm",
+     "pais": "Uzbekistán"
+    },
+    "en": {
+     "titulo": "Unusually large flamingo flock spotted in western Uzbekistan",
+     "resumo": "A researcher at Khorezm National Nature Park counted more than 120 flamingos on lakes in Khiva district. About 15 years ago he had seen only one in the region. Wetlands such as Ramsar-listed Lake Dengizkul have become a refuge for the birds.",
+     "regiao": "Khorezm",
+     "pais": "Uzbekistan"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/05/14/60/1200x675_cmsv2_f3c52c81-47a0-5559-b007-d0eb35b47b35-10051460.jpg",
+   "credito": "Aral Sea Wetlands project"
+  },
   {
    "id": "filhote-macaco-ursinho-lagoa-formosa",
    "titulo": "Filhote de macaco órfão é resgatado abraçado a um ursinho de pelúcia",
@@ -11,7 +187,6 @@
    "fonte": "Estado de Minas",
    "url": "https://www.em.com.br/gerais/2026/12/7561131-bombeiros-resgatam-filhote-de-macaco-apos-morte-da-mae-em-minas.html",
    "pais": "Brasil",
-   "destaque": true,
    "lat": -18.78,
    "lon": -46.41,
    "i18n": {
@@ -32,6 +207,120 @@
    "credito": "CBMMG"
   },
   {
+   "id": "soja-quatro-graos-conicet",
+   "titulo": "Cientistas argentinos criam soja com quatro grãos em mais de 80% das vagens",
+   "resumo": "Pesquisadores do Conicet e da Universidade Nacional de Rosário desenvolveram a linhagem Tango 4G+, já registrada, para levar essa característica a variedades comerciais. Nos testes de campo, a produtividade média chegou a 4.800 kg por hectare na zona núcleo.",
+   "categoria": "ciencia",
+   "regiao": "Rosário",
+   "data": "2026-12-30",
+   "fonte": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/logro-del-conicet-crearon-una-variedad-de-soja-con-mas-del-80-de-vainas-de-cuatro-granos-nid30122026/",
+   "pais": "Argentina",
+   "lat": -32.95,
+   "lon": -60.64,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos argentinos crean una soja con cuatro granos en más del 80% de las vainas",
+     "resumo": "Investigadores del Conicet y la Universidad Nacional de Rosario desarrollaron la línea Tango 4G+, ya registrada, para llevar ese rasgo a variedades comerciales. En ensayos de campo, el rinde promedio llegó a 4.800 kg por hectárea en la zona núcleo.",
+     "regiao": "Rosario",
+     "pais": "Argentina"
+    },
+    "en": {
+     "titulo": "Argentine scientists breed soybean with four seeds in over 80% of pods",
+     "resumo": "Researchers from CONICET and the National University of Rosario developed the registered parental line Tango 4G+ to bring the trait into commercial varieties. Field trials averaged 4,800 kg per hectare in the core growing zone.",
+     "regiao": "Rosario",
+     "pais": "Argentina"
+    }
+   },
+   "img": "https://www.lanacion.com.ar/resizer/v2/el-equipo-de-investigadores-detras-del-desarrollo-5AUG2VTTXJGDDIT7LQ24C53WLQ.jpeg?auth=27565abb643b66192d64f4a31750d19efa70216f2a930221354421c970962d04&width=1200&height=800&quality=70&smart=true",
+   "credito": "Conicet"
+  },
+  {
+   "id": "prontuario-eletronico-navios-ribeirinhos",
+   "titulo": "Navios-hospital da Marinha passam a usar prontuário eletrônico do SUS na Amazônia",
+   "resumo": "Dois navios que atendem populações ribeirinhas agora registram as consultas no mesmo sistema das unidades básicas de saúde, o que dá continuidade ao cuidado. Vinte profissionais foram treinados, e mais de 200 atendimentos foram feitos na Ilha de Cotijuba (PA).",
+   "categoria": "saude",
+   "regiao": "Amazônia",
+   "data": "2026-12-29",
+   "fonte": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-amplia-uso-do-prontuario-eletronico-das-ubs-em-navios-da-marinha-e-fortalece-cuidado-com-populacoes-ribeirinhas",
+   "pais": "Brasil",
+   "lat": -1.2,
+   "lon": -48.5,
+   "i18n": {
+    "es": {
+     "titulo": "Buques hospital de la Marina usan la historia clínica electrónica del SUS en la Amazonia",
+     "resumo": "Dos buques que atienden a poblaciones ribereñas ahora registran las consultas en el mismo sistema que los centros de salud, lo que da continuidad a la atención. Se capacitó a 20 profesionales y se hicieron más de 200 atenciones en la isla de Cotijuba (Pará).",
+     "regiao": "Amazonia",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Navy hospital ships adopt public health e-records for Amazon river communities",
+     "resumo": "Two ships serving riverside populations now log care in the same system as Brazil's primary health clinics, keeping patient records continuous. Twenty professionals were trained and more than 200 procedures were done on Cotijuba Island.",
+     "regiao": "Amazon",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-amplia-uso-do-prontuario-eletronico-das-ubs-em-navios-da-marinha-e-fortalece-cuidado-com-populacoes-ribeirinhas/marinha.jpg/@@images/527857de-ec94-49e4-bbaf-875567097c5f.jpeg",
+   "credito": "Ciro Mesquita/MS"
+  },
+  {
+   "id": "exame-sangue-corrige-diagnostico-alzheimer",
+   "titulo": "Exame de sangue ajuda a corrigir diagnósticos errados de Alzheimer",
+   "resumo": "Num estudo com mais de 3.300 pessoas, publicado no JAMA Neurology, médicos erraram a avaliação inicial em cerca de um quarto dos pacientes suecos. Um exame de sangue já liberado nos EUA apontou o diagnóstico correto em cerca de três quartos desses casos, com acerto acima de 90%.",
+   "categoria": "saude",
+   "regiao": "Suécia e outros países",
+   "data": "2026-12-30",
+   "fonte": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+   "pais": "Suécia",
+   "lat": 55.6,
+   "lon": 13.0,
+   "i18n": {
+    "es": {
+     "titulo": "Un análisis de sangre ayuda a corregir diagnósticos erróneos de alzhéimer",
+     "resumo": "En un estudio con más de 3.300 personas, publicado en JAMA Neurology, los médicos erraron la evaluación inicial en cerca de un cuarto de los pacientes suecos. Un análisis de sangre ya autorizado en EE. UU. señaló el diagnóstico correcto en unas tres cuartas partes de esos casos, con aciertos de más del 90%.",
+     "regiao": "Suecia y otros países",
+     "pais": "Suecia"
+    },
+    "en": {
+     "titulo": "Blood test helps correct Alzheimer's misdiagnoses",
+     "resumo": "In a study of more than 3,300 people in JAMA Neurology, doctors' first assessment was wrong for about a quarter of Swedish patients. A blood test already cleared in the US pointed to the right diagnosis in about three-quarters of those cases, with accuracy above 90%.",
+     "regiao": "Sweden and other countries",
+     "pais": "Sweden"
+    }
+   },
+   "img": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
+   "credito": "Sara Moser/WashU Medicine"
+  },
+  {
+   "id": "luz-para-todos-950-mil-pessoas",
+   "titulo": "Luz para Todos leva energia elétrica a cerca de 950 mil pessoas desde 2023",
+   "resumo": "O programa chegou a 2.400 municípios, com destaque para a Amazônia Legal, onde as ligações em áreas remotas cresceram quase 790%. Segundo o ministério, 99,8% da população já tem acesso à eletricidade.",
+   "categoria": "sociedade",
+   "regiao": "Brasil",
+   "data": "2026-12-30",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/luz-para-todos-mme-acelera-combate-a-pobreza-energetica-e-transforma-a-vida-de-milhares-de-brasileiros",
+   "pais": "Brasil",
+   "i18n": {
+    "es": {
+     "titulo": "Luz para Todos lleva electricidad a unas 950 mil personas desde 2023",
+     "resumo": "El programa llegó a 2.400 municipios, sobre todo en la Amazonia Legal, donde las conexiones en zonas remotas crecieron casi un 790%. Según el ministerio, el 99,8% de la población ya tiene acceso a la electricidad.",
+     "regiao": "Brasil",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Brazil's Light for All brings power to about 950,000 people since 2023",
+     "resumo": "The programme reached 2,400 municipalities, especially in the Legal Amazon, where remote connections rose almost 790%. The ministry says 99.8% of the population now has electricity.",
+     "regiao": "Brazil",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/luz-para-todos-mme-acelera-combate-a-pobreza-energetica-e-transforma-a-vida-de-milhares-de-brasileiros/@@images/4d72c7a4-68e6-43ea-adab-2de086ee25c4.jpeg",
+   "credito": "Arte/MME"
+  },
+  {
    "id": "dugongos-koh-libong-comunidade",
    "titulo": "Pescadores ajudam dugongos a triplicar população numa ilha tailandesa",
    "resumo": "Em Koh Libong, no mar de Andamão, moradores e pescadores retomaram regras de pesca amigas dos dugongos, com zonas de velocidade reduzida e limites, e testaram o replantio de ervas marinhas. Levantamentos aéreos mostram a população saltando de cerca de 10 animais em 2025 para cerca de 33 no início de 2026, com vários filhotes.",
@@ -41,7 +330,6 @@
    "fonte": "Mongabay",
    "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
    "pais": "Tailândia",
-   "destaque": true,
    "lat": 7.25,
    "lon": 99.4,
    "i18n": {
@@ -60,290 +348,6 @@
    },
    "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16.jpg",
    "credito": "Cortesia de Azman Shah"
-  },
-  {
-   "id": "abandono-ensino-medio-cai-61",
-   "titulo": "Abandono escolar no ensino médio público cai 61% em três anos",
-   "resumo": "Segundo o Censo Escolar, a taxa de abandono caiu de 6,4% em 2022 para 2,5% em 2025. A reprovação recuou 62% e a distorção idade-série, 28%. O MEC atribui parte do avanço ao programa Pé-de-Meia.",
-   "categoria": "sociedade",
-   "regiao": "Brasil",
-   "data": "2026-12-29",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos",
-   "pais": "Brasil",
-   "i18n": {
-    "es": {
-     "titulo": "El abandono escolar en la secundaria pública de Brasil cae un 61% en tres años",
-     "resumo": "Según el Censo Escolar, la tasa de abandono bajó del 6,4% en 2022 al 2,5% en 2025. La repetición cayó un 62% y el desfase edad-curso, un 28%. El Ministerio de Educación lo atribuye en parte al programa de becas Pé-de-Meia.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil's public high-school dropout rate falls 61% in three years",
-     "resumo": "According to the School Census, the dropout rate fell from 6.4% in 2022 to 2.5% in 2025. Grade failure fell 62% and age-grade gaps 28%. The education ministry credits in part the Pé-de-Meia student grant.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos/@@download/image/presenca%20na%20escola.jpeg",
-   "credito": "Ângelo Miguel/MEC"
-  },
-  {
-   "id": "drones-ia-arte-rupestre-murujuga",
-   "titulo": "Drones com IA revelam mais de 2.500 gravuras rupestres aborígenes inéditas",
-   "resumo": "A corporação aborígene de Murujuga usa drones com inteligência artificial para mapear arte rupestre em locais difíceis de alcançar a pé. Em cinco dias de testes, a ferramenta encontrou mais de 2.500 gravuras nunca documentadas, e os anciãos aprovaram sua precisão.",
-   "categoria": "tecnologia",
-   "regiao": "Murujuga (Austrália Ocidental)",
-   "data": "2026-12-30",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940",
-   "pais": "Austrália",
-   "lat": -20.6,
-   "lon": 116.8,
-   "i18n": {
-    "es": {
-     "titulo": "Drones con IA revelan más de 2.500 grabados rupestres aborígenes inéditos",
-     "resumo": "La corporación aborigen de Murujuga usa drones con inteligencia artificial para mapear arte rupestre en lugares difíciles de alcanzar a pie. En cinco días de pruebas, la herramienta halló más de 2.500 grabados nunca documentados, y los ancianos aprobaron su precisión.",
-     "regiao": "Murujuga (Australia Occidental)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "AI drones uncover more than 2,500 undocumented Aboriginal rock engravings",
-     "resumo": "Murujuga Aboriginal Corporation is using AI-equipped drones to survey rock art that is hard to reach on foot. In five days of trials the tool found more than 2,500 previously undocumented engravings, and elders were impressed with its accuracy.",
-     "regiao": "Murujuga, WA",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/814c23956f71e80a6c547392b20d54de?impolicy=wcms_watermark_news&cropH=2250&cropW=4000&xPos=0&yPos=290&width=862&height=485&imformat=generic",
-   "credito": "ABC Pilbara: Kelsey Reid"
-  },
-  {
-   "id": "aves-feridas-resgatadas-passo-fundo",
-   "titulo": "Coruja e bacurau feridos são resgatados e levados para reabilitação no RS",
-   "resumo": "O batalhão ambiental da Brigada Militar socorreu uma coruja-buraqueira encontrada numa estrada de Passo Fundo e um bacurau com suspeita de asa quebrada em Cruz Alta. As duas aves foram para o hospital veterinário da Universidade de Passo Fundo.",
-   "categoria": "animais",
-   "regiao": "Passo Fundo (RS)",
-   "data": "2026-12-29",
-   "fonte": "Terra",
-   "url": "https://www.terra.com.br/noticias/brasil/operacao-ambiental-brigada-militar-salva-coruja-e-bacurau-feridos-no-norte-do-rs,0863f486beb07ede197c3b52d674083euipgcege.html",
-   "pais": "Brasil",
-   "lat": -28.26,
-   "lon": -52.41,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan a un búho y un chotacabras heridos en el sur de Brasil",
-     "resumo": "El batallón ambiental de la Brigada Militar auxilió a una lechucita vizcachera hallada en una ruta de Passo Fundo y a un chotacabras con posible ala rota en Cruz Alta. Ambas aves fueron al hospital veterinario de la Universidad de Passo Fundo.",
-     "regiao": "Passo Fundo (RS)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Injured owl and nightjar rescued for rehab in southern Brazil",
-     "resumo": "Environmental police rescued a burrowing owl found on a road in Passo Fundo and a nightjar with a suspected broken wing in Cruz Alta. Both birds went to the University of Passo Fundo veterinary hospital.",
-     "regiao": "Passo Fundo, RS",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1328196405-whatsapp-image-2026-12-29-at-082826-768x1024.jpeg",
-   "credito": "Divulgação/Porto Alegre 24 horas"
-  },
-  {
-   "id": "fosseis-denisovanos-caverna-bianfu",
-   "titulo": "Caverna na China revela cinco fósseis de denisovanos, incluindo osso inédito do braço",
-   "resumo": "Pesquisadores analisaram mais de 60 mil fragmentos de osso da caverna Bianfu e identificaram cinco fósseis desse parente extinto dos humanos, entre eles o primeiro rádio de denisovano já confirmado. O local passa a ser a maior fonte desses fósseis fora da Sibéria. O estudo saiu na Nature.",
-   "categoria": "ciencia",
-   "regiao": "Yunnan",
-   "data": "2026-12-28",
-   "fonte": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-   "pais": "China",
-   "lat": 25.0,
-   "lon": 102.7,
-   "i18n": {
-    "es": {
-     "titulo": "Una cueva en China revela cinco fósiles de denisovanos, incluido un hueso inédito del brazo",
-     "resumo": "Investigadores analizaron más de 60 mil fragmentos óseos de la cueva Bianfu e identificaron cinco fósiles de este pariente extinto de los humanos, entre ellos el primer radio denisovano confirmado. El sitio se convierte en la mayor fuente de estos fósiles fuera de Siberia. El estudio salió en Nature.",
-     "regiao": "Yunnan",
-     "pais": "China"
-    },
-    "en": {
-     "titulo": "Chinese cave yields five Denisovan fossils, including first known forearm bone",
-     "resumo": "Researchers screened more than 60,000 bone fragments from Bianfu Cave and identified five fossils of this extinct human relative, including the first confirmed Denisovan radius. The site is now the richest known source of Denisovan fossils outside Siberia. The study is in Nature.",
-     "regiao": "Yunnan",
-     "pais": "China"
-    }
-   },
-   "img": "https://www.sciencedaily.com/images/1920/primeval-caveman-holding-torch-fire-in-cave.webp",
-   "credito": "Ilustração (Shutterstock)"
-  },
-  {
-   "id": "zoo-bh-20-nascimentos-2026",
-   "titulo": "Zoo de BH comemora 20 nascimentos em 2026, incluindo espécies ameaçadas",
-   "resumo": "Foram 13 aves e 7 mamíferos, entre eles filhotes de mico-leão-preto e de sagui da Mata Atlântica. O zoológico também registrou o primeiro nascimento de ave em chocadeira em mais de dez anos. Os filhotes de espécies ameaçadas entram em programas nacionais de conservação coordenados pelo ICMBio.",
-   "categoria": "animais",
-   "regiao": "Belo Horizonte (MG)",
-   "data": "2026-12-28",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2026/12/7560434-veja-os-20-animais-que-nasceram-no-zoo-de-bh-este-ano.html",
-   "pais": "Brasil",
-   "lat": -19.86,
-   "lon": -44.0,
-   "i18n": {
-    "es": {
-     "titulo": "El zoológico de Belo Horizonte celebra 20 nacimientos en 2026, incluidas especies amenazadas",
-     "resumo": "Fueron 13 aves y 7 mamíferos, entre ellos crías de tití león negro y de tití de la Mata Atlántica. El zoológico también registró el primer nacimiento de ave en incubadora en más de diez años. Las crías de especies amenazadas forman parte de programas nacionales de conservación del ICMBio.",
-     "regiao": "Belo Horizonte (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Belo Horizonte zoo celebrates 20 births in 2026, including endangered species",
-     "resumo": "There were 13 birds and 7 mammals, including black lion tamarin and Atlantic Forest marmoset babies. The zoo also had its first incubator hatching of its kind in over a decade. Offspring of endangered species join national conservation programmes run by ICMBio.",
-     "regiao": "Belo Horizonte, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/28/1000x1000/1_mae-e-filhotes-de-mico-leao-preto-68512466.jpg",
-   "credito": "Suziane Brugnara/PBH"
-  },
-  {
-   "id": "yolanda-94-anos-loja-bolivar",
-   "titulo": "Aos 94 anos, costureira segue à frente da loja que abriu há 65 anos",
-   "resumo": "Yolanda Sacco começou a costurar aos 14 e abriu uma loja de roupas em Bolívar, na Argentina, em 1961. Viúva aos 47, com um filho adolescente, manteve o negócio e ainda o supervisiona. Também presidiu a câmara de comércio local e fez trabalho voluntário.",
-   "categoria": "sociedade",
-   "regiao": "Bolívar (Buenos Aires)",
-   "data": "2026-12-29",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/lifestyle/tiene-94-empezo-a-coser-a-los-14-y-hoy-sigue-en-su-negocio-que-65-anos-despues-es-un-simbolo-de-nid29122026/",
-   "pais": "Argentina",
-   "lat": -36.23,
-   "lon": -61.11,
-   "i18n": {
-    "es": {
-     "titulo": "A los 94 años, una costurera sigue al frente de la tienda que abrió hace 65 años",
-     "resumo": "Yolanda Sacco empezó a coser a los 14 y abrió una tienda de ropa en Bolívar en 1961. Viuda a los 47, con un hijo adolescente, mantuvo el negocio y todavía lo supervisa. También presidió la cámara de comercio local e hizo voluntariado.",
-     "regiao": "Bolívar (Buenos Aires)",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "At 94, seamstress still runs the shop she opened 65 years ago",
-     "resumo": "Yolanda Sacco began sewing at 14 and opened a clothing shop in Bolívar, Argentina, in 1961. Widowed at 47 with a teenage son, she kept the business going and still oversees it. She also led the local chamber of commerce and volunteered.",
-     "regiao": "Bolívar, Buenos Aires",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/yolanda-y-quique-de-OQA2RRFAK5GAFL74K4THMPZ3DY.jpg",
-   "credito": "Gentileza Yolanda"
-  },
-  {
-   "id": "desemprego-5-menor-da-serie",
-   "titulo": "Desemprego cai para 5% e atinge o menor nível desde 2012",
-   "resumo": "Segundo o IBGE, a taxa de desocupação no trimestre até novembro foi a mais baixa da série histórica. O número de pessoas trabalhando chegou ao recorde de 103,8 milhões, e a renda média real também bateu recorde.",
-   "categoria": "sociedade",
-   "regiao": "Brasil",
-   "data": "2026-12-29",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica",
-   "pais": "Brasil",
-   "i18n": {
-    "es": {
-     "titulo": "El desempleo en Brasil baja al 5% y marca el nivel más bajo desde 2012",
-     "resumo": "Según el IBGE, la tasa de desocupación del trimestre hasta noviembre fue la más baja de la serie. La cantidad de personas ocupadas llegó al récord de 103,8 millones, y el ingreso medio real también marcó récord.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil's unemployment falls to 5%, lowest since 2012",
-     "resumo": "According to IBGE, joblessness in the quarter to November was the lowest on record. The number of people in work hit a record 103.8 million, and average real income also reached a record.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica/@@download/image/desemprego%20cai.jpg",
-   "credito": "Bruno Peres/Agência Brasil"
-  },
-  {
-   "id": "artista-retratos-em-colchonetes-geraldton",
-   "titulo": "Artista transforma velhos sacos de dormir do interior em retratos premiados",
-   "resumo": "William Upchurch pinta retratos em giz pastel sobre os rolos de dormir gastos usados no outback australiano, ideia que nasceu numa fazenda em Kimberley. Suas obras já ganharam prêmios regionais e nacionais, e ele foi escolhido artista do mês pela Regional Arts WA.",
-   "categoria": "sociedade",
-   "regiao": "Geraldton",
-   "data": "2026-12-29",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396",
-   "pais": "Austrália",
-   "lat": -28.77,
-   "lon": 114.61,
-   "i18n": {
-    "es": {
-     "titulo": "Un artista convierte viejas bolsas de dormir del interior en retratos premiados",
-     "resumo": "William Upchurch pinta retratos al pastel sobre los gastados rollos de dormir del outback australiano, idea que nació en una estancia de Kimberley. Sus obras ganaron premios regionales y nacionales, y fue elegido artista del mes por Regional Arts WA.",
-     "regiao": "Geraldton",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Artist turns worn outback swags into award-winning portraits",
-     "resumo": "William Upchurch paints chalk-pastel portraits on old outback swags, an idea born on a Kimberley station. His works have won regional and national recognition, and he was named Regional Arts WA's artist of the month.",
-     "regiao": "Geraldton, WA",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/ebe3402190f9e967e5cb6ebeb02eb5b0?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Chris Lewis"
-  },
-  {
-   "id": "escolas-publicas-80-conectadas",
-   "titulo": "80% das escolas públicas já têm internet adequada para as aulas",
-   "resumo": "São cerca de 110 mil escolas e 27 milhões de alunos, contra 45% das escolas em 2023. No Norte, a fatia saltou de 23,6% para 75,6%, e as escolas rurais já superam levemente as urbanas.",
-   "categoria": "tecnologia",
-   "regiao": "Brasil",
-   "data": "2026-12-29",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
-   "pais": "Brasil",
-   "i18n": {
-    "es": {
-     "titulo": "El 80% de las escuelas públicas de Brasil ya tiene internet adecuado para las clases",
-     "resumo": "Son unas 110 mil escuelas y 27 millones de alumnos, frente al 45% de las escuelas en 2023. En el Norte, la proporción pasó del 23,6% al 75,6%, y las escuelas rurales ya superan levemente a las urbanas.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "80% of Brazil's public schools now have internet fit for teaching",
-     "resumo": "That is about 110,000 schools and 27 million students, up from 45% of schools in 2023. In the North the share jumped from 23.6% to 75.6%, and rural schools now slightly outpace urban ones.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada/@@download/image/Escolas%20Conectadas.jpeg",
-   "credito": "Divulgação/MEC"
-  },
-  {
-   "id": "escola-imersao-gumbaynggirr-coffs-harbour",
-   "titulo": "Escola indígena vai ensinar quase tudo em língua aborígene para revivê-la",
-   "resumo": "A Maam Giingana, primeira escola indígena bilíngue de Nova Gales do Sul, passará a dar quase todas as aulas em gumbaynggirr a partir da turma de 2027, com o inglês só quando necessário. A leitura e a escrita serão ensinadas na língua até o 4º ano. A escola tem 91 alunos e vai crescer até o 10º ano.",
-   "categoria": "sociedade",
-   "regiao": "Coffs Harbour",
-   "data": "2026-12-29",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
-   "pais": "Austrália",
-   "lat": -30.3,
-   "lon": 153.11,
-   "i18n": {
-    "es": {
-     "titulo": "Una escuela indígena enseñará casi todo en lengua aborigen para revivirla",
-     "resumo": "Maam Giingana, la primera escuela indígena bilingüe de Nueva Gales del Sur, dará casi todas las clases en gumbaynggirr desde la cohorte de 2027, con inglés solo cuando haga falta. Lectura y escritura se enseñarán en esa lengua hasta 4º grado. La escuela tiene 91 alumnos y crecerá hasta 10º.",
-     "regiao": "Coffs Harbour",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Indigenous school goes full immersion to revive Gumbaynggirr language",
-     "resumo": "Maam Giingana, NSW's first Indigenous bilingual school, will teach almost every subject in Gumbaynggirr from the 2027 kindergarten intake, using English only when needed. Reading and writing will be taught in the language until Year 4. The school has 91 students and is expanding to Year 10.",
-     "regiao": "Coffs Harbour, NSW",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "ABC Coffs Coast: Claire Simmonds"
   }
  ]
 }
