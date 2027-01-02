@@ -1,179 +1,123 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "noticias": [
   {
-   "id": "licenca-paternidade-dobra-10-dias",
-   "titulo": "Licença-paternidade dobra e passa a ser de 10 dias a partir de hoje",
-   "resumo": "É a primeira ampliação desde a Constituição de 1988. O prazo sobe para 15 dias em 2028 e pode chegar a 20 em 2029. Os pais ficam protegidos contra demissão sem justa causa, e autônomos e MEIs que contribuem para o INSS também têm direito.",
+   "id": "primeiros-bebes-2027-distrito-federal",
+   "titulo": "Conheça os primeiros bebês de 2027 no Distrito Federal",
+   "resumo": "O primeiro nasceu 14 minutos depois da meia-noite, num hospital particular. Na rede pública, Ravi chegou às 0h27 em Samambaia, com 3,4 kg, e mãe e filho passam bem. Marcelo e Pietra também nasceram nas primeiras horas do ano.",
    "categoria": "sociedade",
-   "regiao": "Brasil",
+   "regiao": "Distrito Federal",
    "data": "2027-01-01",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/brasil/licenca-paternidade-dobra-e-passa-de-5-para-10-dias-a-partir-de-hoje-1o-1",
+   "fonte": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7562131-conheca-os-primeiros-bebes-nascidos-em-2027-no-distrito-federal.html",
    "pais": "Brasil",
    "destaque": true,
+   "lat": -15.78,
+   "lon": -47.93,
    "i18n": {
     "es": {
-     "titulo": "La licencia por paternidad en Brasil se duplica y pasa a 10 días desde hoy",
-     "resumo": "Es la primera ampliación desde la Constitución de 1988. El plazo sube a 15 días en 2028 y puede llegar a 20 en 2029. Los padres quedan protegidos contra el despido sin causa, y autónomos y microemprendedores que aportan a la seguridad social también tienen derecho.",
-     "regiao": "Brasil",
+     "titulo": "Conozca a los primeros bebés de 2027 en el Distrito Federal de Brasil",
+     "resumo": "El primero nació 14 minutos después de la medianoche, en un hospital privado. En la red pública, Ravi llegó a las 0h27 en Samambaia, con 3,4 kg, y madre e hijo están bien. Marcelo y Pietra también nacieron en las primeras horas del año.",
+     "regiao": "Distrito Federal",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Brazil doubles paternity leave to 10 days from today",
-     "resumo": "It is the first extension since the 1988 Constitution. Leave rises to 15 days in 2028 and could reach 20 in 2029. Fathers are protected from dismissal without cause, and self-employed contributors to social security also qualify.",
-     "regiao": "Brazil",
+     "titulo": "Meet Brasília's first babies of 2027",
+     "resumo": "The first arrived 14 minutes after midnight at a private hospital. In the public network, Ravi was born at 12:27am in Samambaia, weighing 3.4 kg, and mother and baby are well. Marcelo and Pietra also arrived in the year's first hours.",
+     "regiao": "Federal District",
      "pais": "Brazil"
     }
    },
-   "img": "https://i.metroimg.com/ua7yyWVlL4SfbQ3kVuD5zuE78zkOcSjj9gCj-XU9RqY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/licenca-paternidade-jpg.jpeg",
-   "credito": "Arte: Lara Abreu/Metrópoles"
-  },
-  {
-   "id": "comores-agricultores-escolhem-arvores",
-   "titulo": "Nas Comores, reflorestamento dá certo quando agricultores escolhem as árvores",
-   "resumo": "Desde 2016, a ONG comoriana Dahari trabalhou com mais de 6 mil agricultores para plantar cerca de 388 mil árvores, deixando que eles escolham as espécies. Cerca de 80% das mudas de 2025 sobreviveram aos primeiros seis meses, acima da média. O governo quer usar o modelo para replantar 10 mil hectares até 2030.",
-   "categoria": "meio-ambiente",
-   "regiao": "Anjouan",
-   "data": "2027-01-01",
-   "fonte": "Mongabay",
-   "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
-   "pais": "Comores",
-   "destaque": true,
-   "lat": -12.2,
-   "lon": 44.4,
-   "i18n": {
-    "es": {
-     "titulo": "En las Comoras, la reforestación funciona cuando los agricultores eligen los árboles",
-     "resumo": "Desde 2016, la ONG comorense Dahari trabajó con más de 6.000 agricultores para plantar unos 388.000 árboles, dejando que ellos elijan las especies. Cerca del 80% de los plantines de 2025 sobrevivió sus primeros seis meses, por encima del promedio. El gobierno quiere usar el modelo para replantar 10.000 hectáreas hasta 2030.",
-     "regiao": "Anjouan",
-     "pais": "Comoras"
-    },
-    "en": {
-     "titulo": "In the Comoros, reforestation takes root when farmers pick the trees",
-     "resumo": "Since 2016, Comorian nonprofit Dahari has worked with more than 6,000 farmers to plant about 388,000 trees, letting them choose the species. About 80% of 2025 seedlings survived their first six months, above the usual rate. The government wants to use the model to replant 10,000 hectares by 2030.",
-     "regiao": "Anjouan",
-     "pais": "Comoros"
-    }
-   },
-   "img": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand-1200x800.png",
-   "credito": "Ben Buckland/Cartier Philanthropy"
-  },
-  {
-   "id": "pescadores-a-deriva-resgatados-praia-grande",
-   "titulo": "Pescadores agarrados a botijão de gás são resgatados no mar de Praia Grande",
-   "resumo": "Depois que o barco afundou parcialmente, dois pescadores de 63 e 48 anos ficaram à deriva a 1 km da costa, boiando com a ajuda de um botijão e um galão. O helicóptero Águia os avistou, e os bombeiros os levaram à praia, sem sinais de afogamento.",
-   "categoria": "sociedade",
-   "regiao": "Praia Grande (SP)",
-   "data": "2026-12-31",
-   "fonte": "Metrópoles",
-   "url": "https://www.metropoles.com/sao-paulo/salva-vidas-resgatam-pescadores-a-deriva-agarrados-a-botijao-de-gas-e-galao",
-   "pais": "Brasil",
-   "lat": -24.01,
-   "lon": -46.41,
-   "i18n": {
-    "es": {
-     "titulo": "Rescatan a dos pescadores aferrados a una garrafa de gas frente a Praia Grande",
-     "resumo": "Tras hundirse parcialmente su barco, dos pescadores de 63 y 48 años quedaron a la deriva a 1 km de la costa, flotando con una garrafa y un bidón. El helicóptero Águila los divisó y los bomberos los llevaron a la playa, sin signos de ahogamiento.",
-     "regiao": "Praia Grande (SP)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Fishermen clinging to gas cylinder rescued off Praia Grande",
-     "resumo": "After their boat half-sank, two fishermen aged 63 and 48 drifted 1 km offshore, staying afloat with a gas cylinder and a jug. A police helicopter spotted them and firefighters brought them ashore with no signs of drowning.",
-     "regiao": "Praia Grande, SP",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://i.metroimg.com/TPNT7eSvUfUwYmxXgZ2pbHxYaGkfqlX9MdoVuFjEL3Y/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/01/HELICOPTERO-AGUIA-PM-SP.jpg",
-   "credito": "Divulgação/Polícia Militar"
-  },
-  {
-   "id": "portugal-deposito-garrafas-reciclagem-56",
-   "titulo": "Devolução de garrafas faz reciclagem de plástico crescer 56% em Portugal",
-   "resumo": "Desde abril, garrafas e latas custam 10 cêntimos a mais, devolvidos quando a embalagem é entregue. Segundo a ONG ambiental Zero, a reciclagem de garrafas plásticas passou de 26 mil para cerca de 40 mil toneladas em 2026, com economia estimada de 14 milhões de euros para o Estado e os municípios.",
-   "categoria": "meio-ambiente",
-   "regiao": "Portugal",
-   "data": "2026-12-31",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m",
-   "pais": "Portugal",
-   "lat": 39.5,
-   "lon": -8.0,
-   "i18n": {
-    "es": {
-     "titulo": "La devolución de botellas hace crecer un 56% el reciclaje de plástico en Portugal",
-     "resumo": "Desde abril, botellas y latas cuestan 10 céntimos más, que se devuelven al entregar el envase. Según la ONG ambiental Zero, el reciclaje de botellas plásticas pasó de 26.000 a unas 40.000 toneladas en 2026, con un ahorro estimado de 14 millones de euros para el Estado y los municipios.",
-     "regiao": "Portugal",
-     "pais": "Portugal"
-    },
-    "en": {
-     "titulo": "Portugal's bottle deposit scheme lifts plastic recycling 56%",
-     "resumo": "Since April, bottles and cans carry a 10-cent deposit refunded on return. According to environmental NGO Zero, plastic-bottle recycling rose from 26,000 to about 40,000 tonnes in 2026, saving an estimated €14m for the state and municipalities.",
-     "regiao": "Portugal",
-     "pais": "Portugal"
-    }
-   },
-   "img": "https://images.euronews.com/articles/stories/10/05/28/81/1200x675_cmsv2_5e1d72c8-9916-5b94-b79a-5b1467b19eb0-10052881.jpg",
-   "credito": "Euronews"
-  },
-  {
-   "id": "aluno-escola-publica-tururu-ufc",
-   "titulo": "Aluno de escola pública do interior do Ceará passa em 1º lugar em Matemática na UFC",
-   "resumo": "Ruan, de 18 anos, de Tururu, conquistou uma vaga olímpica na Universidade Federal do Ceará graças às medalhas na Olimpíada de Matemática das escolas públicas: bronze em 2023 e 2024 e prata em 2025. Família e escola comemoraram.",
-   "categoria": "sociedade",
-   "regiao": "Tururu (CE)",
-   "data": "2026-12-29",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/ceara/tururu/2026/12/29/aluno-de-escola-publica-do-tururu-e-aprovado-em-vaga-olimpica-da-ufc.html",
-   "pais": "Brasil",
-   "lat": -3.58,
-   "lon": -39.43,
-   "i18n": {
-    "es": {
-     "titulo": "Alumno de escuela pública del interior de Ceará entra primero en Matemática en la UFC",
-     "resumo": "Ruan, de 18 años, de Tururu, obtuvo una plaza olímpica en la Universidad Federal de Ceará gracias a sus medallas en la Olimpiada de Matemática de escuelas públicas: bronce en 2023 y 2024 y plata en 2025. Familia y escuela lo celebraron.",
-     "regiao": "Tururu (CE)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Public-school student from rural Ceará tops maths entry at federal university",
-     "resumo": "Ruan, 18, from Tururu, won an olympiad place at the Federal University of Ceará thanks to his public-school maths olympiad medals: bronze in 2023 and 2024 and silver in 2025. His family and school celebrated.",
-     "regiao": "Tururu, CE",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/29/856x642/1_ruan_kaillon__aprovado_em_matematica_ufc-43424162.jpg",
+   "img": "https://midias.correiobraziliense.com.br/_midias/jpg/2027/01/01/675x450/1_photo-output--14--68536909.jpeg",
    "credito": "Arquivo pessoal"
   },
   {
-   "id": "podcast-criancas-aborigenes-raymond-terrace",
-   "titulo": "Podcast ajuda crianças aborígenes a encontrar a própria voz",
-   "resumo": "O programa Walking Strong ensina jovens aborígenes de 10 a 17 anos a gravar, editar e produzir seus próprios podcasts. Com um estúdio montado graças a uma verba estadual, oito crianças já participam, e outras comunidades querem levar a ideia adiante.",
-   "categoria": "sociedade",
-   "regiao": "Raymond Terrace (NSW)",
-   "data": "2027-01-01",
+   "id": "familia-doa-ultrassom-coalas-adelaide",
+   "titulo": "Família doa aparelho de ultrassom a clínica que cuida de coalas órfãos",
+   "resumo": "Para celebrar os 70 anos da voluntária Karen Windle, a família deu um ultrassom novo ao centro de coalas e animais silvestres de Adelaide. Antes, bichos doentes precisavam ser sedados e levados a um veterinário; agora são examinados ali mesmo, como a coalinha órfã Pretzel, que trata uma pneumonia.",
+   "categoria": "animais",
+   "regiao": "Adelaide",
+   "data": "2027-01-02",
    "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886",
+   "url": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
    "pais": "Austrália",
-   "lat": -32.76,
-   "lon": 151.74,
+   "destaque": true,
+   "lat": -34.93,
+   "lon": 138.6,
    "i18n": {
     "es": {
-     "titulo": "Un pódcast ayuda a niños aborígenes a encontrar su propia voz",
-     "resumo": "El programa Walking Strong enseña a jóvenes aborígenes de 10 a 17 años a grabar, editar y producir sus propios pódcast. Con un estudio financiado por el estado, ocho niños ya participan, y otras comunidades quieren replicar la idea.",
-     "regiao": "Raymond Terrace (NSW)",
+     "titulo": "Una familia dona un ecógrafo a una clínica que cuida koalas huérfanos",
+     "resumo": "Para celebrar los 70 años de la voluntaria Karen Windle, su familia regaló un ecógrafo nuevo al centro de koalas y fauna de Adelaida. Antes, los animales enfermos debían ser sedados y llevados a un veterinario; ahora se examinan allí mismo, como la koala huérfana Pretzel, que trata una neumonía.",
+     "regiao": "Adelaida",
      "pais": "Australia"
     },
     "en": {
-     "titulo": "Podcast program helps young Aboriginal kids find their voice",
-     "resumo": "The Walking Strong program teaches Aboriginal young people aged 10 to 17 to record, edit and produce their own podcasts. With a studio funded by a state grant, eight children are taking part, and other communities want to follow.",
-     "regiao": "Raymond Terrace, NSW",
+     "titulo": "Family donates ultrasound to Adelaide koala clinic",
+     "resumo": "To mark volunteer Karen Windle's 70th birthday, her family gave a new ultrasound machine to Adelaide's koala and wildlife centre. Sick animals used to be sedated and taken to a vet; now they are scanned on site, like orphaned joey Pretzel, who is being treated for pneumonia.",
+     "regiao": "Adelaide",
      "pais": "Australia"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/a3bd610f316702d94aec3fdd1687b65f?impolicy=wcms_watermark_news&cropH=2326&cropW=4135&xPos=723&yPos=487&width=862&height=485&imformat=generic",
-   "credito": "ABC Newcastle: Ben Clifford"
+   "img": "https://live-production.wcms.abc-cdn.net.au/63b2ca0725e8d2113e1cfa2d2b607223?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Ashlin Blieschke"
+  },
+  {
+   "id": "bebes-3-minutos-diferenca-bh",
+   "titulo": "Dois bebês nascem com três minutos de diferença logo após a virada em BH",
+   "resumo": "Nicolas chegou às 0h20, num parto inesperado, e Zayon Lucca às 0h23, o primeiro do ano na maternidade Sofia Feldman. A mãe de um deles descreveu o início de 2027 como pura emoção.",
+   "categoria": "sociedade",
+   "regiao": "Belo Horizonte (MG)",
+   "data": "2027-01-01",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/minas-gerais/bebes-nascem-com-3-minutos-de-diferenca-logo-apos-a-virada-do-ano-em-bh",
+   "pais": "Brasil",
+   "lat": -19.92,
+   "lon": -43.94,
+   "i18n": {
+    "es": {
+     "titulo": "Dos bebés nacen con tres minutos de diferencia justo después del Año Nuevo en Belo Horizonte",
+     "resumo": "Nicolas llegó a las 0h20, en un parto inesperado, y Zayon Lucca a las 0h23, el primero del año en la maternidad Sofia Feldman. La madre de uno de ellos describió el inicio de 2027 como pura emoción.",
+     "regiao": "Belo Horizonte (MG)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Two babies born three minutes apart right after midnight in Belo Horizonte",
+     "resumo": "Nicolas arrived at 12:20am in an unplanned birth and Zayon Lucca at 12:23am, the first of the year at Sofia Feldman maternity hospital. One mother called the start of 2027 pure emotion.",
+     "regiao": "Belo Horizonte, MG",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://i.metroimg.com/pd2tphYTdcy60LSMgHJW-CfxvBni0H-PCEkZ5i8DtcQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2027/01/metadinha-2x-1798834300559.jpg",
+   "credito": "Reprodução/Redes sociais"
+  },
+  {
+   "id": "cervos-bukhara-voltam-uzbequistao",
+   "titulo": "Florestas do Uzbequistão salvam cervo-de-bukhara da extinção",
+   "resumo": "Há cerca de 50 anos, três cervos foram levados à reserva de Badai-Tugai, que hoje abriga a maior população do mundo da espécie. Em dezembro, 20 animais foram transferidos para outras áreas, e um plano prevê religar corredores de floresta com o Turcomenistão.",
+   "categoria": "animais",
+   "regiao": "Karakalpakstan",
+   "data": "2027-01-01",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+   "pais": "Uzbequistão",
+   "lat": 41.9,
+   "lon": 60.9,
+   "i18n": {
+    "es": {
+     "titulo": "Los bosques de Uzbekistán salvan al ciervo de Bujará de la extinción",
+     "resumo": "Hace unos 50 años, tres ciervos fueron llevados a la reserva de Badai-Tugai, que hoy alberga la mayor población mundial de la especie. En diciembre, 20 animales fueron trasladados a otras zonas, y un plan prevé reconectar corredores forestales con Turkmenistán.",
+     "regiao": "Karakalpakistán",
+     "pais": "Uzbekistán"
+    },
+    "en": {
+     "titulo": "Uzbekistan's riverside forests bring Bukhara deer back from the brink",
+     "resumo": "About 50 years ago three deer were introduced to the Badai-Tugai reserve, which now holds the world's largest population. In December 20 animals were moved to other areas, and a plan calls for reconnecting forest corridors with Turkmenistan.",
+     "regiao": "Karakalpakstan",
+     "pais": "Uzbekistan"
+    }
+   },
+   "img": "https://images.euronews.com/articles/stories/10/05/14/85/1200x675_cmsv2_88e9461f-57e0-528b-b868-59df69ee2508-10051485.jpg",
+   "credito": "Aral Sea Wetlands media expedition"
   },
   {
    "id": "gemeas-siamesas-separadas-ribeirao-preto",
@@ -205,174 +149,205 @@
    "credito": "Divulgação"
   },
   {
-   "id": "farol-cape-otway-restauracao",
-   "titulo": "Farol mais antigo da Austrália continental, de 178 anos, ganha restauração",
-   "resumo": "O farol de Cape Otway passa por uma reforma de 2,4 milhões de dólares australianos. Durante as obras, os operários acharam duas cápsulas do tempo deixadas em reformas de 1889 e 1939. A torre deve reabrir para visitantes por volta da Páscoa.",
-   "categoria": "sociedade",
-   "regiao": "Cape Otway (Victoria)",
-   "data": "2026-12-31",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
-   "pais": "Austrália",
-   "lat": -38.86,
-   "lon": 143.51,
-   "i18n": {
-    "es": {
-     "titulo": "El faro más antiguo de Australia continental, de 178 años, se restaura",
-     "resumo": "El faro de Cape Otway recibe una reforma de 2,4 millones de dólares australianos. Durante las obras, los operarios hallaron dos cápsulas del tiempo de reformas de 1889 y 1939. La torre reabrirá a los visitantes hacia Pascua.",
-     "regiao": "Cabo Otway (Victoria)",
-     "pais": "Australia"
-    },
-    "en": {
-     "titulo": "Australia's oldest mainland lighthouse gets a restoration after 178 years",
-     "resumo": "Cape Otway lighthouse is undergoing a $2.4m restoration. Workers found two time capsules left during renovations in 1889 and 1939. Visitors should be able to climb the tower again around Easter.",
-     "regiao": "Cape Otway, Victoria",
-     "pais": "Australia"
-    }
-   },
-   "img": "https://live-production.wcms.abc-cdn.net.au/7872efd287acc8e00ad00721da49cfcb?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-   "credito": "ABC News: Jonathon Kendall"
-  },
-  {
-   "id": "reservatorios-maior-nivel-desde-2015",
-   "titulo": "Reservatórios das hidrelétricas chegam ao maior nível para dezembro desde 2015",
-   "resumo": "Segundo a Agência Nacional de Águas, os reservatórios do sistema elétrico nacional estavam com 56,4% do volume útil em 23 de dezembro, o melhor resultado para a data em mais de dez anos. A chance de um El Niño forte no início de 2027 também caiu.",
-   "categoria": "meio-ambiente",
-   "regiao": "Brasil",
-   "data": "2026-12-31",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/painel-el-nino-de-dezembro-indica-reducao-gradual-na-forca-do-fenomeno-no-comeco-de-2027-e-reservatorios-do-sin-no-maior-nivel-desde-2015",
-   "pais": "Brasil",
-   "i18n": {
-    "es": {
-     "titulo": "Los embalses de las hidroeléctricas de Brasil alcanzan su mejor nivel de diciembre desde 2015",
-     "resumo": "Según la Agencia Nacional de Aguas, los embalses del sistema eléctrico nacional tenían el 56,4% del volumen útil el 23 de diciembre, el mejor dato para esa fecha en más de diez años. La probabilidad de un El Niño fuerte a inicios de 2027 también bajó.",
-     "regiao": "Brasil",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "Brazil's hydro reservoirs at best December level since 2015",
-     "resumo": "According to the national water agency, the grid's reservoirs held 56.4% of usable volume on 23 December, the highest for that date in over a decade. The odds of a strong El Niño in early 2027 have also dropped.",
-     "regiao": "Brazil",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/painel-el-nino-de-dezembro-indica-reducao-gradual-na-forca-do-fenomeno-no-comeco-de-2027-e-reservatorios-do-sin-no-maior-nivel-desde-2015/@@download/image/bacia_am.jpg",
-   "credito": "Rui Faquini/ANA"
-  },
-  {
-   "id": "horta-regenerativa-camarones-patagonia",
-   "titulo": "Horta agroecológica alimenta 200 famílias num vilarejo isolado da Patagônia",
-   "resumo": "Em Camarones, Mariela Sánchez coordena a CHISPa, horta que nasceu na pandemia, quando o povoado percebeu depender de comida trazida de caminhão. Com apoio técnico e bolsas para agricultores, o projeto usa compostagem e água da chuva e já abastece cerca de 200 famílias.",
-   "categoria": "meio-ambiente",
-   "regiao": "Camarones (Chubut)",
-   "data": "2026-12-29",
-   "fonte": "La Nación",
-   "url": "https://www.lanacion.com.ar/salud/dejo-mendoza-hace-14-anos-y-creo-una-huerta-regenerativa-en-un-pueblo-aislado-de-la-patagonia-nid29122026/",
-   "pais": "Argentina",
-   "lat": -44.8,
-   "lon": -65.71,
-   "i18n": {
-    "es": {
-     "titulo": "Una huerta agroecológica alimenta a 200 familias en un pueblo aislado de la Patagonia",
-     "resumo": "En Camarones, Mariela Sánchez coordina CHISPa, una huerta que nació en la pandemia, cuando el pueblo vio cuánto dependía de la comida traída en camión. Con apoyo técnico y becas para productores, usa compost y agua de lluvia y ya abastece a unas 200 familias.",
-     "regiao": "Camarones (Chubut)",
-     "pais": "Argentina"
-    },
-    "en": {
-     "titulo": "Regenerative garden feeds 200 families in remote Patagonian town",
-     "resumo": "In Camarones, Mariela Sánchez runs CHISPa, a garden born during the pandemic when the town saw how much it relied on trucked-in food. With technical support and grower scholarships, it uses compost and rainwater and now supplies about 200 families.",
-     "regiao": "Camarones, Chubut",
-     "pais": "Argentina"
-    }
-   },
-   "img": "https://www.lanacion.com.ar/resizer/v2/chispa-no-es-solo-un-emprendimiento-productivo-S2LQLIIX6NHTFFZUJL3TXLXC7Y.JPG?auth=67d7e119be340cca25ec489626e13200e13c84359d4c4607d6e62e2000e79d54&width=1200&height=800&quality=70&smart=true",
-   "credito": "Gentileza: CHISPa"
-  },
-  {
-   "id": "restaurante-reabre-apos-enchente-uba",
-   "titulo": "Depois da enchente, cozinheira reabre restaurante e celebra neto recém-nascido",
-   "resumo": "Edna Silva, de 57 anos, perdeu o restaurante na cheia de fevereiro em Ubá. Com uma vaquinha criada por uma amiga, reabriu o Bom Paladar em julho, e no mesmo mês nasceu seu neto. Ela entra em 2027 com planos de crescer.",
-   "categoria": "sociedade",
-   "regiao": "Ubá (MG)",
-   "data": "2027-01-01",
-   "fonte": "Estado de Minas",
-   "url": "https://www.em.com.br/gerais/2027/01/7561867-tempo-de-recomecar-e-celebrar-uma-nova-vida.html",
-   "pais": "Brasil",
-   "lat": -21.12,
-   "lon": -42.94,
-   "i18n": {
-    "es": {
-     "titulo": "Tras la inundación, una cocinera reabre su restaurante y celebra a su nieto recién nacido",
-     "resumo": "Edna Silva, de 57 años, perdió su restaurante en la crecida de febrero en Ubá. Con una colecta creada por una amiga, reabrió Bom Paladar en julio, y ese mismo mes nació su nieto. Empieza 2027 con planes de crecer.",
-     "regiao": "Ubá (MG)",
-     "pais": "Brasil"
-    },
-    "en": {
-     "titulo": "After flood, cook reopens her restaurant and welcomes a grandson",
-     "resumo": "Edna Silva, 57, lost her restaurant in February's flood in Ubá. With an online collection started by a friend, she reopened Bom Paladar in July, the same month her grandson was born. She starts 2027 with plans to grow.",
-     "regiao": "Ubá, MG",
-     "pais": "Brazil"
-    }
-   },
-   "img": "https://midias.em.com.br/_midias/jpg/2026/12/31/1000x1000/1_wge8edn1-68531786.jpg?20261231141020?20261231141020",
-   "credito": "Arquivo pessoal"
-  },
-  {
-   "id": "navio-afundado-vira-recife-adelaide",
-   "titulo": "Navio afundado de propósito vira recife cheio de vida na costa de Adelaide",
-   "resumo": "A draga MV Andrew Wilson foi afundada em setembro a 20 metros de profundidade para criar um habitat marinho. Três meses depois, mergulhadores já encontram peixes e organismos crescendo por toda a estrutura. O estado também planeja 26 recifes feitos com conchas recicladas.",
+   "id": "onca-seis-arizona",
+   "titulo": "Câmera flagra nova onça-pintada no Arizona, a sexta desde 2011",
+   "resumo": "Uma armadilha fotográfica da Universidade do Arizona registrou em dezembro um macho jovem, apelidado de Seis, numa floresta ao sul de Tucson. É o terceiro novo felino da espécie visto no estado em cerca de 18 meses, sinal de que as onças seguem usando corredores vindos do México.",
    "categoria": "animais",
-   "regiao": "Adelaide",
-   "data": "2026-12-30",
-   "fonte": "ABC News (Austrália)",
-   "url": "https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200",
-   "pais": "Austrália",
-   "lat": -34.93,
-   "lon": 138.4,
+   "regiao": "Arizona",
+   "data": "2026-12-31",
+   "fonte": "National Geographic",
+   "url": "https://www.nationalgeographic.com/animals/article/arizona-jaguar-seis-sighting",
+   "pais": "Estados Unidos",
+   "lat": 31.9,
+   "lon": -110.9,
    "i18n": {
     "es": {
-     "titulo": "Un barco hundido a propósito se convierte en un arrecife lleno de vida frente a Adelaida",
-     "resumo": "La draga MV Andrew Wilson fue hundida en septiembre a 20 metros para crear un hábitat marino. Tres meses después, los buzos ya encuentran peces y organismos creciendo en toda la estructura. El estado también planea 26 arrecifes con conchas recicladas.",
-     "regiao": "Adelaida",
-     "pais": "Australia"
+     "titulo": "Una cámara capta un nuevo jaguar en Arizona, el sexto desde 2011",
+     "resumo": "Una cámara trampa de la Universidad de Arizona registró en diciembre a un macho joven, apodado Seis, en un bosque al sur de Tucson. Es el tercer jaguar nuevo visto en el estado en unos 18 meses, señal de que siguen usando corredores desde México.",
+     "regiao": "Arizona",
+     "pais": "Estados Unidos"
     },
     "en": {
-     "titulo": "Scuttled ship off Adelaide already teeming with life",
-     "resumo": "The dredger MV Andrew Wilson was deliberately sunk in September at about 20 metres to create marine habitat. Three months on, divers report fish and growth throughout the wreck. The state also plans 26 reefs built from recycled shells.",
-     "regiao": "Adelaide",
-     "pais": "Australia"
+     "titulo": "Camera trap spots new jaguar in Arizona, the sixth since 2011",
+     "resumo": "A University of Arizona camera trap recorded a young male, nicknamed Seis, in a forest south of Tucson in December. It is the third new jaguar seen in the state in about 18 months, a sign the cats still use corridors from Mexico.",
+     "regiao": "Arizona",
+     "pais": "USA"
     }
    },
-   "img": "https://live-production.wcms.abc-cdn.net.au/cf9e601f21f1fcaf364537c4ed1e38da?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "credito": "Supplied: Mark Tozer"
+   "img": "https://i.natgeofe.com/n/a0e624f3-b512-4848-9cc0-2270645c994f/20261221051620NoWMnourl_16x9.jpg?w=1200",
+   "credito": "University of Arizona Wild Cat Center"
   },
   {
-   "id": "pos-graduacao-gratuita-periferias-fiocruz",
-   "titulo": "Fiocruz abre mais de mil vagas gratuitas de pós sobre violência contra mulheres nas periferias",
-   "resumo": "Com a Secretaria Nacional de Periferias, a Fiocruz oferece um mestrado profissional com 30 vagas e uma especialização a distância com mil vagas, voltados à prevenção da violência contra mulheres em favelas. A edição anterior formou 498 agentes comunitários em 28 cidades.",
+   "id": "licenca-paternidade-dobra-10-dias",
+   "titulo": "Licença-paternidade dobra e passa a ser de 10 dias a partir de hoje",
+   "resumo": "É a primeira ampliação desde a Constituição de 1988. O prazo sobe para 15 dias em 2028 e pode chegar a 20 em 2029. Os pais ficam protegidos contra demissão sem justa causa, e autônomos e MEIs que contribuem para o INSS também têm direito.",
    "categoria": "sociedade",
    "regiao": "Brasil",
-   "data": "2026-12-31",
-   "fonte": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/ano-novo-nova-formacao-secretaria-nacional-de-periferias-e-fiocruz-oferecem-mais-de-mil-vagas-em-duas-pos-graduacoes-gratuitas",
+   "data": "2027-01-01",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/brasil/licenca-paternidade-dobra-e-passa-de-5-para-10-dias-a-partir-de-hoje-1o-1",
    "pais": "Brasil",
    "i18n": {
     "es": {
-     "titulo": "Fiocruz abre más de mil plazas gratuitas de posgrado sobre violencia contra mujeres en las periferias",
-     "resumo": "Con la Secretaría Nacional de Periferias, Fiocruz ofrece una maestría profesional con 30 plazas y una especialización a distancia con mil plazas, centradas en prevenir la violencia contra mujeres en favelas. La edición anterior formó a 498 agentes comunitarios en 28 ciudades.",
+     "titulo": "La licencia por paternidad en Brasil se duplica y pasa a 10 días desde hoy",
+     "resumo": "Es la primera ampliación desde la Constitución de 1988. El plazo sube a 15 días en 2028 y puede llegar a 20 en 2029. Los padres quedan protegidos contra el despido sin causa, y autónomos y microemprendedores que aportan a la seguridad social también tienen derecho.",
      "regiao": "Brasil",
      "pais": "Brasil"
     },
     "en": {
-     "titulo": "Fiocruz opens over 1,000 free postgraduate places on preventing violence against women",
-     "resumo": "With the national secretariat for urban peripheries, Fiocruz is offering a 30-place professional master's and a 1,000-place online specialisation on preventing violence against women in favelas. The previous round trained 498 community agents in 28 cities.",
+     "titulo": "Brazil doubles paternity leave to 10 days from today",
+     "resumo": "It is the first extension since the 1988 Constitution. Leave rises to 15 days in 2028 and could reach 20 in 2029. Fathers are protected from dismissal without cause, and self-employed contributors to social security also qualify.",
      "regiao": "Brazil",
      "pais": "Brazil"
     }
    },
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/ano-novo-nova-formacao-secretaria-nacional-de-periferias-e-fiocruz-oferecem-mais-de-mil-vagas-em-duas-pos-graduacoes-gratuitas/@@download/image/pos.jpeg",
-   "credito": "Zack Stencil/MCid"
+   "img": "https://i.metroimg.com/ua7yyWVlL4SfbQ3kVuD5zuE78zkOcSjj9gCj-XU9RqY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/licenca-paternidade-jpg.jpeg",
+   "credito": "Arte: Lara Abreu/Metrópoles"
+  },
+  {
+   "id": "filhote-cacatua-negra-anilhado",
+   "titulo": "Cientistas anilham primeiro filhote de cacatua-negra em projeto de proteção",
+   "resumo": "Num santuário da Austrália Ocidental, pesquisadores anilharam o primeiro filhote de cacatua-negra-de-cauda-vermelha de um novo monitoramento de três espécies vulneráveis. A reprodução de duas delas já foi confirmada nas áreas protegidas.",
+   "categoria": "animais",
+   "regiao": "Austrália Ocidental",
+   "data": "2026-12-31",
+   "fonte": "New Atlas",
+   "url": "https://newatlas.com/biology/rare-black-parrot-chick/",
+   "pais": "Austrália",
+   "lat": -31.8,
+   "lon": 116.2,
+   "i18n": {
+    "es": {
+     "titulo": "Científicos anillan la primera cría de cacatúa negra en un proyecto de protección",
+     "resumo": "En un santuario de Australia Occidental, investigadores anillaron la primera cría de cacatúa negra colirroja de un nuevo monitoreo de tres especies vulnerables. La reproducción de dos de ellas ya se confirmó en las áreas protegidas.",
+     "regiao": "Australia Occidental",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "First rare black cockatoo chick banded in new conservation project",
+     "resumo": "At a Western Australian sanctuary, scientists banded the first forest red-tailed black cockatoo chick in a new monitoring project for three vulnerable species. Breeding has already been confirmed for two of them at the protected sites.",
+     "regiao": "Western Australia",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://assets.newatlas.com/dims4/default/a85e95b/2147483647/strip/true/crop/3264x1714+0+367/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fa5%2Fdb95fd524a80a1a86bf8912ba144%2Fred-tailed-black-cockatoos-calyptorhynchus-banksii-at-coalseam-conservation-park-september-2021-21.jpg&na.image_optimisation=0",
+   "credito": "Calistemon/Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "id": "crianca-autista-encontrada-tururu",
+   "titulo": "Criança autista é encontrada após 11 horas de buscas em mata no Ceará",
+   "resumo": "Um menino de 10 anos sumiu à noite perto de casa, em Tururu. Policiais e bombeiros, com ajuda de um cão farejador, o encontraram na manhã seguinte, a 4 km de distância. A mãe agradeceu a rapidez e o apoio das equipes.",
+   "categoria": "sociedade",
+   "regiao": "Tururu (CE)",
+   "data": "2026-12-31",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/seguranca-publica/2026/12/31/crianca-atipica-e-resgatada-em-area-de-mata.html",
+   "pais": "Brasil",
+   "lat": -3.58,
+   "lon": -39.43,
+   "i18n": {
+    "es": {
+     "titulo": "Encuentran a un niño autista tras 11 horas de búsqueda en el monte en Ceará",
+     "resumo": "Un niño de 10 años desapareció de noche cerca de su casa, en Tururu. Policías y bomberos, con un perro rastreador, lo hallaron a la mañana siguiente, a 4 km. La madre agradeció la rapidez y el apoyo de los equipos.",
+     "regiao": "Tururu (CE)",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "Autistic boy found after 11-hour search in Ceará woodland",
+     "resumo": "A 10-year-old boy went missing at night near his home in Tururu. Police and firefighters, helped by a sniffer dog, found him the next morning 4 km away. His mother thanked the teams for their speed and support.",
+     "regiao": "Tururu, CE",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://www.opovo.com.br/_midias/jpg/2026/12/31/856x642/1_nd_cbmce_pmce_1071x464-43441593.jpg",
+   "credito": "Divulgação/SSPDS"
+  },
+  {
+   "id": "orquestra-canberra-mentoria-jovens",
+   "titulo": "Orquestra de Canberra forma jovens músicos com mentoria de profissionais",
+   "resumo": "O programa Future Pathways leva estudantes a tocar em quatro conjuntos, orientados por músicos profissionais. Uma violoncelista de 11 anos está no projeto há quatro anos, e uma trompista de 17 diz que ele mudou sua vida e ganhou vaga num conservatório.",
+   "categoria": "sociedade",
+   "regiao": "Canberra",
+   "data": "2027-01-02",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
+   "pais": "Austrália",
+   "lat": -35.28,
+   "lon": 149.13,
+   "i18n": {
+    "es": {
+     "titulo": "La orquesta de Canberra forma a jóvenes músicos con mentoría de profesionales",
+     "resumo": "El programa Future Pathways lleva a estudiantes a tocar en cuatro conjuntos, guiados por músicos profesionales. Una violonchelista de 11 años participa hace cuatro años, y una cornista de 17 dice que le cambió la vida y consiguió plaza en un conservatorio.",
+     "regiao": "Canberra",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Canberra orchestra program mentors young musicians",
+     "resumo": "The Future Pathways Program has students perform in four ensembles mentored by professional musicians. An 11-year-old cellist has been in it for four years, and a 17-year-old horn player says it changed her life and won a conservatorium place.",
+     "regiao": "Canberra",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/941a4fef73808dcccc8a4d622682bb41?impolicy=wcms_watermark_news&cropH=2384&cropW=4238&xPos=104&yPos=0&width=862&height=485&imformat=generic",
+   "credito": "ABC News"
+  },
+  {
+   "id": "compensacao-ambiental-1-85-bi-ucs",
+   "titulo": "R$ 1,85 bilhão de compensação ambiental vai para unidades de conservação",
+   "resumo": "Desde 2023, o comitê federal de compensação ambiental destinou esse total a parques e reservas. Na última reunião, aprovou R$ 18 milhões, a maior parte para unidades de conservação federais e estaduais do Amapá.",
+   "categoria": "meio-ambiente",
+   "regiao": "Amapá",
+   "data": "2027-01-01",
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/r-1-85-bilhao-de-compensacao-ambiental-a-unidades-de-conservacao-destinados-entre-2023-e-2026",
+   "pais": "Brasil",
+   "lat": 0.9,
+   "lon": -51.5,
+   "i18n": {
+    "es": {
+     "titulo": "R$ 1.850 millones en compensación ambiental van a áreas protegidas de Brasil",
+     "resumo": "Desde 2023, el comité federal de compensación ambiental destinó ese total a parques y reservas. En su última reunión aprobó R$ 18 millones, la mayor parte para áreas protegidas federales y estatales de Amapá.",
+     "regiao": "Amapá",
+     "pais": "Brasil"
+    },
+    "en": {
+     "titulo": "R$1.85 billion in environmental compensation goes to Brazil's protected areas",
+     "resumo": "Since 2023 the federal environmental compensation committee has directed that total to parks and reserves. At its latest meeting it approved R$18 million, mostly for federal and state protected areas in Amapá.",
+     "regiao": "Amapá",
+     "pais": "Brazil"
+    }
+   },
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/r-1-85-bilhao-de-compensacao-ambiental-a-unidades-de-conservacao-destinados-entre-2023-e-2026/@@images/d7f0bd56-c9d6-4231-9223-ba979a22c396.jpeg",
+   "credito": "Agência Brasil/Arquivo"
+  },
+  {
+   "id": "aprendizes-caes-pastores-riverina",
+   "titulo": "Programa ensina jovens do campo a treinar cães pastores e cria laços no interior",
+   "resumo": "Um piloto de seis meses na região de Riverina ensina jovens trabalhadores rurais a adestrar os próprios cães de trabalho, em quatro fins de semana de aulas. Além da habilidade pedida pelos empregadores, os participantes ganham amizades em áreas isoladas.",
+   "categoria": "sociedade",
+   "regiao": "Hay (NSW)",
+   "data": "2027-01-02",
+   "fonte": "ABC News (Austrália)",
+   "url": "https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604",
+   "pais": "Austrália",
+   "lat": -34.5,
+   "lon": 144.84,
+   "i18n": {
+    "es": {
+     "titulo": "Un programa enseña a jóvenes rurales a entrenar perros pastores y crea lazos en el interior",
+     "resumo": "Un piloto de seis meses en la región de Riverina enseña a jóvenes trabajadores rurales a adiestrar sus propios perros de trabajo, en cuatro fines de semana de clases. Además de la habilidad que piden los empleadores, los participantes hacen amistades en zonas aisladas.",
+     "regiao": "Hay (NSW)",
+     "pais": "Australia"
+    },
+    "en": {
+     "titulo": "Stock-dog apprentice program builds skills and friendships in the bush",
+     "resumo": "A six-month pilot in the Riverina teaches young rural workers to train their own working dogs over four weekend schools. Besides a skill employers want, participants gain social connection in isolated areas.",
+     "regiao": "Hay, NSW",
+     "pais": "Australia"
+    }
+   },
+   "img": "https://live-production.wcms.abc-cdn.net.au/2a34a94d9498db71490e87ce1ae5d1c1?impolicy=wcms_watermark_news&cropH=3397&cropW=6040&xPos=365&yPos=104&width=862&height=485&imformat=generic",
+   "credito": "ABC News: Emily Doak"
   }
  ]
 }
